@@ -27,40 +27,395 @@
       "texto": "Venid a mí todos los que estáis trabajados y cargados, y yo os haré descansar.",
       "reflexion": "Sea lo que sea que llevas hoy, esta invitación sigue abierta: no tienes que cargarlo completamente solo.",
       "oracion": "Señor, te traigo lo que llevo hoy. Ayúdame a descansar en ti."
+    },
+    {
+      "tema": "Presencia de Dios",
+      "ref": "Salmo 46:10",
+      "texto": "Estad quietos, y conoced que yo soy Dios.",
+      "reflexion": "A veces no necesitas una respuesta clara todavía, solo detenerte un momento y recordar que Dios sigue siendo Dios en medio de lo que vives.",
+      "oracion": "Señor, aquí me quedo quieto un momento contigo, aunque no tenga palabras exactas para lo que siento."
     }
   ],
   "versiculos": [
-    { "tema": "Miedo", "keywords": ["miedo","temor","temo","asustad","angustia","panico"], "ref": "Isaías 41:10", "texto": "No temas, porque yo estoy contigo; no te angusties, porque yo soy tu Dios. Te fortaleceré, te ayudaré, te sostendré con mi mano victoriosa.", "reflexion": "Cuando el miedo aprieta el pecho, recuerda que no caminas solo: Dios sostiene lo que tú no alcanzas a sostener.", "oracion": "Señor, calma mi temor y dame la certeza de tu cercanía en este momento." },
-    { "tema": "Ansiedad", "keywords": ["ansiedad","preocup","angustia","nervios","estres","inquiet"], "ref": "Filipenses 4:6-7", "texto": "Por nada estéis afanosos; antes bien, en toda ocasión, con oración y ruego, presentad vuestras peticiones a Dios en acción de gracias. Y la paz de Dios, que sobrepasa todo entendimiento, guardará vuestros corazones.", "reflexion": "Lo que hoy te quita el sueño puedes dejarlo en manos de Dios; Él no promete quitar el problema al instante, pero sí una paz que no depende de la solución.", "oracion": "Padre, te entrego esta preocupación. Dame tu paz mientras espero tu respuesta." },
-    { "tema": "Preocupación por el futuro", "keywords": ["futuro","manana","que va a pasar","incertidumbre","no se que hacer"], "ref": "Mateo 6:25-27", "texto": "No os afanéis por vuestra vida, qué habéis de comer... Mirad las aves del cielo: no siembran, ni siegan... y vuestro Padre celestial las alimenta.", "reflexion": "Dios ya conoce el día de mañana; tu tarea de hoy es vivir con confianza, no con control total.", "oracion": "Señor, ayúdame a soltar el control del mañana y a confiar en tu cuidado." },
-    { "tema": "Decisiones y negocios", "keywords": ["negocio","reunion","decision","decidir","trabajo importante","proyecto","inversion","socio","empresa"], "ref": "Proverbios 3:5-6", "texto": "Confía en el Señor de todo corazón y no te apoyes en tu propia inteligencia; reconócelo en todos tus caminos y él enderezará tus sendas.", "reflexion": "Antes de una decisión importante, pon tu preparación y tu esfuerzo, pero deja también espacio para que Dios enderece el camino.", "oracion": "Señor, guía esta decisión. Dame claridad y que se haga tu voluntad, no solo la mía." },
-    { "tema": "Planes y proyectos", "keywords": ["planes","proyecto nuevo","emprender","meta","planificar"], "ref": "Proverbios 16:3", "texto": "Encomienda al Señor tus obras y tus proyectos se realizarán.", "reflexion": "Poner tus planes en manos de Dios no significa dejar de trabajar por ellos, sino trabajarlos sin ansiedad, confiando en el resultado.", "oracion": "Señor, pongo en tus manos este proyecto. Que tu voluntad guíe cada paso." },
-    { "tema": "Trabajo y esfuerzo diario", "keywords": ["trabajo","esfuerzo","cansado del trabajo","jefe","laboral"], "ref": "Colosenses 3:23", "texto": "Todo lo que hagáis, hacedlo de corazón, como para el Señor y no para los hombres.", "reflexion": "El esfuerzo de cada día tiene sentido incluso cuando nadie más lo nota: se lo ofreces a Dios.", "oracion": "Señor, que mi trabajo de hoy sea también una forma de servirte." },
-    { "tema": "Sabiduría para decidir", "keywords": ["sabiduria","no se que camino","confundido","duda que hacer"], "ref": "Santiago 1:5", "texto": "Si a alguno de vosotros le falta sabiduría, pídala a Dios, quien da a todos abundantemente y sin reproche, y le será dada.", "reflexion": "No tienes que resolverlo todo con tu propia cabeza; pedir sabiduría a Dios es un acto de humildad, no de debilidad.", "oracion": "Padre, dame la sabiduría que me falta para ver con claridad." },
-    { "tema": "Cansancio", "keywords": ["cansado","agotado","agobiado","exhausto","sin fuerzas","no puedo mas"], "ref": "Mateo 11:28-30", "texto": "Venid a mí todos los que estáis trabajados y cargados, y yo os haré descansar. Llevad mi yugo sobre vosotros... porque mi yugo es fácil y ligera mi carga.", "reflexion": "No tienes que cargar todo tú solo. Hay una invitación abierta a descansar en Dios, sin condiciones.", "oracion": "Señor, estoy cansado. Ayúdame a descansar en ti aunque las tareas sigan ahí." },
-    { "tema": "Fuerzas renovadas", "keywords": ["renovar fuerzas","sin animo","desganado","falta de energia"], "ref": "Isaías 40:31", "texto": "Los que esperan en el Señor renovarán sus fuerzas, levantarán el vuelo como águilas, correrán y no se fatigarán, caminarán y no se cansarán.", "reflexion": "Esperar en Dios no es quedarse quieto; es la fuente de donde sale la fuerza para seguir caminando.", "oracion": "Señor, renueva mis fuerzas hoy para seguir adelante." },
-    { "tema": "Familia", "keywords": ["familia","esposa","esposo","matrimonio","hogar"], "ref": "Josué 24:15", "texto": "Yo y mi casa serviremos al Señor.", "reflexion": "Cuidar y encomendar a tu familia es también una forma de fe puesta en acción.", "oracion": "Señor, bendice y protege a mi familia; que tu presencia habite en nuestra casa." },
-    { "tema": "Hijos", "keywords": ["hijos","hija","hijo","mis hijas","mis hijos"], "ref": "Salmo 127:3-4", "texto": "He aquí que los hijos son herencia del Señor; cosa de estima el fruto del vientre.", "reflexion": "Tus hijos son un don que también está en manos de Dios; puedes encomendárselos con confianza.", "oracion": "Señor, cuida a mis hijos, guía sus pasos y protégelos siempre." },
-    { "tema": "Duelo y pérdida", "keywords": ["muerte","murio","duelo","perdida","luto","fallecio"], "ref": "Salmo 34:18", "texto": "Cercano está el Señor a los quebrantados de corazón, y salva a los de espíritu abatido.", "reflexion": "En el dolor más profundo, Dios no se aleja: se acerca especialmente a quien tiene el corazón roto.", "oracion": "Señor, consuela mi corazón quebrantado y dame tu paz en medio del dolor." },
-    { "tema": "Tristeza", "keywords": ["triste","tristeza","llorar","lloro","deprimido"], "ref": "Mateo 5:4", "texto": "Bienaventurados los que lloran, porque ellos recibirán consolación.", "reflexion": "Llorar no es debilidad de fe; Dios promete consuelo precisamente a quien atraviesa la tristeza.", "oracion": "Señor, seca mis lágrimas y llena este vacío con tu consuelo." },
-    { "tema": "Perdón y culpa", "keywords": ["culpa","perdon","peque","error grave","me equivoque","arrepentido"], "ref": "1 Juan 1:9", "texto": "Si confesamos nuestros pecados, él es fiel y justo para perdonar nuestros pecados y limpiarnos de toda maldad.", "reflexion": "La culpa que cargas puede ser entregada; Dios no busca hundirte en el error, sino levantarte de él.", "oracion": "Señor, perdona lo que hice mal y ayúdame a caminar de nuevo en tu gracia." },
-    { "tema": "Misericordia", "keywords": ["misericordia","no merezco","fallar de nuevo"], "ref": "Salmo 103:8-12", "texto": "El Señor es compasivo y clemente, lento para la ira y grande en misericordia... Cuanto está lejos el oriente del occidente, hizo alejar de nosotros nuestras rebeliones.", "reflexion": "La misericordia de Dios no se mide con nuestra vara; siempre es más grande que nuestra falta.", "oracion": "Señor, gracias por tu misericordia. Ayúdame a recibirla sin condenarme a mí mismo." },
-    { "tema": "Soledad", "keywords": ["solo","sola","soledad","nadie me entiende","aislado"], "ref": "Deuteronomio 31:6", "texto": "Esfuérzate y sé valiente... porque el Señor tu Dios va contigo; no te dejará ni te desamparará.", "reflexion": "Aunque te sientas sin nadie cerca, la promesa bíblica es clara: Dios no se aparta de tu lado.", "oracion": "Señor, hazme sentir tu compañía en esta soledad." },
-    { "tema": "Compañía de Dios", "keywords": ["dios esta conmigo","sentirme acompanado","presencia de dios"], "ref": "Mateo 28:20", "texto": "Y he aquí yo estoy con vosotros todos los días, hasta el fin del mundo.", "reflexion": "No es una promesa para momentos especiales solamente; es una promesa para todos los días, incluido hoy.", "oracion": "Señor, ayúdame a reconocer tu presencia en este día." },
-    { "tema": "Esperanza", "keywords": ["esperanza","futuro incierto","no veo salida","desesperanza"], "ref": "Jeremías 29:11", "texto": "Porque yo sé los pensamientos que tengo acerca de vosotros, dice el Señor, pensamientos de paz y no de mal, para daros el fin que esperáis.", "reflexion": "Cuando el camino no se ve claro, esta promesa invita a confiar en que Dios tiene un propósito de bien, incluso si aún no lo ves.", "oracion": "Señor, dame esperanza para seguir cuando no veo el camino completo." },
-    { "tema": "Confianza en el plan de Dios", "keywords": ["todo pasa por algo","dios tiene un plan","sentido a lo que pasa"], "ref": "Romanos 8:28", "texto": "Sabemos que a los que aman a Dios, todas las cosas les ayudan a bien, esto es, a los que conforme a su propósito son llamados.", "reflexion": "No todo lo que ocurre es bueno en sí mismo, pero Dios puede transformarlo en bien para quien confía en él.", "oracion": "Señor, ayúdame a confiar en que puedes sacar bien incluso de esto." },
-    { "tema": "Paz interior", "keywords": ["paz","tranquilidad","calma","inquietud interior"], "ref": "Juan 14:27", "texto": "La paz os dejo, mi paz os doy; yo no os la doy como el mundo la da. No se turbe vuestro corazón, ni tenga miedo.", "reflexion": "La paz que ofrece Dios no depende de que todo esté resuelto; es una paz que se sostiene en medio de la incertidumbre.", "oracion": "Señor, dame tu paz, la que no depende de las circunstancias." },
-    { "tema": "Gratitud", "keywords": ["gracias","agradecido","gratitud","bendecido"], "ref": "1 Tesalonicenses 5:18", "texto": "Dad gracias en todo, porque esta es la voluntad de Dios para vosotros en Cristo Jesús.", "reflexion": "Detenerte a agradecer, incluso en medio de dificultades, cambia la forma en que miras el día.", "oracion": "Gracias, Señor, por lo que tengo y por lo que aún no entiendo del todo." },
-    { "tema": "Fortaleza", "keywords": ["fortaleza","valentia","fuerza para seguir","animo"], "ref": "Filipenses 4:13", "texto": "Todo lo puedo en Cristo que me fortalece.", "reflexion": "No se trata de fuerza propia ilimitada, sino de una fortaleza prestada que se renueva al apoyarte en Dios.", "oracion": "Señor, sé tú mi fortaleza en lo que hoy me toca enfrentar." },
-    { "tema": "Refugio", "keywords": ["refugio","proteccion","dificultad grande","crisis"], "ref": "Salmo 46:1", "texto": "Dios es nuestro amparo y fortaleza, nuestro pronto auxilio en las tribulaciones.", "reflexion": "En medio de la crisis, hay un lugar donde refugiarte que no depende de que la tormenta pase primero.", "oracion": "Señor, sé mi refugio hoy en medio de esta dificultad." },
-    { "tema": "Fe", "keywords": ["fe","creer","confiar en dios","duda de fe"], "ref": "Hebreos 11:1", "texto": "Es, pues, la fe la certeza de lo que se espera, la convicción de lo que no se ve.", "reflexion": "La fe no elimina la duda de golpe; es sostener la confianza incluso sin ver todavía el resultado.", "oracion": "Señor, aumenta mi fe, sobre todo cuando no veo con claridad." },
-    { "tema": "Tentación", "keywords": ["tentacion","vicio","recaida","no puedo resistir"], "ref": "1 Corintios 10:13", "texto": "No os ha sobrevenido ninguna tentación que no sea humana; pero fiel es Dios, que no os dejará ser tentados más de lo que podéis resistir, sino que dará también juntamente con la tentación la salida.", "reflexion": "Dios promete una salida, no siempre la ausencia de la lucha; buscar esa salida es parte de confiar en él.", "oracion": "Señor, muéstrame la salida en este momento de tentación." },
-    { "tema": "Amor", "keywords": ["amor","amar","relacion","pareja","desamor"], "ref": "1 Corintios 13:4-7", "texto": "El amor es paciente, es bondadoso... todo lo sufre, todo lo cree, todo lo espera, todo lo soporta.", "reflexion": "Este pasaje no describe un sentimiento, sino una forma de actuar; puede ser una brújula en tus relaciones.", "oracion": "Señor, ayúdame a amar como tú amas, con paciencia y verdad." },
-    { "tema": "Salud", "keywords": ["salud","enfermo","enferma","enfermos","enfermas","enfermedad","enfermedades","hospital","dolor fisico","sanar","sanacion","curar","cura","recupera","recuperacion","salud","enfermo","enfermedad","hospital","dolor fisico"], "ref": "Salmo 41:3", "texto": "El Señor lo sustentará sobre el lecho del dolor; mullirá toda su cama en su enfermedad.", "reflexion": "En la enfermedad, propia o de un ser querido, esta imagen habla de un Dios cercano al dolor físico.", "oracion": "Señor, acompaña esta enfermedad y da fuerza para sobrellevarla." },
-    { "tema": "Provisión económica", "keywords": ["dinero","deuda","no me alcanza","economia","provision"], "ref": "Filipenses 4:19", "texto": "Mi Dios, pues, suplirá todo lo que os falta conforme a sus riquezas en gloria en Cristo Jesús.", "reflexion": "La preocupación económica es real; esta promesa invita a trabajar y confiar a la vez, sin que la ansiedad sea la última palabra.", "oracion": "Señor, provee lo que necesito y dame sabiduría para administrar lo que tengo." },
-    { "tema": "Paciencia", "keywords": ["paciencia","espera","cuando va a pasar","impaciente"], "ref": "Santiago 1:2-4", "texto": "Tened por sumo gozo cuando os halléis en diversas pruebas, sabiendo que la prueba de vuestra fe produce paciencia.", "reflexion": "La espera difícil no es tiempo perdido; puede ser el terreno donde algo en ti va madurando.", "oracion": "Señor, dame paciencia mientras espero lo que aún no llega." },
-    { "tema": "Alegría", "keywords": ["alegria","feliz","celebrar","buena noticia"], "ref": "Nehemías 8:10", "texto": "No os entristezcáis, porque el gozo del Señor es vuestra fuerza.", "reflexion": "La alegría que viene de Dios no depende solo de que todo salga bien; es también una fuente de fuerza.", "oracion": "Gracias, Señor, por este momento de alegría; que sea también mi fortaleza." },
-    { "tema": "Ira", "keywords": ["enojo","ira","molesto","rabia","furioso"], "ref": "Efesios 4:26", "texto": "Airaos, pero no pequéis; no se ponga el sol sobre vuestro enojo.", "reflexion": "Sentir enojo no es el problema; lo que hagas con él sí importa. Este versículo invita a no dejar que se enquiste.", "oracion": "Señor, ayúdame a manejar este enojo sin que dañe a otros ni a mí mismo." },
-    { "tema": "Envidia y comparación", "keywords": ["envidia","comparar","otros tienen mas","celos"], "ref": "Gálatas 6:4", "texto": "Que cada uno examine su propia obra, y entonces tendrá motivo de gloriarse solo respecto de sí mismo, y no en otro.", "reflexion": "Compararte con otros rara vez trae paz; este pasaje invita a mirar tu propio camino con honestidad.", "oracion": "Señor, líbrame de la comparación y ayúdame a valorar lo que tú me has dado." }
+    {
+      "tema": "Miedo",
+      "keywords": ["miedo", "temor", "temo", "asustad", "angustia", "panico"],
+      "opciones": [
+        { "ref": "Isaías 41:10", "texto": "No temas, porque yo estoy contigo; no te angusties, porque yo soy tu Dios. Te fortaleceré, te ayudaré, te sostendré con mi mano victoriosa.", "reflexion": "Cuando el miedo aprieta el pecho, recuerda que no caminas solo: Dios sostiene lo que tú no alcanzas a sostener.", "oracion": "Señor, calma mi temor y dame la certeza de tu cercanía en este momento." },
+        { "ref": "Salmo 27:1", "texto": "El Señor es mi luz y mi salvación, ¿a quién temeré? El Señor es la fortaleza de mi vida, ¿de quién he de atemorizarme?", "reflexion": "Cuando el miedo paraliza, esto recuerda que tu seguridad no depende de que desaparezca el peligro, sino de quién camina contigo.", "oracion": "Señor, sé mi luz en este miedo y ayúdame a no atemorizarme." },
+        { "ref": "2 Timoteo 1:7", "texto": "Porque no nos ha dado Dios espíritu de cobardía, sino de poder, de amor y de dominio propio.", "reflexion": "El miedo no es lo que Dios puso en ti; lo que viene de él es fuerza, amor y control sobre ti mismo, no sobre las circunstancias.", "oracion": "Señor, aleja de mí el espíritu de cobardía y dame tu poder, tu amor y tu dominio propio." }
+      ]
+    },
+    {
+      "tema": "Ansiedad",
+      "keywords": ["ansiedad", "preocup", "angustia", "nervios", "estres", "inquiet"],
+      "opciones": [
+        { "ref": "Filipenses 4:6-7", "texto": "Por nada estéis afanosos; antes bien, en toda ocasión, con oración y ruego, presentad vuestras peticiones a Dios en acción de gracias. Y la paz de Dios, que sobrepasa todo entendimiento, guardará vuestros corazones.", "reflexion": "Lo que hoy te quita el sueño puedes dejarlo en manos de Dios; Él no promete quitar el problema al instante, pero sí una paz que no depende de la solución.", "oracion": "Padre, te entrego esta preocupación. Dame tu paz mientras espero tu respuesta." },
+        { "ref": "1 Pedro 5:7", "texto": "Echad toda vuestra ansiedad sobre él, porque él tiene cuidado de vosotros.", "reflexion": "No tienes que cargar tú solo lo que te quita la paz; puedes entregarlo, literalmente, a alguien que sí puede con ello.", "oracion": "Señor, aquí te entrego esta ansiedad; cuida de mí como prometiste." },
+        { "ref": "Mateo 6:34", "texto": "Así que no os afanéis por el día de mañana, porque el día de mañana traerá su afán. Basta a cada día su propio mal.", "reflexion": "La ansiedad a menudo vive en un mañana que aún no existe; hoy solo te toca vivir hoy.", "oracion": "Señor, ayúdame a quedarme en el día de hoy y confiarte el resto." }
+      ]
+    },
+    {
+      "tema": "Preocupación por el futuro",
+      "keywords": ["futuro", "manana", "que va a pasar", "incertidumbre", "no se que hacer"],
+      "opciones": [
+        { "ref": "Mateo 6:25-27", "texto": "No os afanéis por vuestra vida, qué habéis de comer... Mirad las aves del cielo: no siembran, ni siegan... y vuestro Padre celestial las alimenta.", "reflexion": "Dios ya conoce el día de mañana; tu tarea de hoy es vivir con confianza, no con control total.", "oracion": "Señor, ayúdame a soltar el control del mañana y a confiar en tu cuidado." },
+        { "ref": "Proverbios 16:9", "texto": "El corazón del hombre traza su rumbo, pero sus pasos los dirige el Señor.", "reflexion": "Puedes planear, pero no necesitas controlar cada resultado; Dios va afinando el camino incluso cuando tú no lo ves.", "oracion": "Señor, guía mis pasos aunque yo solo alcance a ver el trazo general." }
+      ]
+    },
+    {
+      "tema": "Decisiones y negocios",
+      "keywords": ["negocio", "reunion", "decision", "decidir", "trabajo importante", "proyecto", "inversion", "socio", "empresa"],
+      "opciones": [
+        { "ref": "Proverbios 3:5-6", "texto": "Confía en el Señor de todo corazón y no te apoyes en tu propia inteligencia; reconócelo en todos tus caminos y él enderezará tus sendas.", "reflexion": "Antes de una decisión importante, pon tu preparación y tu esfuerzo, pero deja también espacio para que Dios enderece el camino.", "oracion": "Señor, guía esta decisión. Dame claridad y que se haga tu voluntad, no solo la mía." },
+        { "ref": "Salmo 32:8", "texto": "Te haré entender y te enseñaré el camino en que debes andar; sobre ti fijaré mis ojos.", "reflexion": "Antes de decidir, puedes pedir esa mirada atenta de Dios sobre tu situación concreta, no solo un principio general.", "oracion": "Señor, fija tus ojos sobre esta decisión y enséñame el camino." }
+      ]
+    },
+    {
+      "tema": "Planes y proyectos",
+      "keywords": ["planes", "proyecto nuevo", "emprender", "meta", "planificar"],
+      "opciones": [
+        { "ref": "Proverbios 16:3", "texto": "Encomienda al Señor tus obras y tus proyectos se realizarán.", "reflexion": "Poner tus planes en manos de Dios no significa dejar de trabajar por ellos, sino trabajarlos sin ansiedad, confiando en el resultado.", "oracion": "Señor, pongo en tus manos este proyecto. Que tu voluntad guíe cada paso." },
+        { "ref": "Eclesiastés 3:1", "texto": "Todo tiene su tiempo, y todo lo que se quiere debajo del cielo tiene su hora.", "reflexion": "No todo proyecto florece en el momento en que tú esperas; confiar también es aceptar los tiempos de Dios.", "oracion": "Señor, dame paciencia con los tiempos de este proyecto que te encomiendo." }
+      ]
+    },
+    {
+      "tema": "Trabajo y esfuerzo diario",
+      "keywords": ["trabajo", "esfuerzo", "cansado del trabajo", "jefe", "laboral"],
+      "opciones": [
+        { "ref": "Colosenses 3:23", "texto": "Todo lo que hagáis, hacedlo de corazón, como para el Señor y no para los hombres.", "reflexion": "El esfuerzo de cada día tiene sentido incluso cuando nadie más lo nota: se lo ofreces a Dios.", "oracion": "Señor, que mi trabajo de hoy sea también una forma de servirte." },
+        { "ref": "Eclesiastés 9:10", "texto": "Todo lo que te viniere a la mano para hacer, hazlo según tus fuerzas.", "reflexion": "No se trata de hacer todo perfecto, sino de entregar lo que hoy tienes para dar.", "oracion": "Señor, que mi esfuerzo de hoy, aunque limitado, sea ofrecido de corazón." }
+      ]
+    },
+    {
+      "tema": "Sabiduría para decidir",
+      "keywords": ["sabiduria", "no se que camino", "confundido", "duda que hacer"],
+      "opciones": [
+        { "ref": "Santiago 1:5", "texto": "Si a alguno de vosotros le falta sabiduría, pídala a Dios, quien da a todos abundantemente y sin reproche, y le será dada.", "reflexion": "No tienes que resolverlo todo con tu propia cabeza; pedir sabiduría a Dios es un acto de humildad, no de debilidad.", "oracion": "Padre, dame la sabiduría que me falta para ver con claridad." },
+        { "ref": "1 Reyes 3:9", "texto": "Da, pues, a tu siervo corazón entendido... para discernir entre lo bueno y lo malo.", "reflexion": "Pedir discernimiento, no solo respuestas rápidas, es también una forma de sabiduría bíblica.", "oracion": "Señor, dame un corazón que sepa discernir en esto que hoy no veo claro." }
+      ]
+    },
+    {
+      "tema": "Cansancio",
+      "keywords": ["cansado", "agotado", "agobiado", "exhausto", "sin fuerzas", "no puedo mas"],
+      "opciones": [
+        { "ref": "Mateo 11:28-30", "texto": "Venid a mí todos los que estáis trabajados y cargados, y yo os haré descansar. Llevad mi yugo sobre vosotros... porque mi yugo es fácil y ligera mi carga.", "reflexion": "No tienes que cargar todo tú solo. Hay una invitación abierta a descansar en Dios, sin condiciones.", "oracion": "Señor, estoy cansado. Ayúdame a descansar en ti aunque las tareas sigan ahí." },
+        { "ref": "Isaías 40:29", "texto": "Él da esfuerzo al cansado, y multiplica las fuerzas al que no tiene ningunas.", "reflexion": "No necesitas fuerzas propias para empezar de nuevo; Dios las da a quien ya no tiene.", "oracion": "Señor, dame fuerzas hoy, porque las mías ya no alcanzan." },
+        { "ref": "Gálatas 6:9", "texto": "No nos cansemos de hacer bien, porque a su tiempo segaremos, si no desmayamos.", "reflexion": "El cansancio no significa que lo que haces no vale; a veces solo significa que la cosecha aún no llega.", "oracion": "Señor, sostenme para no desmayar antes de tiempo." }
+      ]
+    },
+    {
+      "tema": "Fuerzas renovadas",
+      "keywords": ["renovar fuerzas", "sin animo", "desganado", "falta de energia"],
+      "opciones": [
+        { "ref": "Isaías 40:31", "texto": "Los que esperan en el Señor renovarán sus fuerzas, levantarán el vuelo como águilas, correrán y no se fatigarán, caminarán y no se cansarán.", "reflexion": "Esperar en Dios no es quedarse quieto; es la fuente de donde sale la fuerza para seguir caminando.", "oracion": "Señor, renueva mis fuerzas hoy para seguir adelante." },
+        { "ref": "Habacuc 3:19", "texto": "Jehová el Señor es mi fortaleza, el cual hace mis pies como de ciervas, y en mis alturas me hace andar.", "reflexion": "La fuerza que necesitas hoy no depende de cuánta energía sientas, sino de en quién te apoyas.", "oracion": "Señor, sé tú mi fortaleza cuando la mía se agota." }
+      ]
+    },
+    {
+      "tema": "Familia",
+      "keywords": ["familia", "esposa", "esposo", "matrimonio", "hogar"],
+      "opciones": [
+        { "ref": "Josué 24:15", "texto": "Yo y mi casa serviremos al Señor.", "reflexion": "Cuidar y encomendar a tu familia es también una forma de fe puesta en acción.", "oracion": "Señor, bendice y protege a mi familia; que tu presencia habite en nuestra casa." },
+        { "ref": "Salmo 127:1", "texto": "Si el Señor no edificare la casa, en vano trabajan los que la edifican.", "reflexion": "Cuidar una familia es también, en el fondo, un acto de fe: reconocer que solo con esfuerzo humano no basta.", "oracion": "Señor, edifica tú esta familia; sostenla donde mis fuerzas no alcanzan." }
+      ]
+    },
+    {
+      "tema": "Hijos",
+      "keywords": ["hijos", "hija", "hijo", "mis hijas", "mis hijos"],
+      "opciones": [
+        { "ref": "Salmo 127:3-4", "texto": "He aquí que los hijos son herencia del Señor; cosa de estima el fruto del vientre.", "reflexion": "Tus hijos son un don que también está en manos de Dios; puedes encomendárselos con confianza.", "oracion": "Señor, cuida a mis hijos, guía sus pasos y protégelos siempre." },
+        { "ref": "Proverbios 22:6", "texto": "Instruye al niño en su camino, y aun cuando fuere viejo no se apartará de él.", "reflexion": "Lo que siembras hoy en tus hijos, aunque no lo veas florecer de inmediato, tiene un efecto que dura.", "oracion": "Señor, dame paciencia y sabiduría para acompañar a mis hijos en su camino." }
+      ]
+    },
+    {
+      "tema": "Duelo y pérdida",
+      "keywords": ["muerte", "murio", "duelo", "perdida", "luto", "fallecio"],
+      "opciones": [
+        { "ref": "Salmo 34:18", "texto": "Cercano está el Señor a los quebrantados de corazón, y salva a los de espíritu abatido.", "reflexion": "En el dolor más profundo, Dios no se aleja: se acerca especialmente a quien tiene el corazón roto.", "oracion": "Señor, consuela mi corazón quebrantado y dame tu paz en medio del dolor." },
+        { "ref": "Juan 11:25", "texto": "Yo soy la resurrección y la vida; el que cree en mí, aunque esté muerto, vivirá.", "reflexion": "El duelo no tiene la última palabra; la fe cristiana sostiene que la muerte no es el final de la historia.", "oracion": "Señor, sostén mi esperanza en medio de esta pérdida." }
+      ]
+    },
+    {
+      "tema": "Tristeza",
+      "keywords": ["triste", "tristeza", "llorar", "lloro", "deprimido"],
+      "opciones": [
+        { "ref": "Mateo 5:4", "texto": "Bienaventurados los que lloran, porque ellos recibirán consolación.", "reflexion": "Llorar no es debilidad de fe; Dios promete consuelo precisamente a quien atraviesa la tristeza.", "oracion": "Señor, seca mis lágrimas y llena este vacío con tu consuelo." },
+        { "ref": "Salmo 30:5", "texto": "Por la noche durará el lloro, y a la mañana vendrá la alegría.", "reflexion": "La tristeza de hoy no es necesariamente la de mañana; Dios trabaja incluso en las noches que parecen no terminar.", "oracion": "Señor, acompáñame esta noche y trae tu mañana a mi corazón." }
+      ]
+    },
+    {
+      "tema": "Perdón y culpa",
+      "keywords": ["culpa", "perdon", "peque", "error grave", "me equivoque", "arrepentido"],
+      "opciones": [
+        { "ref": "1 Juan 1:9", "texto": "Si confesamos nuestros pecados, él es fiel y justo para perdonar nuestros pecados y limpiarnos de toda maldad.", "reflexion": "La culpa que cargas puede ser entregada; Dios no busca hundirte en el error, sino levantarte de él.", "oracion": "Señor, perdona lo que hice mal y ayúdame a caminar de nuevo en tu gracia." },
+        { "ref": "Isaías 1:18", "texto": "Aunque vuestros pecados sean como la grana, como la nieve serán emblanquecidos.", "reflexion": "No hay mancha de culpa tan grande que esté fuera del alcance del perdón de Dios.", "oracion": "Señor, lava lo que hoy me pesa y devuélveme la paz." }
+      ]
+    },
+    {
+      "tema": "Misericordia",
+      "keywords": ["misericordia", "no merezco", "fallar de nuevo"],
+      "opciones": [
+        { "ref": "Salmo 103:8-12", "texto": "El Señor es compasivo y clemente, lento para la ira y grande en misericordia... Cuanto está lejos el oriente del occidente, hizo alejar de nosotros nuestras rebeliones.", "reflexion": "La misericordia de Dios no se mide con nuestra vara; siempre es más grande que nuestra falta.", "oracion": "Señor, gracias por tu misericordia. Ayúdame a recibirla sin condenarme a mí mismo." },
+        { "ref": "Lucas 15:20", "texto": "Cuando aún estaba lejos, lo vio su padre, y fue movido a misericordia, y corrió, y se echó sobre su cuello.", "reflexion": "La misericordia de Dios no espera a que llegues perfecto; sale a tu encuentro mientras todavía vienes de regreso.", "oracion": "Señor, sal a mi encuentro también hoy, aunque sienta que vengo de lejos." }
+      ]
+    },
+    {
+      "tema": "Soledad",
+      "keywords": ["solo", "sola", "soledad", "nadie me entiende", "aislado"],
+      "opciones": [
+        { "ref": "Deuteronomio 31:6", "texto": "Esfuérzate y sé valiente... porque el Señor tu Dios va contigo; no te dejará ni te desamparará.", "reflexion": "Aunque te sientas sin nadie cerca, la promesa bíblica es clara: Dios no se aparta de tu lado.", "oracion": "Señor, hazme sentir tu compañía en esta soledad." },
+        { "ref": "Salmo 68:6", "texto": "Dios hace habitar en familia a los desamparados.", "reflexion": "La soledad que sientes hoy no es el plan final de Dios para ti; él acompaña de maneras que a veces tardan en llegar, pero llegan.", "oracion": "Señor, hazme sentir acompañado hoy, y pon en mi camino a quien también lo necesita." }
+      ]
+    },
+    {
+      "tema": "Compañía de Dios",
+      "keywords": ["dios esta conmigo", "sentirme acompanado", "presencia de dios"],
+      "opciones": [
+        { "ref": "Mateo 28:20", "texto": "Y he aquí yo estoy con vosotros todos los días, hasta el fin del mundo.", "reflexion": "No es una promesa para momentos especiales solamente; es una promesa para todos los días, incluido hoy.", "oracion": "Señor, ayúdame a reconocer tu presencia en este día." },
+        { "ref": "Salmo 139:7-10", "texto": "¿A dónde me iré de tu Espíritu?... si subiere a los cielos, allí estás tú... aun allí me guiará tu mano.", "reflexion": "No hay lugar, ni siquiera el más oscuro de tu día, donde Dios no esté ya presente.", "oracion": "Señor, ayúdame a reconocer que estás aquí, incluso en este momento." }
+      ]
+    },
+    {
+      "tema": "Esperanza",
+      "keywords": ["esperanza", "futuro incierto", "no veo salida", "desesperanza"],
+      "opciones": [
+        { "ref": "Jeremías 29:11", "texto": "Porque yo sé los pensamientos que tengo acerca de vosotros, dice el Señor, pensamientos de paz y no de mal, para daros el fin que esperáis.", "reflexion": "Cuando el camino no se ve claro, esta promesa invita a confiar en que Dios tiene un propósito de bien, incluso si aún no lo ves.", "oracion": "Señor, dame esperanza para seguir cuando no veo el camino completo." },
+        { "ref": "Romanos 5:5", "texto": "La esperanza no avergüenza; porque el amor de Dios ha sido derramado en nuestros corazones.", "reflexion": "La esperanza cristiana no es optimismo ciego; se apoya en un amor que ya fue puesto en ti.", "oracion": "Señor, renueva mi esperanza cuando el ánimo se me acaba." }
+      ]
+    },
+    {
+      "tema": "Confianza en el plan de Dios",
+      "keywords": ["todo pasa por algo", "dios tiene un plan", "sentido a lo que pasa"],
+      "opciones": [
+        { "ref": "Romanos 8:28", "texto": "Sabemos que a los que aman a Dios, todas las cosas les ayudan a bien, esto es, a los que conforme a su propósito son llamados.", "reflexion": "No todo lo que ocurre es bueno en sí mismo, pero Dios puede transformarlo en bien para quien confía en él.", "oracion": "Señor, ayúdame a confiar en que puedes sacar bien incluso de esto." },
+        { "ref": "Isaías 55:8-9", "texto": "Mis pensamientos no son vuestros pensamientos... como son más altos los cielos que la tierra, así son mis caminos más altos que vuestros caminos.", "reflexion": "Cuando no entiendes por qué pasa algo, esto no pide que dejes de preguntar, sino que confíes aunque no todo se aclare aún.", "oracion": "Señor, ayúdame a confiar en tu plan aunque hoy no lo entienda del todo." }
+      ]
+    },
+    {
+      "tema": "Paz interior",
+      "keywords": ["paz", "tranquilidad", "calma", "inquietud interior"],
+      "opciones": [
+        { "ref": "Juan 14:27", "texto": "La paz os dejo, mi paz os doy; yo no os la doy como el mundo la da. No se turbe vuestro corazón, ni tenga miedo.", "reflexion": "La paz que ofrece Dios no depende de que todo esté resuelto; es una paz que se sostiene en medio de la incertidumbre.", "oracion": "Señor, dame tu paz, la que no depende de las circunstancias." },
+        { "ref": "Isaías 26:3", "texto": "Tú guardarás en completa paz a aquel cuyo pensamiento en ti persevera.", "reflexion": "La paz no llega por dejar de pensar en el problema, sino por poner el pensamiento fijo en Dios en medio de él.", "oracion": "Señor, fija mi mente en ti para que tu paz me sostenga hoy." }
+      ]
+    },
+    {
+      "tema": "Gratitud",
+      "keywords": ["gracias", "agradecido", "gratitud", "bendecido"],
+      "opciones": [
+        { "ref": "1 Tesalonicenses 5:18", "texto": "Dad gracias en todo, porque esta es la voluntad de Dios para vosotros en Cristo Jesús.", "reflexion": "Detenerte a agradecer, incluso en medio de dificultades, cambia la forma en que miras el día.", "oracion": "Gracias, Señor, por lo que tengo y por lo que aún no entiendo del todo." },
+        { "ref": "Salmo 103:2", "texto": "Bendice, alma mía, al Señor, y no olvides ninguno de sus beneficios.", "reflexion": "La gratitud empieza por recordar, porque es fácil olvidar el bien recibido cuando algo nuevo preocupa.", "oracion": "Señor, gracias por lo que hoy no quiero olvidar." }
+      ]
+    },
+    {
+      "tema": "Fortaleza",
+      "keywords": ["fortaleza", "valentia", "fuerza para seguir", "animo"],
+      "opciones": [
+        { "ref": "Filipenses 4:13", "texto": "Todo lo puedo en Cristo que me fortalece.", "reflexion": "No se trata de fuerza propia ilimitada, sino de una fortaleza prestada que se renueva al apoyarte en Dios.", "oracion": "Señor, sé tú mi fortaleza en lo que hoy me toca enfrentar." },
+        { "ref": "Josué 1:9", "texto": "Mira que te mando que te esfuerces y seas valiente; no temas ni desmayes, porque Jehová tu Dios estará contigo.", "reflexion": "La valentía que Dios pide no es no sentir miedo, sino avanzar sabiendo que no vas solo.", "oracion": "Señor, dame valentía para hoy, sabiendo que vas conmigo." }
+      ]
+    },
+    {
+      "tema": "Refugio",
+      "keywords": ["refugio", "proteccion", "dificultad grande", "crisis"],
+      "opciones": [
+        { "ref": "Salmo 46:1", "texto": "Dios es nuestro amparo y fortaleza, nuestro pronto auxilio en las tribulaciones.", "reflexion": "En medio de la crisis, hay un lugar donde refugiarte que no depende de que la tormenta pase primero.", "oracion": "Señor, sé mi refugio hoy en medio de esta dificultad." },
+        { "ref": "Salmo 91:1-2", "texto": "El que habita al abrigo del Altísimo... diré yo a Jehová: Esperanza mía, y castillo mío.", "reflexion": "Hay un lugar interior donde puedes retirarte cuando todo afuera se siente inestable.", "oracion": "Señor, sé mi refugio y mi castillo en esta dificultad." }
+      ]
+    },
+    {
+      "tema": "Fe",
+      "keywords": ["fe", "creer", "confiar en dios", "duda de fe"],
+      "opciones": [
+        { "ref": "Hebreos 11:1", "texto": "Es, pues, la fe la certeza de lo que se espera, la convicción de lo que no se ve.", "reflexion": "La fe no elimina la duda de golpe; es sostener la confianza incluso sin ver todavía el resultado.", "oracion": "Señor, aumenta mi fe, sobre todo cuando no veo con claridad." },
+        { "ref": "Marcos 9:24", "texto": "Creo; ayuda mi incredulidad.", "reflexion": "La fe no exige que no tengas dudas; puedes creer y pedir ayuda con lo que todavía te cuesta creer.", "oracion": "Señor, creo; ayuda mi poca fe." },
+        { "ref": "Juan 20:29", "texto": "Porque me has visto, Tomás, creíste; bienaventurados los que no vieron, y creyeron.", "reflexion": "Dudar no te excluye de la fe; muchos grandes creyentes empezaron también con preguntas sin responder.", "oracion": "Señor, sostén mi fe incluso cuando no veo ni siento con claridad." }
+      ]
+    },
+    {
+      "tema": "Tentación",
+      "keywords": ["tentacion", "vicio", "recaida", "no puedo resistir"],
+      "opciones": [
+        { "ref": "1 Corintios 10:13", "texto": "No os ha sobrevenido ninguna tentación que no sea humana; pero fiel es Dios, que no os dejará ser tentados más de lo que podéis resistir, sino que dará también juntamente con la tentación la salida.", "reflexion": "Dios promete una salida, no siempre la ausencia de la lucha; buscar esa salida es parte de confiar en él.", "oracion": "Señor, muéstrame la salida en este momento de tentación." },
+        { "ref": "Mateo 26:41", "texto": "Velad y orad, para que no entréis en tentación; el espíritu a la verdad está dispuesto, pero la carne es débil.", "reflexion": "Reconocer la debilidad propia no es fracaso; es el primer paso para pedir ayuda antes de caer.", "oracion": "Señor, ayúdame a velar y no confiar solo en mi propia fuerza." }
+      ]
+    },
+    {
+      "tema": "Amor",
+      "keywords": ["amor", "amar", "relacion", "pareja", "desamor"],
+      "opciones": [
+        { "ref": "1 Corintios 13:4-7", "texto": "El amor es paciente, es bondadoso... todo lo sufre, todo lo cree, todo lo espera, todo lo soporta.", "reflexion": "Este pasaje no describe un sentimiento, sino una forma de actuar; puede ser una brújula en tus relaciones.", "oracion": "Señor, ayúdame a amar como tú amas, con paciencia y verdad." },
+        { "ref": "1 Juan 4:18", "texto": "En el amor no hay temor, sino que el perfecto amor echa fuera el temor.", "reflexion": "Si una relación te hace vivir con miedo constante, vale la pena preguntarte si ahí hay verdadero amor o solo apego.", "oracion": "Señor, enséñame a amar sin miedo y a reconocer el amor verdadero." }
+      ]
+    },
+    {
+      "tema": "Salud",
+      "keywords": ["salud", "enfermo", "enferma", "enfermos", "enfermas", "enfermedad", "enfermedades", "hospital", "dolor fisico", "sanar", "sanacion", "curar", "cura", "recupera", "recuperacion"],
+      "opciones": [
+        { "ref": "Salmo 41:3", "texto": "El Señor lo sustentará sobre el lecho del dolor; mullirá toda su cama en su enfermedad.", "reflexion": "En la enfermedad, propia o de un ser querido, esta imagen habla de un Dios cercano al dolor físico.", "oracion": "Señor, acompaña esta enfermedad y da fuerza para sobrellevarla." },
+        { "ref": "Santiago 5:14-15", "texto": "¿Está alguno enfermo entre vosotros? Llame a los ancianos de la iglesia, y oren por él... y la oración de fe salvará al enfermo.", "reflexion": "La Iglesia también acompaña la enfermedad con la oración comunitaria y los sacramentos, no solo con palabras individuales.", "oracion": "Señor, sana este cuerpo o dame fuerza para sobrellevarlo, según tu voluntad." }
+      ]
+    },
+    {
+      "tema": "Provisión económica",
+      "keywords": ["dinero", "deuda", "no me alcanza", "economia", "provision"],
+      "opciones": [
+        { "ref": "Filipenses 4:19", "texto": "Mi Dios, pues, suplirá todo lo que os falta conforme a sus riquezas en gloria en Cristo Jesús.", "reflexion": "La preocupación económica es real; esta promesa invita a trabajar y confiar a la vez, sin que la ansiedad sea la última palabra.", "oracion": "Señor, provee lo que necesito y dame sabiduría para administrar lo que tengo." },
+        { "ref": "Mateo 6:33", "texto": "Buscad primeramente el reino de Dios y su justicia, y todas estas cosas os serán añadidas.", "reflexion": "La preocupación económica se alivia poniendo primero lo esencial, no dejando de trabajar por lo demás.", "oracion": "Señor, ayúdame a poner en orden mis prioridades y confiar en tu provisión." }
+      ]
+    },
+    {
+      "tema": "Paciencia",
+      "keywords": ["paciencia", "espera", "cuando va a pasar", "impaciente"],
+      "opciones": [
+        { "ref": "Santiago 1:2-4", "texto": "Tened por sumo gozo cuando os halléis en diversas pruebas, sabiendo que la prueba de vuestra fe produce paciencia.", "reflexion": "La espera difícil no es tiempo perdido; puede ser el terreno donde algo en ti va madurando.", "oracion": "Señor, dame paciencia mientras espero lo que aún no llega." },
+        { "ref": "Salmo 27:14", "texto": "Aguarda a Jehová; esfuérzate, y aliéntese tu corazón. Sí, espera a Jehová.", "reflexion": "Esperar en Dios no es pasividad; es una espera activa que fortalece el corazón mientras dura.", "oracion": "Señor, dame fuerza para esperar sin perder el ánimo." }
+      ]
+    },
+    {
+      "tema": "Alegría",
+      "keywords": ["alegria", "feliz", "celebrar", "buena noticia"],
+      "opciones": [
+        { "ref": "Nehemías 8:10", "texto": "No os entristezcáis, porque el gozo del Señor es vuestra fuerza.", "reflexion": "La alegría que viene de Dios no depende solo de que todo salga bien; es también una fuente de fuerza.", "oracion": "Gracias, Señor, por este momento de alegría; que sea también mi fortaleza." },
+        { "ref": "Salmo 16:11", "texto": "Me mostrarás la senda de la vida; en tu presencia hay plenitud de gozo.", "reflexion": "La alegría más honda no depende de que todo salga bien, sino de la cercanía con Dios en medio de lo que vivas.", "oracion": "Señor, muéstrame tu presencia hoy y llena mi corazón de tu gozo." }
+      ]
+    },
+    {
+      "tema": "Ira",
+      "keywords": ["enojo", "ira", "molesto", "rabia", "furioso"],
+      "opciones": [
+        { "ref": "Efesios 4:26", "texto": "Airaos, pero no pequéis; no se ponga el sol sobre vuestro enojo.", "reflexion": "Sentir enojo no es el problema; lo que hagas con él sí importa. Este versículo invita a no dejar que se enquiste.", "oracion": "Señor, ayúdame a manejar este enojo sin que dañe a otros ni a mí mismo." },
+        { "ref": "Proverbios 15:1", "texto": "La blanda respuesta quita la ira, mas la palabra áspera hace subir el furor.", "reflexion": "No siempre puedes controlar lo que sientes, pero sí puedes elegir con qué palabra respondes.", "oracion": "Señor, dame una respuesta blanda cuando por dentro sienta furor." }
+      ]
+    },
+    {
+      "tema": "Envidia y comparación",
+      "keywords": ["envidia", "comparar", "otros tienen mas", "celos"],
+      "opciones": [
+        { "ref": "Gálatas 6:4", "texto": "Que cada uno examine su propia obra, y entonces tendrá motivo de gloriarse solo respecto de sí mismo, y no en otro.", "reflexion": "Compararte con otros rara vez trae paz; este pasaje invita a mirar tu propio camino con honestidad.", "oracion": "Señor, líbrame de la comparación y ayúdame a valorar lo que tú me has dado." },
+        { "ref": "Salmo 73:2-3,17", "texto": "Casi resbalaron mis pies... porque tuve envidia de los arrogantes... hasta que entrando en el santuario de Dios, comprendí.", "reflexion": "La comparación distorsiona lo que ves, hasta que vuelves a mirar tu vida desde la cercanía de Dios.", "oracion": "Señor, líbrame de medir mi vida con la vara de otros." }
+      ]
+    },
+    {
+      "tema": "Estudios y exámenes",
+      "keywords": ["examen", "estudiar", "universidad", "tesis", "parcial", "calificacion", "reprobar"],
+      "opciones": [
+        { "ref": "Proverbios 2:6", "texto": "Porque Jehová da la sabiduría, y de su boca viene el conocimiento y la inteligencia.", "reflexion": "El estudio también puede ser un espacio para pedir claridad mental, no solo esfuerzo memorístico.", "oracion": "Señor, dame claridad y calma para este examen que se acerca." },
+        { "ref": "Salmo 121:1-2", "texto": "Alzaré mis ojos a los montes; ¿de dónde vendrá mi socorro? Mi socorro viene de Jehová.", "reflexion": "Cuando el esfuerzo humano no basta, sigue habiendo un socorro más allá de lo que tú puedas controlar en un examen.", "oracion": "Señor, sé mi socorro en este momento de estudio y presión." }
+      ]
+    },
+    {
+      "tema": "Perdonar a otros",
+      "keywords": ["perdonar", "no puedo perdonar", "rencor", "traicion", "me traiciono", "ofendieron"],
+      "opciones": [
+        { "ref": "Mateo 6:14-15", "texto": "Porque si perdonáis a los hombres sus ofensas, os perdonará también a vosotros vuestro Padre celestial.", "reflexion": "Perdonar no es decir que no dolió; es soltar la carga de cargarlo tú también.", "oracion": "Señor, ayúdame a perdonar aunque todavía me cueste." },
+        { "ref": "Colosenses 3:13", "texto": "De la manera que Cristo os perdonó, así también hacedlo vosotros.", "reflexion": "El perdón cristiano no depende de que el otro lo merezca, sino de haber recibido tú primero ese mismo perdón.", "oracion": "Señor, dame la gracia de perdonar como tú me perdonaste a mí." }
+      ]
+    },
+    {
+      "tema": "Autoestima y valor propio",
+      "keywords": ["no valgo", "inseguro", "inseguridad", "no me quiero", "autoestima", "no sirvo para nada"],
+      "opciones": [
+        { "ref": "Salmo 139:14", "texto": "Te alabaré; porque formidables, maravillosas son tus obras... mi alma lo sabe muy bien.", "reflexion": "Tu valor no depende de lo que logras o de cómo te ves; viene de haber sido hecho con intención por Dios.", "oracion": "Señor, ayúdame a verme como tú me ves." },
+        { "ref": "Isaías 43:4", "texto": "Porque a mis ojos fuiste de gran estima, fuiste honorable, y yo te amé.", "reflexion": "Incluso cuando tú no te valoras, la mirada de Dios sobre ti no ha cambiado.", "oracion": "Señor, recuérdame hoy que soy valioso para ti." }
+      ]
+    },
+    {
+      "tema": "Depresión y vacío",
+      "keywords": ["depresion", "deprimida", "deprimido", "vacio", "no siento nada", "no tengo ganas de nada", "todo me pesa"],
+      "opciones": [
+        { "ref": "Salmo 42:11", "texto": "¿Por qué te abates, oh alma mía, y te turbas dentro de mí? Espera en Dios; porque aún he de alabarle.", "reflexion": "La Biblia no esconde el vacío ni la angustia profunda; también les da voz, y desde ahí invita a seguir esperando.", "oracion": "Señor, sostenme cuando ni siquiera tengo fuerzas para esperar." },
+        { "ref": "2 Corintios 4:8-9", "texto": "Que estamos atribulados en todo, mas no angustiados; en apuros, mas no desesperados... derribados, pero no destruidos.", "reflexion": "Sentirte en el fondo no significa que estés destruido; puede ser, también, un lugar de tránsito.", "oracion": "Señor, no me sueltes en este vacío que hoy siento." }
+      ]
+    },
+    {
+      "tema": "Adicciones",
+      "keywords": ["adiccion", "adicto", "alcoholismo", "drogadiccion", "dependencia", "no puedo dejar de tomar", "no puedo dejar la droga"],
+      "opciones": [
+        { "ref": "1 Corintios 6:12", "texto": "Todas las cosas me son lícitas, mas no todas convienen... yo no me dejaré dominar de ninguna.", "reflexion": "La libertad cristiana incluye no dejar que nada, por atractivo que parezca, termine dominándote.", "oracion": "Señor, ayúdame a no dejarme dominar por esto que hoy me cuesta soltar." },
+        { "ref": "Salmo 40:1-2", "texto": "Pacientemente esperé a Jehová... me hizo sacar del pozo de la desesperación, del lodo cenagoso; puso mis pies sobre peña.", "reflexion": "Salir de un pozo casi nunca es de un día para otro; pero hay Alguien dispuesto a sacarte paso a paso.", "oracion": "Señor, saca mis pies de este lodo, aunque sea de a poco." }
+      ]
+    },
+    {
+      "tema": "Ruptura y desamor",
+      "keywords": ["ruptura", "terminamos", "me dejo", "tronamos", "separacion de pareja"],
+      "opciones": [
+        { "ref": "Salmo 147:3", "texto": "Él sana a los quebrantados de corazón, y venda sus heridas.", "reflexion": "Un corazón roto por una ruptura también puede ser vendado, aunque el proceso tome su tiempo.", "oracion": "Señor, venda esta herida y ayúdame a sanar sin prisa." },
+        { "ref": "Eclesiastés 3:1,4", "texto": "Todo tiene su tiempo... tiempo de llorar, y tiempo de reír.", "reflexion": "Está bien no estar bien todavía; este también es un tiempo que pasa.", "oracion": "Señor, acompáñame en este tiempo de duelo por lo que terminó." }
+      ]
+    },
+    {
+      "tema": "Nuevos comienzos y cambios",
+      "keywords": ["nuevo comienzo", "mudanza", "cambio de ciudad", "empezar de nuevo", "nueva etapa"],
+      "opciones": [
+        { "ref": "Isaías 43:19", "texto": "He aquí que yo hago cosa nueva; pronto saldrá a luz... ¿no la conoceréis?", "reflexion": "Un cambio grande puede dar miedo, pero también puede ser el lugar donde Dios está haciendo algo que todavía no alcanzas a ver.", "oracion": "Señor, acompáñame en este comienzo y ayúdame a confiar en lo nuevo." },
+        { "ref": "Filipenses 3:13-14", "texto": "Olvidando ciertamente lo que queda atrás, y extendiéndome a lo que está delante, prosigo a la meta.", "reflexion": "Empezar de nuevo no borra lo vivido, pero sí permite mirar hacia adelante sin quedar atado a lo anterior.", "oracion": "Señor, dame fuerza para avanzar hacia esta nueva etapa." }
+      ]
+    },
+    {
+      "tema": "Vida de oración",
+      "keywords": ["no se orar", "oracion seca", "distraido al orar", "no siento a dios al rezar"],
+      "opciones": [
+        { "ref": "Romanos 8:26", "texto": "El Espíritu mismo intercede por nosotros con gemidos indecibles.", "reflexion": "Cuando no sabes qué decir en oración, incluso eso ya cuenta; el Espíritu completa lo que a ti te falta.", "oracion": "Señor, enséñame a orar, incluso cuando no encuentro las palabras." },
+        { "ref": "Mateo 6:6", "texto": "Tú, cuando ores, entra en tu aposento, y cerrada la puerta, ora a tu Padre que está en secreto.", "reflexion": "La oración no depende de sentir algo especial; es, sobre todo, un encuentro sencillo y a solas con el Padre.", "oracion": "Padre, aquí estoy, en este momento a solas contigo." }
+      ]
+    },
+    {
+      "tema": "Injusticia",
+      "keywords": ["injusticia", "me trataron mal", "abuso", "me hicieron mal", "no es justo"],
+      "opciones": [
+        { "ref": "Salmo 37:5-6", "texto": "Encomienda a Jehová tu camino, y confía en él... exhibirá tu justicia como la luz.", "reflexion": "Cuando algo te resulta profundamente injusto, puedes encomendar la situación en vez de cargar tú solo con la necesidad de que se resuelva ya.", "oracion": "Señor, tú conoces esta injusticia; encomiendo en tus manos lo que no puedo resolver yo solo." },
+        { "ref": "Romanos 12:19", "texto": "No os venguéis vosotros mismos... Mía es la venganza, yo pagaré, dice el Señor.", "reflexion": "No reaccionar de inmediato desde el dolor no es debilidad; es dejarle a Dios lo que a ti no te corresponde resolver.", "oracion": "Señor, ayúdame a no responder desde la rabia, y confío en tu justicia." }
+      ]
+    },
+    {
+      "tema": "Servicio a los demás",
+      "keywords": ["quiero ayudar", "servir a otros", "voluntariado", "como ayudar"],
+      "opciones": [
+        { "ref": "Gálatas 5:13", "texto": "Servíos por amor los unos a los otros.", "reflexion": "El deseo de servir que sientes hoy puede ser también una forma concreta en que Dios se hace presente a través de ti.", "oracion": "Señor, muéstrame cómo servir hoy a quien lo necesita." },
+        { "ref": "Mateo 25:40", "texto": "En cuanto lo hicisteis a uno de estos mis hermanos más pequeños, a mí lo hicisteis.", "reflexion": "Cada gesto pequeño de ayuda tiene un peso que va más allá de lo que alcanzas a ver.", "oracion": "Señor, que en el servicio de hoy también te sirva a ti." }
+      ]
+    },
+    {
+      "tema": "Enfermedad de un ser querido",
+      "keywords": ["mi mama esta enferma", "mi papa esta enfermo", "mi hijo esta enfermo", "mi hija esta enferma", "familiar enfermo", "ser querido enfermo", "hospitalizado", "internado"],
+      "opciones": [
+        { "ref": "Marcos 5:36", "texto": "No temas, cree solamente.", "reflexion": "Frente a la enfermedad de alguien que amas, la invitación no es a dejar de sentir miedo, sino a no dejar que el miedo apague la confianza.", "oracion": "Señor, cuida a quien amo y dame fe en medio de este miedo." },
+        { "ref": "Salmo 103:3", "texto": "Él es quien perdona todas tus iniquidades, el que sana todas tus dolencias.", "reflexion": "Puedes poner en manos de Dios tanto el cuerpo como el ánimo de la persona que amas y está enferma.", "oracion": "Señor, sana a quien hoy sufre, y sostén también a quienes lo acompañamos." }
+      ]
+    },
+    {
+      "tema": "Embarazo y maternidad",
+      "keywords": ["embarazo", "embarazada", "voy a ser mama", "voy a ser papa", "maternidad", "paternidad"],
+      "opciones": [
+        { "ref": "Salmo 139:13", "texto": "Tú formaste mis entrañas; tú me hiciste en el vientre de mi madre.", "reflexion": "La vida que se está formando ya está mirada y conocida por Dios antes de que tú misma la conozcas del todo.", "oracion": "Señor, bendice esta vida nueva y acompaña este proceso." },
+        { "ref": "Isaías 66:13", "texto": "Como aquel a quien consuela su madre, así os consolaré yo.", "reflexion": "Convertirte en madre o padre también puede ser un espacio para descubrir de otra forma cómo cuida Dios.", "oracion": "Señor, dame paciencia y ternura para esta nueva etapa." }
+      ]
+    },
+    {
+      "tema": "Vejez",
+      "keywords": ["vejez", "envejecer", "ya estoy viejo", "ya estoy vieja", "edad avanzada"],
+      "opciones": [
+        { "ref": "Isaías 46:4", "texto": "Hasta la vejez... yo mismo; hasta las canas os soportaré; yo hice, yo llevaré, yo soportaré y guardaré.", "reflexion": "El paso de los años no aleja a Dios de ti; la promesa bíblica es justamente lo contrario.", "oracion": "Señor, acompaña también esta etapa de mi vida." },
+        { "ref": "Salmo 92:14", "texto": "Aun en la vejez fructificarán; estarán vigorosos y verdes.", "reflexion": "La vejez no tiene por qué ser solo pérdida; también puede ser un tiempo de fruto distinto.", "oracion": "Señor, ayúdame a ver el fruto que todavía puedo dar en esta etapa." }
+      ]
+    },
+    {
+      "tema": "Miedo a la muerte",
+      "keywords": ["miedo a morir", "miedo a la muerte", "voy a morir", "diagnostico grave"],
+      "opciones": [
+        { "ref": "Salmo 23:4", "texto": "Aunque ande en valle de sombra de muerte, no temeré mal alguno, porque tú estarás conmigo.", "reflexion": "La fe no promete evitar ese paso, sino no atravesarlo solo.", "oracion": "Señor, acompáñame en este valle y quita mi temor." },
+        { "ref": "Juan 11:25-26", "texto": "Yo soy la resurrección y la vida... el que vive y cree en mí, no morirá eternamente.", "reflexion": "Para quien cree, la muerte deja de ser la última palabra sobre la vida.", "oracion": "Señor, sostén mi esperanza frente a este miedo tan grande." }
+      ]
+    },
+    {
+      "tema": "Confesión y reconciliación",
+      "keywords": ["confesion", "reconciliacion", "quiero confesarme", "sacramento de la confesion", "culpa que no suelto"],
+      "opciones": [
+        { "ref": "Salmo 51:10", "texto": "Crea en mí, oh Dios, un corazón limpio, y renueva un espíritu recto dentro de mí.", "reflexion": "La confesión no es solo contar una falta, es pedir que Dios haga en ti algo nuevo, no solo borrar lo viejo.", "oracion": "Señor, prepara mi corazón para acercarme a este sacramento con sinceridad." },
+        { "ref": "Lucas 15:20-24", "texto": "Y cuando aún estaba lejos, lo vio su padre... y le dijo: traed el mejor vestido y vestidle... porque este mi hijo muerto era, y ha revivido.", "reflexion": "Acercarte a la confesión no es entrar en un tribunal, es volver a la casa de un padre que ya te está esperando.", "oracion": "Señor, aquí voy de regreso; sal a mi encuentro como al hijo que vuelve." }
+      ]
+    }
   ]
 }

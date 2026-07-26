@@ -75,15 +75,19 @@ export async function generarRespuesta(mensaje, palabraHoy) {
 
   // Prioridad 1: coincidencia exacta por palabras clave (más confiable para temas concretos
   // como salud, dinero, familia, etc.)
-  let mejor = buscarPorPalabrasClave(mensaje);
+  let temaEncontrado = buscarPorPalabrasClave(mensaje);
 
   // Prioridad 2: si no hay coincidencia clara por palabras clave, usar IA para interpretar
   // mensajes más implícitos.
-  if (!mejor) {
-    mejor = await clasificarConIA(mensaje, palabraHoy);
+  if (!temaEncontrado) {
+    temaEncontrado = await clasificarConIA(mensaje, palabraHoy);
   }
 
-  if (!mejor) mejor = base.fallback[Math.floor(Math.random() * base.fallback.length)];
+  // Cada tema tiene varias opciones de versículo; se elige una al azar para no repetir
+  // siempre lo mismo ante mensajes similares.
+  const mejor = temaEncontrado
+    ? { tema: temaEncontrado.tema, ...elegirAlAzar(temaEncontrado.opciones) }
+    : base.fallback[Math.floor(Math.random() * base.fallback.length)];
 
   return {
     tema: mejor.tema,
