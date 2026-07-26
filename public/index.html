@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Un momento con la Palabra</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="mark">🕊️</div>
+    <h1>Un momento con la Palabra</h1>
+    <p class="sub">Cuéntale a Dios lo que llevas hoy y busca una luz en la Escritura</p>
+  </header>
+
+  <div class="disclaimer">
+    Esta herramienta no es Dios respondiendo por teléfono ni sustituye la oración personal, los sacramentos ni la
+    guía de un sacerdote o director espiritual. Es una ayuda sencilla para encontrar un pasaje bíblico que pueda
+    acompañar lo que sientes. Para decisiones grandes o momentos difíciles, sigue buscando también el consejo de
+    personas de confianza. Un asistente de IA puede ayudar a entender mejor lo que escribes, pero la cita bíblica
+    que recibes siempre viene de una base fija y verificada — nunca es inventada por la IA.
+  </div>
+
+  <div class="card" id="palabra-hoy-card" style="display:none;">
+    <span class="tema-tag tag-verde">Palabra de hoy · Padre Rubén Darío</span>
+    <p class="ph-fecha" id="ph-fecha"></p>
+    <p class="ph-ref" id="ph-ref"></p>
+    <p class="ph-texto" id="ph-texto"></p>
+    <a id="ph-link" href="#" target="_blank" rel="noopener" class="ph-link">Ver el video completo →</a>
+  </div>
+
+  <div class="card">
+    <label for="entrada">¿Qué llevas hoy en el corazón?</label>
+    <textarea id="entrada" placeholder="Ej: Tengo una reunión importante mañana y siento mucha ansiedad por cómo va a salir..."></textarea>
+    <div>
+      <button class="primary" id="btn-enviar">Compartir con Dios</button>
+      <button class="secondary" id="btn-borrar">Borrar</button>
+    </div>
+    <p class="error" id="error-msg"></p>
+  </div>
+
+  <div class="card" id="resultado">
+    <span class="tema-tag" id="r-tema"></span>
+    <blockquote id="r-texto"></blockquote>
+    <p class="ref" id="r-ref"></p>
+    <p class="apertura" id="r-apertura"></p>
+    <p class="reflexion" id="r-reflexion"></p>
+    <p class="cierre" id="r-cierre"></p>
+    <div class="oracion" id="r-oracion"></div>
+    <p class="translation-note">
+      Cita aproximada en español para acompañar tu búsqueda; te invitamos a leerla completa en tu Biblia católica
+      (Biblia de Jerusalén, Latinoamericana, etc.) para el contexto pleno.
+    </p>
+  </div>
+
+  <h2 class="section-title">Tu camino</h2>
+  <div id="diario-list"></div>
+
+  <footer>Hecho con cariño para acompañar tu oración diaria.</footer>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
