@@ -1,0 +1,90 @@
+# Historial de sesiones — Un momento con la Palabra
+
+Changelog en español plano, sesión por sesión. El detalle técnico completo vive en los commits de
+git; aquí queda el resumen legible de qué se hizo, por qué, y qué problemas salieron en el camino.
+
+---
+
+## Sesión 1 — 2026-07-26
+
+**Punto de partida:** proyecto ya tenía un commit inicial funcional (servidor Express, frontend,
+32 temas de versículos con 1 cita fija cada uno, función "Palabra del día" con scraping de YouTube).
+
+### Qué se hizo
+
+1. **Revisión inicial del proyecto.** Se levantó el servidor local, se probó `/api/responder` (match
+   por palabra clave y por IA) y se generó la Palabra del día por primera vez para confirmar que todo
+   funcionaba de punta a punta antes de seguir. Se detectó que la etiqueta del frontend decía fijo
+   "Padre Rubén Darío" aunque el canal rota entre varios sacerdotes (bug menor, quedó sin resolver
+   porque después se eliminó toda la función).
+
+2. **Ampliación de la base de versículos** (commit `09353cd`). El usuario notó que la app siempre
+   contestaba lo mismo ante mensajes parecidos. Se identificó la causa: 1 solo versículo fijo por
+   tema, sin variación. Cambios:
+   - Se pasó de 32 a 47 temas (agregando estudios/exámenes, perdonar a otros, autoestima, depresión,
+     adicciones, ruptura de pareja, nuevos comienzos, vida de oración, injusticia, servicio a los
+     demás, enfermedad de un ser querido, embarazo/paternidad, vejez, miedo a la muerte, confesión).
+   - Cada tema pasó a tener 2-3 opciones de versículo (98 en total), elegidas al azar en
+     `responder.js`.
+
+3. **Pregunta de seguridad del usuario y respuesta.** El usuario preguntó cómo blindar el proyecto
+   para que nadie "robara" la IA o cambiara el contenido bíblico por otra cosa. Se explicó que el
+   diseño ya protegía lo más importante (la IA solo elige un tema de una lista cerrada, nunca genera
+   el texto que ve la persona), pero que faltaban controles de abuso de costo/API. El usuario decidió:
+   - Eliminar por completo la función "Palabra del día" (era la única superficie con generación libre
+     de texto por IA, y su endpoint de actualización no tenía ningún límite).
+   - Límite de 5 mensajes por día por IP.
+   - Tope de 500 caracteres por mensaje.
+
+4. **Implementación de lo anterior** (commit `316362b`). Se borraron `server/palabraDelDia.js`,
+   `scripts/actualizarPalabraDelDia.js`, las rutas y el cron en `server/index.js`, las dependencias
+   `node-cron` y `youtube-transcript`, las referencias en frontend/README/`.env.example`. Se agregó
+   un middleware de límite por IP (Map en memoria) y la validación de longitud en `responder.js`.
+   Se probaron los tres controles con `curl` antes de dar por cerrado el cambio.
+
+   **Bug encontrado y resuelto:** al reiniciar el servidor para probar los cambios, `TaskStop` sobre
+   el proceso en background no mataba el proceso `node` hijo real, causando `EADDRINUSE` en los
+   reinicios siguientes. Se resolvió encontrando el PID real con
+   `Get-NetTCPConnection -LocalPort 3000` y matándolo con `Stop-Process -Force` antes de reintentar.
+
+5. **Rediseño visual "Cielo sereno"** (commit `d0fdbda`). El usuario pidió un estilo específico
+   (fondo azul cielo, tarjetas blancas, tipografía Inter, acentos azules) con CSS exacto provisto por
+   él mismo. Se aplicó tal cual, sin tocar la estructura HTML (los `id` que usa `app.js` quedaron
+   intactos). Ajuste posterior: el usuario pidió subir un tono el azul del fondo del degradado
+   (`#EAF4FC` → `#D6EAFB` en el primer stop) — confirmado como correcto.
+
+6. **Despliegue a producción.**
+   - Se conectó el repo local a GitHub: https://github.com/octaviojaramilloa/Que_llevas_hoy_en_tu_Corazon
+     (el usuario ya tenía el repo vacío creado).
+   - Se agregó `render.yaml` (commit `d103a45`) para permitir un despliegue por Blueprint casi sin
+     configuración manual.
+   - El usuario creó la cuenta/Blueprint en Render. **Problema encontrado:** el GitHub App de Render
+     solo tenía acceso a un repo (`n8n`), no aparecía el nuevo. Se resolvió usando la opción "Public
+     Git Repository" de Render (el repo es público, así que no hacía falta dar permisos especiales).
+   - Deploy exitoso: **https://un-momento-con-la-palabra.onrender.com** (plan gratis). Se verificó en
+     el navegador real del usuario que el frontend cargaba con el diseño nuevo y que `/api/responder`
+     funcionaba correctamente en producción (probado con un mensaje de tristeza → Salmo 30:5).
+   - Nota registrada: el plan gratis de Render duerme el servicio tras ~15 min sin tráfico; la primera
+     visita después tarda ~50 segundos en responder.
+
+7. **Discusión de integración con WhatsApp** (sin implementar aún). Se acordó la idea: reactiva,
+   mismo flujo que la web, sin mensajes proactivos (evita el tema de plantillas aprobadas por Meta).
+   Falta decidir proveedor (Twilio vs Meta Cloud API). Se dejó registrada la advertencia de que el
+   límite de "5/día por IP" no sirve tal cual para WhatsApp — habría que migrarlo a límite por número
+   de teléfono.
+
+8. **Sistema de documentación del proyecto.** Se creó `PENDIENTES.md` (detalle largo de pendientes),
+   y luego, replicando la metodología de otro proyecto del usuario, se crearon `CLAUDE.md` (memoria
+   permanente: producto, arquitectura, seguridad, design system, reglas de comportamiento del agente,
+   y checklist de estado actual) y este mismo `HISTORIAL.md`. Se decidió NO crear `MODELO_DATOS.md`
+   ni `REFERENCIA_NEGOCIO.md` por ahora — el proyecto no tiene base de datos ni reglas de negocio
+   complejas que los justifiquen; se crearán si esas necesidades aparecen más adelante.
+
+### Commits de esta sesión
+- `09353cd` — Ampliar base de versiculos y rotar citas por tema
+- `316362b` — Quitar Palabra del dia y agregar limites de uso y seguridad
+- `d0fdbda` — Rediseno visual estilo Cielo sereno
+- `d103a45` — Agregar render.yaml para despliegue por Blueprint en Render
+
+### Pendiente para la próxima sesión
+Ver `PENDIENTES.md` — lo principal es decidir el proveedor de WhatsApp y empezar la integración.
