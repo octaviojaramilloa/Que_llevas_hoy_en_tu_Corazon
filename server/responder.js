@@ -35,20 +35,16 @@ function buscarPorPalabrasClave(mensaje) {
   }
   return mejor;
 }
-async function clasificarConIA(mensaje, palabraHoy) {
+async function clasificarConIA(mensaje) {
   if (!claudeConfigurado()) return null;
   try {
     const temas = base.versiculos.map(v => v.tema);
-    const contextoDia =
-      palabraHoy && palabraHoy.texto
-        ? `\n\nContexto opcional (reflexión del Evangelio de hoy, úsalo solo como referencia de matiz, no cambia la lista de temas válidos): "${palabraHoy.texto}"`
-        : "";
     const prompt =
       "Eres un clasificador. Lee el mensaje de una persona y elige EXACTAMENTE uno de estos temas de la lista, " +
       "el que mejor represente lo que siente o necesita. Responde SOLO con el nombre exacto del tema, sin " +
       "explicación ni puntuación adicional. Si ninguno encaja razonablemente, responde solo NINGUNO.\n\n" +
       `Temas disponibles: ${temas.join(", ")}\n\n` +
-      `Mensaje de la persona: "${mensaje}"${contextoDia}`;
+      `Mensaje de la persona: "${mensaje}"`;
 
     const respuesta = await preguntarClaude(prompt, 20);
     const limpio = normalizar(respuesta);
@@ -68,9 +64,14 @@ function elegirAlAzar(arr) {
   return arr[Math.floor(Math.random() * arr.length)];
 }
 
-export async function generarRespuesta(mensaje, palabraHoy) {
+const MENSAJE_MAX_LARGO = 500;
+
+export async function generarRespuesta(mensaje) {
   if (!mensaje || !mensaje.trim()) {
     throw new Error("El mensaje está vacío.");
+  }
+  if (mensaje.length > MENSAJE_MAX_LARGO) {
+    throw new Error(`El mensaje es muy largo (máximo ${MENSAJE_MAX_LARGO} caracteres).`);
   }
 
   // Prioridad 1: coincidencia exacta por palabras clave (más confiable para temas concretos
@@ -80,7 +81,7 @@ export async function generarRespuesta(mensaje, palabraHoy) {
   // Prioridad 2: si no hay coincidencia clara por palabras clave, usar IA para interpretar
   // mensajes más implícitos.
   if (!temaEncontrado) {
-    temaEncontrado = await clasificarConIA(mensaje, palabraHoy);
+    temaEncontrado = await clasificarConIA(mensaje);
   }
 
   // Cada tema tiene varias opciones de versículo; se elige una al azar para no repetir

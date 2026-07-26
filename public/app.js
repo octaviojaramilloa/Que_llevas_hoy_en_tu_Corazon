@@ -1,25 +1,3 @@
-async function cargarPalabraHoy() {
-  try {
-    const res = await fetch("/api/palabra-hoy");
-    if (!res.ok) return;
-    const data = await res.json();
-    if (!data || !data.texto) return;
-
-    document.getElementById("palabra-hoy-card").style.display = "block";
-    document.getElementById("ph-fecha").textContent = data.fechaLegible || "";
-    document.getElementById("ph-ref").textContent = data.referencia || "";
-    document.getElementById("ph-texto").textContent = data.texto || "";
-    const link = document.getElementById("ph-link");
-    if (data.videoUrl) {
-      link.href = data.videoUrl;
-    } else {
-      link.style.display = "none";
-    }
-  } catch (e) {
-    console.warn("No se pudo cargar la Palabra de hoy:", e);
-  }
-}
-
 function mostrarError(msg) {
   const el = document.getElementById("error-msg");
   el.textContent = msg;
@@ -66,7 +44,7 @@ async function buscarPalabra() {
     if (!res.ok) throw new Error(data.error || "Ocurrió un error al generar la respuesta.");
     mostrarResultado(entradaRaw, data);
   } catch (e) {
-    mostrarError("No pudimos generar una respuesta ahora mismo. Intenta de nuevo en un momento.");
+    mostrarError(e.message || "No pudimos generar una respuesta ahora mismo. Intenta de nuevo en un momento.");
     console.error(e);
   } finally {
     btn.disabled = false;
@@ -116,4 +94,3 @@ document.getElementById("btn-enviar").addEventListener("click", buscarPalabra);
 document.getElementById("btn-borrar").addEventListener("click", limpiar);
 
 renderDiario();
-cargarPalabraHoy();

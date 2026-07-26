@@ -1,20 +1,17 @@
 {
   "name": "un-momento-con-la-palabra",
   "version": "1.0.0",
-  "description": "App de acompañamiento espiritual católico: comparte lo que sientes y recibe un pasaje bíblico, con una 'Palabra de hoy' basada en el Evangelio diario del canal de YouTube del Padre Rubén Darío García.",
+  "description": "App de acompañamiento espiritual católico: comparte lo que sientes y recibe un pasaje bíblico curado, con reflexión y oración.",
   "type": "module",
   "main": "server/index.js",
   "scripts": {
     "dev": "node server/index.js",
-    "start": "node server/index.js",
-    "actualizar-palabra": "node scripts/actualizarPalabraDelDia.js"
+    "start": "node server/index.js"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.32.1",
     "dotenv": "^16.4.5",
-    "express": "^4.21.1",
-    "node-cron": "^3.0.3",
-    "youtube-transcript": "^1.2.1"
+    "express": "^4.21.1"
   },
   "engines": {
     "node": ">=18"

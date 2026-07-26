@@ -2,22 +2,44 @@ import "dotenv/config";
 import express from "express";
 import path from "path";
 import { fileURLToPath } from "url";
-import cron from "node-cron";
 import { generarRespuesta } from "./responder.js";
-import { actualizarPalabraDelDia, leerPalabraDelDiaCacheada } from "./palabraDelDia.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const app = express();
 const PORT = process.env.PORT || 3000;
 
+app.set("trust proxy", true);
 app.use(express.json());
 app.use(express.static(path.join(__dirname, "..", "public")));
 
-app.post("/api/responder", async (req, res) => {
+const LIMITE_MENSAJES_POR_DIA = 5;
+const UN_DIA_MS = 24 * 60 * 60 * 1000;
+const usoPorIp = new Map();
+
+function limitarPorIp(req, res, next) {
+  const ip = req.ip;
+  const ahora = Date.now();
+  const registro = usoPorIp.get(ip);
+
+  if (!registro || ahora - registro.desde > UN_DIA_MS) {
+    usoPorIp.set(ip, { cantidad: 1, desde: ahora });
+    return next();
+  }
+
+  if (registro.cantidad >= LIMITE_MENSAJES_POR_DIA) {
+    return res.status(429).json({
+      error: `Llegaste al límite de ${LIMITE_MENSAJES_POR_DIA} mensajes por día. Vuelve mañana para compartir otro momento.`
+    });
+  }
+
+  registro.cantidad++;
+  next();
+}
+
+app.post("/api/responder", limitarPorIp, async (req, res) => {
   try {
     const { mensaje } = req.body || {};
-    const palabraHoy = leerPalabraDelDiaCacheada();
-    const respuesta = await generarRespuesta(mensaje, palabraHoy);
+    const respuesta = await generarRespuesta(mensaje);
     res.json(respuesta);
   } catch (err) {
     console.error(err);
@@ -25,27 +47,6 @@ app.post("/api/responder", async (req, res) => {
   }
 });
 
-app.get("/api/palabra-hoy", (req, res) => {
-  res.json(leerPalabraDelDiaCacheada() || null);
-});
-
-app.post("/api/palabra-hoy/actualizar", async (req, res) => {
-  try {
-    const resultado = await actualizarPalabraDelDia();
-    res.json(resultado);
-  } catch (err) {
-    console.error(err);
-    res.status(500).json({ error: err.message });
-  }
-});
-
 app.listen(PORT, () => {
   console.log(`Un momento con la Palabra escuchando en http://localhost:${PORT}`);
-});
-
-// Actualiza la Palabra del día automáticamente todos los días a las 7:00 AM (hora del servidor)
-cron.schedule("0 7 * * *", () => {
-  actualizarPalabraDelDia()
-    .then(() => console.log("Palabra del día actualizada."))
-    .catch(err => console.error("No se pudo actualizar la Palabra del día:", err.message));
 });

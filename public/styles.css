@@ -33,13 +33,6 @@ header p.sub { margin: 0; font-size: 14px; color: #8A7F6E; }
   margin-bottom: 20px;
 }
 
-#palabra-hoy-card { background: #FFFCF6; border-color: #E4D8C2; }
-.ph-fecha { font-size: 12.5px; color: #A79C89; margin: 0 0 8px; }
-.ph-ref { font-size: 13px; font-weight: 700; color: #6B4A2B; margin: 0 0 8px; }
-.ph-texto { font-size: 14px; color: #4A4438; margin: 0 0 10px; }
-.ph-link { font-size: 12.5px; color: #8B5E34; text-decoration: none; }
-.ph-link:hover { text-decoration: underline; }
-
 label { font-size: 14px; font-weight: 600; color: #6B4A2B; display: block; margin-bottom: 8px; }
 
 textarea {
@@ -100,7 +93,6 @@ button.secondary {
   border-radius: 999px;
   margin-bottom: 12px;
 }
-.tag-verde { background: #DCE6D8; color: #3F5A38; }
 
 blockquote {
   font-family: Georgia, "Times New Roman", serif;
