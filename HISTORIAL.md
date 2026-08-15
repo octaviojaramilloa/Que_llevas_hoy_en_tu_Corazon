@@ -88,3 +88,69 @@ git; aquí queda el resumen legible de qué se hizo, por qué, y qué problemas 
 
 ### Pendiente para la próxima sesión
 Ver `PENDIENTES.md` — lo principal es decidir el proveedor de WhatsApp y empezar la integración.
+
+---
+
+## Sesión 2 — 2026-08-15
+
+**Contexto:** el 10 de agosto de 2026 hubo un terremoto en Colombia. El usuario quiere que la app
+esté lista para acompañar a personas afectadas que buscan consuelo o quieren "hablar con Dios".
+
+### Qué se hizo
+
+1. **Diagnóstico antes de tocar código.** Se revisó la base de 47 temas: el contenido para miedo,
+   duelo/pérdida, refugio y soledad ya estaba cubierto (no hacía falta escribir texto nuevo — regla
+   del proyecto de no inventar contenido espiritual). Se identificaron 3 mejoras concretas: keywords
+   específicas del terremoto, un botón para compartir el link, y evaluar el "sleep" del plan gratis
+   de Render. El usuario eligió avanzar con las tres.
+
+2. **Keywords del terremoto** (`data/versiculos.json`). Se agregaron a los temas ya existentes en
+   vez de crear uno nuevo: "temblor"/"replica" a *Miedo*; "terremoto", "sismo", "desastre", "perdi
+   mi casa", "se cayo mi casa", "damnificado", "sin hogar" a *Refugio*. Probado con
+   `generarRespuesta()` directamente: "hubo un terremoto y perdi mi casa" → Refugio, "tengo miedo de
+   que haya otra replica" → Miedo, "se murio mi papa en el terremoto" → Duelo y pérdida (esta última
+   ya funcionaba antes por las keywords genéricas de duelo).
+
+3. **Botón "Compartir por WhatsApp"** (`public/index.html`, `styles.css`, `app.js`). Botón en el
+   header que abre `wa.me` con un mensaje pre-armado y el link de la página actual (usa
+   `window.location`, así que funciona igual en local y en producción sin hardcodear el dominio).
+   Objetivo: que se difunda fácil boca a boca entre comunidades afectadas.
+
+4. **Contador de uso interno** (`server/estadisticas.js`, nuevo). El usuario pidió, a mitad de
+   sesión, poder ver cuánta gente usa la app y por qué temas reza. Decisiones que tomó el usuario
+   cuando se le preguntó:
+   - Que el conteo sobreviva a los redeploys (Render free tier borra el disco local en cada uno) →
+     se usa una base externa, **Upstash Redis** (free tier), en vez de memoria o archivo local.
+   - Contar **total de mensajes respondidos**, no personas únicas por IP.
+   - Además (pedido después, en el mismo hilo) se agregó conteo **por tema** (`HINCRBY` en un hash
+     de Redis), para responder "por qué reza la gente", no solo cuánta.
+   - Implementación: llamadas REST directas a Upstash (sin SDK nuevo, usa `fetch` nativo de Node 18+)
+     desde `server/estadisticas.js`. `registrarUso()` se llama después de responder al usuario y
+     nunca bloquea ni rompe la respuesta si Redis falla. Nuevo endpoint `GET /api/estadisticas`,
+     protegido por `ADMIN_TOKEN` (variable de entorno inventada por el usuario) — sin token
+     configurado, responde 404 como si no existiera; con Redis sin configurar, responde 503.
+   - **Pendiente del usuario:** crear la cuenta gratis en Upstash y completar
+     `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN` y `ADMIN_TOKEN` en `.env` local y en las
+     variables de entorno de Render (`render.yaml` ya las declara con `sync: false`, o sea Render
+     va a pedir el valor a mano). Sin esto la app funciona igual, pero no cuenta nada.
+
+5. **Sin resolver todavía:** la evaluación de upgrade de plan en Render para evitar el cold-start de
+   ~50s (el usuario pidió evaluarlo pero no se llegó a presentar precios/opciones en esta sesión).
+
+### Archivos nuevos o tocados
+- `data/versiculos.json` — keywords de terremoto en *Miedo* y *Refugio*.
+- `public/index.html`, `public/styles.css`, `public/app.js` — botón de compartir por WhatsApp.
+- `server/estadisticas.js` — nuevo módulo de estadísticas vía Upstash Redis REST.
+- `server/index.js` — llama a `registrarUso()` y expone `GET /api/estadisticas`.
+- `.env.example`, `render.yaml` — nuevas variables `UPSTASH_REDIS_REST_URL`,
+  `UPSTASH_REDIS_REST_TOKEN`, `ADMIN_TOKEN`.
+
+Todo probado localmente (arranque de servidor, `/api/responder`, `/api/estadisticas` sin config →
+404, carga del HTML). **No se commiteó nada todavía** — el usuario no lo pidió en esta sesión.
+
+### Pendiente para la próxima sesión
+1. El usuario tiene que crear la cuenta en Upstash y cargar las 3 variables nuevas (local + Render)
+   para que el contador empiece a funcionar de verdad.
+2. Retomar la evaluación de plan pago de Render (evitar el cold-start) — mostrar opciones y precio
+   antes de que el usuario decida.
+3. Ver `PENDIENTES.md` para el resto (WhatsApp, dominio propio, etc. — sin cambios esta sesión).

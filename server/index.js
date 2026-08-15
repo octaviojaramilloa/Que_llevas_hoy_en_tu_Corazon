@@ -3,6 +3,7 @@ import express from "express";
 import path from "path";
 import { fileURLToPath } from "url";
 import { generarRespuesta } from "./responder.js";
+import { registrarUso, obtenerEstadisticas, estadisticasConfiguradas } from "./estadisticas.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const app = express();
@@ -41,10 +42,24 @@ app.post("/api/responder", limitarPorIp, async (req, res) => {
     const { mensaje } = req.body || {};
     const respuesta = await generarRespuesta(mensaje);
     res.json(respuesta);
+    registrarUso(respuesta.tema).catch(() => {});
   } catch (err) {
     console.error(err);
     res.status(400).json({ error: err.message });
   }
+});
+
+// Estadísticas internas (no enlazadas desde la app): cuántos mensajes se respondieron y por qué
+// tema. Requiere ADMIN_TOKEN configurado; sin él, el endpoint queda deshabilitado.
+app.get("/api/estadisticas", async (req, res) => {
+  const token = process.env.ADMIN_TOKEN;
+  if (!token || req.query.token !== token) {
+    return res.status(404).end();
+  }
+  if (!estadisticasConfiguradas()) {
+    return res.status(503).json({ error: "UPSTASH_REDIS_REST_URL / UPSTASH_REDIS_REST_TOKEN no configurados." });
+  }
+  res.json(await obtenerEstadisticas());
 });
 
 app.listen(PORT, () => {

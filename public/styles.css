@@ -21,7 +21,19 @@ header .mark {
   box-shadow: 0 8px 22px rgba(80,130,200,0.18);
 }
 h1 { font-size: 25px; margin: 0 0 8px; color: #2E3A4A; font-weight: 700; letter-spacing: -0.01em; }
-header p.sub { margin: 0; font-size: 14.5px; color: #7C8CA0; }
+header p.sub { margin: 0 0 14px; font-size: 14.5px; color: #7C8CA0; }
+
+.share-btn {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #2F8F5B;
+  background: #E3F5EA;
+  padding: 8px 18px;
+  border-radius: 999px;
+  text-decoration: none;
+}
+.share-btn:hover { background: #D3EEDD; }
 
 .disclaimer {
   background: #FFFFFF;

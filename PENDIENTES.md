@@ -3,7 +3,7 @@
 Detalle extendido de los pendientes que en `CLAUDE.md` (sección 6, "Estado actual del proyecto")
 solo aparecen como checklist resumido. Ver también `HISTORIAL.md` para el registro sesión por sesión.
 
-Última actualización: 2026-07-26
+Última actualización: 2026-08-15
 
 ## Ya hecho
 
@@ -26,9 +26,35 @@ solo aparecen como checklist resumido. Ver también `HISTORIAL.md` para el regis
   - Nota: el plan gratis "duerme" el servicio tras ~15 min sin tráfico; la primera visita después
     tarda ~50 segundos en responder. Si esto molesta, considerar upgrade de plan.
 
+- Keywords para el terremoto de Colombia (10 de agosto 2026): "terremoto", "sismo", "desastre",
+  "temblor", "replica", "damnificado", etc. sumadas a los temas *Miedo* y *Refugio* ya existentes.
+  (`data/versiculos.json`)
+- Botón "Compartir por WhatsApp" en el header, con link armado dinámicamente (`public/app.js`).
+- Contador interno de uso (total de mensajes + desglose por tema) vía Upstash Redis, expuesto en
+  `GET /api/estadisticas` protegido por `ADMIN_TOKEN`. (`server/estadisticas.js`) — **ver pendiente
+  #0 abajo, falta que el usuario complete las credenciales para que funcione.**
+
 ## Pendiente / en progreso
 
-### 1. Integración con WhatsApp (en discusión, sin decidir aún)
+### 0. Activar el contador de uso (bloqueante, es config del usuario)
+- El código ya está listo (`server/estadisticas.js`), pero necesita que **el usuario** cree una
+  base gratis en Upstash (https://console.upstash.com/ → Redis → REST API) y complete en `.env`
+  local **y** en las variables de entorno de Render:
+  - `UPSTASH_REDIS_REST_URL`
+  - `UPSTASH_REDIS_REST_TOKEN`
+  - `ADMIN_TOKEN` (lo inventa el usuario, es la contraseña para ver `/api/estadisticas?token=...`)
+- Sin esto la app sigue funcionando normal, simplemente no registra nada (falla en silencio, no
+  rompe la experiencia de la persona que usa la app).
+
+### 1. Upgrade de plan en Render — **en pausa, no hay presupuesto hoy**
+- El plan gratis "duerme" el servicio tras ~15 min sin tráfico; la primera visita después tarda
+  ~50 segundos en responder. Se había pedido evaluar un plan pago para evitar esto, pero el usuario
+  aclaró (2026-08-15) que hoy no puede asumir ningún costo. **Decisión: seguir en el plan gratis
+  de Render, aceptando el cold-start.** No retomar esta evaluación salvo que el usuario lo pida.
+  (Nota aparte: Upstash, usado para el contador de uso en el punto #0, sí es gratis sin tarjeta —
+  no entra en este freno de presupuesto.)
+
+### 2. Integración con WhatsApp (en discusión, sin decidir aún)
 - Idea acordada: reactiva, mismo flujo que la web — la persona escribe cómo se siente por WhatsApp
   y recibe el mismo versículo + reflexión + oración de `responder.js`. No requiere mensajes
   proactivos (evita el tema de plantillas pre-aprobadas por Meta).
@@ -42,7 +68,7 @@ solo aparecen como checklist resumido. Ver también `HISTORIAL.md` para el regis
   Meta), no del usuario final. Habrá que cambiar la lógica de límite a **por número de teléfono**
   cuando se construya esta integración.
 
-### 2. Otras ideas mencionadas, sin decidir
+### 3. Otras ideas mencionadas, sin decidir
 - Conseguir un dominio propio para la app (en vez de `onrender.com`).
 - Autenticación / cuentas de usuario si el proyecto crece.
 - Reconsiderar algo tipo "Palabra del día" pero con revisión humana antes de publicar (se quitó la

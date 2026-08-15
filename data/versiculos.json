@@ -39,7 +39,7 @@
   "versiculos": [
     {
       "tema": "Miedo",
-      "keywords": ["miedo", "temor", "temo", "asustad", "angustia", "panico"],
+      "keywords": ["miedo", "temor", "temo", "asustad", "angustia", "panico", "temblor", "replica"],
       "opciones": [
         { "ref": "Isaías 41:10", "texto": "No temas, porque yo estoy contigo; no te angusties, porque yo soy tu Dios. Te fortaleceré, te ayudaré, te sostendré con mi mano victoriosa.", "reflexion": "Cuando el miedo aprieta el pecho, recuerda que no caminas solo: Dios sostiene lo que tú no alcanzas a sostener.", "oracion": "Señor, calma mi temor y dame la certeza de tu cercanía en este momento." },
         { "ref": "Salmo 27:1", "texto": "El Señor es mi luz y mi salvación, ¿a quién temeré? El Señor es la fortaleza de mi vida, ¿de quién he de atemorizarme?", "reflexion": "Cuando el miedo paraliza, esto recuerda que tu seguridad no depende de que desaparezca el peligro, sino de quién camina contigo.", "oracion": "Señor, sé mi luz en este miedo y ayúdame a no atemorizarme." },
@@ -218,7 +218,7 @@
     },
     {
       "tema": "Refugio",
-      "keywords": ["refugio", "proteccion", "dificultad grande", "crisis"],
+      "keywords": ["refugio", "proteccion", "dificultad grande", "crisis", "terremoto", "sismo", "desastre", "perdi mi casa", "se cayo mi casa", "damnificado", "sin hogar"],
       "opciones": [
         { "ref": "Salmo 46:1", "texto": "Dios es nuestro amparo y fortaleza, nuestro pronto auxilio en las tribulaciones.", "reflexion": "En medio de la crisis, hay un lugar donde refugiarte que no depende de que la tormenta pase primero.", "oracion": "Señor, sé mi refugio hoy en medio de esta dificultad." },
         { "ref": "Salmo 91:1-2", "texto": "El que habita al abrigo del Altísimo... diré yo a Jehová: Esperanza mía, y castillo mío.", "reflexion": "Hay un lugar interior donde puedes retirarte cuando todo afuera se siente inestable.", "oracion": "Señor, sé mi refugio y mi castillo en esta dificultad." }

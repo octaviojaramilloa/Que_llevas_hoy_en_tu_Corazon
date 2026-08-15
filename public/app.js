@@ -90,7 +90,15 @@ function renderDiario() {
     .join("");
 }
 
+function configurarBotonCompartir() {
+  const texto = "Un momento con la Palabra: cuéntale a Dios lo que llevas hoy y encontrá un pasaje bíblico que te acompañe. ";
+  const url = window.location.origin + window.location.pathname;
+  const link = document.getElementById("btn-compartir");
+  link.href = "https://wa.me/?text=" + encodeURIComponent(texto + url);
+}
+
 document.getElementById("btn-enviar").addEventListener("click", buscarPalabra);
 document.getElementById("btn-borrar").addEventListener("click", limpiar);
 
 renderDiario();
+configurarBotonCompartir();

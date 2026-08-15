@@ -20,17 +20,20 @@ Principios que no se negocian:
 ## 2. Arquitectura
 
 Stack: Node.js + Express, sin build ni framework de frontend (HTML/CSS/JS planos servidos como
-estáticos). Sin base de datos — todo el estado persistente vive en `data/versiculos.json` (curado a
-mano) y el estado por sesión del usuario vive en `localStorage` del navegador (sección "Tu camino").
+estáticos). Sin base de datos para el contenido — todo el contenido espiritual vive en
+`data/versiculos.json` (curado a mano) y el estado por sesión del usuario vive en `localStorage`
+del navegador (sección "Tu camino"). La única pieza de estado que sale del servidor es un contador
+interno de uso (opcional) guardado en Redis (Upstash) — ver sección 3.
 
 ```
 palabra-de-hoy-app/
 ├── data/versiculos.json   # Única fuente de contenido espiritual (ver esquema abajo)
 ├── public/                # index.html, styles.css, app.js — frontend estático
 ├── server/
-│   ├── index.js           # Express + límite de mensajes por IP
+│   ├── index.js           # Express + límite de mensajes por IP + endpoint de estadísticas
 │   ├── claude.js           # Wrapper delgado del SDK de Anthropic
-│   └── responder.js        # Lógica de clasificación y armado de respuesta
+│   ├── responder.js        # Lógica de clasificación y armado de respuesta
+│   └── estadisticas.js     # Contador de uso (total + por tema) vía Upstash Redis, opcional
 ├── render.yaml             # Blueprint de despliegue en Render
 └── PENDIENTES.md / HISTORIAL.md / CLAUDE.md
 ```
@@ -75,6 +78,13 @@ parecidos no siempre devuelven la misma cita.
   por completo por ser la única superficie donde la IA generaba texto libre sin control, y porque el
   endpoint de actualización no tenía ningún límite de uso. No reintroducir sin repensar los mismos
   controles de seguridad.
+- **Contador de uso** (`server/estadisticas.js`): cuenta mensajes respondidos y desglose por tema en
+  Redis (Upstash, free tier), para que no se pierda en cada redeploy (Render free tier borra el disco
+  local). No cuenta nada del texto que escribe la persona, solo el tema resultante y un total.
+  Expuesto en `GET /api/estadisticas?token=...`, protegido por `ADMIN_TOKEN` — sin token válido
+  responde 404 (no revela que el endpoint existe). Si `UPSTASH_REDIS_REST_URL` /
+  `UPSTASH_REDIS_REST_TOKEN` no están configuradas, el conteo simplemente no ocurre (no rompe
+  `/api/responder`).
 
 ## 4. Design system — "Cielo sereno"
 
@@ -113,6 +123,13 @@ parecidos no siempre devuelven la misma cita.
 - ✅ Desplegado en Render (plan gratis, vía `render.yaml`):
   https://un-momento-con-la-palabra.onrender.com
 - ✅ Sistema de documentación de proyecto (este archivo + HISTORIAL.md + PENDIENTES.md).
+- ✅ Keywords del terremoto de Colombia (10-ago-2026) sumadas a *Miedo* y *Refugio*; botón para
+  compartir la app por WhatsApp.
+- 🚧 Contador de uso (total + por tema) vía Upstash Redis: código listo, falta que el usuario cargue
+  las credenciales (`UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN`, `ADMIN_TOKEN`) local y en
+  Render. Ver `PENDIENTES.md` #0.
+- ⏸️ Upgrade de plan en Render (evitar cold-start ~50s): **en pausa**, el usuario no puede asumir
+  costos por ahora. Seguimos en el plan gratis. Ver `PENDIENTES.md` #1.
 - 🚧 Integración con WhatsApp: idea acordada (reactiva, mismo flujo que la web), proveedor sin decidir
   (Twilio vs Meta Cloud API). Detalle en `PENDIENTES.md`.
 - ❌ Dominio propio (hoy usa el subdominio gratis de Render).
