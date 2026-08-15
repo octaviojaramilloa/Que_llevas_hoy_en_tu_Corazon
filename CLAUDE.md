@@ -78,13 +78,15 @@ parecidos no siempre devuelven la misma cita.
   por completo por ser la única superficie donde la IA generaba texto libre sin control, y porque el
   endpoint de actualización no tenía ningún límite de uso. No reintroducir sin repensar los mismos
   controles de seguridad.
-- **Contador de uso** (`server/estadisticas.js`): cuenta mensajes respondidos y desglose por tema en
-  Redis (Upstash, free tier), para que no se pierda en cada redeploy (Render free tier borra el disco
-  local). No cuenta nada del texto que escribe la persona, solo el tema resultante y un total.
-  Expuesto en `GET /api/estadisticas?token=...`, protegido por `ADMIN_TOKEN` — sin token válido
-  responde 404 (no revela que el endpoint existe). Si `UPSTASH_REDIS_REST_URL` /
-  `UPSTASH_REDIS_REST_TOKEN` no están configuradas, el conteo simplemente no ocurre (no rompe
-  `/api/responder`).
+- **Contador de uso** (`server/estadisticas.js`): cuenta mensajes respondidos y desglose por tema.
+  No cuenta nada del texto que escribe la persona, solo el tema resultante y un total. Expuesto en
+  `GET /api/estadisticas?token=...`, protegido por `ADMIN_TOKEN` — sin token válido responde 404
+  (no revela que el endpoint existe). Dos niveles de persistencia, sin que haya que elegir uno:
+  - Sin `UPSTASH_REDIS_REST_URL` / `UPSTASH_REDIS_REST_TOKEN` configuradas: cuenta en memoria del
+    proceso. Funciona ya mismo sin crear ninguna cuenta, pero se reinicia en cada redeploy.
+  - Con esas dos variables configuradas: cuenta en Redis (Upstash, free tier), persistente entre
+    redeploys. El código detecta solo cuál usar (`persistente: true/false` en la respuesta del
+    endpoint).
 
 ## 4. Design system — "Cielo sereno"
 
@@ -125,9 +127,9 @@ parecidos no siempre devuelven la misma cita.
 - ✅ Sistema de documentación de proyecto (este archivo + HISTORIAL.md + PENDIENTES.md).
 - ✅ Keywords del terremoto de Colombia (10-ago-2026) sumadas a *Miedo* y *Refugio*; botón para
   compartir la app por WhatsApp.
-- 🚧 Contador de uso (total + por tema) vía Upstash Redis: código listo, falta que el usuario cargue
-  las credenciales (`UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN`, `ADMIN_TOKEN`) local y en
-  Render. Ver `PENDIENTES.md` #0.
+- ✅ Contador de uso (total + por tema): funciona ya con respaldo en memoria (sin cuenta externa),
+  detrás de `ADMIN_TOKEN` en `GET /api/estadisticas`. Falta cargar `ADMIN_TOKEN` para poder
+  consultarlo. Pasar a persistente entre redeploys (Upstash) queda pospuesto — ver `PENDIENTES.md` #0.
 - ⏸️ Upgrade de plan en Render (evitar cold-start ~50s): **en pausa**, el usuario no puede asumir
   costos por ahora. Seguimos en el plan gratis. Ver `PENDIENTES.md` #1.
 - 🚧 Integración con WhatsApp: idea acordada (reactiva, mismo flujo que la web), proveedor sin decidir

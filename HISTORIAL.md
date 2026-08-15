@@ -137,20 +137,43 @@ esté lista para acompañar a personas afectadas que buscan consuelo o quieren "
 5. **Sin resolver todavía:** la evaluación de upgrade de plan en Render para evitar el cold-start de
    ~50s (el usuario pidió evaluarlo pero no se llegó a presentar precios/opciones en esta sesión).
 
+6. **El usuario aclaró que hoy no puede asumir ningún costo.** Se dejó registrado como decisión:
+   seguir en el plan gratis de Render (evaluación de upgrade en pausa), y se confirmó que Upstash
+   no entra en este freno porque su free tier no pide tarjeta. El usuario decidió posponer también
+   la creación de la cuenta de Upstash (sin urgencia, no es un tema de costo sino de no querer
+   sumar un paso más ahora).
+
+7. **Commit y push.** Se commiteó todo con un mensaje descriptivo (`ea5f26a`, verificado antes que
+   `.env` real siguiera ignorado por git — solo se subió `.env.example`) y se subió a
+   `origin/main` a pedido explícito del usuario. Como el repo está conectado por Blueprint, Render
+   debería redeployar solo.
+
+8. **El usuario notó que, con Upstash pospuesto, el contador no estaba registrando nada** (el
+   diseño original hacía que `registrarUso()` no hiciera nada sin Redis configurado). Se agregó un
+   **respaldo en memoria** en `server/estadisticas.js`: cuenta ya mismo sin ninguna cuenta externa
+   ni costo, se reinicia en cada redeploy, y pasa a usar Redis automáticamente en cuanto existan
+   las credenciales de Upstash (sin tocar código de nuevo). `GET /api/estadisticas` ahora responde
+   siempre que el `ADMIN_TOKEN` sea correcto (antes devolvía 503 si Redis no estaba configurado).
+   Probado localmente: sin token → 404; con token → cuenta 3 mensajes de prueba correctamente,
+   incluyendo el desglose por tema.
+
 ### Archivos nuevos o tocados
 - `data/versiculos.json` — keywords de terremoto en *Miedo* y *Refugio*.
 - `public/index.html`, `public/styles.css`, `public/app.js` — botón de compartir por WhatsApp.
-- `server/estadisticas.js` — nuevo módulo de estadísticas vía Upstash Redis REST.
+- `server/estadisticas.js` — módulo de estadísticas con respaldo en memoria + Redis (Upstash)
+  opcional.
 - `server/index.js` — llama a `registrarUso()` y expone `GET /api/estadisticas`.
 - `.env.example`, `render.yaml` — nuevas variables `UPSTASH_REDIS_REST_URL`,
   `UPSTASH_REDIS_REST_TOKEN`, `ADMIN_TOKEN`.
 
-Todo probado localmente (arranque de servidor, `/api/responder`, `/api/estadisticas` sin config →
-404, carga del HTML). **No se commiteó nada todavía** — el usuario no lo pidió en esta sesión.
+Todo probado localmente (arranque de servidor, `/api/responder`, `/api/estadisticas` con y sin
+token, carga del HTML). Commiteado (`ea5f26a`) y subido a GitHub (`main`).
 
 ### Pendiente para la próxima sesión
-1. El usuario tiene que crear la cuenta en Upstash y cargar las 3 variables nuevas (local + Render)
-   para que el contador empiece a funcionar de verdad.
-2. Retomar la evaluación de plan pago de Render (evitar el cold-start) — mostrar opciones y precio
-   antes de que el usuario decida.
-3. Ver `PENDIENTES.md` para el resto (WhatsApp, dominio propio, etc. — sin cambios esta sesión).
+1. El usuario tiene que definir `ADMIN_TOKEN` (local + Render) para poder ver el contador — ya
+   funciona, solo falta esa contraseña.
+2. Crear la cuenta en Upstash y cargar sus 2 variables queda pospuesto (sin apuro) para que el
+   conteo sea persistente entre redeploys.
+3. Retomar la evaluación de plan pago de Render (evitar el cold-start) — **pospuesto por falta de
+   presupuesto**, no retomar salvo que el usuario lo pida.
+4. Ver `PENDIENTES.md` para el resto (WhatsApp, dominio propio, etc. — sin cambios esta sesión).

@@ -36,15 +36,18 @@ solo aparecen como checklist resumido. Ver también `HISTORIAL.md` para el regis
 
 ## Pendiente / en progreso
 
-### 0. Activar el contador de uso (bloqueante, es config del usuario)
-- El código ya está listo (`server/estadisticas.js`), pero necesita que **el usuario** cree una
-  base gratis en Upstash (https://console.upstash.com/ → Redis → REST API) y complete en `.env`
-  local **y** en las variables de entorno de Render:
-  - `UPSTASH_REDIS_REST_URL`
-  - `UPSTASH_REDIS_REST_TOKEN`
-  - `ADMIN_TOKEN` (lo inventa el usuario, es la contraseña para ver `/api/estadisticas?token=...`)
-- Sin esto la app sigue funcionando normal, simplemente no registra nada (falla en silencio, no
-  rompe la experiencia de la persona que usa la app).
+### 0. Contador de uso: falta el token para poder verlo, Upstash pospuesto
+- El contador **ya cuenta mensajes y temas**, sin necesidad de ninguna cuenta externa: usa un
+  respaldo en memoria (`server/estadisticas.js`) mientras no haya credenciales de Upstash.
+- **Para poder consultarlo** (`GET /api/estadisticas?token=...`) falta una sola cosa: definir
+  `ADMIN_TOKEN` (una contraseña que inventa el usuario, sin costo) en `.env` local y en las
+  variables de entorno de Render.
+- **Importante:** el conteo en memoria se reinicia en cada redeploy (Render free tier no tiene
+  disco persistente). Si más adelante hace falta que el número no se pierda nunca, hay que crear
+  una cuenta gratis en Upstash (https://console.upstash.com/ → Redis → REST API) y completar
+  `UPSTASH_REDIS_REST_URL` y `UPSTASH_REDIS_REST_TOKEN` — el código ya está preparado para usarlas
+  automáticamente en cuanto existan, sin tocar código de nuevo. **Pospuesto por decisión del
+  usuario (2026-08-15)**, no hay apuro.
 
 ### 1. Upgrade de plan en Render — **en pausa, no hay presupuesto hoy**
 - El plan gratis "duerme" el servicio tras ~15 min sin tráfico; la primera visita después tarda
