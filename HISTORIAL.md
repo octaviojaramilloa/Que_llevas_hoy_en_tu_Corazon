@@ -272,3 +272,10 @@ Detalle y decisiones pendientes en `PENDIENTES.md`.
    conector de Vercel no tenía permisos (403), así que todo se hizo con la herramienta `vercel`.
    Vercel agregó `.env*` al `.gitignore` (eso habría escondido `.env.example`): se deshizo.
    Resultado: https://un-momento-con-la-palabra.vercel.app, pública, Lighthouse 94–96.
+10. **El usuario no veía "los medios círculos" del mapa** (eran de la Fase 2). Se adelantó esa parte:
+    gráfico de arcos en la pestaña Mapa, con medios círculos anidados para que no se crucen. Se
+    tocan con el dedo o se eligen con el teclado. Debajo aparece la explicación, el recuadro "Lee los
+    dos pasajes" y la lista en orden bíblico. 13 pruebas nuevas (50 en total), chequeo sin fallas.
+    El usuario también dijo que la página no le cargaba / estaba lenta: desde aquí Vercel responde
+    en menos de 0,6 s; su propio Claude Code mostraba cortes de conexión (ECONNRESET), así que
+    probablemente era su internet.

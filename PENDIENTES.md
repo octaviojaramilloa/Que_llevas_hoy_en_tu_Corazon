@@ -78,8 +78,10 @@ solo aparecen como checklist resumido. Ver también `HISTORIAL.md` para el regis
   - Plan de copias de seguridad de Supabase (el contenido se reconstruye con `npm run sembrar`).
   - No se hicieron todavía: etiqueta "Texto provisional" en Hablando con Dios y formato de citas
     "Is 41,10" (la app sigue usando "Isaías 41:10").
-- Después sigue la **Fase 2**: gráfico de arcos, "Lee los dos pasajes", lista por orden bíblico,
-  vista "Por tema" y la línea de épocas de Eclesiástico.
+- **Fase 2, en curso:** ✅ gráfico de arcos (medios círculos anidados, se tocan para ver la
+  explicación), ✅ recuadro "Lee los dos pasajes" (solo las citas, sin texto hasta la Fase 5),
+  ✅ lista por orden bíblico (2026-12-21, pedido del usuario). Falta: vista "Por tema", línea de
+  épocas y tarjeta del autor de Eclesiástico.
 
 ### 0. Contador de uso: falta el token para poder verlo, Upstash pospuesto
 - El contador **ya cuenta mensajes y temas**, sin necesidad de ninguna cuenta externa: usa un

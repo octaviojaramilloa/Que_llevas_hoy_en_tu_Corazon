@@ -62,8 +62,8 @@ palabra-de-hoy-app/
 ├── src/lib/estadisticas.ts     # Contador por tema en Supabase
 ├── src/lib/supabase/servidor.ts# Cliente con clave secreta (solo servidor)
 ├── src/lib/supabase/publico.ts # Cliente con clave pública: lee el contenido de estudio (RLS)
-├── src/lib/estudiar/           # modelos.ts (nombres, colores, estados), datos.ts ("use cache"), quiz.ts
-├── src/components/estudiar/    # Desplegable, Bloques, EtiquetaEstado, PestanasLibro, QuizLibro
+├── src/lib/estudiar/           # modelos.ts (nombres, colores, estados), datos.ts ("use cache"), quiz.ts, arcos.ts
+├── src/components/estudiar/    # Desplegable, Bloques, EtiquetaEstado, PestanasLibro, QuizLibro, GraficoArcos
 ├── src/types/database.ts       # Tipos generados desde Supabase (regenerar tras cada migración)
 ├── supabase/migrations/        # Cada cambio de la base, versionado. Aplicar con el conector de Supabase
 ├── tests/                      # Vitest

@@ -202,3 +202,46 @@ describe("quiz", () => {
     expect(mensajeResultado(5, 8)).toMatch(/repite/);
   });
 });
+
+describe("gráfico de arcos", async () => {
+  const { calcularArcos, ordenarPorOrdenBiblico, LIENZO } = await import("@/lib/estudiar/arcos");
+  const fs = await import("node:fs");
+  const libros = fs
+    .readdirSync("data/estudiar/libros")
+    .map((f) => JSON.parse(fs.readFileSync(`data/estudiar/libros/${f}`, "utf8")));
+  const comoConexiones = (l: { conexiones: Record<string, unknown>[] }) =>
+    l.conexiones.map(
+      (c) => ({ ...c, esLecturaDeTradicion: false, estado: "borrador_ia" }) as never,
+    );
+
+  it("ordena por capítulo y versículo del libro", () => {
+    const eclo = libros.find((l) => l.slug === "eclesiastico");
+    const orden = ordenarPorOrdenBiblico(comoConexiones(eclo)).map(
+      (c: { desde: string }) => c.desde,
+    );
+    expect(orden).toEqual(["Sir 3,30", "Sir 9,8-9", "Sir 24,1-12", "Sir 24,1-12", "Sir 44–50"]);
+  });
+
+  it.each(libros.map((l) => [l.slug, l]))(
+    "%s: arcos anidados, sin cruzarse y dentro del dibujo",
+    (_, l) => {
+      const { arcos } = calcularArcos(comoConexiones(l));
+      expect(arcos).toHaveLength(l.conexiones.length);
+      for (const a of arcos) {
+        expect(a.origen.x).toBeLessThan(a.destino.x);
+        expect(a.origen.x).toBeGreaterThanOrEqual(20);
+        expect(a.destino.x).toBeLessThanOrEqual(LIENZO.ancho - 20);
+        // El punto más alto del medio círculo cabe en el dibujo.
+        expect(LIENZO.base - (a.destino.x - a.origen.x) / 2).toBeGreaterThan(0);
+      }
+      for (const a of arcos)
+        for (const b of arcos) {
+          if (a === b) continue;
+          const cruzan =
+            (a.origen.x < b.origen.x && b.origen.x < a.destino.x && a.destino.x < b.destino.x) ||
+            (b.origen.x < a.origen.x && a.origen.x < b.destino.x && b.destino.x < a.destino.x);
+          expect(cruzan).toBe(false);
+        }
+    },
+  );
+});
