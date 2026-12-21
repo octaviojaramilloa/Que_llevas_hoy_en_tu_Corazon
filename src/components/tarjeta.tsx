@@ -4,7 +4,7 @@ import type { ComponentProps } from "react";
 export function Tarjeta({ className = "", ...props }: ComponentProps<"section">) {
   return (
     <section
-      className={`mb-[18px] rounded-[22px] bg-white p-6 shadow-tarjeta ${className}`}
+      className={`mb-[18px] rounded-[22px] bg-superficie p-6 shadow-tarjeta ${className}`}
       {...props}
     />
   );

@@ -11,7 +11,7 @@ export default function NoEncontrada() {
         </p>
         <Link
           href="/"
-          className="inline-flex min-h-11 items-center rounded-full bg-azul px-6 text-[14.5px] font-semibold text-white hover:bg-azul-oscuro"
+          className="inline-flex min-h-11 items-center rounded-full bg-azul px-6 text-[14.5px] font-semibold text-sobre-azul hover:bg-azul-oscuro"
         >
           Volver al inicio
         </Link>

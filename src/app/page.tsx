@@ -9,7 +9,7 @@ export default function HablandoConDios() {
       <header className="mb-[22px] text-center">
         <div
           aria-hidden="true"
-          className="mx-auto mb-4 flex size-14 items-center justify-center rounded-full bg-white text-2xl shadow-marca"
+          className="mx-auto mb-4 flex size-14 items-center justify-center rounded-full bg-superficie text-2xl shadow-marca"
         >
           🕊️
         </div>
@@ -22,7 +22,7 @@ export default function HablandoConDios() {
         <BotonCompartir />
       </header>
 
-      <p className="my-[22px] rounded-[18px] bg-white px-[18px] py-4 text-[12.5px] leading-relaxed text-texto-suave shadow-suave">
+      <p className="my-[22px] rounded-[18px] bg-superficie px-[18px] py-4 text-[12.5px] leading-relaxed text-texto-suave shadow-suave">
         Esta herramienta no es Dios respondiendo por teléfono ni sustituye la oración personal, los
         sacramentos ni la guía de un sacerdote o director espiritual. Es una ayuda sencilla para
         encontrar un pasaje bíblico que pueda acompañar lo que sientes. Para decisiones grandes o

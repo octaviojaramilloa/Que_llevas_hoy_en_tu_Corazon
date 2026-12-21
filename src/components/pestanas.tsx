@@ -14,7 +14,7 @@ export function Pestanas() {
 
   return (
     <nav aria-label="Secciones de la app" className="mb-8">
-      <ul className="flex gap-1 rounded-full bg-white/80 p-1 shadow-suave">
+      <ul className="flex gap-1 rounded-full bg-superficie/80 p-1 shadow-suave">
         {PESTANAS.map(({ href, etiqueta, icono }) => {
           const activa = href === "/" ? ruta === "/" : ruta.startsWith(href);
           return (
@@ -23,7 +23,9 @@ export function Pestanas() {
                 href={href}
                 aria-current={activa ? "page" : undefined}
                 className={`flex min-h-11 items-center justify-center gap-1.5 rounded-full px-3 text-[13.5px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-azul ${
-                  activa ? "bg-azul text-white" : "text-texto-suave hover:bg-campo hover:text-texto"
+                  activa
+                    ? "bg-azul text-sobre-azul"
+                    : "text-texto-suave hover:bg-campo hover:text-texto"
                 }`}
               >
                 <span aria-hidden="true">{icono}</span>

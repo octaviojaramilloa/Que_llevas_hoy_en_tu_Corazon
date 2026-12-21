@@ -2,7 +2,7 @@ import type { ComponentProps } from "react";
 
 const ESTILOS = {
   primario:
-    "bg-azul text-white font-semibold px-6 hover:bg-azul-oscuro disabled:bg-azul-desactivado disabled:cursor-default",
+    "bg-azul text-sobre-azul font-semibold px-6 hover:bg-azul-oscuro disabled:bg-azul-desactivado disabled:cursor-default",
   secundario:
     "bg-transparent text-texto-suave font-medium px-5 border-[1.5px] border-borde hover:bg-campo",
 } as const;

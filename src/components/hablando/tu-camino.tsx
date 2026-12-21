@@ -22,7 +22,7 @@ export function TuCamino() {
       ) : (
         <ul className="flex flex-col gap-2.5">
           {diario.map((d, i) => (
-            <li key={`${d.fecha}-${i}`} className="rounded-2xl bg-white px-4 py-3 shadow-item">
+            <li key={`${d.fecha}-${i}`} className="rounded-2xl bg-superficie px-4 py-3 shadow-item">
               <div className="flex items-baseline justify-between gap-3">
                 <span className="text-[12.5px] font-bold text-azul">
                   {d.ref} · {d.tema}

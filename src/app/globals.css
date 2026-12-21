@@ -5,6 +5,8 @@
 @theme {
   --font-sans: var(--font-inter), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 
+  --color-superficie: #ffffff;
+  --color-sobre-azul: #ffffff;
   --color-cielo: #d6eafb;
   --color-cielo-claro: #f0f8fd;
   /* Los textos cumplen el contraste mínimo de accesibilidad (4,5:1, norma WCAG AA) sobre los fondos
@@ -33,14 +35,58 @@
   --shadow-suave: 0 6px 18px rgba(100, 140, 190, 0.1);
   --shadow-item: 0 4px 14px rgba(100, 140, 190, 0.08);
   --shadow-marca: 0 8px 22px rgba(80, 130, 200, 0.18);
+
+  /* Colores de las conexiones entre pasajes (documento de "Estudiar la Biblia", sección 5). Se
+     usan para puntos y líneas, nunca como color de texto. */
+  --color-rel-dice-lo-mismo: #1d9e75;
+  --color-rel-lo-completa: #e07b22;
+  --color-rel-lo-cumple: #7f77dd;
+  --color-rel-lo-contrasta: #c2416b;
+
+  --fondo-pagina: linear-gradient(180deg, #d6eafb 0%, #f0f8fd 40%, #ffffff 100%);
+}
+
+/* Modo oscuro "Cielo de noche": sigue la configuración del celular o del computador. Todos los
+   textos cumplen el contraste mínimo 4,5:1 sobre sus fondos (calculado el 2026-12-21). */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-superficie: #1b2836;
+    --color-sobre-azul: #10202f;
+    --color-cielo: #0f1c2b;
+    --color-cielo-claro: #132233;
+    --color-azul: #8cbcf0;
+    --color-azul-oscuro: #a9cdf5;
+    --color-azul-suave: #9dbfe0;
+    --color-azul-desactivado: #3a5068;
+    --color-texto: #e6edf5;
+    --color-texto-medio: #c9d4e0;
+    --color-texto-suave: #a9b6c4;
+    --color-texto-tenue: #a3afbd;
+    --color-texto-muy-tenue: #9eaaba;
+    --color-borde: #2c3c4f;
+    --color-campo: #223142;
+    --color-cita: #1f3044;
+    --color-etiqueta: #233a55;
+    --color-oracion: #20344b;
+    --color-verde: #7fd3a3;
+    --color-verde-fondo: #1d3a2b;
+    --color-verde-fondo-hover: #234733;
+    --color-error: #f0a29b;
+    --color-error-fondo: #3d2422;
+    --shadow-tarjeta: 0 10px 30px rgba(0, 0, 0, 0.35);
+    --shadow-suave: 0 6px 18px rgba(0, 0, 0, 0.3);
+    --shadow-item: 0 4px 14px rgba(0, 0, 0, 0.25);
+    --shadow-marca: 0 8px 22px rgba(0, 0, 0, 0.4);
+    --fondo-pagina: linear-gradient(180deg, #0f1c2b 0%, #132233 40%, #16202c 100%);
+  }
 }
 
 :root {
-  color-scheme: light;
+  color-scheme: light dark;
 }
 
 body {
-  background: linear-gradient(180deg, #d6eafb 0%, #f0f8fd 40%, #ffffff 100%);
+  background: var(--fondo-pagina);
   background-attachment: fixed;
   color: var(--color-texto);
   line-height: 1.6;
