@@ -184,8 +184,8 @@ parecidos no siempre devuelven la misma cita.
   (Twilio vs Meta Cloud API). Detalle en `PENDIENTES.md`.
 - ❌ Dominio propio (hoy usa el subdominio gratis de Render).
 - 🚧 **Paso 0 — mudanza a Next.js + Vercel** (rama `migracion-nextjs`): pasos 1 a 4 hechos y con
-  chequeo de calidad en verde (`informes/2026-12-20-paso-0-pasos-1-a-4.md`). Falta: variables de
-  Supabase en `.env`, paso 5 (Vercel), 6 (informe final), 7 (reemplazar `main` y redirigir Render).
+  chequeo de calidad en verde (`informes/2026-12-20-paso-0-pasos-1-a-4.md`). Variables de Supabase
+  en `.env` listas (2026-12-21). Falta: paso 5 (Vercel), 6 (informe final), 7 (reemplazar `main` y redirigir Render).
   Después viene la Fase 1 del documento de "Estudiar la Biblia".
 - 🚧 Cuentas de usuario: proyecto de Supabase creado (2026-12-20, cuenta con Gmail dedicado del
   proyecto, RLS automático encendido). Falta decidir para qué son las cuentas y cómo conectarlo;

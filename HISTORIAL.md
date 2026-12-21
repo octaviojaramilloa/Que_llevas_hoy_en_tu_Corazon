@@ -247,3 +247,8 @@ Detalle y decisiones pendientes en `PENDIENTES.md`.
 4. `npm run chequeo`: 0 fallas. Queda 1 aviso: Lighthouse en el computador da rendimiento entre 77
    y 98 según la vez (varió también en la pestaña "Estudiar", que no se tocó); se medirá en Vercel.
 5. Se redactó el correo para pedir permiso a Desclée de Brouwer por la Biblia de Jerusalén.
+6. **Supabase conectado.** Se agregaron a `.env` la dirección y una clave al azar para cifrar las IP
+   (generada sin mostrarla), y el usuario pegó la clave secreta. Costó un poco: el Bloc de notas
+   tenía la clave pegada pero sin guardar (el título mostraba "*.env"). `npm run chequeo`: 0 fallas,
+   0 avisos (Lighthouse 93 en el inicio). Con un mensaje de prueba se comprobó que Supabase guarda el
+   límite de uso (IP cifrada, no la real) y el contador por tema.

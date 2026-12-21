@@ -39,10 +39,8 @@ solo aparecen como checklist resumido. Ver también `HISTORIAL.md` para el regis
 ### ★ Paso 0 — Mudanza a Next.js + Vercel (EN CURSO, rama `migracion-nextjs`)
 - Hechos (2026-12-20): pasos 1 a 4. Ver `informes/2026-12-20-paso-0-pasos-1-a-4.md`.
 - Falta, en orden:
-  1. El usuario agrega a `.env` las variables `SUPABASE_URL`
-     (`https://mvzhhkdnenhrkbytrzvj.supabase.co`), `SUPABASE_SECRET_KEY` (panel de Supabase →
-     Project Settings → API Keys → Secret key) e `IP_HASH_SECRET` (texto largo al azar). Después se
-     vuelve a correr `npm run chequeo` (así revisa también el RLS).
+  1. ✅ (2026-12-21) Variables de Supabase en `.env`. Chequeo con 0 fallas y 0 avisos (RLS
+     incluido), y probado que la app guarda en Supabase el límite de uso y el contador.
   2. Paso 5: crear el proyecto en Vercel (cuenta existente "octaviojaramilloa's projects"),
      conectado al repo y a la rama `migracion-nextjs`, con las mismas variables. Medir Lighthouse ahí.
   3. Paso 6: informe final del Paso 0 y visto bueno del usuario probando en su celular.
