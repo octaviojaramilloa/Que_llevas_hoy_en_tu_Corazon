@@ -1,13 +1,16 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Pastillas } from "@/components/estudiar/bloques";
+import { EtiquetaEstado } from "@/components/estudiar/etiqueta-estado";
 import { GraficoArcos } from "@/components/estudiar/grafico-arcos";
+import { LineaEpocas } from "@/components/estudiar/linea-epocas";
 import { PuntoRelacion, TarjetaConexion } from "@/components/estudiar/tarjeta-conexion";
 import { Tarjeta } from "@/components/tarjeta";
 import { obtenerLibro } from "@/lib/estudiar/datos";
 import { ordenarPorOrdenBiblico } from "@/lib/estudiar/arcos";
 import { RELACIONES } from "@/lib/estudiar/modelos";
 import { pasajesDe } from "@/lib/estudiar/pasajes";
+import { EPOCAS, ESTADO_EPOCAS, epocaDelLibro } from "@/lib/estudiar/epocas";
 
 export async function generateMetadata({
   params,
@@ -21,6 +24,7 @@ export default async function Mapa({ params }: PageProps<"/estudiar/[libro]/mapa
   const datos = await obtenerLibro((await params).libro);
   if (!datos) notFound();
   const { libro, breve, conexiones } = datos;
+  const historia = epocaDelLibro(libro.slug);
 
   return (
     <>
@@ -38,6 +42,42 @@ export default async function Mapa({ params }: PageProps<"/estudiar/[libro]/mapa
                 </div>
               </Dato>
             </dl>
+          </Tarjeta>
+        </>
+      )}
+
+      {historia && (
+        <>
+          <h2 className="mt-7 mb-1 text-[18px] font-bold text-texto">
+            Épocas de la historia de Israel
+          </h2>
+          <p className="mb-3 text-[14px] text-texto-suave">
+            Toca cada época. El punto ● marca cuándo se escribió este libro.
+          </p>
+          <LineaEpocas epocas={EPOCAS} epocaDelLibro={historia.epoca} nombreLibro={libro.nombre} />
+          <p className="mt-3 text-[13.5px] leading-relaxed text-texto-suave">
+            ● {historia.nota} <EtiquetaEstado estado={ESTADO_EPOCAS} />
+          </p>
+
+          <h2 className="mt-7 mb-3 text-[18px] font-bold text-texto">¿Quién lo escribió?</h2>
+          <Tarjeta>
+            <div className="flex items-center gap-3">
+              <span
+                aria-hidden="true"
+                className="flex size-12 flex-none items-center justify-center rounded-full bg-etiqueta text-[15px] font-bold text-azul"
+              >
+                {historia.autor.iniciales}
+              </span>
+              <div>
+                <p className="text-[16px] font-semibold text-texto">{historia.autor.nombre}</p>
+                <p className="mt-0.5 text-[14px] leading-relaxed text-texto-medio">
+                  {historia.autor.detalle}
+                </p>
+              </div>
+            </div>
+            <div className="mt-3">
+              <EtiquetaEstado estado={ESTADO_EPOCAS} />
+            </div>
           </Tarjeta>
         </>
       )}

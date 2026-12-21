@@ -1,13 +1,8 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { z } from "zod";
-import {
-  bloquesSchema,
-  estadoDeConjunto,
-  etiquetaEstado,
-  GRUPOS,
-  RELACIONES,
-} from "@/lib/estudiar/modelos";
+import { bloquesSchema } from "@/lib/estudiar/bloques-esquema";
+import { estadoDeConjunto, etiquetaEstado, GRUPOS, RELACIONES } from "@/lib/estudiar/modelos";
 import { avanzarQuiz, mensajeResultado, QUIZ_INICIAL, type EstadoQuiz } from "@/lib/estudiar/quiz";
 
 const leer = (ruta: string): unknown => JSON.parse(readFileSync(ruta, "utf8"));
@@ -276,5 +271,20 @@ describe("texto de los pasajes (Torres Amat 1882)", async () => {
       // Ortografía actualizada: ya no quedan "á", "ó", "Christo" sueltos del libro de 1882.
       expect(v.texto).not.toMatch(/(^|\s)[áóé](\s|$)|Christo|\bfué\b/);
     }
+  });
+});
+
+describe("épocas y autor", async () => {
+  const { EPOCAS, epocaDelLibro } = await import("@/lib/estudiar/epocas");
+
+  it("las épocas van de los patriarcas a Cristo", () => {
+    expect(EPOCAS[0]?.nombre).toBe("Patriarcas");
+    expect(EPOCAS.at(-1)?.nombre).toBe("Cristo");
+  });
+
+  it("Eclesiástico se escribió en el helenismo, por Jesús ben Sirá", () => {
+    const e = epocaDelLibro("eclesiastico");
+    expect(e?.epoca).toBe("Helenismo");
+    expect(e?.autor.nombre).toBe("Jesús ben Sirá");
   });
 });
