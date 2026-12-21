@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+/* Design system "Cielo sereno" (ver CLAUDE.md §4). Los nombres de color se usan como clases de
+   Tailwind, por ejemplo: bg-azul, text-texto, text-texto-suave. */
+@theme {
+  --font-sans: var(--font-inter), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  --color-cielo: #d6eafb;
+  --color-cielo-claro: #f0f8fd;
+  --color-azul: #3b7dc4;
+  --color-azul-oscuro: #2e68a8;
+  --color-azul-suave: #6ea3d6;
+  --color-azul-desactivado: #b7cde6;
+  --color-texto: #2e3a4a;
+  --color-texto-medio: #47566a;
+  --color-texto-suave: #7c8ca0;
+  --color-texto-tenue: #9aa8bb;
+  --color-texto-muy-tenue: #8593a6;
+  --color-borde: #e1ecf7;
+  --color-campo: #f7fbff;
+  --color-cita: #f0f7fe;
+  --color-etiqueta: #e3f0fc;
+  --color-oracion: #eaf4fc;
+  --color-verde: #2f8f5b;
+  --color-verde-fondo: #e3f5ea;
+  --color-verde-fondo-hover: #d3eedd;
+  --color-error: #c0524a;
+  --color-error-fondo: #fcedec;
+
+  --shadow-tarjeta: 0 10px 30px rgba(100, 140, 190, 0.12);
+  --shadow-suave: 0 6px 18px rgba(100, 140, 190, 0.1);
+  --shadow-item: 0 4px 14px rgba(100, 140, 190, 0.08);
+  --shadow-marca: 0 8px 22px rgba(80, 130, 200, 0.18);
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background: linear-gradient(180deg, #d6eafb 0%, #f0f8fd 40%, #ffffff 100%);
+  background-attachment: fixed;
+  color: var(--color-texto);
+  line-height: 1.6;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
