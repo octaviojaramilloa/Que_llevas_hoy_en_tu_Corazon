@@ -252,3 +252,18 @@ Detalle y decisiones pendientes en `PENDIENTES.md`.
    tenía la clave pegada pero sin guardar (el título mostraba "*.env"). `npm run chequeo`: 0 fallas,
    0 avisos (Lighthouse 93 en el inicio). Con un mensaje de prueba se comprobó que Supabase guarda el
    límite de uso (IP cifrada, no la real) y el contador por tema.
+7. **Vercel quedó esperando al usuario:** el conector de Vercel no tiene permiso para crear proyectos
+   (403) y la sesión de la herramienta de Vercel en el computador venció. Hace falta
+   `! vercel login`.
+8. **"Estudiar la Biblia", Fase 1.** El usuario pidió hacerla sin revisión previa ("hazlo solo, más
+   adelante lo valido"). Se hizo:
+   - Migración con el catálogo de los 73 libros y las tablas de contenido, RLS de solo lectura
+     pública (probado: la clave pública lee pero no puede escribir). Asesores de Supabase: 0 avisos.
+   - Contenido de los 12 libros del prototipo pasado a JSON y sembrado con `npm run sembrar`. Se
+     quitaron las citas textuales de versículos porque no se sabe de qué edición salen.
+   - Pantallas de inicio y de libro (Ficha, Mapa, Camino, Quiz), y modo oscuro en toda la app.
+   - Problema: la compilación se quedaba colgada. Causa: un cliente de Supabase compartido entre
+     funciones con `"use cache"`. Se crea uno nuevo por lectura.
+   - Capturas a 360 px en claro y oscuro, y el quiz probado tocando respuestas.
+   - `npm run chequeo`: 0 fallas, 1 aviso (velocidad 80–87). Informe:
+     `informes/2026-12-21-fase-1-estudiar.md`.

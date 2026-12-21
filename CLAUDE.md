@@ -49,7 +49,10 @@ código, leer `AGENTS.md` y la documentación incluida en `node_modules/next/dis
 palabra-de-hoy-app/
 ├── data/versiculos.json        # Única fuente de contenido de "Hablando con Dios" (se valida con zod al cargar)
 ├── data/fuentes/               # De dónde sale cada texto bíblico (Torres Amat 1882, página por página)
-├── src/app/                    # Pantallas: page.tsx (🙏 Hablando con Dios), estudiar/ (📖, "Pronto"),
+├── data/estudiar/              # Contenido de "Estudiar la Biblia": libros.json (los 73) y libros/<slug>.json
+│                               #   (12 del prototipo). Se carga a Supabase con `npm run sembrar`
+├── src/app/                    # Pantallas: page.tsx (🙏 Hablando con Dios), estudiar/ (📖 inicio y
+│   │                           #   estudiar/[libro]/ con 4 pestañas: ficha, mapa, camino, quiz),
 │   │                           #   error.tsx, not-found.tsx, layout.tsx (pestañas + fuente Inter)
 │   └── api/responder, api/estadisticas   # Rutas del servidor
 ├── src/components/             # Tarjeta, Boton, Pestanas y hablando/ (formulario, respuesta, Tu camino, compartir)
@@ -58,17 +61,28 @@ palabra-de-hoy-app/
 ├── src/lib/limite-uso.ts       # 5 mensajes/día por IP cifrada, en Supabase (respaldo en memoria en local)
 ├── src/lib/estadisticas.ts     # Contador por tema en Supabase
 ├── src/lib/supabase/servidor.ts# Cliente con clave secreta (solo servidor)
+├── src/lib/supabase/publico.ts # Cliente con clave pública: lee el contenido de estudio (RLS)
+├── src/lib/estudiar/           # modelos.ts (nombres, colores, estados), datos.ts ("use cache"), quiz.ts
+├── src/components/estudiar/    # Desplegable, Bloques, EtiquetaEstado, PestanasLibro, QuizLibro
 ├── src/types/database.ts       # Tipos generados desde Supabase (regenerar tras cada migración)
 ├── supabase/migrations/        # Cada cambio de la base, versionado. Aplicar con el conector de Supabase
 ├── tests/                      # Vitest
 ├── scripts/chequeo.mjs         # `npm run chequeo`: los 9 puntos de calidad del documento
+├── scripts/estudiar/           # sembrar.mjs (`npm run sembrar`) y extraer-prototipo.mjs (usado una vez)
 ├── informes/                   # Informes de calidad (.md se guardan; los .json crudos se ignoran)
 └── PENDIENTES.md / HISTORIAL.md / CLAUDE.md
 ```
 
 Variables de entorno (ver `.env.example`): `ANTHROPIC_API_KEY`, `CLAUDE_MODEL`, `SUPABASE_URL`,
-`SUPABASE_SECRET_KEY`, `IP_HASH_SECRET`, `ADMIN_TOKEN`. Sin las de Supabase la app funciona igual
-en local con respaldo en memoria.
+`SUPABASE_SECRET_KEY`, `SUPABASE_PUBLISHABLE_KEY`, `IP_HASH_SECRET`, `ADMIN_TOKEN`. Sin las de
+Supabase, "Hablando con Dios" funciona igual en local con respaldo en memoria; "Estudiar la Biblia"
+sí necesita `SUPABASE_URL` y `SUPABASE_PUBLISHABLE_KEY` (también para compilar).
+
+**Next.js 16 con Cache Components — trampa conocida:** dentro de una función con `"use cache"` no
+se puede reutilizar un cliente de Supabase creado afuera (trae una promesa de sesión pendiente) y la
+compilación se queda colgada sin error. Por eso `obtenerClientePublico()` crea uno nuevo cada vez.
+En Git Bash, las rutas que empiezan con `/` como argumento se convierten en carpetas de Windows:
+usar `MSYS_NO_PATHCONV=1`.
 
 ### Esquema de `data/versiculos.json`
 
@@ -144,6 +158,12 @@ parecidos no siempre devuelven la misma cita.
   para cumplir el contraste mínimo 4,5:1 (antes: azul `#3B7DC4`, gris `#7C8CA0`, verde `#2F8F5B`).
   Al agregar colores nuevos de texto, verificar el contraste: `npm run chequeo` lo mide con Lighthouse.
 - Botones primarios: redondeados (`border-radius: 999px`), azul sólido, hover más oscuro.
+- **Modo oscuro "Cielo de noche"** (2026-12-21): sigue la configuración del celular
+  (`prefers-color-scheme`). Los colores se cambian en un solo lugar (`globals.css`): usar siempre
+  las clases del tema (`bg-superficie`, `text-sobre-azul`, `text-texto`…), nunca `bg-white` ni
+  `text-white`. Contraste verificado 4,5:1 o más en ambos modos.
+- Colores de las conexiones: verde = dice lo mismo, naranja = lo completa, morado = lo cumple (solo
+  para puntos y bordes, nunca para texto).
 
 ## 5. Reglas de comportamiento del agente (aprendidas en sesión)
 
@@ -186,7 +206,9 @@ parecidos no siempre devuelven la misma cita.
 - 🚧 **Paso 0 — mudanza a Next.js + Vercel** (rama `migracion-nextjs`): pasos 1 a 4 hechos y con
   chequeo de calidad en verde (`informes/2026-12-20-paso-0-pasos-1-a-4.md`). Variables de Supabase
   en `.env` listas (2026-12-21). Falta: paso 5 (Vercel), 6 (informe final), 7 (reemplazar `main` y redirigir Render).
-  Después viene la Fase 1 del documento de "Estudiar la Biblia".
+- 🚧 **"Estudiar la Biblia", Fase 1** (2026-12-21, hecha sin visto bueno previo por pedido del
+  usuario; falta que la valide): 73 libros, 12 con ficha/mapa/camino/quiz desde Supabase, modo
+  oscuro. Informe: `informes/2026-12-21-fase-1-estudiar.md`. Sigue la Fase 2 (arcos, por tema).
 - 🚧 Cuentas de usuario: proyecto de Supabase creado (2026-12-20, cuenta con Gmail dedicado del
   proyecto, RLS automático encendido). Falta decidir para qué son las cuentas y cómo conectarlo;
   sin código todavía. Ver `PENDIENTES.md` #3.

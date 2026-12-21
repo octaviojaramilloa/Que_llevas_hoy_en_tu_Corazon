@@ -58,10 +58,22 @@ solo aparecen como checklist resumido. Ver también `HISTORIAL.md` para el regis
     - Correo de permiso a Desclée de Brouwer: borrador listo (2026-12-21); lo envía el usuario.
       Cuando llegue el permiso: copiar los textos del libro (no de memoria), cambiar `edicion`, y
       revisar si las reflexiones calzan con la nueva traducción.
-- Después del Paso 0 sigue la **Fase 1** del documento de "Estudiar la Biblia": modo
-  claro/oscuro, tablas de contenido, script de siembra desde `prototipo.html`, pantallas de inicio y
-  de libro. Incluye también las etiquetas "Texto provisional" y "Borrador IA" en Hablando con Dios
-  y el formato de citas "Is 41,10".
+- **Paso 5 (Vercel) espera al usuario:** la sesión de la herramienta de Vercel venció y el conector
+  no tiene permiso para crear proyectos (403). El usuario debe correr `! vercel login`. En Vercel
+  hay que cargar también `SUPABASE_PUBLISHABLE_KEY` (la compilación la necesita).
+- **"Estudiar la Biblia", Fase 1: hecha el 2026-12-21, falta que el usuario la valide** (la pidió
+  hacer sin revisión previa). Informe con lo pendiente: `informes/2026-12-21-fase-1-estudiar.md`.
+  Para revisar con el usuario o el sacerdote:
+  - Se quitaron las citas textuales de versículos del prototipo (edición desconocida); solo quedan
+    las direcciones. Vuelven en la Fase 5 con la edición elegida.
+  - Toda conexión "Lo cumple" se marcó como "Lectura de la Tradición (no es dogma)".
+  - Velocidad en Lighthouse 80–87 en este computador (también en páginas que no se tocaron):
+    medir en Vercel.
+  - Plan de copias de seguridad de Supabase (el contenido se reconstruye con `npm run sembrar`).
+  - No se hicieron todavía: etiqueta "Texto provisional" en Hablando con Dios y formato de citas
+    "Is 41,10" (la app sigue usando "Isaías 41:10").
+- Después sigue la **Fase 2**: gráfico de arcos, "Lee los dos pasajes", lista por orden bíblico,
+  vista "Por tema" y la línea de épocas de Eclesiástico.
 
 ### 0. Contador de uso: falta el token para poder verlo, Upstash pospuesto
 - El contador **ya cuenta mensajes y temas**, sin necesidad de ninguna cuenta externa: usa un
