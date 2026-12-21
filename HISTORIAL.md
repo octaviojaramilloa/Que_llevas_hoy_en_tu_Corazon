@@ -217,5 +217,7 @@ preparar las cuentas de usuario de la app.
    - **Hallazgos:** 8 versículos con "Jehová" (Reina-Valera) y colores de Cielo sereno con poco
      contraste. No se corrigieron: los decide el usuario.
    - Informe: `informes/2026-12-20-paso-0-pasos-1-a-4.md`.
+8. El usuario aprobó corregir los colores. Se oscurecieron un poco 7 colores de texto de Cielo
+   sereno (calculado tono por tono contra cada fondo). Lighthouse: accesibilidad 96 → 100.
 
 Detalle y decisiones pendientes en `PENDIENTES.md`.

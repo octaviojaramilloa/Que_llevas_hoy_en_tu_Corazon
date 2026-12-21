@@ -7,24 +7,26 @@
 
   --color-cielo: #d6eafb;
   --color-cielo-claro: #f0f8fd;
-  --color-azul: #3b7dc4;
-  --color-azul-oscuro: #2e68a8;
-  --color-azul-suave: #6ea3d6;
+  /* Los textos cumplen el contraste mínimo de accesibilidad (4,5:1, norma WCAG AA) sobre los fondos
+     donde se usan. Ajuste del 2026-12-20; los tonos originales están en CLAUDE.md §4. */
+  --color-azul: #336dab;
+  --color-azul-oscuro: #2d6096;
+  --color-azul-suave: #4f759a;
   --color-azul-desactivado: #b7cde6;
   --color-texto: #2e3a4a;
   --color-texto-medio: #47566a;
-  --color-texto-suave: #7c8ca0;
-  --color-texto-tenue: #9aa8bb;
-  --color-texto-muy-tenue: #8593a6;
+  --color-texto-suave: #637080;
+  --color-texto-tenue: #646d7a;
+  --color-texto-muy-tenue: #6a7685;
   --color-borde: #e1ecf7;
   --color-campo: #f7fbff;
   --color-cita: #f0f7fe;
   --color-etiqueta: #e3f0fc;
   --color-oracion: #eaf4fc;
-  --color-verde: #2f8f5b;
+  --color-verde: #23744a;
   --color-verde-fondo: #e3f5ea;
   --color-verde-fondo-hover: #d3eedd;
-  --color-error: #c0524a;
+  --color-error: #b14b44;
   --color-error-fondo: #fcedec;
 
   --shadow-tarjeta: 0 10px 30px rgba(100, 140, 190, 0.12);

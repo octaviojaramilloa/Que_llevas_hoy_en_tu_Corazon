@@ -120,8 +120,10 @@ parecidos no siempre devuelven la misma cita.
 - Fondo: degradado `#D6EAFB → #F0F8FD → #FFFFFF` (azul cielo arriba, blanco abajo), `background-attachment: fixed`.
 - Tarjetas: blancas, `border-radius: 22px`, sin borde, sombra suave azulada (`rgba(100,140,190,0.12)`).
 - Tipografía: **Inter** (Google Fonts, pesos 400/500/600/700), con fallback a system fonts.
-- Acento principal: azul `#3B7DC4` (botones, links, tags, citas de oración). Texto principal `#2E3A4A`,
-  texto secundario `#7C8CA0`.
+- Acento principal: azul `#336DAB` (botones, links, tags, citas de oración). Texto principal `#2E3A4A`,
+  texto secundario `#637080`. Todos los colores de `src/app/globals.css` se ajustaron el 2026-12-20
+  para cumplir el contraste mínimo 4,5:1 (antes: azul `#3B7DC4`, gris `#7C8CA0`, verde `#2F8F5B`).
+  Al agregar colores nuevos de texto, verificar el contraste: `npm run chequeo` lo mide con Lighthouse.
 - Botones primarios: redondeados (`border-radius: 999px`), azul sólido, hover más oscuro.
 
 ## 5. Reglas de comportamiento del agente (aprendidas en sesión)

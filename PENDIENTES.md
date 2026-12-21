@@ -50,7 +50,6 @@ solo aparecen como checklist resumido. Ver también `HISTORIAL.md` para el regis
      al link nuevo.
 - Decisiones abiertas del usuario:
   - 8 versículos con "Jehová" (Reina-Valera): cómo corregirlos (propuesta: en la Fase 1).
-  - Oscurecer un poco los colores de Cielo sereno por contraste (propuesta en el informe).
 - Después del Paso 0 sigue la **Fase 1** del documento de "Estudiar la Biblia": modo
   claro/oscuro, tablas de contenido, script de siembra desde `prototipo.html`, pantallas de inicio y
   de libro. Incluye también las etiquetas "Texto provisional" y "Borrador IA" en Hablando con Dios
