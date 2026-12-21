@@ -298,6 +298,10 @@ Detalle y decisiones pendientes en `PENDIENTES.md`.
       helenismo) y tarjeta del autor, Jesús ben Sirá. Contenido de IA, marcado "Borrador IA".
     - El recuadro "Lee los dos pasajes" pasó a su propio componente para usarlo en las dos vistas.
     - Chequeo: 0 fallas, 0 avisos, 121 pruebas.
-14. **Pareja repetida en "Por tema".** Una sesión en la nube hizo la misma vista a la vez; se
+14. **Velocidad del celular.** Lighthouse en Vercel daba 80 en el mapa y 86 en un tema: el
+    navegador descargaba zod y todos los textos bíblicos. Se dejaron solo en el servidor. Ahora
+    92–95 y 100 en accesibilidad, buenas prácticas y SEO. Informe:
+    `informes/2026-12-21-fase-2-estudiar.md`.
+15. **Pareja repetida en "Por tema".** Una sesión en la nube hizo la misma vista a la vez; se
     conservó la del computador. De la otra solo se tomó esta corrección: en "La Sabiduría" la pareja
     Pr 8,22-31 / Sir 24,1-12 salía dos veces (una al revés) y ahora sale una.
