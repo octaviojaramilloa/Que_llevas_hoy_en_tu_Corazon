@@ -4,6 +4,7 @@ import { obtenerClientePublico } from "@/lib/supabase/publico";
 import type { Database } from "@/types/database";
 import { bloquesSchema } from "./bloques-esquema";
 import { type GrupoLibro, type LibroCatalogo, type LibroCompleto, type Tema } from "./modelos";
+import { sinParejasRepetidas } from "./temas";
 
 // Lectura del contenido de estudio desde Supabase, con la clave pública. El resultado se guarda en
 // caché (cambia poco: solo cuando se siembra o, en la Fase 4, cuando un revisor aprueba algo).
@@ -148,24 +149,26 @@ export async function obtenerTemas(): Promise<Tema[]> {
     slug: t.slug,
     nombre: t.nombre,
     estado: t.estado,
-    conexiones: t.tema_conexiones
-      .flatMap(({ conexiones: c }) =>
-        c && c.libros
-          ? [
-              {
-                orden: c.orden,
-                desde: c.desde_ref,
-                hasta: c.hasta_ref,
-                tipo: c.tipo,
-                nota: c.nota,
-                esLecturaDeTradicion: c.es_lectura_de_tradicion,
-                estado: c.estado,
-                libro: c.libros,
-              },
-            ]
-          : [],
-      )
-      .sort((a, b) => a.libro.id - b.libro.id || a.orden - b.orden),
+    conexiones: sinParejasRepetidas(
+      t.tema_conexiones
+        .flatMap(({ conexiones: c }) =>
+          c && c.libros
+            ? [
+                {
+                  orden: c.orden,
+                  desde: c.desde_ref,
+                  hasta: c.hasta_ref,
+                  tipo: c.tipo,
+                  nota: c.nota,
+                  esLecturaDeTradicion: c.es_lectura_de_tradicion,
+                  estado: c.estado,
+                  libro: c.libros,
+                },
+              ]
+            : [],
+        )
+        .sort((a, b) => a.libro.id - b.libro.id || a.orden - b.orden),
+    ),
   }));
 }
 
