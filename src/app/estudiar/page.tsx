@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { obtenerCatalogo } from "@/lib/estudiar/datos";
 import { EtiquetaEstado } from "@/components/estudiar/etiqueta-estado";
+import { SelectorVista } from "@/components/estudiar/selector-vista";
 import { DESCRIPCION_GRUPOS_ESTADO, GRUPOS, type LibroCatalogo } from "@/lib/estudiar/modelos";
 
 export const metadata: Metadata = {
@@ -33,19 +34,7 @@ export default async function EstudiarLaBiblia() {
         </p>
       </header>
 
-      <div
-        role="group"
-        aria-label="Cómo quieres estudiar"
-        className="mb-6 flex gap-1 rounded-full bg-superficie/80 p-1 shadow-suave"
-      >
-        <span className="flex min-h-11 flex-1 items-center justify-center rounded-full bg-azul text-[13.5px] font-semibold text-sobre-azul">
-          Por libro
-        </span>
-        <span className="flex min-h-11 flex-1 items-center justify-center gap-1.5 rounded-full text-[13.5px] font-semibold text-texto-suave">
-          Por tema
-          <span className="rounded-full bg-etiqueta px-2 py-0.5 text-[11px] text-azul">Pronto</span>
-        </span>
-      </div>
+      <SelectorVista activa="libro" />
 
       {GRUPOS.map(({ grupo, titulo, descripcion }) => (
         <GrupoDeLibros

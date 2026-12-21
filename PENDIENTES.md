@@ -89,8 +89,9 @@ solo aparecen como checklist resumido. Ver también `HISTORIAL.md` para el regis
   permiso de la Biblia de Jerusalén, cambiar `data/estudiar/pasajes.json`),
   ✅ lista por orden bíblico, ✅ explicación de cada grupo de libros en el inicio, como
   "Borrador IA" (2026-12-21, pedidos del usuario; **falta que una persona revise esas 8
-  explicaciones** y cambie `DESCRIPCION_GRUPOS_ESTADO` a "aprobado"). Falta: vista "Por tema", línea de
-  épocas y tarjeta del autor de Eclesiástico.
+  explicaciones** y cambie `DESCRIPCION_GRUPOS_ESTADO` a "aprobado"). ✅ vista "Por tema" (4 temas, con
+  el texto de cada pasaje), ✅ línea de épocas de Israel y tarjeta del autor en Eclesiástico
+  (`data/estudiar/epocas.json`, borrador IA). **Fase 2 terminada; falta que el usuario la valide.**
 
 ### 0. Contador de uso: falta el token para poder verlo, Upstash pospuesto
 - El contador **ya cuenta mensajes y temas**, sin necesidad de ninguna cuenta externa: usa un

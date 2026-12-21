@@ -139,6 +139,19 @@ export interface Conexion {
   estado: EstadoContenido;
 }
 
+/** Una conexión vista desde un tema: trae el libro al que pertenece. */
+export interface ConexionDeTema extends Conexion {
+  libro: { id: number; slug: string; nombre: string };
+}
+
+export interface Tema {
+  slug: string;
+  nombre: string;
+  estado: EstadoContenido;
+  /** En orden bíblico: primero el libro (orden canónico), luego el orden dentro del libro. */
+  conexiones: ConexionDeTema[];
+}
+
 export interface Leccion {
   orden: number;
   titulo: string;

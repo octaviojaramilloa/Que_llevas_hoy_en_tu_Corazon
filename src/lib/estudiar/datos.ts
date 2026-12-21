@@ -2,7 +2,13 @@ import "server-only";
 import { cacheLife, cacheTag } from "next/cache";
 import { obtenerClientePublico } from "@/lib/supabase/publico";
 import type { Database } from "@/types/database";
-import { bloquesSchema, type GrupoLibro, type LibroCatalogo, type LibroCompleto } from "./modelos";
+import {
+  bloquesSchema,
+  type GrupoLibro,
+  type LibroCatalogo,
+  type LibroCompleto,
+  type Tema,
+} from "./modelos";
 
 // Lectura del contenido de estudio desde Supabase, con la clave pública. El resultado se guarda en
 // caché (cambia poco: solo cuando se siembra o, en la Fase 4, cuando un revisor aprueba algo).
@@ -124,4 +130,51 @@ export async function obtenerLibro(slug: string): Promise<LibroCompleto | null> 
       estado: q.estado,
     })),
   };
+}
+
+/** Los temas de "Por tema", cada uno con sus conexiones de varios libros. */
+export async function obtenerTemas(): Promise<Tema[]> {
+  "use cache";
+  cacheLife("hours");
+  cacheTag("estudiar");
+
+  const db = obtenerClientePublico();
+  const filas = exigir(
+    await db
+      .from("temas")
+      .select(
+        "slug, nombre, estado, tema_conexiones(conexiones(orden, desde_ref, hasta_ref, tipo, nota, es_lectura_de_tradicion, estado, libros(id, slug, nombre)))",
+      )
+      .order("id"),
+    "los temas",
+  );
+
+  return filas.map((t) => ({
+    slug: t.slug,
+    nombre: t.nombre,
+    estado: t.estado,
+    conexiones: t.tema_conexiones
+      .flatMap(({ conexiones: c }) =>
+        c && c.libros
+          ? [
+              {
+                orden: c.orden,
+                desde: c.desde_ref,
+                hasta: c.hasta_ref,
+                tipo: c.tipo,
+                nota: c.nota,
+                esLecturaDeTradicion: c.es_lectura_de_tradicion,
+                estado: c.estado,
+                libro: c.libros,
+              },
+            ]
+          : [],
+      )
+      .sort((a, b) => a.libro.id - b.libro.id || a.orden - b.orden),
+  }));
+}
+
+/** Un tema, o null si no existe. */
+export async function obtenerTema(slug: string): Promise<Tema | null> {
+  return (await obtenerTemas()).find((t) => t.slug === slug) ?? null;
 }

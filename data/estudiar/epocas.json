@@ -1,0 +1,46 @@
+{
+  "estado": "borrador_ia",
+  "epocas": [
+    {
+      "nombre": "Patriarcas",
+      "fecha": "hacia 1800 a.C.",
+      "texto": "Abraham, Isaac y Jacob. Dios hace promesas a una familia."
+    },
+    {
+      "nombre": "Éxodo y Ley",
+      "fecha": "hacia 1250 a.C.",
+      "texto": "Moisés, la salida de Egipto y la alianza del Sinaí."
+    },
+    {
+      "nombre": "Reino",
+      "fecha": "hacia 1000–587 a.C.",
+      "texto": "Saúl, David y Salomón. Luego el reino se divide y hablan los profetas."
+    },
+    {
+      "nombre": "Exilio y regreso",
+      "fecha": "587–333 a.C.",
+      "texto": "Babilonia destruye Jerusalén y lleva al pueblo al destierro. Después el pueblo regresa y reconstruye el Templo."
+    },
+    {
+      "nombre": "Helenismo",
+      "fecha": "333–63 a.C.",
+      "texto": "Después de Alejandro Magno, la cultura griega se extiende por todo Oriente y presiona al pueblo judío a dejar sus costumbres."
+    },
+    {
+      "nombre": "Cristo",
+      "fecha": "siglo I",
+      "texto": "Jesús, los apóstoles y el nacimiento de la Iglesia."
+    }
+  ],
+  "libros": {
+    "eclesiastico": {
+      "epoca": "Helenismo",
+      "nota": "Eclesiástico lo escribió una sola persona, hacia 180 a.C., en plena época del helenismo. Las épocas anteriores son el pasado que Ben Sirá ya conocía y que recorre en los capítulos 44 a 50, cuando elogia a los antepasados fieles.",
+      "autor": {
+        "iniciales": "BS",
+        "nombre": "Jesús ben Sirá",
+        "detalle": "Sabio y escriba de Jerusalén, hacia 180 a.C. Escribió en hebreo; su nieto lo tradujo al griego en Egipto, hacia 132 a.C. Su nombre aparece en Sir\u00a050,27."
+      }
+    }
+  }
+}

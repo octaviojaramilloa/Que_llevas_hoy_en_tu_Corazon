@@ -278,3 +278,18 @@ describe("texto de los pasajes (Torres Amat 1882)", async () => {
     }
   });
 });
+
+describe("épocas y autor", async () => {
+  const { EPOCAS, epocaDelLibro } = await import("@/lib/estudiar/epocas");
+
+  it("las épocas van de los patriarcas a Cristo", () => {
+    expect(EPOCAS[0]?.nombre).toBe("Patriarcas");
+    expect(EPOCAS.at(-1)?.nombre).toBe("Cristo");
+  });
+
+  it("Eclesiástico se escribió en el helenismo, por Jesús ben Sirá", () => {
+    const e = epocaDelLibro("eclesiastico");
+    expect(e?.epoca).toBe("Helenismo");
+    expect(e?.autor.nombre).toBe("Jesús ben Sirá");
+  });
+});

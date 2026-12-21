@@ -290,3 +290,11 @@ Detalle y decisiones pendientes en `PENDIENTES.md`.
 12. **Explicación de cada grupo de libros** (Pentateuco, históricos, sabiduría, proféticos,
     Evangelios, Hechos, Cartas, Apocalipsis) en el inicio de "Estudiar la Biblia", a pedido del
     usuario. Las escribió la IA, por eso llevan la etiqueta "Borrador IA · Por revisar".
+13. **Fase 2 terminada.** El usuario dijo "dale" a lo que faltaba:
+    - Vista "Por tema" (`/estudiar/temas`): los 4 temas, y en cada uno sus conexiones de varios
+      libros, en orden bíblico, con el texto Torres Amat de cada pasaje. Los botones "Por libro /
+      Por tema" ahora son enlaces de verdad.
+    - En el mapa de Eclesiástico: línea de épocas de Israel (se toca cada época; el punto marca el
+      helenismo) y tarjeta del autor, Jesús ben Sirá. Contenido de IA, marcado "Borrador IA".
+    - El recuadro "Lee los dos pasajes" pasó a su propio componente para usarlo en las dos vistas.
+    - Chequeo: 0 fallas, 0 avisos, 121 pruebas.

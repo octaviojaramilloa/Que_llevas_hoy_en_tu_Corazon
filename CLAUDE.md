@@ -63,7 +63,7 @@ palabra-de-hoy-app/
 ├── src/lib/supabase/servidor.ts# Cliente con clave secreta (solo servidor)
 ├── src/lib/supabase/publico.ts # Cliente con clave pública: lee el contenido de estudio (RLS)
 ├── src/lib/estudiar/           # modelos.ts (nombres, colores, estados, grupos), datos.ts ("use cache"), quiz.ts, arcos.ts,
-│                               #   pasajes.ts (texto Torres Amat de data/estudiar/pasajes.json)
+│                               #   pasajes.ts (texto Torres Amat de data/estudiar/pasajes.json), epocas.ts
 ├── src/components/estudiar/    # Desplegable, Bloques, EtiquetaEstado, PestanasLibro, QuizLibro, GraficoArcos
 ├── src/types/database.ts       # Tipos generados desde Supabase (regenerar tras cada migración)
 ├── supabase/migrations/        # Cada cambio de la base, versionado. Aplicar con el conector de Supabase
@@ -209,8 +209,8 @@ parecidos no siempre devuelven la misma cita.
   en `.env` listas y paso 5 hecho: https://un-momento-con-la-palabra.vercel.app (2026-12-21). Falta: 6 (informe final), 7 (reemplazar `main` y redirigir Render).
 - 🚧 **"Estudiar la Biblia", Fase 1** (2026-12-21, hecha sin visto bueno previo por pedido del
   usuario; falta que la valide): 73 libros, 12 con ficha/mapa/camino/quiz desde Supabase, modo
-  oscuro. Informe: `informes/2026-12-21-fase-1-estudiar.md`. Fase 2 en curso: arcos con texto Torres Amat en "Lee los dos pasajes" y explicación de cada grupo de
-  libros (borrador IA) hechos; falta "Por tema".
+  oscuro. Informe: `informes/2026-12-21-fase-1-estudiar.md`. Fase 2 hecha (falta validarla): arcos con texto Torres Amat en "Lee los dos pasajes", explicación
+  de cada grupo, vista "Por tema" (`/estudiar/temas`), épocas y autor de Eclesiástico (`epocas.json`).
 - 🚧 Cuentas de usuario: proyecto de Supabase creado (2026-12-20, cuenta con Gmail dedicado del
   proyecto, RLS automático encendido). Falta decidir para qué son las cuentas y cómo conectarlo;
   sin código todavía. Ver `PENDIENTES.md` #3.
