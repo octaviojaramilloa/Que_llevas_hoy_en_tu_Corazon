@@ -177,3 +177,23 @@ token, carga del HTML). Commiteado (`ea5f26a`) y subido a GitHub (`main`).
 3. Retomar la evaluación de plan pago de Render (evitar el cold-start) — **pospuesto por falta de
    presupuesto**, no retomar salvo que el usuario lo pida.
 4. Ver `PENDIENTES.md` para el resto (WhatsApp, dominio propio, etc. — sin cambios esta sesión).
+
+---
+
+## Sesión 3 — 2026-12-20
+
+**Contexto:** sesión mayormente fuera del código (diagnóstico del PC del usuario), que terminó en
+preparar las cuentas de usuario de la app.
+
+### Qué se hizo
+
+1. **Se confirmó que la app no usa Supabase** (ni código ni dependencias). El Supabase conectado a
+   claude.ai es de otra cuenta del usuario (org "Alta Gerencia", proyecto "GPS", pausado).
+2. **Discusión de cuentas de usuario.** Se explicaron opciones (Supabase, Firebase, Clerk, hecho a
+   mano) y se recomendó Supabase con cuentas opcionales. Se señaló el tema de privacidad: lo que
+   escribe la gente es muy personal.
+3. **El usuario creó cuenta y proyecto de Supabase** con un Gmail dedicado al proyecto, guiado paso
+   a paso (RLS automático encendido, auto-grant de tablas apagado). Sin tablas ni código todavía.
+4. Se explicaron opciones para separar el repo de GitHub (organización vs cuenta nueva) — sin decidir.
+
+Sin cambios de código. Detalle y decisiones pendientes en `PENDIENTES.md` #3.

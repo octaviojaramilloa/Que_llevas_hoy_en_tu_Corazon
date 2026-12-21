@@ -3,7 +3,7 @@
 Detalle extendido de los pendientes que en `CLAUDE.md` (sección 6, "Estado actual del proyecto")
 solo aparecen como checklist resumido. Ver también `HISTORIAL.md` para el registro sesión por sesión.
 
-Última actualización: 2026-08-15
+Última actualización: 2026-12-20
 
 ## Ya hecho
 
@@ -71,9 +71,28 @@ solo aparecen como checklist resumido. Ver también `HISTORIAL.md` para el regis
   Meta), no del usuario final. Habrá que cambiar la lógica de límite a **por número de teléfono**
   cuando se construya esta integración.
 
-### 3. Otras ideas mencionadas, sin decidir
+### 3. Cuentas de usuario con Supabase (en preparación, sin código todavía)
+- **Hecho (2026-12-20):** el usuario creó una cuenta de Supabase con el Gmail dedicado del
+  proyecto (no la cuenta personal/de trabajo, que tiene la org "Alta Gerencia" y el proyecto "GPS"),
+  organización "Estudiandolabiblia" (Free) y un proyecto nuevo. Configuración recomendada al crearlo:
+  nombre `un-momento-con-la-palabra`, región West US (cerca de Render, que corre en Oregón por
+  defecto), Data API encendida, **auto-grant de tablas apagado**, **RLS automático encendido**.
+  La contraseña de la base la guarda el usuario (nunca en el chat ni en el repo).
+- **Decidido (2026-12-20):**
+  - Objetivo de las cuentas: **solo historial "Tu camino" sincronizado entre dispositivos**. El
+    límite de mensajes sigue por IP y no hay favoritos (por ahora).
+  - Conexión: el usuario va a **cambiar el conector de Supabase en claude.ai a la cuenta nueva**
+    (se pierde acceso a GPS desde el conector; aceptado).
+- **Siguiente paso:** con el conector cambiado, diseñar la tabla del historial (con RLS por
+  usuario) y el login, mostrarle el plan al usuario antes de tocar código.
+- Recomendación dada: cuentas **opcionales** (la app debe seguir usándose sin registrarse), login
+  con enlace por correo o Google, y cuidado de privacidad (lo que escribe la gente es muy personal:
+  aviso de privacidad, RLS por usuario, opción de borrar la cuenta).
+- Relacionado: posible mover el repo de GitHub a una organización o cuenta separada para el
+  proyecto (opciones explicadas al usuario, sin decidir; si se mueve hay que reconectar Render).
+
+### 4. Otras ideas mencionadas, sin decidir
 - Conseguir un dominio propio para la app (en vez de `onrender.com`).
-- Autenticación / cuentas de usuario si el proyecto crece.
 - Reconsiderar algo tipo "Palabra del día" pero con revisión humana antes de publicar (se quitó la
   versión anterior por temas de seguridad/control de contenido, no porque la idea fuera mala).
 

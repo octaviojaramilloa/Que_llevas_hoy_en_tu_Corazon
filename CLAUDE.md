@@ -135,7 +135,9 @@ parecidos no siempre devuelven la misma cita.
 - 🚧 Integración con WhatsApp: idea acordada (reactiva, mismo flujo que la web), proveedor sin decidir
   (Twilio vs Meta Cloud API). Detalle en `PENDIENTES.md`.
 - ❌ Dominio propio (hoy usa el subdominio gratis de Render).
-- ❌ Autenticación / cuentas de usuario (no se necesita todavía, sin decisión de agregarla).
+- 🚧 Cuentas de usuario: proyecto de Supabase creado (2026-12-20, cuenta con Gmail dedicado del
+  proyecto, RLS automático encendido). Falta decidir para qué son las cuentas y cómo conectarlo;
+  sin código todavía. Ver `PENDIENTES.md` #3.
 - ❌ Reconsiderar un "Palabra del día" con revisión humana antes de publicar (se quitó la versión
   automática por seguridad; la idea en sí no se descartó).
 
