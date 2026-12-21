@@ -279,3 +279,14 @@ Detalle y decisiones pendientes en `PENDIENTES.md`.
     El usuario también dijo que la página no le cargaba / estaba lenta: desde aquí Vercel responde
     en menos de 0,6 s; su propio Claude Code mostraba cortes de conexión (ECONNRESET), así que
     probablemente era su internet.
+11. **Texto bíblico en "Lee los dos pasajes".** El usuario pidió poner el texto de la Biblia que
+    usamos en cada conexión. Se copiaron 143 versículos (59 citas) de las fotos de la Torres Amat
+    de 1882, página por página; el texto digitalizado tenía errores que las fotos corrigieron
+    (palabras cambiadas, versículos pegados o vacíos). Luego se pasó a ortografía de hoy y se
+    comprobó con un programa que no cambió ninguna palabra. Las citas con otra numeración en esa
+    edición muestran las dos (por ejemplo Sir 24,1-12 es Sir 24,1-16). Hasta 6 versículos se ven
+    abiertos; los más largos, en un desplegable; los capítulos enteros invitan a leerlos en la
+    Biblia. Fuente: `data/fuentes/torres-amat-1882-estudiar.tsv`. 69 pruebas nuevas (119 en total).
+12. **Explicación de cada grupo de libros** (Pentateuco, históricos, sabiduría, proféticos,
+    Evangelios, Hechos, Cartas, Apocalipsis) en el inicio de "Estudiar la Biblia", a pedido del
+    usuario. Las escribió la IA, por eso llevan la etiqueta "Borrador IA · Por revisar".

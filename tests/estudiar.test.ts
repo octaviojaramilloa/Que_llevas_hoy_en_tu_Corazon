@@ -245,3 +245,36 @@ describe("gráfico de arcos", async () => {
     },
   );
 });
+
+describe("texto de los pasajes (Torres Amat 1882)", async () => {
+  const { obtenerPasaje, EDICION_PASAJES } = await import("@/lib/estudiar/pasajes");
+  const fs = await import("node:fs");
+  const refs = new Set<string>();
+  for (const f of fs.readdirSync("data/estudiar/libros")) {
+    const l = JSON.parse(fs.readFileSync(`data/estudiar/libros/${f}`, "utf8"));
+    for (const c of l.conexiones) refs.add(c.desde).add(c.hasta);
+  }
+  // Pasajes de capítulos enteros (o casi): no se copian, se invita a leerlos en la Biblia.
+  const esLargo = (r: string) => r.includes("–") || !r.includes(",") || r === "Hb 11,1-40";
+
+  it("dice de qué edición católica sale", () => {
+    expect(EDICION_PASAJES).toMatch(/Torres Amat \(1882\)/);
+  });
+
+  it.each([...refs].map((r) => [r]))("%s tiene su texto, o es un pasaje largo", (r) => {
+    const p = obtenerPasaje(r);
+    if (esLargo(r)) {
+      expect(p).toBeUndefined();
+      return;
+    }
+    expect(p).toBeDefined();
+    const numeros = p!.versiculos.map((v) => v.n);
+    // Versículos seguidos, sin saltos ni repetidos.
+    numeros.forEach((n, i) => i > 0 && expect(n).toBe(numeros[i - 1] + 1));
+    for (const v of p!.versiculos) {
+      expect(v.texto).not.toMatch(/jehov[aá]/i);
+      // Ortografía actualizada: ya no quedan "á", "ó", "Christo" sueltos del libro de 1882.
+      expect(v.texto).not.toMatch(/(^|\s)[áóé](\s|$)|Christo|\bfué\b/);
+    }
+  });
+});

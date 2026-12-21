@@ -84,8 +84,12 @@ solo aparecen como checklist resumido. Ver también `HISTORIAL.md` para el regis
   - No se hicieron todavía: etiqueta "Texto provisional" en Hablando con Dios y formato de citas
     "Is 41,10" (la app sigue usando "Isaías 41:10").
 - **Fase 2, en curso:** ✅ gráfico de arcos (medios círculos anidados, se tocan para ver la
-  explicación), ✅ recuadro "Lee los dos pasajes" (solo las citas, sin texto hasta la Fase 5),
-  ✅ lista por orden bíblico (2026-12-21, pedido del usuario). Falta: vista "Por tema", línea de
+  explicación), ✅ recuadro "Lee los dos pasajes", ahora con el texto de la Torres Amat (1882) en
+  las 59 citas cortas (los capítulos enteros invitan a leerlos en la Biblia; cuando llegue el
+  permiso de la Biblia de Jerusalén, cambiar `data/estudiar/pasajes.json`),
+  ✅ lista por orden bíblico, ✅ explicación de cada grupo de libros en el inicio, como
+  "Borrador IA" (2026-12-21, pedidos del usuario; **falta que una persona revise esas 8
+  explicaciones** y cambie `DESCRIPCION_GRUPOS_ESTADO` a "aprobado"). Falta: vista "Por tema", línea de
   épocas y tarjeta del autor de Eclesiástico.
 
 ### 0. Contador de uso: falta el token para poder verlo, Upstash pospuesto

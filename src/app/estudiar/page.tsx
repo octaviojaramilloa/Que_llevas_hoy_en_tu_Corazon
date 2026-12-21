@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { obtenerCatalogo } from "@/lib/estudiar/datos";
-import { GRUPOS, type LibroCatalogo } from "@/lib/estudiar/modelos";
+import { EtiquetaEstado } from "@/components/estudiar/etiqueta-estado";
+import { DESCRIPCION_GRUPOS_ESTADO, GRUPOS, type LibroCatalogo } from "@/lib/estudiar/modelos";
 
 export const metadata: Metadata = {
   title: "Estudiar la Biblia · Un momento con la Palabra",
@@ -46,23 +47,32 @@ export default async function EstudiarLaBiblia() {
         </span>
       </div>
 
-      {GRUPOS.map(({ grupo, titulo }) => (
+      {GRUPOS.map(({ grupo, titulo, descripcion }) => (
         <GrupoDeLibros
           key={grupo}
           titulo={titulo}
+          descripcion={descripcion}
           libros={libros.filter((l) => l.grupo === grupo)}
         />
       ))}
 
       <p className="mt-6 text-center text-[13px] text-texto-suave">
-        El contenido lo escribió una IA y lo está revisando una persona con formación católica. Aquí
-        no hay texto bíblico todavía: solo citas, para que las leas en tu Biblia.
+        El contenido lo escribió una IA y lo está revisando una persona con formación católica. Los
+        textos bíblicos son de la Torres Amat (1882), una traducción católica.
       </p>
     </main>
   );
 }
 
-function GrupoDeLibros({ titulo, libros }: { titulo: string; libros: LibroCatalogo[] }) {
+function GrupoDeLibros({
+  titulo,
+  descripcion,
+  libros,
+}: {
+  titulo: string;
+  descripcion: string;
+  libros: LibroCatalogo[];
+}) {
   const listos = libros.filter((l) => l.tieneContenido);
   const pronto = libros.filter((l) => !l.tieneContenido);
 
@@ -70,10 +80,13 @@ function GrupoDeLibros({ titulo, libros }: { titulo: string; libros: LibroCatalo
     <section className="mb-7" aria-labelledby={`grupo-${libros[0]?.grupo}`}>
       <h2
         id={`grupo-${libros[0]?.grupo}`}
-        className="mb-3 text-[13px] font-bold tracking-[0.02em] text-texto-suave uppercase"
+        className="mb-1.5 text-[13px] font-bold tracking-[0.02em] text-texto-suave uppercase"
       >
         {titulo}
       </h2>
+      <p className="mb-3 text-[14px] leading-relaxed text-texto-medio">
+        {descripcion} <EtiquetaEstado estado={DESCRIPCION_GRUPOS_ESTADO} />
+      </p>
 
       {listos.length > 0 && (
         <ul className="mb-3 space-y-2.5">

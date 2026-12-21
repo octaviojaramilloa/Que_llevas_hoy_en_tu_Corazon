@@ -26,17 +26,64 @@ export type GrupoLibro =
   | "cartas"
   | "apocalipsis";
 
-/** Cómo se agrupan los libros en la pantalla de inicio, en orden. */
-export const GRUPOS: readonly { grupo: GrupoLibro; titulo: string }[] = [
-  { grupo: "pentateuco", titulo: "Antiguo Testamento · Pentateuco" },
-  { grupo: "historicos", titulo: "Antiguo Testamento · Libros históricos" },
-  { grupo: "sapienciales", titulo: "Antiguo Testamento · Libros de sabiduría" },
-  { grupo: "profeticos", titulo: "Antiguo Testamento · Libros proféticos" },
-  { grupo: "evangelios", titulo: "Nuevo Testamento · Evangelios" },
-  { grupo: "hechos", titulo: "Nuevo Testamento · Hechos de los Apóstoles" },
-  { grupo: "cartas", titulo: "Nuevo Testamento · Cartas" },
-  { grupo: "apocalipsis", titulo: "Nuevo Testamento · Apocalipsis" },
+/**
+ * Cómo se agrupan los libros en la pantalla de inicio, en orden, con una explicación corta de cada
+ * grupo. Las explicaciones las escribió una IA: se muestran como "Borrador IA" hasta que las revise
+ * una persona con formación católica (DESCRIPCION_GRUPOS_ESTADO).
+ */
+export const GRUPOS: readonly { grupo: GrupoLibro; titulo: string; descripcion: string }[] = [
+  {
+    grupo: "pentateuco",
+    titulo: "Antiguo Testamento · Pentateuco",
+    descripcion:
+      "Los cinco primeros libros de la Biblia. Cuentan la creación del mundo, los comienzos del pueblo de Israel y la alianza que Dios hizo con él, y reúnen la Ley que Dios le dio por medio de Moisés. Pentateuco quiere decir «cinco libros».",
+  },
+  {
+    grupo: "historicos",
+    titulo: "Antiguo Testamento · Libros históricos",
+    descripcion:
+      "Cuentan la historia del pueblo de Israel desde que entró en la Tierra prometida: sus jueces y sus reyes, el destierro en Babilonia, el regreso y la lucha de los Macabeos. Muestran que Dios sigue fiel a su pueblo, aun cuando el pueblo se aparta de Él.",
+  },
+  {
+    grupo: "sapienciales",
+    titulo: "Antiguo Testamento · Libros de sabiduría",
+    descripcion:
+      "Enseñan a vivir bien delante de Dios en lo de todos los días y a hablar con Él. Son poemas, oraciones, refranes y reflexiones sobre el sufrimiento, el amor, la muerte y la felicidad. Aquí están los Salmos, la oración del pueblo de Dios que la Iglesia sigue rezando.",
+  },
+  {
+    grupo: "profeticos",
+    titulo: "Antiguo Testamento · Libros proféticos",
+    descripcion:
+      "Recogen el mensaje de los profetas, personas que Dios llamó para hablar en su nombre. Llamaban al pueblo a volver a Dios, denunciaban la injusticia y anunciaban la esperanza del Mesías. Isaías, Jeremías, Ezequiel y Daniel se llaman profetas mayores por lo largo de sus libros; los otros doce, menores.",
+  },
+  {
+    grupo: "evangelios",
+    titulo: "Nuevo Testamento · Evangelios",
+    descripcion:
+      "Mateo, Marcos, Lucas y Juan cuentan la vida, las palabras, la muerte y la resurrección de Jesús. Evangelio quiere decir «buena noticia». Son el corazón de toda la Biblia.",
+  },
+  {
+    grupo: "hechos",
+    titulo: "Nuevo Testamento · Hechos de los Apóstoles",
+    descripcion:
+      "San Lucas lo escribió como segunda parte de su Evangelio. Cuenta cómo nació la Iglesia: la venida del Espíritu Santo en Pentecostés y cómo los apóstoles, sobre todo Pedro y Pablo, llevaron el Evangelio a muchos pueblos.",
+  },
+  {
+    grupo: "cartas",
+    titulo: "Nuevo Testamento · Cartas",
+    descripcion:
+      "Cartas que los apóstoles, sobre todo san Pablo, escribieron a las primeras comunidades cristianas y a algunas personas. Explican la fe, animan en las dificultades y enseñan a vivir como cristianos.",
+  },
+  {
+    grupo: "apocalipsis",
+    titulo: "Nuevo Testamento · Apocalipsis",
+    descripcion:
+      "El último libro de la Biblia. Con imágenes y símbolos anima a los cristianos que sufrían persecución: Cristo ya venció al mal, y al final Dios hará nuevas todas las cosas. Apocalipsis quiere decir «revelación», no catástrofe.",
+  },
 ];
+
+/** Las explicaciones de los grupos todavía no las revisa una persona. */
+export const DESCRIPCION_GRUPOS_ESTADO: EstadoContenido = "borrador_ia";
 
 export const RELACIONES: Record<TipoConexion, { nombre: string; color: string }> = {
   dice_lo_mismo: { nombre: "Dice lo mismo", color: "var(--color-rel-dice-lo-mismo)" },

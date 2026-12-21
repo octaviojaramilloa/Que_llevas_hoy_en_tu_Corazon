@@ -18,3 +18,22 @@ Biblias de hoy (`cita_app`) y, si cambia, también la de esta edición (`cita_to
 Salmo 34:18 es el Salmo 33:19; 1 Reyes es 3 Reyes; Nehemías es 2 Esdras.
 
 Es un texto **provisional**, hasta tener el permiso para usar la Biblia de Jerusalén.
+
+## "Estudiar la Biblia": texto de los pasajes de las conexiones
+
+**`torres-amat-1882-estudiar.tsv`** (2026-12-21): los 143 versículos de las 59 citas que tienen
+texto en el recuadro "Lee los dos pasajes" del mapa, uno por fila, con la cita en la numeración de
+esta edición y la página del escaneo. Mismo método: el texto se copió de la foto de cada página; el
+OCR solo sirvió para ubicarlo (tenía errores: palabras cambiadas, versículos pegados o vacíos).
+
+En `data/estudiar/pasajes.json` va la misma letra con ortografía de hoy: tildes, y los nombres
+`Christo` → `Cristo`, `Jesu-Christo` → `Jesucristo`, `Moysés` → `Moisés`, `Phariséos` → `fariseos`,
+`Jerusalem` → `Jerusalén`, `Seth` → `Set`. Las palabras de doble sentido se revisaron en su frase
+(`mas` = pero / `más` = cantidad; `aun` = incluso / `aún` = todavía; `sabia` / `sabía`).
+
+**Numeración distinta (Vulgata):** Sal 22,2 es Sal 21,2; Sal 110,1 es Sal 109,1; Sir 1,16 es Sir 1,20;
+Sir 3,30 es Sir 3,33; Sir 24,1-12 es Sir 24,1-16 (la Vulgata tiene versículos de más en ese capítulo).
+La app muestra las dos citas.
+
+Los pasajes de capítulos enteros (por ejemplo Ct 1–8, Sir 44–50, Hb 11,1-40) no se copian: la app
+invita a leerlos completos en la Biblia.

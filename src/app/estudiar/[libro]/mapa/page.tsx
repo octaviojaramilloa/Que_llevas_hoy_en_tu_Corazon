@@ -7,6 +7,7 @@ import { Tarjeta } from "@/components/tarjeta";
 import { obtenerLibro } from "@/lib/estudiar/datos";
 import { ordenarPorOrdenBiblico } from "@/lib/estudiar/arcos";
 import { RELACIONES } from "@/lib/estudiar/modelos";
+import { pasajesDe } from "@/lib/estudiar/pasajes";
 
 export async function generateMetadata({
   params,
@@ -54,7 +55,11 @@ export default async function Mapa({ params }: PageProps<"/estudiar/[libro]/mapa
         </Tarjeta>
       ) : (
         <>
-          <GraficoArcos conexiones={conexiones} nombreLibro={libro.nombre} />
+          <GraficoArcos
+            conexiones={conexiones}
+            nombreLibro={libro.nombre}
+            pasajes={pasajesDe(conexiones)}
+          />
           <h3 className="mb-3 text-[16px] font-bold text-texto">Todas las conexiones</h3>
           <p className="-mt-2 mb-3 text-[13.5px] text-texto-suave">
             En el orden en que aparecen en el libro.

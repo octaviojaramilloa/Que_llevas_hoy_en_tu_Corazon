@@ -1,0 +1,838 @@
+{
+  "edicion": "Torres Amat (1882), ortografía actualizada",
+  "pasajes": {
+    "1 Co 5,7": {
+      "versiculos": [
+        {
+          "n": 7,
+          "texto": "Echad fuera la levadura añeja, para que seáis una masa enteramente nueva, como que sois panes puros y sin levadura. Porque Jesucristo, que es nuestro Cordero pascual, ha sido inmolado por nosotros."
+        }
+      ]
+    },
+    "1 Co 10,4": {
+      "versiculos": [
+        {
+          "n": 4,
+          "texto": "Y todos bebieron la misma bebida espiritual: (porque ellos bebían del agua que salía de la misteriosa piedra, y los iba siguiendo: la cual piedra era figura de Cristo)"
+        }
+      ]
+    },
+    "1 Pe 1,16": {
+      "versiculos": [
+        {
+          "n": 16,
+          "texto": "Pues está escrito: Santos habéis de ser, porque yo soy santo."
+        }
+      ]
+    },
+    "Dt 6,4-5": {
+      "versiculos": [
+        {
+          "n": 4,
+          "texto": "Escucha, oh Israel: El Señor Dios nuestro es el solo y único Dios y Señor."
+        },
+        {
+          "n": 5,
+          "texto": "Amarás pues al Señor Dios tuyo con todo tu corazón, y con toda tu alma, y con todas tus fuerzas."
+        }
+      ]
+    },
+    "Dt 8,3": {
+      "versiculos": [
+        {
+          "n": 3,
+          "texto": "Afligiote con hambre, y te dio el maná, manjar que no conocías tú ni tus padres, para mostrarte que el hombre no vive de solo pan, sino de cualquier cosa que Dios dispusiere."
+        }
+      ]
+    },
+    "Dt 18,15": {
+      "versiculos": [
+        {
+          "n": 15,
+          "texto": "Tu Señor Dios te suscitará un PROFETA de tu nación y de entre tus hermanos como yo. A él oirás,"
+        }
+      ]
+    },
+    "Ef 5,25-32": {
+      "versiculos": [
+        {
+          "n": 25,
+          "texto": "Vosotros, maridos, amad a vuestras mujeres, así como Cristo amó a su Iglesia, y se sacrificó por ella."
+        },
+        {
+          "n": 26,
+          "texto": "Para santificarla, limpiándola en el bautismo de agua con la palabra de vida,"
+        },
+        {
+          "n": 27,
+          "texto": "A fin de hacerla comparecer delante de él llena de gloria, sin mácula, ni arruga, ni cosa semejante, sino siendo santa e inmaculada."
+        },
+        {
+          "n": 28,
+          "texto": "Así también los maridos deben amar a sus mujeres como a sus propios cuerpos. Quien ama a su mujer, a sí mismo se ama."
+        },
+        {
+          "n": 29,
+          "texto": "Ciertamente que nadie aborreció jamás a su propia carne: antes bien la sustenta, y cuida, así como también Cristo a la Iglesia:"
+        },
+        {
+          "n": 30,
+          "texto": "Porque nosotros que la componemos somos miembros de su cuerpo, formados de su carne, y de sus huesos."
+        },
+        {
+          "n": 31,
+          "texto": "Por eso está escrito: Dejará el hombre a su padre, y a su madre: y se juntará con su mujer: y serán los dos una carne."
+        },
+        {
+          "n": 32,
+          "texto": "Sacramento es este grande, mas yo hablo con respecto a Cristo y a la Iglesia."
+        }
+      ]
+    },
+    "Ef 6,2": {
+      "versiculos": [
+        {
+          "n": 2,
+          "texto": "Honra a tu padre, y a tu madre, que es el primer mandamiento que va acompañado con recompensa:"
+        }
+      ]
+    },
+    "Ex 3,14": {
+      "versiculos": [
+        {
+          "n": 14,
+          "texto": "Respondió Dios a Moisés: YO SOY EL QUE SOY. He aquí, añadió, lo que dirás a los hijos de Israel: EL QUE ES, me ha enviado a vosotros."
+        }
+      ]
+    },
+    "Ex 12,5": {
+      "versiculos": [
+        {
+          "n": 5,
+          "texto": "El cordero ha de ser sin defecto, macho, y primal, o del año: podréis, guardando el mismo rito, tomar, o sustituir por él un cabrito."
+        }
+      ]
+    },
+    "Ex 16,15": {
+      "versiculos": [
+        {
+          "n": 15,
+          "texto": "Lo que visto por los hijos de Israel, se dijeron unos a otros: ¿Manhú? que significa: ¿Qué es esto? Porque no sabían qué cosa fuese. A los cuales dijo Moisés: Este es el pan que el Señor os ha dado para comer."
+        }
+      ]
+    },
+    "Ex 20,12": {
+      "versiculos": [
+        {
+          "n": 12,
+          "texto": "Honra a tu padre y a tu madre, para que vivas largos años sobre la tierra que te ha de dar el Señor Dios tuyo."
+        }
+      ]
+    },
+    "Gal 4,4": {
+      "versiculos": [
+        {
+          "n": 4,
+          "texto": "Mas cumplido que fue el tiempo, envió Dios a su Hijo, formado de una mujer, y sujeto a la Ley,"
+        }
+      ]
+    },
+    "Gn 1,1": {
+      "versiculos": [
+        {
+          "n": 1,
+          "texto": "En el principio crió Dios el cielo y la tierra."
+        }
+      ]
+    },
+    "Gn 3,15": {
+      "versiculos": [
+        {
+          "n": 15,
+          "texto": "Yo pondré enemistades entre ti y la mujer, y entre tu raza y la descendencia suya: ella quebrantará tu cabeza, y andarás acechando a su calcañar."
+        }
+      ]
+    },
+    "Gn 15,6": {
+      "versiculos": [
+        {
+          "n": 6,
+          "texto": "Creyó Abram a Dios, y su fe reputósele por justicia."
+        }
+      ]
+    },
+    "Gn 22,2": {
+      "versiculos": [
+        {
+          "n": 2,
+          "texto": "Díjole: Toma a Isaac, tu hijo único, a quien tanto amas, y ve a la tierra de visión: y allí me le ofrecerás en holocausto sobre uno de los montes que yo te mostraré."
+        }
+      ]
+    },
+    "Hb 1,3": {
+      "versiculos": [
+        {
+          "n": 3,
+          "texto": "El cual siendo como es el resplandor de su gloria, vivo retrato de su sustancia o persona, y sustentándolo y rigiéndolo todo con sola su poderosa palabra, después de habernos purificado de nuestros pecados, está sentado a la diestra de la majestad en lo más alto de los cielos:"
+        }
+      ]
+    },
+    "Hb 2,5-9": {
+      "versiculos": [
+        {
+          "n": 5,
+          "texto": "Porque no sometió Dios a los ángeles el mundo venidero, de que hablamos."
+        },
+        {
+          "n": 6,
+          "texto": "Antes uno en cierto lugar testificó, diciendo: ¿Qué es el hombre que así te acuerdas de él, o el hijo del hombre para que le mires tan favorablemente?"
+        },
+        {
+          "n": 7,
+          "texto": "Hasle hecho por un poco de tiempo inferior a los ángeles: mas luego coronado le has de gloria y de honor: y le has constituido sobre las obras de tus manos."
+        },
+        {
+          "n": 8,
+          "texto": "Todas las cosas has sujetado a sus pies o a su humanidad santísima. Conque si Dios todas las cosas ha sujetado a él, no ha dejado ninguna que no haya a él sometido. Ahora empero no vemos que todas las cosas le estén todavía sujetas:"
+        },
+        {
+          "n": 9,
+          "texto": "Mas vemos a aquel mismo Jesús, que por un poco de tiempo fue hecho inferior a los ángeles, coronado ya de gloria y de honor, por la muerte que padeció: habiendo querido Dios por pura gracia o misericordia, que muriese por todos los hombres."
+        }
+      ]
+    },
+    "Hb 9,12": {
+      "versiculos": [
+        {
+          "n": 12,
+          "texto": "Y presentándose no con sangre de machos de cabrío, ni de becerros, sino con la sangre propia, entró una sola vez para siempre en el Santuario del cielo, habiendo obtenido una eterna redención del género humano."
+        }
+      ]
+    },
+    "Hch 3,22": {
+      "versiculos": [
+        {
+          "n": 22,
+          "texto": "Porque Moisés dijo a nuestros padres: El Señor Dios vuestro os suscitará de entre vuestros hermanos un Profeta, como me ha suscitado a mí: a él habéis de obedecer en todo cuanto os diga."
+        }
+      ]
+    },
+    "Is 62,5": {
+      "versiculos": [
+        {
+          "n": 5,
+          "texto": "Pues al modo que vive en paz y alegría un mancebo con la doncella que se escogió para esposa; así tus hijos morarán en ti: y como el gozo del esposo y de la esposa, así serás tú el gozo de tu Dios."
+        }
+      ]
+    },
+    "Jn 1,1-3": {
+      "versiculos": [
+        {
+          "n": 1,
+          "texto": "En el principio era ya el Verbo, y el Verbo estaba en Dios, y el Verbo era Dios."
+        },
+        {
+          "n": 2,
+          "texto": "Él estaba en el principio en Dios."
+        },
+        {
+          "n": 3,
+          "texto": "Por él fueron hechas todas las cosas: y sin él no se ha hecho cosa alguna de cuantas han sido hechas,"
+        }
+      ]
+    },
+    "Jn 1,1-14": {
+      "versiculos": [
+        {
+          "n": 1,
+          "texto": "En el principio era ya el Verbo, y el Verbo estaba en Dios, y el Verbo era Dios."
+        },
+        {
+          "n": 2,
+          "texto": "Él estaba en el principio en Dios."
+        },
+        {
+          "n": 3,
+          "texto": "Por él fueron hechas todas las cosas: y sin él no se ha hecho cosa alguna de cuantas han sido hechas,"
+        },
+        {
+          "n": 4,
+          "texto": "En él estaba la vida, y la vida era la luz de los hombres:"
+        },
+        {
+          "n": 5,
+          "texto": "Y esta luz resplandece en medio de las tinieblas, y las tinieblas no la han recibido."
+        },
+        {
+          "n": 6,
+          "texto": "Hubo un hombre enviado de Dios, que se llamaba Juan."
+        },
+        {
+          "n": 7,
+          "texto": "Este vino como testigo, para dar testimonio de la luz, a fin de que por medio de él todos creyesen:"
+        },
+        {
+          "n": 8,
+          "texto": "No era él la luz, sino enviado para dar testimonio de aquel que era la luz."
+        },
+        {
+          "n": 9,
+          "texto": "El Verbo era la luz verdadera, que cuanto es de sí alumbra a todo hombre que viene a este mundo."
+        },
+        {
+          "n": 10,
+          "texto": "En el mundo estaba, y el mundo fue por él hecho, y con todo el mundo no le conoció."
+        },
+        {
+          "n": 11,
+          "texto": "Vino a su propia casa, y los suyos no le recibieron."
+        },
+        {
+          "n": 12,
+          "texto": "Pero a todos los que le recibieron, que son los que creen en su nombre, dioles poder de llegar a ser hijos de Dios:"
+        },
+        {
+          "n": 13,
+          "texto": "Los cuales no nacen de la sangre, ni de la voluntad de la carne, ni de querer de hombre, sino que nacen de Dios por la gracia."
+        },
+        {
+          "n": 14,
+          "texto": "Y para eso el Verbo se hizo carne, y habitó en medio de nosotros: y nosotros hemos visto su gloria, gloria cual el Unigénito debía recibir del Padre, lleno de gracia y de verdad."
+        }
+      ]
+    },
+    "Jn 3,14": {
+      "versiculos": [
+        {
+          "n": 14,
+          "texto": "Al modo que Moisés en el desierto levantó en alto la serpiente de bronce: así también es menester que el Hijo del hombre sea levantado en alto:"
+        }
+      ]
+    },
+    "Jn 6,35": {
+      "versiculos": [
+        {
+          "n": 35,
+          "texto": "A lo que Jesús respondió: Yo soy el pan de vida: el que viene a mí, no tendrá hambre: y el que cree en mí, no tendrá sed jamás."
+        }
+      ]
+    },
+    "Jn 8,58": {
+      "versiculos": [
+        {
+          "n": 58,
+          "texto": "Respondioles Jesús: En verdad, en verdad os digo, que antes que Abraham fuera criado, yo existo."
+        }
+      ]
+    },
+    "Job 28,20-28": {
+      "versiculos": [
+        {
+          "n": 20,
+          "texto": "¿Pues de dónde viene la sabiduría? y ¿cuál es la morada de la inteligencia?"
+        },
+        {
+          "n": 21,
+          "texto": "Escondida está a la vista de todos los vivientes de la tierra, y también se oculta a las aves del cielo."
+        },
+        {
+          "n": 22,
+          "texto": "La perdición y la muerte dijeron: A nuestros oídos llegó la fama de ella."
+        },
+        {
+          "n": 23,
+          "texto": "El camino para hallarla Dios le sabe, y él es quien tiene conocida su morada."
+        },
+        {
+          "n": 24,
+          "texto": "Porque su vista alcanza a los extremos del mundo, y están patentes a sus ojos cuantas cosas hay debajo del cielo."
+        },
+        {
+          "n": 25,
+          "texto": "Él es quien arregló el peso o fuerza de los vientos, y pesó las aguas distribuyéndolas con medida."
+        },
+        {
+          "n": 26,
+          "texto": "Cuando prescribía leyes a las lluvias, y señalaba el camino a las fulminantes tempestades:"
+        },
+        {
+          "n": 27,
+          "texto": "Entonces la contempló Dios, y la manifestó, y la estableció, y descubrió sus arcanos."
+        },
+        {
+          "n": 28,
+          "texto": "Y dijo al hombre: Mira, la verdadera sabiduría consiste en temer al Señor y honrarle, y la inteligencia en apartarse de lo malo."
+        }
+      ]
+    },
+    "Lv 16,34": {
+      "versiculos": [
+        {
+          "n": 34,
+          "texto": "Y será ley eterna para vosotros, el orar por los hijos de Israel y por todos sus pecados una vez al año. Hízolo pues Moisés como el Señor lo había mandado."
+        }
+      ]
+    },
+    "Lv 19,2": {
+      "versiculos": [
+        {
+          "n": 2,
+          "texto": "Habla a toda la congregación de los hijos de Israel, y les dirás: Sed santos; porque yo el Señor Dios vuestro soy santo."
+        }
+      ]
+    },
+    "Lv 19,18": {
+      "versiculos": [
+        {
+          "n": 18,
+          "texto": "No procures la venganza, ni conserves la memoria de la injuria de tus conciudadanos. Amarás a tu amigo o prójimo como a ti mismo. Yo el Señor."
+        }
+      ]
+    },
+    "Mt 2,2": {
+      "versiculos": [
+        {
+          "n": 2,
+          "texto": "Preguntando: ¿Dónde está el nacido Rey de los Judíos? porque nosotros vimos en Oriente su estrella, y hemos venido con el fin de adorarle."
+        }
+      ]
+    },
+    "Mt 4,4": {
+      "versiculos": [
+        {
+          "n": 4,
+          "texto": "Mas Jesús le respondió: Escrito está: No de solo pan vive el hombre, sino de toda palabra o disposición que sale de la boca de Dios."
+        }
+      ]
+    },
+    "Mt 5,28": {
+      "versiculos": [
+        {
+          "n": 28,
+          "texto": "Yo os digo más: cualquiera que mirare a una mujer con mal deseo hacia ella, ya adulteró en su corazón."
+        }
+      ]
+    },
+    "Mt 22,37": {
+      "versiculos": [
+        {
+          "n": 37,
+          "texto": "Respondiole Jesús: Amarás al Señor Dios tuyo de todo tu corazón, y con toda tu alma, y con toda tu mente."
+        }
+      ]
+    },
+    "Mt 22,39": {
+      "versiculos": [
+        {
+          "n": 39,
+          "texto": "El segundo es semejante a este, y es: Amarás a tu prójimo como a ti mismo."
+        }
+      ]
+    },
+    "Mt 22,41-46": {
+      "versiculos": [
+        {
+          "n": 41,
+          "texto": "Estando aquí juntos los fariseos, Jesús les hizo esta pregunta:"
+        },
+        {
+          "n": 42,
+          "texto": "¿Qué os parece a vosotros del Cristo o Mesías? ¿de quién es hijo? Dícenle: De David."
+        },
+        {
+          "n": 43,
+          "texto": "Replicoles: ¿Pues cómo David en espíritu profético le llama su Señor, cuando dice:"
+        },
+        {
+          "n": 44,
+          "texto": "Dijo el Señor a mi Señor: siéntate a mi diestra, mientras tanto que yo pongo a tus enemigos por peana de tus pies?"
+        },
+        {
+          "n": 45,
+          "texto": "Pues si David le llama su Señor, ¿cómo cabe que sea hijo suyo?"
+        },
+        {
+          "n": 46,
+          "texto": "A lo cual nadie pudo responderle una palabra: ni hubo ya quien desde aquel día osase hacerle más preguntas."
+        }
+      ]
+    },
+    "Mt 27,39-43": {
+      "versiculos": [
+        {
+          "n": 39,
+          "texto": "Y los que pasaban por allí le blasfemaban y escarnecían meneando la cabeza, y diciendo:"
+        },
+        {
+          "n": 40,
+          "texto": "Hola, tú que derribas el templo de Dios, y en tres días le reedificas, sálvate a ti mismo: si eres el Hijo de Dios, desciende de la cruz."
+        },
+        {
+          "n": 41,
+          "texto": "De la misma manera también los príncipes de los sacerdotes, a una con los Escribas y los ancianos, insultándole, decían:"
+        },
+        {
+          "n": 42,
+          "texto": "A otros ha salvado, y no puede salvarse a sí mismo: si es el Rey de Israel, baje ahora de la cruz, y creeremos en él:"
+        },
+        {
+          "n": 43,
+          "texto": "Él pone su confianza en Dios: pues si Dios le ama tanto, líbrele ahora, ya que él mismo decía: Yo soy el Hijo de Dios."
+        }
+      ]
+    },
+    "Mt 27,46": {
+      "versiculos": [
+        {
+          "n": 46,
+          "texto": "Y cerca de la hora nona exclamó Jesús con una gran voz, diciendo: ¿Elí, Elí, lamma sabacthani? esto es: Dios mío, Dios mío, ¿por qué me has desamparado?"
+        }
+      ]
+    },
+    "Nm 20,11": {
+      "versiculos": [
+        {
+          "n": 11,
+          "texto": "Y habiendo alzado Moisés la mano, y herido dos veces con la vara aquella peña, salieron aguas copiosísimas; por manera que pudo beber el pueblo y los ganados."
+        }
+      ]
+    },
+    "Nm 21,8": {
+      "versiculos": [
+        {
+          "n": 8,
+          "texto": "Y el Señor le dijo: Haz una serpiente de bronce, y ponla en alto para señal: quien quiera que siendo mordido la mirare, vivirá."
+        }
+      ]
+    },
+    "Nm 24,17": {
+      "versiculos": [
+        {
+          "n": 17,
+          "texto": "Yo le veré, mas no ahora: le contemplaré, mas no de cerca. De Jacob NACERÁ UNA ESTRELLA; y brotará de Israel una vara o cetro que herirá a los caudillos de Moab, y destruirá todos los hijos de Set."
+        }
+      ]
+    },
+    "Pr 8,22-31": {
+      "versiculos": [
+        {
+          "n": 22,
+          "texto": "El Señor me tuvo consigo al principio de sus obras, desde el principio, antes que criase cosa alguna."
+        },
+        {
+          "n": 23,
+          "texto": "Desde la eternidad tengo yo el principado de todas las cosas, desde antes de los siglos, primero que fuese hecha la tierra."
+        },
+        {
+          "n": 24,
+          "texto": "Todavía no existían los abismos o mares, y yo estaba ya concebida: aún no habían brotado las fuentes de las aguas,"
+        },
+        {
+          "n": 25,
+          "texto": "No estaba asentada la grandiosa mole de los montes, ni aun había collados, cuando yo había ya nacido:"
+        },
+        {
+          "n": 26,
+          "texto": "Aún no había criado la tierra, ni los ríos, ni los ejes del mundo."
+        },
+        {
+          "n": 27,
+          "texto": "Cuando extendía él los cielos estaba yo presente; cuando con ley fija encerraba los mares dentro de su ámbito:"
+        },
+        {
+          "n": 28,
+          "texto": "Cuando establecía allá en lo alto las regiones etéreas, y ponía en equilibrio los manantiales de las aguas:"
+        },
+        {
+          "n": 29,
+          "texto": "Cuando circunscribía al mar en sus términos, e imponía ley a las aguas para que no traspasasen sus límites: cuando asentaba los cimientos de la tierra;"
+        },
+        {
+          "n": 30,
+          "texto": "Con él estaba yo disponiendo todas las cosas; y eran mis diarios placeres el holgarme continuamente en su presencia,"
+        },
+        {
+          "n": 31,
+          "texto": "El holgarme en la creación del universo; siendo todas mis delicias el estar con los hijos de los hombres."
+        }
+      ]
+    },
+    "Qo 12,13": {
+      "versiculos": [
+        {
+          "n": 13,
+          "texto": "Ahora oigamos todos juntos el fin y compendio de este sermón: Teme a Dios, y guarda sus mandamientos: porque esto es el todo del hombre;"
+        }
+      ]
+    },
+    "Rom 4,3": {
+      "versiculos": [
+        {
+          "n": 3,
+          "texto": "Porque ¿qué es lo que dice la Escritura? Creyó Abraham a Dios; lo cual le fue imputado a justicia."
+        }
+      ]
+    },
+    "Rom 8,32": {
+      "versiculos": [
+        {
+          "n": 32,
+          "texto": "El que ni a su propio Hijo perdonó, sino que le entregó a la muerte por todos nosotros: ¿cómo después de habérnosle dado a él, dejará de darnos cualquiera otra cosa?"
+        }
+      ]
+    },
+    "Sab 2,12-20": {
+      "versiculos": [
+        {
+          "n": 12,
+          "texto": "Armemos pues lazos al justo, visto que no es de provecho para nosotros, y que es contrario a nuestras obras, y nos echa en cara los pecados contra la Ley; y nos desacredita divulgando nuestra depravada conducta."
+        },
+        {
+          "n": 13,
+          "texto": "Protesta tener la ciencia de Dios, y se llama a sí mismo hijo de Dios."
+        },
+        {
+          "n": 14,
+          "texto": "Se ha hecho el censor de nuestros pensamientos."
+        },
+        {
+          "n": 15,
+          "texto": "No podemos sufrir ni aun su vista; porque no se asemeja su vida a la de los otros, y sigue una conducta muy diferente."
+        },
+        {
+          "n": 16,
+          "texto": "Nos mira como a gente frívola y ridícula, se abstiene de nuestros usos como de inmundicias, prefiere lo que esperan los justos en la muerte; y se gloria de tener a Dios por padre."
+        },
+        {
+          "n": 17,
+          "texto": "Veamos ahora si sus palabras son verdaderas: experimentemos lo que le acontecerá, y veremos cuál será su paradero."
+        },
+        {
+          "n": 18,
+          "texto": "Que si es verdaderamente Hijo de Dios, Dios le tomará a su cargo, y le librará de las manos de sus adversarios."
+        },
+        {
+          "n": 19,
+          "texto": "Examinémosle a fuerza de afrentas y de tormentos, para conocer su resignación, y probar su paciencia."
+        },
+        {
+          "n": 20,
+          "texto": "Condenémosle a la más infame muerte: pues que según sus palabras será él atendido."
+        }
+      ]
+    },
+    "Sab 7,25-26": {
+      "versiculos": [
+        {
+          "n": 25,
+          "texto": "Siendo como es una exhalación de la virtud de Dios, o como una pura emanación de la gloria de Dios omnipotente: por lo que no tiene lugar en ella ninguna cosa manchada:"
+        },
+        {
+          "n": 26,
+          "texto": "Como que es el resplandor de la luz eterna, y un espejo sin mancilla de la majestad de Dios, y una imagen de su bondad."
+        }
+      ]
+    },
+    "Sab 7,25-27": {
+      "versiculos": [
+        {
+          "n": 25,
+          "texto": "Siendo como es una exhalación de la virtud de Dios, o como una pura emanación de la gloria de Dios omnipotente: por lo que no tiene lugar en ella ninguna cosa manchada:"
+        },
+        {
+          "n": 26,
+          "texto": "Como que es el resplandor de la luz eterna, y un espejo sin mancilla de la majestad de Dios, y una imagen de su bondad."
+        },
+        {
+          "n": 27,
+          "texto": "Y con ser una sola, lo puede todo; y siendo en sí inmutable todo lo renueva, y se derrama por todas las naciones entre las almas santas, formando amigos de Dios, y profetas."
+        }
+      ]
+    },
+    "Sab 9,9": {
+      "versiculos": [
+        {
+          "n": 9,
+          "texto": "Estando contigo tu sabiduría, que conoce tus obras; la cual se hallaba también contigo entonces cuando criabas al mundo, y sabía lo que era acepto a tus ojos, y qué cosa era conforme a tus decretos."
+        }
+      ]
+    },
+    "Sal 22,2": {
+      "refEdicion": "Sal 21,2",
+      "versiculos": [
+        {
+          "n": 2,
+          "texto": "¡Oh Dios! ¡oh Dios mío, vuelve a mí tus ojos! ¿Por qué me has desamparado? Los gritos de los pecados míos alejan de mí la salud."
+        }
+      ]
+    },
+    "Sal 110,1": {
+      "refEdicion": "Sal 109,1",
+      "versiculos": [
+        {
+          "n": 1,
+          "texto": "El Señor dijo a mi Señor: Siéntate a mi diestra; mientras que yo pongo a tus enemigos por tarima de tus pies."
+        }
+      ]
+    },
+    "Sant 5,11": {
+      "versiculos": [
+        {
+          "n": 11,
+          "texto": "Ello es que tenemos por bienaventurados a los que así padecieron. Oído habéis la paciencia de Job, y visto el fin del Señor. Estad de buen ánimo, porque el Señor es misericordioso, y compasivo."
+        }
+      ]
+    },
+    "Sir 1,1-10": {
+      "versiculos": [
+        {
+          "n": 1,
+          "texto": "Toda sabiduría viene del Señor Dios, y con él estuvo siempre y existe antes de los siglos."
+        },
+        {
+          "n": 2,
+          "texto": "¿Quién ha contado las arenas del mar, y las gotas de la lluvia, y los días de los siglos que durará el mundo? La altura del cielo, y la extensión de la tierra, y la profundidad del abismo, ¿quién la ha medido?"
+        },
+        {
+          "n": 3,
+          "texto": "Pues y la sabiduría de Dios, la cual precede a todas las cosas, ¿quién es el que la ha comprendido?"
+        },
+        {
+          "n": 4,
+          "texto": "La sabiduría fue criada o engendrada ante todas las cosas, y la luz de la inteligencia existe desde la eternidad."
+        },
+        {
+          "n": 5,
+          "texto": "El Verbo de Dios en las alturas es la fuente de la sabiduría, y sus corrientes los mandamientos eternos."
+        },
+        {
+          "n": 6,
+          "texto": "El origen de la sabiduría ¿a quién ha sido revelado? ¿ni quién conoce sus trazas o arcanos?"
+        },
+        {
+          "n": 7,
+          "texto": "El arte con que obra la sabiduría ¿a quién ha sido jamás descubierto y manifestado? ¿ni quién pudo entender la multiplicidad de sus designios?"
+        },
+        {
+          "n": 8,
+          "texto": "Solo el Criador, Altísimo, Omnipotente, y Rey grande, y sumamente terrible, que está sentado sobre su trono, y es el Señor Dios:"
+        },
+        {
+          "n": 9,
+          "texto": "Este es el que la dio el ser en el Espíritu Santo, y la comprendió, y numeró, y midió."
+        },
+        {
+          "n": 10,
+          "texto": "Y derramola sobre todas sus obras, y sobre toda carne, según su liberalidad y bondad, y comunicola a los que le aman."
+        }
+      ]
+    },
+    "Sir 1,16": {
+      "refEdicion": "Sir 1,20",
+      "versiculos": [
+        {
+          "n": 20,
+          "texto": "El colmo de la sabiduría consiste en temer a Dios, y sus frutos sacian al hombre."
+        }
+      ]
+    },
+    "Sir 3,30": {
+      "refEdicion": "Sir 3,33",
+      "versiculos": [
+        {
+          "n": 33,
+          "texto": "El agua apaga el fuego ardiente, y la limosna resiste o expía los pecados."
+        }
+      ]
+    },
+    "Sir 9,8-9": {
+      "versiculos": [
+        {
+          "n": 8,
+          "texto": "Aparta tus ojos de la mujer lujosamente ataviada, y no mires estudiosamente una hermosura ajena."
+        },
+        {
+          "n": 9,
+          "texto": "Por la hermosura de la mujer muchos se han perdido: y por ella se enciende cual fuego la concupiscencia."
+        }
+      ]
+    },
+    "Sir 24,1-12": {
+      "refEdicion": "Sir 24,1-16",
+      "versiculos": [
+        {
+          "n": 1,
+          "texto": "La sabiduría se hará ella misma su elogio, y se honrará en Dios, y se gloriará en medio de su pueblo."
+        },
+        {
+          "n": 2,
+          "texto": "Ella abrirá su boca en medio del pueblo de Dios, o de las reuniones del Altísimo, y se glorificará a la vista de los escuadrones de Dios, o de la celestial milicia."
+        },
+        {
+          "n": 3,
+          "texto": "Será ensalzada en medio de su pueblo, y admirada en la plena congregación de los santos."
+        },
+        {
+          "n": 4,
+          "texto": "Y recibirá alabanzas de la muchedumbre de los escogidos, y será bendita entre los benditos, y dirá:"
+        },
+        {
+          "n": 5,
+          "texto": "Yo salí de la boca del Altísimo, engendrada primero que existiese ninguna criatura."
+        },
+        {
+          "n": 6,
+          "texto": "Yo hice nacer en los cielos la luz indeficiente, y como con una niebla cubrí toda la tierra."
+        },
+        {
+          "n": 7,
+          "texto": "En los altísimos cielos puse yo mi morada, y el trono mío sobre una columna de nubes."
+        },
+        {
+          "n": 8,
+          "texto": "Yo sola hice todo el giro del cielo, y penetré por el profundo del abismo, me paseé por las olas del mar,"
+        },
+        {
+          "n": 9,
+          "texto": "Y puse mis pies en todas las partes de la tierra; y en todos los pueblos,"
+        },
+        {
+          "n": 10,
+          "texto": "Y en todas las naciones tuve el supremo dominio."
+        },
+        {
+          "n": 11,
+          "texto": "Yo sujeté con mi poder los corazones de todos, grandes y pequeños; y en todos esos pueblos y naciones busqué donde posar o fijarme, y en la heredad del Señor fijé mi morada."
+        },
+        {
+          "n": 12,
+          "texto": "Entonces el Criador de todas las cosas dio sus órdenes, y me habló; y el que a mí me dio el ser, estableció mi Tabernáculo o morada,"
+        },
+        {
+          "n": 13,
+          "texto": "Y me dijo: Habita en Jacob, y sea Israel tu herencia, y arráigate en medio de mis escogidos."
+        },
+        {
+          "n": 14,
+          "texto": "Desde el principio o ab eterno, y antes de los siglos, ya recibí yo el ser, y no dejaré de existir en todos los siglos venideros; y en el Tabernáculo santo ejercité el ministerio mío ante su acatamiento."
+        },
+        {
+          "n": 15,
+          "texto": "Y así fijé mi estancia en el monte Sión, y fue el lugar de mi reposo la ciudad santa, y en Jerusalén está el trono mío."
+        },
+        {
+          "n": 16,
+          "texto": "Y me arraigué en un pueblo glorioso, y en la porción de mi Dios, la cual es su herencia: y mi habitación fue en la plena reunión de los santos."
+        }
+      ]
+    },
+    "Tob 12,9": {
+      "versiculos": [
+        {
+          "n": 9,
+          "texto": "Porque la limosna libra de la muerte, y es la que purga los pecados, y alcanza la misericordia y la vida eterna."
+        }
+      ]
+    }
+  }
+}
