@@ -219,5 +219,11 @@ preparar las cuentas de usuario de la app.
    - Informe: `informes/2026-12-20-paso-0-pasos-1-a-4.md`.
 8. El usuario aprobó corregir los colores. Se oscurecieron un poco 7 colores de texto de Cielo
    sereno (calculado tono por tono contra cada fondo). Lighthouse: accesibilidad 96 → 100.
+9. Se comprobó contra Bible Gateway que los versículos vienen de la Reina-Valera 1960: Habacuc 3:19
+   es idéntico. El usuario fijó la regla **"solo textos católicos"** (CLAUDE.md §1), y el chequeo
+   ahora falla si encuentra textos protestantes.
+10. El usuario eligió la Biblia de Jerusalén y pidió descargarla en PDF. No se hizo, porque tiene
+    derechos de autor. Se explicó que hace falta el permiso de la editorial y se propuso la Torres
+    Amat como paso intermedio. Queda para la próxima sesión.
 
 Detalle y decisiones pendientes en `PENDIENTES.md`.

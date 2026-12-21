@@ -51,8 +51,14 @@ solo aparecen como checklist resumido. Ver también `HISTORIAL.md` para el regis
 - Decisiones abiertas del usuario:
   - **Regla: solo textos católicos (CLAUDE.md §1).** Los 101 textos de `versiculos.json` vienen de
     la Reina-Valera 1960 y deben reemplazarse por una edición católica con aprobación eclesiástica.
-    Falta que el usuario elija cuál (propuesta: El Libro del Pueblo de Dios, publicada en
-    vatican.va). Sin esto, `npm run chequeo` falla. Debe resolverse antes de publicar en Vercel.
+    Sin esto, `npm run chequeo` falla. Debe resolverse antes de publicar en Vercel.
+    - El usuario **quiere la Biblia de Jerusalén** (2026-12-20). Tiene derechos de autor (Desclée
+      de Brouwer), así que hace falta el permiso por escrito de la editorial y los textos copiados del
+      libro real. No se descargan PDF piratas y no se escriben versículos de memoria.
+    - Próximo paso propuesto, sin respuesta todavía: (a) redactar el correo de permiso a Desclée de
+      Brouwer; (b) mientras tanto, usar la **Torres Amat** (1825, católica, de uso libre, dice "el
+      Señor"), con español antiguo, y reemplazarla por la Biblia de Jerusalén cuando llegue el
+      permiso.
 - Después del Paso 0 sigue la **Fase 1** del documento de "Estudiar la Biblia": modo
   claro/oscuro, tablas de contenido, script de siembra desde `prototipo.html`, pantallas de inicio y
   de libro. Incluye también las etiquetas "Texto provisional" y "Borrador IA" en Hablando con Dios
