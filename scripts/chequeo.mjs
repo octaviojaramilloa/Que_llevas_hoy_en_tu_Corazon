@@ -186,8 +186,9 @@ function revisarTextos() {
   ];
   const protestantes = todos.filter((o) => /Jehov[aá]/i.test(o.texto));
   anotar(
+    // Regla del dueño (CLAUDE.md §1): ningún texto de Biblias protestantes. Por eso es falla, no aviso.
     "Contenido: versiones protestantes",
-    protestantes.length ? "aviso" : "ok",
+    protestantes.length ? "falla" : "ok",
     protestantes.length
       ? `${protestantes.length} versículos usan "Jehová" (típico de Reina-Valera): ${protestantes.map((o) => o.ref).join(", ")}`
       : "ningún versículo con huellas de versiones protestantes",

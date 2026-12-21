@@ -14,6 +14,20 @@ Principios que no se negocian:
 - **La IA nunca inventa versículos, reflexiones ni oraciones.** Todo el contenido que ve la persona
   sale de una base curada y fija (`data/versiculos.json`). La IA solo puede elegir un nombre de tema
   de una lista cerrada — si responde cualquier otra cosa, se descarta.
+- **Regla del dueño (2026-12-20): no se usa ningún texto ni recurso de Biblias protestantes.** Esto
+  vale para versículos, reflexiones, notas, comentarios, conexiones entre pasajes, planes de lectura,
+  preguntas y cualquier otro material, tanto en "Hablando con Dios" como en "Estudiar la Biblia".
+  - **Prohibidas:** Reina-Valera (todas sus revisiones: 1909, 1960, 1995, Contemporánea…), NVI,
+    LBLA, NTV, Dios Habla Hoy en su edición sin deuterocanónicos, la Traducción del Nuevo Mundo de
+    los Testigos de Jehová y los comentarios o estudios bíblicos protestantes.
+  - **Permitidas:** solo ediciones católicas con aprobación eclesiástica. Por ejemplo: El Libro del
+    Pueblo de Dios, Biblia de Jerusalén, Biblia Latinoamericana, Biblia de la Conferencia Episcopal
+    Española, Nácar-Colunga y Biblia de América.
+  - Cada texto bíblico debe indicar de qué edición católica sale. Si no se sabe la edición, no se
+    usa.
+  - Señales de alerta: "Jehová", el canon sin libros deuterocanónicos y la redacción típica de la
+    Reina-Valera.
+  - `npm run chequeo` marca como **falla** (no como aviso) cualquier versículo con "Jehová".
 - El usuario objetivo no es necesariamente técnico (dueño del proyecto incluido) — explicar cambios
   técnicos en términos sencillos, sin asumir vocabulario de desarrollo.
 
@@ -95,9 +109,10 @@ parecidos no siempre devuelven la misma cita.
 - **Supabase:** toda tabla con RLS **y política explícita**. Las tablas internas del servidor llevan
   la política restrictiva "nadie_desde_la_api" y solo se usan con la clave secreta. Cada cambio de
   esquema va como archivo en `supabase/migrations/` y se aplica con el conector (mismo nombre).
-- **Hallazgo pendiente (2026-12-20):** 8 versículos de `data/versiculos.json` usan "Jehová"
-  (huella de Reina-Valera, protestante). No se corrigieron en la mudanza: decide el usuario. El
-  chequeo de calidad los marca como aviso hasta que se resuelva.
+- **Incumplimiento pendiente de la regla de §1 (2026-12-20):** `data/versiculos.json` viene de la
+  Reina-Valera 1960. Habacuc 3:19 se comprobó idéntico palabra por palabra; los demás coinciden.
+  Todos los textos (101) hay que reemplazarlos por una edición católica, a elegir por el usuario.
+  Hasta entonces, el chequeo de calidad falla.
 - Mensajes limitados a 500 caracteres (`MENSAJE_MAX_LARGO` en `responder.js`).
 - **Ya no existe** la función "Palabra del día" (scraping de YouTube + reflexión IA libre) — se quitó
   por completo por ser la única superficie donde la IA generaba texto libre sin control, y porque el

@@ -49,7 +49,10 @@ solo aparecen como checklist resumido. Ver también `HISTORIAL.md` para el regis
   4. Paso 7 (solo con aprobación): unir a `main`, quitar `render.yaml` y dejar Render redirigiendo
      al link nuevo.
 - Decisiones abiertas del usuario:
-  - 8 versículos con "Jehová" (Reina-Valera): cómo corregirlos (propuesta: en la Fase 1).
+  - **Regla: solo textos católicos (CLAUDE.md §1).** Los 101 textos de `versiculos.json` vienen de
+    la Reina-Valera 1960 y deben reemplazarse por una edición católica con aprobación eclesiástica.
+    Falta que el usuario elija cuál (propuesta: El Libro del Pueblo de Dios, publicada en
+    vatican.va). Sin esto, `npm run chequeo` falla. Debe resolverse antes de publicar en Vercel.
 - Después del Paso 0 sigue la **Fase 1** del documento de "Estudiar la Biblia": modo
   claro/oscuro, tablas de contenido, script de siembra desde `prototipo.html`, pantallas de inicio y
   de libro. Incluye también las etiquetas "Texto provisional" y "Borrador IA" en Hablando con Dios
