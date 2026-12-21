@@ -305,3 +305,8 @@ Detalle y decisiones pendientes en `PENDIENTES.md`.
 15. **Pareja repetida en "Por tema".** Una sesión en la nube hizo la misma vista a la vez; se
     conservó la del computador. De la otra solo se tomó esta corrección: en "La Sabiduría" la pareja
     Pr 8,22-31 / Sir 24,1-12 salía dos veces (una al revés) y ahora sale una.
+16. **San Marcos, primer libro del Nuevo Testamento (borrador).** El usuario pidió seguir con los
+    Evangelios; se acordó hacer Marcos como muestra. Ficha, resumen, 5 conexiones, 8 pasos de camino
+    y 8 preguntas, escritos por IA y sin citas textuales. No está cargado en Supabase, así que no
+    aparece en la app. Ocho pasajes esperan su texto; el recuadro invita a leerlos en la Biblia. En
+    el gráfico de arcos, las etiquetas ahora se acomodan solas para no taparse.

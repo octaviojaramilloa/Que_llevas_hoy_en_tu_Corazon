@@ -117,8 +117,8 @@ describe("catálogo de libros (Biblia católica)", () => {
 });
 
 describe("contenido sembrado desde el prototipo", () => {
-  it("trae los 12 libros del prototipo, todos en el catálogo", () => {
-    expect(contenidos).toHaveLength(12);
+  it("trae los 12 libros del prototipo y Marcos, todos en el catálogo", () => {
+    expect(contenidos).toHaveLength(13);
     const slugs = new Set(catalogo.map((l) => l.slug));
     for (const c of contenidos) expect(slugs.has(c.slug)).toBe(true);
   });
@@ -229,6 +229,16 @@ describe("gráfico de arcos", async () => {
         // El punto más alto del medio círculo cabe en el dibujo.
         expect(LIENZO.base - (a.destino.x - a.origen.x) / 2).toBeGreaterThan(0);
       }
+      // Ninguna etiqueta tapa a otra de su misma fila (unas 5,6 unidades por letra).
+      const etiquetas = [
+        ...new Set([...arcos.map((a) => a.origen), ...arcos.map((a) => a.destino)]),
+      ];
+      for (const a of etiquetas)
+        for (const b of etiquetas) {
+          if (a === b || a.fila !== b.fila) continue;
+          const minimo = ((a.referencia.length + b.referencia.length) * 5.6) / 2;
+          expect(Math.abs(a.x - b.x), `${a.referencia} y ${b.referencia}`).toBeGreaterThan(minimo);
+        }
       for (const a of arcos)
         for (const b of arcos) {
           if (a === b) continue;
@@ -252,13 +262,26 @@ describe("texto de los pasajes (Torres Amat 1882)", async () => {
   // Pasajes de capítulos enteros (o casi): no se copian, se invita a leerlos en la Biblia.
   const esLargo = (r: string) => r.includes("–") || !r.includes(",") || r === "Hb 11,1-40";
 
+  // Citas cortas cuyo texto falta copiar de las fotos de la Torres Amat (1882). La pantalla invita
+  // a leerlas en la Biblia. Al copiar una, se quita de esta lista.
+  const POR_COPIAR = new Set([
+    "Mc 1,2-3",
+    "Is 40,3",
+    "Mc 10,45",
+    "Is 53,10-12",
+    "Mc 12,29-30",
+    "Mc 14,24",
+    "Ex 24,8",
+    "Mc 15,34",
+  ]);
+
   it("dice de qué edición católica sale", () => {
     expect(EDICION_PASAJES).toMatch(/Torres Amat \(1882\)/);
   });
 
   it.each([...refs].map((r) => [r]))("%s tiene su texto, o es un pasaje largo", (r) => {
     const p = obtenerPasaje(r);
-    if (esLargo(r)) {
+    if (esLargo(r) || POR_COPIAR.has(r)) {
       expect(p).toBeUndefined();
       return;
     }

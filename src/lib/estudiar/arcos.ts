@@ -7,17 +7,19 @@ import type { Conexion } from "./modelos";
  * que los arcos queden anidados (uno dentro del otro) y no se crucen.
  */
 
-export const LIENZO = { ancho: 360, alto: 226, base: 160 } as const;
+export const LIENZO = { ancho: 360, base: 160 } as const;
 const IZQUIERDA = { desde: 44, hasta: 160 };
 const DERECHA = { desde: 200, hasta: 320 };
-/** Con puntos más juntos que esto, las etiquetas se alternan en dos filas para no taparse. */
-const SEPARACION_MINIMA = 70;
+/** Ancho aproximado de cada letra de una etiqueta, y espacio mínimo entre dos etiquetas. */
+const ANCHO_LETRA = 6.3;
+const ESPACIO_ETIQUETAS = 4;
+const ALTO_FILA = 16;
 
 export interface Punto {
   referencia: string;
   x: number;
-  /** 0 = primera fila de etiquetas, 1 = segunda fila. */
-  fila: 0 | 1;
+  /** Fila de la etiqueta debajo del punto (0 = la primera). */
+  fila: number;
 }
 
 export interface Arco {
@@ -52,17 +54,31 @@ function repartir(cantidad: number, tramo: { desde: number; hasta: number }): nu
 
 function puntos(referencias: string[], tramo: { desde: number; hasta: number }): Punto[] {
   const xs = repartir(referencias.length, tramo);
-  const juntos = xs.length > 1 && xs[1] - xs[0] < SEPARACION_MINIMA;
-  return referencias.map((referencia, i) => ({
-    referencia,
-    x: xs[i],
-    fila: juntos && i % 2 === 1 ? 1 : 0,
-  }));
+  return referencias.map((referencia, i) => ({ referencia, x: xs[i], fila: 0 }));
+}
+
+/** Pone cada etiqueta en la primera fila donde no tapa a la anterior. Devuelve cuántas filas usó. */
+function acomodarEtiquetas(todos: readonly Punto[]): number {
+  const finDeFila: number[] = [];
+  for (const punto of [...todos].sort((a, b) => a.x - b.x)) {
+    const mitad = (punto.referencia.length * ANCHO_LETRA) / 2;
+    const libre = finDeFila.findIndex((fin) => fin + ESPACIO_ETIQUETAS <= punto.x - mitad);
+    punto.fila = libre === -1 ? finDeFila.length : libre;
+    finDeFila[punto.fila] = punto.x + mitad;
+  }
+  return finDeFila.length;
+}
+
+/** Altura de la línea de texto de una fila de etiquetas. */
+export function alturaDeFila(fila: number): number {
+  return LIENZO.base + 20 + fila * ALTO_FILA;
 }
 
 export function calcularArcos(conexiones: readonly Conexion[]): {
   origenes: Punto[];
   arcos: Arco[];
+  /** Alto del dibujo: crece si hacen falta más filas de etiquetas. */
+  alto: number;
 } {
   const ordenadas = ordenarPorOrdenBiblico(conexiones);
   const origenes = puntos([...new Set(ordenadas.map((c) => c.desde))], IZQUIERDA);
@@ -82,5 +98,6 @@ export function calcularArcos(conexiones: readonly Conexion[]): {
       trazo: `M ${origen.x} ${y} A ${radio} ${radio} 0 0 1 ${destino.x} ${y}`,
     };
   });
-  return { origenes, arcos };
+  const filas = acomodarEtiquetas([...origenes, ...arcos.map((a) => a.destino)]);
+  return { origenes, arcos, alto: alturaDeFila(Math.max(filas, 2) - 1) + 30 };
 }
