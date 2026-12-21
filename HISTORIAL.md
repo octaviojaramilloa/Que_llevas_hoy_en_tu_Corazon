@@ -195,5 +195,27 @@ preparar las cuentas de usuario de la app.
 3. **El usuario creó cuenta y proyecto de Supabase** con un Gmail dedicado al proyecto, guiado paso
    a paso (RLS automático encendido, auto-grant de tablas apagado). Sin tablas ni código todavía.
 4. Se explicaron opciones para separar el repo de GitHub (organización vs cuenta nueva) — sin decidir.
+5. **Nuevo proyecto: "Estudiar la Biblia".** El usuario compartió un documento de requisitos
+   (`Downloads\PROMPT-Claude-Code-Biblia.md`) y un prototipo (`Downloads\prototipo.html`, 12 libros:
+   Pentateuco y sapienciales). Decidió que sea **una pestaña más de esta misma app**, con estilo
+   **Cielo sereno**, y aceptó mudar todo a **Next.js + Vercel** (opción A). El plan de "Tu camino"
+   sincronizado quedó absorbido por la Fase 3 (cuentas) del documento.
+6. Se aclaró que `versiculos.json` no viene de ninguna edición concreta. El usuario recordaba haber
+   pasado un texto completo de la Biblia; no se encontró ni en el proyecto, ni en su historial de
+   git, ni en sus carpetas. Queda abierto.
+7. **Paso 0, pasos 1 a 4** (rama `migracion-nextjs`, sin tocar `main` ni Render):
+   - Next.js 16 + TypeScript estricto + Tailwind 4 + ESLint + Prettier + Vitest, con cabeceras de
+     seguridad.
+   - Lógica de respuesta pasada a TypeScript, idéntica en comportamiento, con 21 pruebas.
+   - Pantalla "Hablando con Dios" igual a la anterior, más la pestaña "Estudiar la Biblia" ("Pronto").
+     Se corrigió el XSS de "Tu camino" y el "encontrá" del botón compartir.
+   - Supabase: tablas `uso_mensajes` y `estadisticas_temas` con RLS y políticas explícitas, IP
+     cifrada y funciones atómicas. Se cerraron las 2 advertencias de seguridad de `rls_auto_enable`.
+   - `npm run chequeo` con los 9 puntos del documento. Hubo dos problemas en el propio script: en
+     Windows, Lighthouse dejaba el chequeo colgado (Chrome deja abierta la salida) y la carpeta
+     `informes/` no existía cuando se usaba. Ambos quedaron corregidos.
+   - **Hallazgos:** 8 versículos con "Jehová" (Reina-Valera) y colores de Cielo sereno con poco
+     contraste. No se corrigieron: los decide el usuario.
+   - Informe: `informes/2026-12-20-paso-0-pasos-1-a-4.md`.
 
-Sin cambios de código. Detalle y decisiones pendientes en `PENDIENTES.md` #3.
+Detalle y decisiones pendientes en `PENDIENTES.md`.

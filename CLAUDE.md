@@ -19,24 +19,41 @@ Principios que no se negocian:
 
 ## 2. Arquitectura
 
-Stack: Node.js + Express, sin build ni framework de frontend (HTML/CSS/JS planos servidos como
-estáticos). Sin base de datos para el contenido — todo el contenido espiritual vive en
-`data/versiculos.json` (curado a mano) y el estado por sesión del usuario vive en `localStorage`
-del navegador (sección "Tu camino"). La única pieza de estado que sale del servidor es un contador
-interno de uso (opcional) guardado en Redis (Upstash) — ver sección 3.
+> **Mudanza en curso (Paso 0, desde 2026-12-20):** en la rama `migracion-nextjs` la app se rehízo
+> en Next.js para unirla con "Estudiar la Biblia" (ver `C:\Users\octav\Downloads\PROMPT-Claude-Code-Biblia.md`,
+> el documento de requisitos de esa parte). La rama `main` sigue con la versión Express publicada
+> en Render hasta que el usuario apruebe el cambio. Esta sección describe la rama nueva.
+
+Stack: **Next.js 16 (App Router, Cache Components) + TypeScript estricto + Tailwind 4**, pensada
+para publicarse en **Vercel** (cuenta del usuario "octaviojaramilloa's projects"). Base de datos y
+cuentas futuras en **Supabase** (proyecto `mvzhhkdnenhrkbytrzvj`, organización "Estudiandolabiblia",
+región us-east-1). El contenido de "Hablando con Dios" sigue en `data/versiculos.json`; "Tu camino"
+sigue en `localStorage` (misma clave `diario_palabra`). Next.js 16 trae cambios: antes de escribir
+código, leer `AGENTS.md` y la documentación incluida en `node_modules/next/dist/docs/`.
 
 ```
 palabra-de-hoy-app/
-├── data/versiculos.json   # Única fuente de contenido espiritual (ver esquema abajo)
-├── public/                # index.html, styles.css, app.js — frontend estático
-├── server/
-│   ├── index.js           # Express + límite de mensajes por IP + endpoint de estadísticas
-│   ├── claude.js           # Wrapper delgado del SDK de Anthropic
-│   ├── responder.js        # Lógica de clasificación y armado de respuesta
-│   └── estadisticas.js     # Contador de uso (total + por tema) vía Upstash Redis, opcional
-├── render.yaml             # Blueprint de despliegue en Render
+├── data/versiculos.json        # Única fuente de contenido de "Hablando con Dios" (se valida con zod al cargar)
+├── src/app/                    # Pantallas: page.tsx (🙏 Hablando con Dios), estudiar/ (📖, "Pronto"),
+│   │                           #   error.tsx, not-found.tsx, layout.tsx (pestañas + fuente Inter)
+│   └── api/responder, api/estadisticas   # Rutas del servidor
+├── src/components/             # Tarjeta, Boton, Pestanas y hablando/ (formulario, respuesta, Tu camino, compartir)
+├── src/lib/responder/          # Palabras clave → IA (lista cerrada) → respaldo. Lógica pura, con pruebas
+├── src/lib/claude.ts           # SDK de Anthropic (solo servidor)
+├── src/lib/limite-uso.ts       # 5 mensajes/día por IP cifrada, en Supabase (respaldo en memoria en local)
+├── src/lib/estadisticas.ts     # Contador por tema en Supabase
+├── src/lib/supabase/servidor.ts# Cliente con clave secreta (solo servidor)
+├── src/types/database.ts       # Tipos generados desde Supabase (regenerar tras cada migración)
+├── supabase/migrations/        # Cada cambio de la base, versionado. Aplicar con el conector de Supabase
+├── tests/                      # Vitest
+├── scripts/chequeo.mjs         # `npm run chequeo`: los 9 puntos de calidad del documento
+├── informes/                   # Informes de calidad (.md se guardan; los .json crudos se ignoran)
 └── PENDIENTES.md / HISTORIAL.md / CLAUDE.md
 ```
+
+Variables de entorno (ver `.env.example`): `ANTHROPIC_API_KEY`, `CLAUDE_MODEL`, `SUPABASE_URL`,
+`SUPABASE_SECRET_KEY`, `IP_HASH_SECRET`, `ADMIN_TOKEN`. Sin las de Supabase la app funciona igual
+en local con respaldo en memoria.
 
 ### Esquema de `data/versiculos.json`
 
@@ -71,14 +88,24 @@ parecidos no siempre devuelven la misma cita.
 ## 3. Seguridad y límites de uso
 
 - `ANTHROPIC_API_KEY` vive solo en el servidor (`.env`, nunca en el repo, nunca en el navegador).
-- **Límite de 5 mensajes por día por IP** en `/api/responder` (`server/index.js`, Map en memoria,
-  se resetea si se reinicia el servidor — aceptable para el tamaño actual del proyecto).
+- **Límite de 5 mensajes por día por IP** en `/api/responder`. En `main` (Express) es un Map en
+  memoria. En la rama Next.js vive en Supabase (`uso_mensajes` + función atómica
+  `consumir_mensaje`), con la IP guardada **cifrada** (HMAC con `IP_HASH_SECRET`, nunca la IP real:
+  es dato personal según la Ley 1581).
+- **Supabase:** toda tabla con RLS **y política explícita**. Las tablas internas del servidor llevan
+  la política restrictiva "nadie_desde_la_api" y solo se usan con la clave secreta. Cada cambio de
+  esquema va como archivo en `supabase/migrations/` y se aplica con el conector (mismo nombre).
+- **Hallazgo pendiente (2026-12-20):** 8 versículos de `data/versiculos.json` usan "Jehová"
+  (huella de Reina-Valera, protestante). No se corrigieron en la mudanza: decide el usuario. El
+  chequeo de calidad los marca como aviso hasta que se resuelva.
 - Mensajes limitados a 500 caracteres (`MENSAJE_MAX_LARGO` en `responder.js`).
 - **Ya no existe** la función "Palabra del día" (scraping de YouTube + reflexión IA libre) — se quitó
   por completo por ser la única superficie donde la IA generaba texto libre sin control, y porque el
   endpoint de actualización no tenía ningún límite de uso. No reintroducir sin repensar los mismos
   controles de seguridad.
-- **Contador de uso** (`server/estadisticas.js`): cuenta mensajes respondidos y desglose por tema.
+- **Contador de uso** (en `main`: `server/estadisticas.js` con Upstash opcional; en la rama Next.js:
+  tabla `estadisticas_temas` de Supabase, persistente, ya no hace falta Upstash): cuenta mensajes
+  respondidos y desglose por tema.
   No cuenta nada del texto que escribe la persona, solo el tema resultante y un total. Expuesto en
   `GET /api/estadisticas?token=...`, protegido por `ADMIN_TOKEN` — sin token válido responde 404
   (no revela que el endpoint existe). Dos niveles de persistencia, sin que haya que elegir uno:
@@ -135,6 +162,10 @@ parecidos no siempre devuelven la misma cita.
 - 🚧 Integración con WhatsApp: idea acordada (reactiva, mismo flujo que la web), proveedor sin decidir
   (Twilio vs Meta Cloud API). Detalle en `PENDIENTES.md`.
 - ❌ Dominio propio (hoy usa el subdominio gratis de Render).
+- 🚧 **Paso 0 — mudanza a Next.js + Vercel** (rama `migracion-nextjs`): pasos 1 a 4 hechos y con
+  chequeo de calidad en verde (`informes/2026-12-20-paso-0-pasos-1-a-4.md`). Falta: variables de
+  Supabase en `.env`, paso 5 (Vercel), 6 (informe final), 7 (reemplazar `main` y redirigir Render).
+  Después viene la Fase 1 del documento de "Estudiar la Biblia".
 - 🚧 Cuentas de usuario: proyecto de Supabase creado (2026-12-20, cuenta con Gmail dedicado del
   proyecto, RLS automático encendido). Falta decidir para qué son las cuentas y cómo conectarlo;
   sin código todavía. Ver `PENDIENTES.md` #3.

@@ -36,6 +36,26 @@ solo aparecen como checklist resumido. Ver también `HISTORIAL.md` para el regis
 
 ## Pendiente / en progreso
 
+### ★ Paso 0 — Mudanza a Next.js + Vercel (EN CURSO, rama `migracion-nextjs`)
+- Hechos (2026-12-20): pasos 1 a 4. Ver `informes/2026-12-20-paso-0-pasos-1-a-4.md`.
+- Falta, en orden:
+  1. El usuario agrega a `.env` las variables `SUPABASE_URL`
+     (`https://mvzhhkdnenhrkbytrzvj.supabase.co`), `SUPABASE_SECRET_KEY` (panel de Supabase →
+     Project Settings → API Keys → Secret key) e `IP_HASH_SECRET` (texto largo al azar). Después se
+     vuelve a correr `npm run chequeo` (así revisa también el RLS).
+  2. Paso 5: crear el proyecto en Vercel (cuenta existente "octaviojaramilloa's projects"),
+     conectado al repo y a la rama `migracion-nextjs`, con las mismas variables. Medir Lighthouse ahí.
+  3. Paso 6: informe final del Paso 0 y visto bueno del usuario probando en su celular.
+  4. Paso 7 (solo con aprobación): unir a `main`, quitar `render.yaml` y dejar Render redirigiendo
+     al link nuevo.
+- Decisiones abiertas del usuario:
+  - 8 versículos con "Jehová" (Reina-Valera): cómo corregirlos (propuesta: en la Fase 1).
+  - Oscurecer un poco los colores de Cielo sereno por contraste (propuesta en el informe).
+- Después del Paso 0 sigue la **Fase 1** del documento de "Estudiar la Biblia": modo
+  claro/oscuro, tablas de contenido, script de siembra desde `prototipo.html`, pantallas de inicio y
+  de libro. Incluye también las etiquetas "Texto provisional" y "Borrador IA" en Hablando con Dios
+  y el formato de citas "Is 41,10".
+
 ### 0. Contador de uso: falta el token para poder verlo, Upstash pospuesto
 - El contador **ya cuenta mensajes y temas**, sin necesidad de ninguna cuenta externa: usa un
   respaldo en memoria (`server/estadisticas.js`) mientras no haya credenciales de Upstash.
