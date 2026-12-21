@@ -36,7 +36,7 @@ function claveBiblica(referencia: string): [number, number] {
 }
 
 /** Ordena las conexiones según dónde aparece el pasaje en el libro (orden bíblico). */
-export function ordenarPorOrdenBiblico(conexiones: readonly Conexion[]): Conexion[] {
+export function ordenarPorOrdenBiblico<T extends Conexion>(conexiones: readonly T[]): T[] {
   return [...conexiones].sort((a, b) => {
     const [ca, va] = claveBiblica(a.desde);
     const [cb, vb] = claveBiblica(b.desde);

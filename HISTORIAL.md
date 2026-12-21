@@ -290,3 +290,8 @@ Detalle y decisiones pendientes en `PENDIENTES.md`.
 12. **Explicación de cada grupo de libros** (Pentateuco, históricos, sabiduría, proféticos,
     Evangelios, Hechos, Cartas, Apocalipsis) en el inicio de "Estudiar la Biblia", a pedido del
     usuario. Las escribió la IA, por eso llevan la etiqueta "Borrador IA · Por revisar".
+13. **Vista "Por tema"** (sesión en la nube, partiendo de `migracion-nextjs`). La opción que decía
+    "Pronto" ya abre: lista de los 4 temas y, en cada uno, las parejas de pasajes con su texto de la
+    Torres Amat, su explicación y un enlace al mapa del libro. Si dos libros traen la misma pareja al
+    revés, se muestra una vez. No se tocó la base de datos ni se escribió contenido espiritual nuevo.
+    6 pruebas nuevas (125 en total). Probada a 360 px con una copia local del contenido.

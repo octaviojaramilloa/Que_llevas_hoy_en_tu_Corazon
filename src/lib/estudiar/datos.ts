@@ -2,6 +2,7 @@ import "server-only";
 import { cacheLife, cacheTag } from "next/cache";
 import { obtenerClientePublico } from "@/lib/supabase/publico";
 import type { Database } from "@/types/database";
+import { armarTemas, type TemaConConexiones } from "./temas";
 import { bloquesSchema, type GrupoLibro, type LibroCatalogo, type LibroCompleto } from "./modelos";
 
 // Lectura del contenido de estudio desde Supabase, con la clave pública. El resultado se guarda en
@@ -124,4 +125,30 @@ export async function obtenerLibro(slug: string): Promise<LibroCompleto | null> 
       estado: q.estado,
     })),
   };
+}
+
+/** Los temas de "Por tema" con sus conexiones, que vienen de varios libros. */
+export async function obtenerTemas(): Promise<TemaConConexiones[]> {
+  "use cache";
+  cacheLife("hours");
+  cacheTag("estudiar");
+
+  const db = obtenerClientePublico();
+  const [temas, enlaces, libros] = await Promise.all([
+    db.from("temas").select("*").order("id"),
+    db.from("tema_conexiones").select("*"),
+    db.from("libros").select("id, slug, nombre"),
+  ]);
+  const filasEnlaces = exigir(enlaces, "las conexiones de los temas");
+  const conexiones = await db
+    .from("conexiones")
+    .select("*")
+    .in("id", [...new Set(filasEnlaces.map((e) => e.conexion_id))]);
+
+  return armarTemas(
+    exigir(temas, "los temas"),
+    filasEnlaces,
+    exigir(conexiones, "las conexiones"),
+    exigir(libros, "los libros"),
+  );
 }

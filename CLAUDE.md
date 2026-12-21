@@ -62,7 +62,7 @@ palabra-de-hoy-app/
 ├── src/lib/estadisticas.ts     # Contador por tema en Supabase
 ├── src/lib/supabase/servidor.ts# Cliente con clave secreta (solo servidor)
 ├── src/lib/supabase/publico.ts # Cliente con clave pública: lee el contenido de estudio (RLS)
-├── src/lib/estudiar/           # modelos.ts (nombres, colores, estados, grupos), datos.ts ("use cache"), quiz.ts, arcos.ts,
+├── src/lib/estudiar/           # modelos.ts (nombres, colores, estados, grupos), datos.ts ("use cache"), quiz.ts, arcos.ts, temas.ts,
 │                               #   pasajes.ts (texto Torres Amat de data/estudiar/pasajes.json)
 ├── src/components/estudiar/    # Desplegable, Bloques, EtiquetaEstado, PestanasLibro, QuizLibro, GraficoArcos
 ├── src/types/database.ts       # Tipos generados desde Supabase (regenerar tras cada migración)
@@ -210,7 +210,8 @@ parecidos no siempre devuelven la misma cita.
 - 🚧 **"Estudiar la Biblia", Fase 1** (2026-12-21, hecha sin visto bueno previo por pedido del
   usuario; falta que la valide): 73 libros, 12 con ficha/mapa/camino/quiz desde Supabase, modo
   oscuro. Informe: `informes/2026-12-21-fase-1-estudiar.md`. Fase 2 en curso: arcos con texto Torres Amat en "Lee los dos pasajes" y explicación de cada grupo de
-  libros (borrador IA) hechos; falta "Por tema".
+  libros (borrador IA) hechos; "Por tema" (`/estudiar/temas`, 4 temas) hecha, falta que el
+  usuario la valide. Falta: línea de épocas y tarjeta del autor de Eclesiástico.
 - 🚧 Cuentas de usuario: proyecto de Supabase creado (2026-12-20, cuenta con Gmail dedicado del
   proyecto, RLS automático encendido). Falta decidir para qué son las cuentas y cómo conectarlo;
   sin código todavía. Ver `PENDIENTES.md` #3.
