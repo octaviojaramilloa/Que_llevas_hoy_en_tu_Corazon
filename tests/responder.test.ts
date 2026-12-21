@@ -79,6 +79,7 @@ describe("respuesta completa", () => {
     const opcion = tema?.opciones.find((o) => o.ref === r.referencia);
     expect(opcion).toBeDefined();
     expect(r.texto).toBe(opcion?.texto);
+    expect(r.edicion).toBe(opcion?.edicion);
     expect(r.reflexion).toBe(opcion?.reflexion);
     expect(r.oracion).toBe(opcion?.oracion);
     expect(baseVersiculos.aperturas).toContain(r.apertura);

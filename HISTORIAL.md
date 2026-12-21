@@ -227,3 +227,23 @@ preparar las cuentas de usuario de la app.
     Amat como paso intermedio. Queda para la próxima sesión.
 
 Detalle y decisiones pendientes en `PENDIENTES.md`.
+
+---
+
+## Sesión — 2026-12-21
+
+1. **Los versículos ya son de una Biblia católica.** El usuario pidió usar la Torres Amat mientras
+   llega el permiso de la Biblia de Jerusalén. No existe una copia digital confiable de la Torres
+   Amat, así que se usó un texto escaneado con errores solo para encontrar cada pasaje, y luego se
+   copió cada uno de las fotos del libro impreso de 1882 (Internet Archive). Una comparación
+   automática confirmó que los 100 textos tienen exactamente las mismas palabras que el libro.
+2. El usuario eligió: ortografía actualizada (`á` → `a`, `corazon` → `corazón`, `Christo` →
+   `Cristo`) sin cambiar palabras; y reemplazar 3 pasajes que en esta traducción dicen otra cosa:
+   Salmo 27:10 (Soledad), Isaías 54:13 (Hijos) y Colosenses 3:15 (Paz interior).
+3. Cada versículo dice ahora de qué Biblia sale, y la app lo muestra bajo la cita (por ejemplo
+   "Salmo 34:18 · Torres Amat (1882), ortografía actualizada (en esa edición: Salmo 33:19)"). El
+   chequeo de calidad falla si algún versículo no dice su edición. Fuente y método en
+   `data/fuentes/`.
+4. `npm run chequeo`: 0 fallas. Queda 1 aviso: Lighthouse en el computador da rendimiento entre 77
+   y 98 según la vez (varió también en la pestaña "Estudiar", que no se tocó); se medirá en Vercel.
+5. Se redactó el correo para pedir permiso a Desclée de Brouwer por la Biblia de Jerusalén.

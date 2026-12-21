@@ -11,7 +11,10 @@ export function RespuestaPalabra({ respuesta }: { respuesta: Respuesta }) {
       <blockquote className="mb-2.5 rounded-[18px] bg-cita px-5 py-[18px] text-[17.5px] leading-relaxed font-semibold text-texto">
         “{respuesta.texto}”
       </blockquote>
-      <p className="mb-[18px] text-[12.5px] font-bold text-azul-suave">{respuesta.referencia}</p>
+      <p className="mb-[18px] text-[12.5px] text-azul-suave">
+        <span className="font-bold">{respuesta.referencia}</span> · {respuesta.edicion}
+        {respuesta.refEdicion && <> (en esa edición: {respuesta.refEdicion})</>}
+      </p>
       <p className="mb-2.5 text-[15px] font-semibold text-texto">{respuesta.apertura}</p>
       <p className="mb-2 text-[14.5px] text-texto-medio">{respuesta.reflexion}</p>
       <p className="mb-1 text-[13.5px] text-texto-muy-tenue italic">{respuesta.cierre}</p>
@@ -19,8 +22,8 @@ export function RespuestaPalabra({ respuesta }: { respuesta: Respuesta }) {
         {respuesta.oracion}
       </p>
       <p className="mt-4 text-[11.5px] leading-relaxed text-texto-suave">
-        Cita aproximada en español para acompañar tu búsqueda; te invitamos a leerla completa en tu
-        Biblia católica (Biblia de Jerusalén, Latinoamericana, etc.) para el contexto pleno.
+        Texto de una Biblia católica para acompañar tu búsqueda; te invitamos a leer el pasaje
+        completo en tu Biblia (Biblia de Jerusalén, Latinoamericana, etc.) para el contexto pleno.
       </p>
     </Tarjeta>
   );

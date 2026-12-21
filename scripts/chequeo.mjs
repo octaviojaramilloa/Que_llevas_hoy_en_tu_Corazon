@@ -184,6 +184,16 @@ function revisarTextos() {
     ...base.versiculos.flatMap((t) => t.opciones.map((o) => ({ tema: t.tema, ...o }))),
     ...base.fallback,
   ];
+  const sinEdicion = todos.filter((o) => !o.edicion?.trim());
+  anotar(
+    // Regla del dueño (CLAUDE.md §1): cada texto bíblico dice de qué edición católica sale.
+    "Contenido: edición de cada texto",
+    sinEdicion.length ? "falla" : "ok",
+    sinEdicion.length
+      ? `${sinEdicion.length} versículos sin edición: ${sinEdicion.map((o) => o.ref).join(", ")}`
+      : `los ${todos.length} versículos dicen de qué edición salen`,
+  );
+
   const protestantes = todos.filter((o) => /Jehov[aá]/i.test(o.texto));
   anotar(
     // Regla del dueño (CLAUDE.md §1): ningún texto de Biblias protestantes. Por eso es falla, no aviso.

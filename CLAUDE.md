@@ -48,6 +48,7 @@ código, leer `AGENTS.md` y la documentación incluida en `node_modules/next/dis
 ```
 palabra-de-hoy-app/
 ├── data/versiculos.json        # Única fuente de contenido de "Hablando con Dios" (se valida con zod al cargar)
+├── data/fuentes/               # De dónde sale cada texto bíblico (Torres Amat 1882, página por página)
 ├── src/app/                    # Pantallas: page.tsx (🙏 Hablando con Dios), estudiar/ (📖, "Pronto"),
 │   │                           #   error.tsx, not-found.tsx, layout.tsx (pestañas + fuente Inter)
 │   └── api/responder, api/estadisticas   # Rutas del servidor
@@ -75,12 +76,12 @@ en local con respaldo en memoria.
 {
   "aperturas": [string],   // frases de apertura, se elige una al azar
   "cierres": [string],     // frases de cierre, se elige una al azar
-  "fallback": [ { tema, ref, texto, reflexion, oracion } ],  // respaldo genérico si no hay tema
+  "fallback": [ { tema, ref, texto, edicion, refEdicion?, reflexion, oracion } ],  // respaldo genérico si no hay tema
   "versiculos": [
     {
       "tema": string,
       "keywords": [string],     // para el buscador por palabras clave
-      "opciones": [ { ref, texto, reflexion, oracion } ]  // 2-3 por tema, se elige una al azar
+      "opciones": [ { ref, texto, edicion, refEdicion?, reflexion, oracion } ]  // 2-3 por tema, al azar
     }
   ]
 }
@@ -109,10 +110,13 @@ parecidos no siempre devuelven la misma cita.
 - **Supabase:** toda tabla con RLS **y política explícita**. Las tablas internas del servidor llevan
   la política restrictiva "nadie_desde_la_api" y solo se usan con la clave secreta. Cada cambio de
   esquema va como archivo en `supabase/migrations/` y se aplica con el conector (mismo nombre).
-- **Incumplimiento pendiente de la regla de §1 (2026-12-20):** `data/versiculos.json` viene de la
-  Reina-Valera 1960. Habacuc 3:19 se comprobó idéntico palabra por palabra; los demás coinciden.
-  Todos los textos (101) hay que reemplazarlos por una edición católica, a elegir por el usuario.
-  Hasta entonces, el chequeo de calidad falla.
+- **Textos bíblicos (2026-12-21):** ya no hay Reina-Valera. Los 101 textos son de la **Torres Amat
+  (1882)**, católica y de dominio público, copiados de las fotos del libro impreso y con ortografía
+  actualizada (ninguna palabra cambiada). Cada uno lleva `edicion` (y `refEdicion` si la numeración
+  de la Vulgata es distinta); la app la muestra bajo la cita. Fuente y método: `data/fuentes/`.
+  Es **provisional** hasta tener el permiso de la Biblia de Jerusalén. Al cambiar un texto: copiarlo
+  de una edición católica real (nunca de memoria) y anotar su edición; `npm run chequeo` falla si
+  falta.
 - Mensajes limitados a 500 caracteres (`MENSAJE_MAX_LARGO` en `responder.js`).
 - **Ya no existe** la función "Palabra del día" (scraping de YouTube + reflexión IA libre) — se quitó
   por completo por ser la única superficie donde la IA generaba texto libre sin control, y porque el

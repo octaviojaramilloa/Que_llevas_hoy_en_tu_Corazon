@@ -18,6 +18,8 @@ export interface RespuestaPalabra {
   tema: string;
   referencia: string;
   texto: string;
+  edicion: string;
+  refEdicion?: string;
   apertura: string;
   reflexion: string;
   cierre: string;
@@ -58,6 +60,8 @@ export async function generarRespuesta(
     tema: elegida.tema,
     referencia: elegida.ref,
     texto: elegida.texto,
+    edicion: elegida.edicion,
+    ...(elegida.refEdicion ? { refEdicion: elegida.refEdicion } : {}),
     apertura: elegir(base.aperturas, azar),
     reflexion: elegida.reflexion,
     cierre: elegir(base.cierres, azar),

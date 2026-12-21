@@ -49,16 +49,17 @@ solo aparecen como checklist resumido. Ver también `HISTORIAL.md` para el regis
   4. Paso 7 (solo con aprobación): unir a `main`, quitar `render.yaml` y dejar Render redirigiendo
      al link nuevo.
 - Decisiones abiertas del usuario:
-  - **Regla: solo textos católicos (CLAUDE.md §1).** Los 101 textos de `versiculos.json` vienen de
-    la Reina-Valera 1960 y deben reemplazarse por una edición católica con aprobación eclesiástica.
-    Sin esto, `npm run chequeo` falla. Debe resolverse antes de publicar en Vercel.
+  - **Regla: solo textos católicos (CLAUDE.md §1).** ✅ Resuelto de forma provisional
+    (2026-12-21): los 101 textos ya son de la **Torres Amat (1882)**, verificados contra el libro
+    impreso, con ortografía actualizada. Se cambiaron 3 pasajes cuyo sentido en esa traducción no
+    calzaba con su reflexión: Salmo 68:6 → Salmo 27:10 (Soledad), Salmo 127:3-4 → Isaías 54:13
+    (Hijos), Isaías 26:3 → Colosenses 3:15 (Paz interior). El chequeo ya no falla.
     - El usuario **quiere la Biblia de Jerusalén** (2026-12-20). Tiene derechos de autor (Desclée
       de Brouwer), así que hace falta el permiso por escrito de la editorial y los textos copiados del
       libro real. No se descargan PDF piratas y no se escriben versículos de memoria.
-    - Próximo paso propuesto, sin respuesta todavía: (a) redactar el correo de permiso a Desclée de
-      Brouwer; (b) mientras tanto, usar la **Torres Amat** (1825, católica, de uso libre, dice "el
-      Señor"), con español antiguo, y reemplazarla por la Biblia de Jerusalén cuando llegue el
-      permiso.
+    - Correo de permiso a Desclée de Brouwer: borrador listo (2026-12-21); lo envía el usuario.
+      Cuando llegue el permiso: copiar los textos del libro (no de memoria), cambiar `edicion`, y
+      revisar si las reflexiones calzan con la nueva traducción.
 - Después del Paso 0 sigue la **Fase 1** del documento de "Estudiar la Biblia": modo
   claro/oscuro, tablas de contenido, script de siembra desde `prototipo.html`, pantallas de inicio y
   de libro. Incluye también las etiquetas "Texto provisional" y "Borrador IA" en Hablando con Dios

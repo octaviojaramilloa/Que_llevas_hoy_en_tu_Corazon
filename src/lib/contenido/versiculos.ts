@@ -7,6 +7,10 @@ import datos from "../../../data/versiculos.json";
 const opcionSchema = z.object({
   ref: z.string().min(1),
   texto: z.string().min(1),
+  /** Edición católica de la que sale el texto (regla del dueño: si no se sabe la edición, no se usa). */
+  edicion: z.string().min(1),
+  /** Cita como aparece en esa edición, si cambia la numeración (p. ej. los Salmos en la Vulgata). */
+  refEdicion: z.string().min(1).optional(),
   reflexion: z.string().min(1),
   oracion: z.string().min(1),
 });
