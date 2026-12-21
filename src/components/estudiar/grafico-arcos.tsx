@@ -1,13 +1,11 @@
 "use client";
 
 import { useState, type KeyboardEvent } from "react";
-import { calcularArcos, LIENZO, type Punto } from "@/lib/estudiar/arcos";
+import { alturaDeFila, calcularArcos, LIENZO, type Punto } from "@/lib/estudiar/arcos";
 import { RELACIONES, type Conexion } from "@/lib/estudiar/modelos";
 import type { Pasaje } from "@/lib/estudiar/pasajes-vista";
 import { LeeLosDos } from "./lee-los-dos";
 import { TarjetaConexion } from "./tarjeta-conexion";
-
-const FILA_Y = [LIENZO.base + 20, LIENZO.base + 36];
 
 /**
  * Gráfico de arcos de las conexiones de un libro. Al tocar un arco (o elegirlo con el teclado)
@@ -23,7 +21,7 @@ export function GraficoArcos({
   /** Texto de cada cita que lo tiene (los pasajes largos no vienen). */
   pasajes: Record<string, Pasaje>;
 }) {
-  const { origenes, arcos } = calcularArcos(conexiones);
+  const { origenes, arcos, alto } = calcularArcos(conexiones);
   const [elegido, setElegido] = useState(0);
   const actual = arcos[elegido] ?? arcos[0];
   if (!actual) return null;
@@ -39,7 +37,7 @@ export function GraficoArcos({
     <div className="mb-6">
       <div className="rounded-[22px] bg-superficie px-2 pt-3 pb-1 shadow-tarjeta">
         <svg
-          viewBox={`0 0 ${LIENZO.ancho} ${LIENZO.alto}`}
+          viewBox={`0 0 ${LIENZO.ancho} ${alto}`}
           className="block w-full"
           role="group"
           aria-label={`Arcos de conexiones de ${nombreLibro}. Elige uno para ver la explicación.`}
@@ -93,7 +91,7 @@ export function GraficoArcos({
           ))}
           <text
             x={102}
-            y={LIENZO.alto - 6}
+            y={alto - 6}
             textAnchor="middle"
             fontSize={11.5}
             fontWeight={600}
@@ -104,7 +102,7 @@ export function GraficoArcos({
           </text>
           <text
             x={260}
-            y={LIENZO.alto - 6}
+            y={alto - 6}
             textAnchor="middle"
             fontSize={11.5}
             style={{ fill: "var(--color-texto-suave)" }}
@@ -135,7 +133,7 @@ function Etiqueta({ punto, activo }: { punto: Punto; activo: boolean }) {
   return (
     <text
       x={punto.x}
-      y={FILA_Y[punto.fila]}
+      y={alturaDeFila(punto.fila)}
       textAnchor="middle"
       fontSize={11}
       fontWeight={activo ? 700 : 500}

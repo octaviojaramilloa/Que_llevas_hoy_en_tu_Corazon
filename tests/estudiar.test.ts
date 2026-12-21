@@ -229,6 +229,16 @@ describe("gráfico de arcos", async () => {
         // El punto más alto del medio círculo cabe en el dibujo.
         expect(LIENZO.base - (a.destino.x - a.origen.x) / 2).toBeGreaterThan(0);
       }
+      // Ninguna etiqueta tapa a otra de su misma fila (unas 5,6 unidades por letra).
+      const etiquetas = [
+        ...new Set([...arcos.map((a) => a.origen), ...arcos.map((a) => a.destino)]),
+      ];
+      for (const a of etiquetas)
+        for (const b of etiquetas) {
+          if (a === b || a.fila !== b.fila) continue;
+          const minimo = ((a.referencia.length + b.referencia.length) * 5.6) / 2;
+          expect(Math.abs(a.x - b.x), `${a.referencia} y ${b.referencia}`).toBeGreaterThan(minimo);
+        }
       for (const a of arcos)
         for (const b of arcos) {
           if (a === b) continue;
