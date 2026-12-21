@@ -24,9 +24,9 @@ valido"). Todo queda en la rama `migracion-nextjs`; la app publicada en Render n
 
 ## ⚠️ Lo que se debe mejorar
 
-- **Media – Velocidad en Lighthouse (80–87, meta 90).** El tiempo bloqueado (unos 0,65 s) es igual
-  en la página de inicio de "Hablando con Dios", que no se tocó, y en este computador la nota varió
-  entre 77 y 93 durante el día. Hay que medir en Vercel antes de decidir si hay que optimizar.
+- ~~Media – Velocidad en Lighthouse (80–87 en este computador).~~ **Resuelto:** medido en Vercel el
+  mismo día, da 96 (inicio), 95 (Estudiar) y 94 (Eclesiástico); 100 en accesibilidad, buenas
+  prácticas y SEO.
 - **Media – Textos bíblicos del prototipo NO se usaron.** Las citas textuales de las conexiones y de
   algunos "Versículo clave" no dicen de qué edición salen; por la regla del dueño se quitaron y solo
   quedan las direcciones ("Gn 1,1"). Volverán con la edición elegida (Fase 5).
@@ -63,11 +63,11 @@ valido"). Todo queda en la rama `migracion-nextjs`; la app publicada en Render n
 
 ## 👉 Qué te recomiendo hacer ahora
 
-1. Iniciar sesión en Vercel (`! vercel login`) para publicar y probar en tu celular.
+1. Abrir https://un-momento-con-la-palabra.vercel.app en tu celular (ya está publicada).
 2. Abrir un libro (por ejemplo Eclesiástico) y revisar la ficha, el mapa, el camino y el quiz.
 3. Mostrarle al sacerdote el contenido: todo sigue marcado "Borrador IA · Por revisar".
 
 **Explicado fácil:** ya existe la sección "Estudiar la Biblia" con los 73 libros; 12 de ellos se
 pueden abrir y tienen ficha, mapa, camino y quiz. El contenido vive en la base de datos, protegido
 para que nadie lo cambie desde afuera, y se muestra como borrador hasta que lo apruebe una persona.
-Para verlo en tu celular falta publicarlo en Vercel, y para eso necesitas iniciar sesión.
+Ya está publicada en Vercel: se puede abrir en el celular.

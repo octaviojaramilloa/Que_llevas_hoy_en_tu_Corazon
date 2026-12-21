@@ -205,7 +205,7 @@ parecidos no siempre devuelven la misma cita.
 - ❌ Dominio propio (hoy usa el subdominio gratis de Render).
 - 🚧 **Paso 0 — mudanza a Next.js + Vercel** (rama `migracion-nextjs`): pasos 1 a 4 hechos y con
   chequeo de calidad en verde (`informes/2026-12-20-paso-0-pasos-1-a-4.md`). Variables de Supabase
-  en `.env` listas (2026-12-21). Falta: paso 5 (Vercel), 6 (informe final), 7 (reemplazar `main` y redirigir Render).
+  en `.env` listas y paso 5 hecho: https://un-momento-con-la-palabra.vercel.app (2026-12-21). Falta: 6 (informe final), 7 (reemplazar `main` y redirigir Render).
 - 🚧 **"Estudiar la Biblia", Fase 1** (2026-12-21, hecha sin visto bueno previo por pedido del
   usuario; falta que la valide): 73 libros, 12 con ficha/mapa/camino/quiz desde Supabase, modo
   oscuro. Informe: `informes/2026-12-21-fase-1-estudiar.md`. Sigue la Fase 2 (arcos, por tema).

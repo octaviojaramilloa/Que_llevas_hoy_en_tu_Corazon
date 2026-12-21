@@ -58,17 +58,23 @@ solo aparecen como checklist resumido. Ver también `HISTORIAL.md` para el regis
     - Correo de permiso a Desclée de Brouwer: borrador listo (2026-12-21); lo envía el usuario.
       Cuando llegue el permiso: copiar los textos del libro (no de memoria), cambiar `edicion`, y
       revisar si las reflexiones calzan con la nueva traducción.
-- **Paso 5 (Vercel) espera al usuario:** la sesión de la herramienta de Vercel venció y el conector
-  no tiene permiso para crear proyectos (403). El usuario debe correr `! vercel login`. En Vercel
-  hay que cargar también `SUPABASE_PUBLISHABLE_KEY` (la compilación la necesita).
+- ✅ **Paso 5 (Vercel), 2026-12-21:** proyecto `un-momento-con-la-palabra` en "octaviojaramilloa's
+  projects", conectado a GitHub, con las 7 variables (producción y vista previa; las secretas como
+  "sensitive"). Publicado en https://un-momento-con-la-palabra.vercel.app desde la rama
+  `migracion-nextjs`. Abre sin iniciar sesión. Probado: responde con la Torres Amat, guarda en
+  Supabase, estadísticas ocultas sin token. Lighthouse en Vercel: 94–96 rendimiento, 100 en lo demás.
+  - **Ojo:** en Vercel la rama principal sigue siendo `main` (la versión Express). Si se sube algo
+    a `main` antes del Paso 7, Vercel intentaría publicarla en esa dirección y fallaría. Cada
+    subida a `migracion-nextjs` crea una versión de prueba aparte.
+  - El conector de Vercel no tiene permisos en este proyecto (403/404); se maneja con la
+    herramienta `vercel` del computador, que quedó con sesión iniciada.
 - **"Estudiar la Biblia", Fase 1: hecha el 2026-12-21, falta que el usuario la valide** (la pidió
   hacer sin revisión previa). Informe con lo pendiente: `informes/2026-12-21-fase-1-estudiar.md`.
   Para revisar con el usuario o el sacerdote:
   - Se quitaron las citas textuales de versículos del prototipo (edición desconocida); solo quedan
     las direcciones. Vuelven en la Fase 5 con la edición elegida.
   - Toda conexión "Lo cumple" se marcó como "Lectura de la Tradición (no es dogma)".
-  - Velocidad en Lighthouse 80–87 en este computador (también en páginas que no se tocaron):
-    medir en Vercel.
+  - Velocidad: en este computador daba 80–87; en Vercel da 94–96. Resuelto.
   - Plan de copias de seguridad de Supabase (el contenido se reconstruye con `npm run sembrar`).
   - No se hicieron todavía: etiqueta "Texto provisional" en Hablando con Dios y formato de citas
     "Is 41,10" (la app sigue usando "Isaías 41:10").

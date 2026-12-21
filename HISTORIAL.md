@@ -267,3 +267,8 @@ Detalle y decisiones pendientes en `PENDIENTES.md`.
    - Capturas a 360 px en claro y oscuro, y el quiz probado tocando respuestas.
    - `npm run chequeo`: 0 fallas, 1 aviso (velocidad 80–87). Informe:
      `informes/2026-12-21-fase-1-estudiar.md`.
+9. **Paso 5: publicada en Vercel.** El usuario aprobó el acceso de la herramienta de Vercel. Se creó
+   el proyecto, se conectó a GitHub y se cargaron las 7 variables desde `.env` sin mostrarlas. El
+   conector de Vercel no tenía permisos (403), así que todo se hizo con la herramienta `vercel`.
+   Vercel agregó `.env*` al `.gitignore` (eso habría escondido `.env.example`): se deshizo.
+   Resultado: https://un-momento-con-la-palabra.vercel.app, pública, Lighthouse 94–96.
