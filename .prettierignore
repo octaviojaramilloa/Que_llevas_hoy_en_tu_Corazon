@@ -1,0 +1,11 @@
+.next
+node_modules
+coverage
+package-lock.json
+next-env.d.ts
+# Contenido curado y documentos escritos a mano: Prettier no los toca.
+data
+informes
+*.md
+# Tipos generados automáticamente desde Supabase.
+src/types/database.ts

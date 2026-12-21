@@ -1,3 +1,29 @@
+# Dependencias
 node_modules/
+
+# Next.js
+/.next/
+/out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Pruebas
+/coverage
+
+# Secretos: nunca al repositorio (.env.example sí se sube, sin valores reales)
 .env
+.env.*
+!.env.example
+
+# Vercel y Supabase local
+.vercel
+supabase/.temp
+supabase/.branches
+
+# Varios
 *.log
+*.pem
+.DS_Store
+
+# Resultados crudos del chequeo (el informe legible sí se guarda)
+informes/*.json
