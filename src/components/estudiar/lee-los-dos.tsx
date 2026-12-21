@@ -20,7 +20,9 @@ export function LeeLosDos({
           </li>
         ))}
       </ol>
-      <p className="mt-3 text-[12.5px] text-texto-suave">Texto: {EDICION_PASAJES}.</p>
+      {(pasajes[desde] || pasajes[hasta]) && (
+        <p className="mt-3 text-[12.5px] text-texto-suave">Texto: {EDICION_PASAJES}.</p>
+      )}
     </div>
   );
 }
@@ -49,9 +51,7 @@ function TextoPasaje({
     return (
       <>
         {titulo}
-        <p className="mt-0.5 text-[13.5px] text-texto-suave">
-          Pasaje largo: léelo completo en tu Biblia.
-        </p>
+        <p className="mt-0.5 text-[13.5px] text-texto-suave">Léelo completo en tu Biblia.</p>
       </>
     );
   }

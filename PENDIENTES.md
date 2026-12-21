@@ -92,6 +92,12 @@ solo aparecen como checklist resumido. Ver también `HISTORIAL.md` para el regis
   explicaciones** y cambie `DESCRIPCION_GRUPOS_ESTADO` a "aprobado"). ✅ vista "Por tema" (4 temas, con
   el texto de cada pasaje), ✅ línea de épocas de Israel y tarjeta del autor en Eclesiástico
   (`data/estudiar/epocas.json`, borrador IA). **Fase 2 terminada; falta que el usuario la valide.**
+- **San Marcos, libro de muestra del Nuevo Testamento** (2026-12-21): borrador en
+  `data/estudiar/libros/marcos.json`. Falta, en orden: 1) que lo revisen el usuario y el sacerdote;
+  2) copiar de las fotos de la Torres Amat (1882) los 8 textos de la lista `POR_COPIAR` de
+  `tests/estudiar.test.ts`; 3) cargarlo a Supabase con `npm run sembrar`, solo con aprobación del
+  usuario. Con ese molde aprobado siguen Mateo, Lucas y Juan. Después faltan 57 libros: 23 del Nuevo
+  Testamento, 16 históricos y 18 proféticos.
 
 ### 0. Contador de uso: falta el token para poder verlo, Upstash pospuesto
 - El contador **ya cuenta mensajes y temas**, sin necesidad de ninguna cuenta externa: usa un

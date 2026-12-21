@@ -1,0 +1,376 @@
+{
+  "slug": "marcos",
+  "subtitulo": "Evangelio · 16 capítulos",
+  "ficha": [
+    {
+      "orden": 0,
+      "titulo": "¿Por qué empezar por Marcos?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Es el Evangelio más corto: se puede leer completo en una tarde. Cuenta más lo que Jesús hace que sus discursos largos, y avanza rápido de una escena a otra."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Muchos especialistas piensan que fue el primero de los cuatro Evangelios en escribirse. En la Biblia aparece de segundo, después de Mateo."
+        }
+      ]
+    },
+    {
+      "orden": 1,
+      "titulo": "¿Quién lo escribió?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "La tradición de la Iglesia lo atribuye a san Marcos, compañero de san Pedro, que habría puesto por escrito lo que Pedro predicaba."
+        },
+        {
+          "tipo": "nota",
+          "texto": "El texto no dice el nombre de su autor. La tradición lo identifica con Juan Marcos, de quien hablan los Hechos de los Apóstoles (Hch 12,12) y algunas cartas (Col 4,10; 1 Pe 5,13)."
+        }
+      ]
+    },
+    {
+      "orden": 2,
+      "titulo": "Propósito",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Mostrar quién es Jesús. Desde la primera línea lo presenta como Cristo e Hijo de Dios (Mc 1,1), y todo el libro lleva al lector a reconocerlo."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Explica costumbres judías (Mc 7,3-4), y por eso se piensa que escribía para cristianos que no venían del judaísmo, quizás en Roma."
+        }
+      ]
+    },
+    {
+      "orden": 3,
+      "titulo": "Temas principales",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "Quién es Jesús",
+            "El Reino de Dios",
+            "La fe",
+            "Seguir a Jesús",
+            "El servicio",
+            "La cruz y la resurrección"
+          ]
+        }
+      ]
+    },
+    {
+      "orden": 4,
+      "titulo": "Estructura del libro",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "**Cap. 1,1-13:** Juan el Bautista, el bautismo de Jesús y las tentaciones en el desierto."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 1,14–8,26:** Jesús anuncia el Reino en Galilea y sus alrededores, enseña y cura."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 8,27–10,52:** el camino hacia Jerusalén. Jesús anuncia tres veces su pasión y enseña a sus discípulos a servir."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 11–13:** Jesús en Jerusalén: la entrada, el Templo y las discusiones con las autoridades."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 14–16:** la Última Cena, la pasión, la muerte y la resurrección."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Esta es una división sencilla. Los especialistas proponen otras. Los versículos finales (Mc 16,9-20) no están en algunos de los manuscritos más antiguos, pero la Iglesia los recibe como parte de la Sagrada Escritura."
+        }
+      ]
+    },
+    {
+      "orden": 5,
+      "titulo": "Interpretación",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "En este Evangelio Jesús pide muchas veces que no digan quién es. Solo se entiende del todo en la cruz: allí un centurión romano lo reconoce como Hijo de Dios (Mc 15,39)."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Los discípulos muchas veces no entienden, tienen miedo y fallan. Jesús no los abandona. Eso anima a quien lee: también se puede seguir a Jesús siendo débil."
+        }
+      ]
+    },
+    {
+      "orden": 6,
+      "titulo": "Versículo clave",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "Mc 8,29"
+          ]
+        },
+        {
+          "tipo": "nota",
+          "texto": "Jesús pregunta a sus discípulos quién dicen ellos que es él, y Pedro responde. Está hacia la mitad del libro. Léelo en tu Biblia."
+        }
+      ]
+    },
+    {
+      "orden": 7,
+      "titulo": "Impacto",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "La Iglesia lee este Evangelio en la misa la mayoría de los domingos del ciclo B, uno de los tres ciclos de lecturas."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Mateo y Lucas cuentan muchas de las mismas escenas. Por eso a los tres se les llama Evangelios sinópticos: se pueden mirar juntos."
+        }
+      ]
+    }
+  ],
+  "preguntas_grupo": [
+    "Jesús pregunta a los suyos: ¿quién dicen ustedes que soy yo? ¿Qué le responderías hoy, con tus propias palabras?"
+  ],
+  "breve": {
+    "tipo": "Nuevo Testamento · Evangelio",
+    "epoca": "Cuenta la vida pública de Jesús, hacia el año 30. Muchos especialistas piensan que se escribió hacia los años 65 a 70.",
+    "participantes": "Jesús, Juan el Bautista, Pedro y los otros apóstoles, María Magdalena y otras mujeres que siguen a Jesús, los enfermos que él cura, las autoridades de Jerusalén y Poncio Pilato.",
+    "ensenanzas": [
+      "Jesús es el Hijo de Dios",
+      "El Reino de Dios está cerca",
+      "Creer sin miedo",
+      "El que quiera ser grande, que sirva",
+      "Tomar la cruz y seguirlo"
+    ]
+  },
+  "conexiones": [
+    {
+      "orden": 1,
+      "desde": "Mc 1,2-3",
+      "hasta": "Is 40,3",
+      "tipo": "dice_lo_mismo",
+      "nota": "Marcos abre su Evangelio citando a Isaías: una voz pide preparar el camino del Señor. Lo aplica a Juan el Bautista. En la misma cita une palabras de Malaquías (Mal 3,1).",
+      "es_lectura_de_tradicion": false
+    },
+    {
+      "orden": 2,
+      "desde": "Mc 10,45",
+      "hasta": "Is 53,10-12",
+      "tipo": "lo_cumple",
+      "nota": "Jesús dice que vino a servir y a dar su vida por muchos. La Tradición ve en él al Siervo que anuncia Isaías, que entrega su vida por los demás.",
+      "es_lectura_de_tradicion": true
+    },
+    {
+      "orden": 3,
+      "desde": "Mc 12,29-30",
+      "hasta": "Dt 6,4-5",
+      "tipo": "dice_lo_mismo",
+      "nota": "Un escriba pregunta cuál es el primer mandamiento, y Jesús responde con el Shemá, la oración que Israel reza cada día.",
+      "es_lectura_de_tradicion": false
+    },
+    {
+      "orden": 4,
+      "desde": "Mc 14,24",
+      "hasta": "Ex 24,8",
+      "tipo": "lo_completa",
+      "nota": "En el Sinaí, Moisés selló la alianza con la sangre de los sacrificios. En la Última Cena, Jesús habla de su propia sangre, la sangre de la alianza.",
+      "es_lectura_de_tradicion": false
+    },
+    {
+      "orden": 5,
+      "desde": "Mc 15,34",
+      "hasta": "Sal 22,2",
+      "tipo": "lo_cumple",
+      "nota": "Jesús reza en la cruz el comienzo de este salmo, que empieza con dolor y termina con confianza en Dios. En la numeración griega es el salmo 21.",
+      "es_lectura_de_tradicion": true
+    }
+  ],
+  "camino": [
+    {
+      "orden": 1,
+      "titulo": "Empieza la buena noticia",
+      "referencias": [
+        "Mc 1,1-15"
+      ],
+      "idea": "Jesús es bautizado, pasa por el desierto y anuncia que el Reino de Dios está cerca. Pide dos cosas: convertirse y creer.",
+      "pregunta": "¿Qué te gustaría cambiar para darle más espacio a Dios?",
+      "oracion": "Señor, ayúdame a volver a ti y a creer en tu buena noticia."
+    },
+    {
+      "orden": 2,
+      "titulo": "Jesús llama",
+      "referencias": [
+        "Mc 1,16-20"
+      ],
+      "idea": "Jesús llama a unos pescadores mientras trabajan. Ellos dejan las redes y lo siguen.",
+      "pregunta": "¿Dónde sientes que Jesús te llama en tu vida de todos los días?",
+      "oracion": "Señor, que oiga tu voz y tenga valor para seguirte."
+    },
+    {
+      "orden": 3,
+      "titulo": "En medio de la tormenta",
+      "referencias": [
+        "Mc 4,35-41"
+      ],
+      "idea": "Los discípulos tienen miedo en la barca y Jesús calma el mar. Luego les pregunta por su fe.",
+      "pregunta": "¿Qué tormenta quieres poner hoy en manos de Jesús?",
+      "oracion": "Señor, cuando tenga miedo, recuérdame que estás en mi barca."
+    },
+    {
+      "orden": 4,
+      "titulo": "Tocar a Jesús con fe",
+      "referencias": [
+        "Mc 5,21-43"
+      ],
+      "idea": "Una mujer enferma toca el manto de Jesús, y Jairo le ruega por su hija. A los dos Jesús les habla de la fe.",
+      "pregunta": "¿Qué le pedirías a Jesús con esa misma confianza?",
+      "oracion": "Señor, aumenta mi fe cuando me sienta sin fuerzas."
+    },
+    {
+      "orden": 5,
+      "titulo": "¿Quién es Jesús para ti?",
+      "referencias": [
+        "Mc 8,27-35"
+      ],
+      "idea": "Pedro reconoce a Jesús como el Mesías, pero le cuesta aceptar que tenga que sufrir. Jesús enseña que seguirlo es también tomar la cruz.",
+      "pregunta": "¿Qué parte de seguir a Jesús te cuesta más?",
+      "oracion": "Señor, enséñame a seguirte también cuando es difícil."
+    },
+    {
+      "orden": 6,
+      "titulo": "Un ciego que ve",
+      "referencias": [
+        "Mc 10,46-52"
+      ],
+      "idea": "Bartimeo grita a la orilla del camino aunque lo mandan callar. Jesús lo escucha, lo cura, y él lo sigue.",
+      "pregunta": "Si Jesús te preguntara qué quieres que haga por ti, ¿qué le dirías?",
+      "oracion": "Jesús, ten compasión de mí y abre mis ojos."
+    },
+    {
+      "orden": 7,
+      "titulo": "Al pie de la cruz",
+      "referencias": [
+        "Mc 15,33-39"
+      ],
+      "idea": "Jesús muere en la cruz, y un centurión romano reconoce en él al Hijo de Dios.",
+      "pregunta": "¿Qué le quieres decir a Jesús al mirar la cruz?",
+      "oracion": "Jesús, gracias por dar tu vida por mí."
+    },
+    {
+      "orden": 8,
+      "titulo": "El sepulcro vacío",
+      "referencias": [
+        "Mc 16,1-8"
+      ],
+      "idea": "Las mujeres van al sepulcro y reciben la noticia: Jesús ha resucitado. Les encargan avisar a los discípulos.",
+      "pregunta": "¿A quién le puedes llevar hoy una palabra de esperanza?",
+      "oracion": "Señor resucitado, haz de mí un mensajero de tu alegría."
+    }
+  ],
+  "quiz": [
+    {
+      "orden": 1,
+      "enunciado": "¿Quién escribió este Evangelio, según la tradición?",
+      "opciones": [
+        "San Marcos, compañero de san Pedro",
+        "San Lucas, el médico",
+        "Santiago, hijo de Zebedeo",
+        "San Pablo"
+      ],
+      "correcta": 0,
+      "explicacion": "La tradición lo atribuye a san Marcos, que habría puesto por escrito la predicación de Pedro."
+    },
+    {
+      "orden": 2,
+      "enunciado": "Comparado con los otros tres Evangelios, el de Marcos es...",
+      "opciones": [
+        "El más largo",
+        "El único que habla de la cruz",
+        "El más corto",
+        "El último de la lista"
+      ],
+      "correcta": 2,
+      "explicacion": "Tiene 16 capítulos y es el más corto de los cuatro."
+    },
+    {
+      "orden": 3,
+      "enunciado": "¿Qué hacían Simón y Andrés cuando Jesús los llamó?",
+      "opciones": [
+        "Rezaban en el Templo",
+        "Echaban las redes en el mar",
+        "Cobraban impuestos",
+        "Cuidaban ovejas"
+      ],
+      "correcta": 1,
+      "explicacion": "Eran pescadores y estaban echando las redes en el mar de Galilea (Mc 1,16-18)."
+    },
+    {
+      "orden": 4,
+      "enunciado": "¿Quién responde a Jesús que él es el Mesías?",
+      "opciones": [
+        "Juan",
+        "Jairo",
+        "Bartimeo",
+        "Pedro"
+      ],
+      "correcta": 3,
+      "explicacion": "Pedro responde en nombre de los discípulos, cerca de Cesarea de Filipo (Mc 8,27-29)."
+    },
+    {
+      "orden": 5,
+      "enunciado": "¿Quién es Bartimeo?",
+      "opciones": [
+        "Un ciego que pide ayuda a Jesús",
+        "Uno de los doce apóstoles",
+        "Un sumo sacerdote",
+        "Un soldado romano"
+      ],
+      "correcta": 0,
+      "explicacion": "Era un ciego que pedía limosna junto al camino, a la salida de Jericó (Mc 10,46-52)."
+    },
+    {
+      "orden": 6,
+      "enunciado": "¿Qué dice Jesús sobre quien quiera ser grande?",
+      "opciones": [
+        "Que gane mucho dinero",
+        "Que sea el más fuerte",
+        "Que sea servidor de los demás",
+        "Que se aparte de todos"
+      ],
+      "correcta": 2,
+      "explicacion": "Enseña que el que quiera ser grande debe servir, como él, que vino a servir (Mc 10,43-45)."
+    },
+    {
+      "orden": 7,
+      "enunciado": "¿Quién reconoce a Jesús como Hijo de Dios al verlo morir?",
+      "opciones": [
+        "Poncio Pilato",
+        "Un centurión romano",
+        "Herodes",
+        "Un escriba"
+      ],
+      "correcta": 1,
+      "explicacion": "El centurión que estaba frente a la cruz (Mc 15,39)."
+    },
+    {
+      "orden": 8,
+      "enunciado": "¿Qué noticia reciben las mujeres en el sepulcro?",
+      "opciones": [
+        "Que Jesús está en el Templo",
+        "Que deben volver otro día",
+        "Que los discípulos huyeron",
+        "Que Jesús ha resucitado"
+      ],
+      "correcta": 3,
+      "explicacion": "Un joven vestido de blanco les anuncia que Jesús ha resucitado (Mc 16,5-7)."
+    }
+  ]
+}
