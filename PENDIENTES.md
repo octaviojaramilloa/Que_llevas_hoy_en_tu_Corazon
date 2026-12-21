@@ -68,6 +68,11 @@ solo aparecen como checklist resumido. Ver también `HISTORIAL.md` para el regis
     subida a `migracion-nextjs` crea una versión de prueba aparte.
   - El conector de Vercel no tiene permisos en este proyecto (403/404); se maneja con la
     herramienta `vercel` del computador, que quedó con sesión iniciada.
+  - Cada subida a GitHub crea solo una versión de prueba. Para actualizar la dirección principal
+    (hasta el Paso 7) se pide un despliegue de producción de la rama `migracion-nextjs` con
+    `vercel api /v13/deployments` (gitSource + `"target":"production"`).
+  - 2026-12-21: las versiones automáticas fallaban ("No Output Directory named public") porque el
+    proyecto no sabía que es Next.js. Arreglado: framework = nextjs en la configuración del proyecto.
 - **"Estudiar la Biblia", Fase 1: hecha el 2026-12-21, falta que el usuario la valide** (la pidió
   hacer sin revisión previa). Informe con lo pendiente: `informes/2026-12-21-fase-1-estudiar.md`.
   Para revisar con el usuario o el sacerdote:
