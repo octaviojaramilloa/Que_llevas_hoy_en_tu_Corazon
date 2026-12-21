@@ -128,8 +128,8 @@ async function lighthouse() {
     }
     const resumen = [];
     let peor = 100;
-    for (const ruta of ["/", "/estudiar"]) {
-      const salida = `informes/lighthouse${ruta === "/" ? "-inicio" : ruta.replace("/", "-")}.json`;
+    for (const ruta of ["/", "/estudiar", "/estudiar/eclesiastico"]) {
+      const salida = `informes/lighthouse${ruta === "/" ? "-inicio" : ruta.replaceAll("/", "-")}.json`;
       // Sin escuchar la salida: en Windows, Chrome deja procesos que la mantienen abierta y el
       // chequeo se quedaba esperando para siempre. El resultado se lee del archivo JSON.
       const r = spawnSync(
