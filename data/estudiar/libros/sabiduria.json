@@ -1,0 +1,293 @@
+{
+  "slug": "sabiduria",
+  "subtitulo": "Libro sapiencial · 19 capítulos · deuterocanónico",
+  "ficha": [
+    {
+      "orden": 0,
+      "titulo": "Lo encuentras con dos nombres. ¿Por qué?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Sabiduría es el nombre latino y el que usan casi todas las Biblias católicas. En griego se llama Sabiduría de Salomón. Es el mismo libro."
+        }
+      ]
+    },
+    {
+      "orden": 1,
+      "titulo": "¿Quién lo escribió?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Se desconoce su nombre. Probablemente fue un judío de Alejandría, en Egipto, que escribió en griego hacia el año 50 a.C., aunque la fecha se discute."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Habla como si fuera Salomón, pero Salomón no lo escribió."
+        }
+      ]
+    },
+    {
+      "orden": 2,
+      "titulo": "Propósito",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Animar a los judíos que vivían entre la cultura griega a mantenerse fieles."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Enseña que la sabiduría viene de Dios y que los justos tienen una relación con él que continúa más allá de la muerte."
+        }
+      ]
+    },
+    {
+      "orden": 3,
+      "titulo": "Temas principales",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "La sabiduría como don de Dios",
+            "La suerte de los justos",
+            "La vida más allá de la muerte",
+            "Contra la idolatría",
+            "Dios guía la historia de su pueblo"
+          ]
+        }
+      ]
+    },
+    {
+      "orden": 4,
+      "titulo": "Estructura del libro",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "**Cap. 1,1–6,21:** la recompensa de la justicia."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 6,22–11,1:** elogio de la Sabiduría, puesto en boca de Salomón."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 11,2–19,22:** la sabiduría en la historia de Israel, especialmente en el Éxodo."
+        }
+      ]
+    },
+    {
+      "orden": 5,
+      "titulo": "Interpretación",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "En Sab 7–9 la Sabiduría aparece casi como una persona cercana a Dios."
+        },
+        {
+          "tipo": "nota",
+          "texto": "La Tradición cristiana ha visto ahí un eco del Verbo (Jn 1). Es una lectura de la Tradición, no un dogma."
+        }
+      ]
+    },
+    {
+      "orden": 6,
+      "titulo": "Versículo clave",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "Sab 3,1"
+          ]
+        },
+        {
+          "tipo": "nota",
+          "texto": "Dice que las almas de los justos están en manos de Dios. Léelo en tu Biblia."
+        }
+      ]
+    },
+    {
+      "orden": 7,
+      "titulo": "Impacto",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Es uno de los libros que con más claridad habla de la vida de los justos con Dios después de la muerte."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Se lee a menudo en la liturgia por los difuntos."
+        }
+      ]
+    }
+  ],
+  "preguntas_grupo": [
+    "¿Cómo vivirías hoy si de verdad creyeras que tu vida está en manos de Dios?"
+  ],
+  "breve": {
+    "tipo": "Antiguo Testamento · sapiencial · deuterocanónico",
+    "epoca": "Hacia el año 50 a.C., en Alejandría, escrito en griego. La fecha se discute.",
+    "participantes": "Un autor que habla como Salomón, los justos, los impíos y la Sabiduría.",
+    "ensenanzas": [
+      "La sabiduría como don",
+      "Los justos en manos de Dios",
+      "Contra la idolatría"
+    ]
+  },
+  "conexiones": [
+    {
+      "orden": 1,
+      "desde": "Sab 2,12-20",
+      "hasta": "Mt 27,39-43",
+      "tipo": "lo_cumple",
+      "nota": "La tradición cristiana ve en el justo burlado del libro de la Sabiduría una imagen de Cristo en la cruz.",
+      "es_lectura_de_tradicion": true
+    },
+    {
+      "orden": 2,
+      "desde": "Sab 7,25-26",
+      "hasta": "Sir 1,1-10",
+      "tipo": "dice_lo_mismo",
+      "nota": "Los dos textos dicen que la sabiduría viene de Dios. Sabiduría lo dice con imágenes: aliento, luz y espejo de Dios.",
+      "es_lectura_de_tradicion": false,
+      "tema": "la-sabiduria"
+    },
+    {
+      "orden": 3,
+      "desde": "Sab 7,25-26",
+      "hasta": "Hb 1,3",
+      "tipo": "lo_cumple",
+      "nota": "La carta a los Hebreos usa para el Hijo imágenes muy parecidas a las que Sabiduría usa para la Sabiduría: reflejo y resplandor de la gloria de Dios. La tradición cristiana ve ahí a Cristo como la Sabiduría de Dios. Es una lectura de la Tradición, no un dogma.",
+      "es_lectura_de_tradicion": true
+    },
+    {
+      "orden": 4,
+      "desde": "Sab 7,25-27",
+      "hasta": "Jn 1,1-14",
+      "tipo": "lo_cumple",
+      "nota": "Sabiduría dice que la Sabiduría es reflejo de la luz de Dios. Juan dice que el Verbo estaba con Dios, se hizo carne y vimos su gloria. El versículo 27 dice que la Sabiduría entra en las almas santas y las hace amigas de Dios, y Juan dice que el Verbo habitó entre nosotros. La tradición cristiana junta las ideas: lo que Sabiduría anuncia como cercano a Dios, Juan lo ve cumplido en Jesús. Pablo ya llama a Cristo sabiduría de Dios (1 Co 1,24). Es una lectura de la Tradición, no un dogma.",
+      "es_lectura_de_tradicion": true,
+      "tema": "la-sabiduria"
+    },
+    {
+      "orden": 5,
+      "desde": "Sab 9,9",
+      "hasta": "Pr 8,22-31",
+      "tipo": "dice_lo_mismo",
+      "nota": "Los dos libros dicen que la Sabiduría estaba junto a Dios cuando hizo el mundo. Proverbios la muestra como artesana a su lado, y Sabiduría como quien estaba presente mientras él creaba.",
+      "es_lectura_de_tradicion": false,
+      "tema": "la-sabiduria"
+    }
+  ],
+  "camino": [
+    {
+      "orden": 1,
+      "titulo": "Quién lo escribió",
+      "referencias": [
+        "Sab 1–6"
+      ],
+      "idea": "Un autor judío de Alejandría, que habla como si fuera Salomón, escribe para animar a su pueblo a ser fiel.",
+      "pregunta": "¿Qué te ayuda a mantener la fe en un ambiente que piensa distinto?",
+      "oracion": "Señor, mantén firme mi fe."
+    },
+    {
+      "orden": 2,
+      "titulo": "Los justos en manos de Dios",
+      "referencias": [
+        "Sab 3,1-9"
+      ],
+      "idea": "Afirma que las almas de los justos están en manos de Dios.",
+      "pregunta": "¿Qué esperanza te da pensar en tus seres queridos que ya murieron?",
+      "oracion": "Señor, acoge a nuestros difuntos."
+    },
+    {
+      "orden": 3,
+      "titulo": "La Sabiduría, cercana a Dios",
+      "referencias": [
+        "Sab 7–9"
+      ],
+      "idea": "La Sabiduría aparece casi como una persona. La Tradición ve ahí un eco del Verbo.",
+      "pregunta": "¿Qué sabiduría le pides hoy a Dios?",
+      "oracion": "Señor, dame sabiduría para decidir bien."
+    },
+    {
+      "orden": 4,
+      "titulo": "El justo burlado",
+      "referencias": [
+        "Sab 2,12-20"
+      ],
+      "idea": "La Tradición cristiana ve en el justo burlado una imagen de Cristo en la cruz (Mt 27,39-43).",
+      "pregunta": "¿Cuándo has sido burlado por hacer lo correcto?",
+      "oracion": "Señor, dame valor para ser fiel."
+    },
+    {
+      "orden": 5,
+      "titulo": "Dios guía la historia",
+      "referencias": [
+        "Sab 11–19"
+      ],
+      "idea": "Repasa la historia de Israel, sobre todo el Éxodo, para mostrar que Dios cuida de su pueblo.",
+      "pregunta": "¿Dónde has visto la mano de Dios en tu historia?",
+      "oracion": "Señor, gracias por guiar mi vida."
+    }
+  ],
+  "quiz": [
+    {
+      "orden": 1,
+      "enunciado": "¿En qué idioma se escribió Sabiduría?",
+      "opciones": [
+        "Hebreo",
+        "Griego",
+        "Latín",
+        "Arameo"
+      ],
+      "correcta": 1,
+      "explicacion": "En griego. Por eso no está en la Biblia hebrea."
+    },
+    {
+      "orden": 2,
+      "enunciado": "¿Dónde se piensa que se escribió?",
+      "opciones": [
+        "En Roma",
+        "En Babilonia",
+        "En Alejandría, Egipto",
+        "En Jerusalén"
+      ],
+      "correcta": 2,
+      "explicacion": "Probablemente en Alejandría, en la comunidad judía de Egipto."
+    },
+    {
+      "orden": 3,
+      "enunciado": "¿Lo escribió Salomón?",
+      "opciones": [
+        "Sí",
+        "No: habla como si fuera Salomón, pero lo escribió un autor posterior",
+        "Lo escribió Moisés",
+        "Lo escribió Pablo"
+      ],
+      "correcta": 1,
+      "explicacion": "Salomón no lo escribió. El autor habla como si fuera él, para dar peso a su enseñanza."
+    },
+    {
+      "orden": 4,
+      "enunciado": "¿Es un libro deuterocanónico?",
+      "opciones": [
+        "Sí, igual que Eclesiástico",
+        "No, es del Nuevo Testamento",
+        "No, está en la Biblia hebrea"
+      ],
+      "correcta": 0,
+      "explicacion": "Sí. La Biblia católica lo reconoce, pero no está en la Biblia hebrea."
+    },
+    {
+      "orden": 5,
+      "enunciado": "¿Qué afirma el libro sobre los justos?",
+      "opciones": [
+        "Que no tienen recompensa",
+        "Que viven solo en este mundo",
+        "Que están en manos de Dios y su relación con él continúa",
+        "Que serán reyes"
+      ],
+      "correcta": 2,
+      "explicacion": "Sab 3,1-9 dice que los justos están en manos de Dios."
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "slug": "eclesiastes",
+  "subtitulo": "Libro sapiencial · 12 capítulos · también llamado Qohélet",
+  "ficha": [
+    {
+      "orden": 0,
+      "titulo": "Lo encuentras con dos nombres. ¿Por qué?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Eclesiastés es el nombre griego del libro. Qohélet es el nombre hebreo, y es el título de su autor. Quizá significa el que reúne o el que convoca una asamblea."
+        },
+        {
+          "tipo": "nota",
+          "texto": "No lo confundas con Eclesiástico, que es otro libro."
+        }
+      ]
+    },
+    {
+      "orden": 1,
+      "titulo": "¿Quién lo escribió?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "El libro se presenta como obra de Qohélet, hijo de David y rey en Jerusalén, y por eso se pensó en Salomón."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Hoy muchos especialistas piensan que Qohélet es un nombre literario y que lo escribió un maestro de sabiduría."
+        }
+      ]
+    },
+    {
+      "orden": 2,
+      "titulo": "Propósito",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Preguntarse qué sentido tiene todo lo que hacemos en esta vida."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Termina invitando a temer a Dios y a vivir lo que él da."
+        }
+      ]
+    },
+    {
+      "orden": 3,
+      "titulo": "Temas principales",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "Lo pasajero de la vida",
+            "Todo tiene su tiempo",
+            "La riqueza y el trabajo",
+            "La muerte",
+            "Disfrutar de los dones de Dios",
+            "Temer a Dios"
+          ]
+        }
+      ]
+    },
+    {
+      "orden": 4,
+      "titulo": "Estructura del libro",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "**Cap. 1,1-11:** introducción."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 1,12–6,9:** Qohélet investiga la vida."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 6,10–12,14:** sus conclusiones: nadie sabe cuál es el mejor modo de actuar ni qué pasará en el futuro."
+        }
+      ]
+    },
+    {
+      "orden": 5,
+      "titulo": "Interpretación",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "La palabra que suele traducirse vanidad habla de lo que pasa rápido, como un soplo."
+        },
+        {
+          "tipo": "nota",
+          "texto": "El libro no desprecia la vida: invita a recibirla como don de Dios y a no poner el corazón en lo que pasa."
+        }
+      ]
+    },
+    {
+      "orden": 6,
+      "titulo": "Versículo clave",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "Qo 3,1"
+          ]
+        },
+        {
+          "tipo": "nota",
+          "texto": "Dice que todo tiene su tiempo. Léelo en tu Biblia."
+        }
+      ]
+    },
+    {
+      "orden": 7,
+      "titulo": "Impacto",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Ayuda a poner la vida en perspectiva y a recibir con gratitud lo que Dios da."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Algunos lo leen como una respuesta a Proverbios, que dice que al sabio le va bien."
+        }
+      ]
+    }
+  ],
+  "preguntas_grupo": [
+    "¿Qué te preocupa mucho hoy que dentro de un año quizá no importe tanto?"
+  ],
+  "breve": {
+    "tipo": "Antiguo Testamento · sapiencial",
+    "epoca": "Se discute la fecha. La mayoría de especialistas lo ubica después de Salomón.",
+    "participantes": "Qohélet, que enseña, y quien lo escucha.",
+    "ensenanzas": [
+      "Lo pasajero de la vida",
+      "Todo tiene su tiempo",
+      "Recibir la vida como don"
+    ]
+  },
+  "conexiones": [
+    {
+      "orden": 1,
+      "desde": "Qo 1–2",
+      "hasta": "Pr 10,1–22,16",
+      "tipo": "lo_completa",
+      "nota": "Qohélet matiza la idea de que al sabio siempre le va bien.",
+      "es_lectura_de_tradicion": false
+    },
+    {
+      "orden": 2,
+      "desde": "Qo 12,13",
+      "hasta": "Sir 1,16",
+      "tipo": "dice_lo_mismo",
+      "nota": "Los dos libros cierran o abren con la misma idea: temer a Dios.",
+      "es_lectura_de_tradicion": false
+    }
+  ],
+  "camino": [
+    {
+      "orden": 1,
+      "titulo": "La pregunta de Qohélet",
+      "referencias": [
+        "Qo 1,1-11"
+      ],
+      "idea": "El libro empieza preguntando por el sentido de todo lo que hacemos.",
+      "pregunta": "¿Para qué trabajas y te esfuerzas?",
+      "oracion": "Señor, dame sentido en lo que hago."
+    },
+    {
+      "orden": 2,
+      "titulo": "Todo tiene su tiempo",
+      "referencias": [
+        "Qo 3,1"
+      ],
+      "idea": "Hay un tiempo para cada cosa. Aceptarlo da paz.",
+      "pregunta": "¿En qué tiempo de tu vida estás ahora?",
+      "oracion": "Señor, enséñame a vivir cada tiempo contigo."
+    },
+    {
+      "orden": 3,
+      "titulo": "Lo pasajero",
+      "referencias": [
+        "Qo 1,2 (por verificar)"
+      ],
+      "idea": "La palabra que suele traducirse vanidad habla de lo que pasa rápido, como un soplo.",
+      "pregunta": "¿Qué cosa te preocupa mucho y quizá pase pronto?",
+      "oracion": "Señor, que no ponga el corazón en lo que pasa."
+    },
+    {
+      "orden": 4,
+      "titulo": "Recibir la vida como don",
+      "referencias": [
+        "Qo 2–3 (por verificar)"
+      ],
+      "idea": "El libro invita a disfrutar con gratitud lo que Dios da.",
+      "pregunta": "¿Qué don sencillo puedes agradecer hoy?",
+      "oracion": "Señor, gracias por lo que me das cada día."
+    },
+    {
+      "orden": 5,
+      "titulo": "Temer a Dios",
+      "referencias": [
+        "Qo 12,13"
+      ],
+      "idea": "La conclusión del libro invita a temer a Dios, es decir, a vivir con respeto y confianza.",
+      "pregunta": "¿Qué es lo esencial para ti?",
+      "oracion": "Señor, que lo esencial sea buscarte a ti."
+    }
+  ],
+  "quiz": [
+    {
+      "orden": 1,
+      "enunciado": "¿Cuál es el nombre hebreo del libro?",
+      "opciones": [
+        "Qohélet",
+        "Tehilim",
+        "Sirácida",
+        "Mishlé"
+      ],
+      "correcta": 0,
+      "explicacion": "Qohélet es el nombre hebreo del libro y de su autor."
+    },
+    {
+      "orden": 2,
+      "enunciado": "Eclesiastés y Eclesiástico son...",
+      "opciones": [
+        "El mismo libro",
+        "Dos libros distintos",
+        "Uno del Nuevo Testamento"
+      ],
+      "correcta": 1,
+      "explicacion": "Son dos libros distintos de sabiduría. Los nombres se parecen y se confunden."
+    },
+    {
+      "orden": 3,
+      "enunciado": "¿Qué pregunta se hace el libro?",
+      "opciones": [
+        "Cómo construir el Templo",
+        "Cuándo termina el exilio",
+        "Qué sentido tiene todo lo que hacemos en la vida",
+        "Quién será el Mesías"
+      ],
+      "correcta": 2,
+      "explicacion": "Se pregunta por el sentido de lo que hacemos bajo el sol."
+    },
+    {
+      "orden": 4,
+      "enunciado": "¿Qué dice Qo 3,1?",
+      "opciones": [
+        "Que todo tiene su tiempo",
+        "Que hay que construir un templo",
+        "Que todos los reyes caerán",
+        "Que no hay que trabajar"
+      ],
+      "correcta": 0,
+      "explicacion": "Dice que todo tiene su tiempo."
+    },
+    {
+      "orden": 5,
+      "enunciado": "¿A quién atribuye la tradición el libro?",
+      "opciones": [
+        "A Pablo",
+        "A Isaías",
+        "A Salomón",
+        "A Pedro"
+      ],
+      "correcta": 2,
+      "explicacion": "A Salomón, porque se presenta como hijo de David y rey en Jerusalén. Muchos especialistas piensan que lo escribió un maestro posterior."
+    }
+  ]
+}

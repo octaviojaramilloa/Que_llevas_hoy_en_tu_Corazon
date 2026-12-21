@@ -1,0 +1,737 @@
+[
+  {
+    "id": 1,
+    "slug": "genesis",
+    "nombre": "Génesis",
+    "abreviatura": "Gn",
+    "grupo": "pentateuco",
+    "es_deuterocanonico": false,
+    "capitulos": 50,
+    "testamento": "AT"
+  },
+  {
+    "id": 2,
+    "slug": "exodo",
+    "nombre": "Éxodo",
+    "abreviatura": "Ex",
+    "grupo": "pentateuco",
+    "es_deuterocanonico": false,
+    "capitulos": 40,
+    "testamento": "AT"
+  },
+  {
+    "id": 3,
+    "slug": "levitico",
+    "nombre": "Levítico",
+    "abreviatura": "Lv",
+    "grupo": "pentateuco",
+    "es_deuterocanonico": false,
+    "capitulos": 27,
+    "testamento": "AT"
+  },
+  {
+    "id": 4,
+    "slug": "numeros",
+    "nombre": "Números",
+    "abreviatura": "Nm",
+    "grupo": "pentateuco",
+    "es_deuterocanonico": false,
+    "capitulos": 36,
+    "testamento": "AT"
+  },
+  {
+    "id": 5,
+    "slug": "deuteronomio",
+    "nombre": "Deuteronomio",
+    "abreviatura": "Dt",
+    "grupo": "pentateuco",
+    "es_deuterocanonico": false,
+    "capitulos": 34,
+    "testamento": "AT"
+  },
+  {
+    "id": 6,
+    "slug": "josue",
+    "nombre": "Josué",
+    "abreviatura": "Jos",
+    "grupo": "historicos",
+    "es_deuterocanonico": false,
+    "capitulos": 24,
+    "testamento": "AT"
+  },
+  {
+    "id": 7,
+    "slug": "jueces",
+    "nombre": "Jueces",
+    "abreviatura": "Jue",
+    "grupo": "historicos",
+    "es_deuterocanonico": false,
+    "capitulos": 21,
+    "testamento": "AT"
+  },
+  {
+    "id": 8,
+    "slug": "rut",
+    "nombre": "Rut",
+    "abreviatura": "Rut",
+    "grupo": "historicos",
+    "es_deuterocanonico": false,
+    "capitulos": 4,
+    "testamento": "AT"
+  },
+  {
+    "id": 9,
+    "slug": "1-samuel",
+    "nombre": "1 Samuel",
+    "abreviatura": "1 Sam",
+    "grupo": "historicos",
+    "es_deuterocanonico": false,
+    "capitulos": 31,
+    "testamento": "AT"
+  },
+  {
+    "id": 10,
+    "slug": "2-samuel",
+    "nombre": "2 Samuel",
+    "abreviatura": "2 Sam",
+    "grupo": "historicos",
+    "es_deuterocanonico": false,
+    "capitulos": 24,
+    "testamento": "AT"
+  },
+  {
+    "id": 11,
+    "slug": "1-reyes",
+    "nombre": "1 Reyes",
+    "abreviatura": "1 Re",
+    "grupo": "historicos",
+    "es_deuterocanonico": false,
+    "capitulos": 22,
+    "testamento": "AT"
+  },
+  {
+    "id": 12,
+    "slug": "2-reyes",
+    "nombre": "2 Reyes",
+    "abreviatura": "2 Re",
+    "grupo": "historicos",
+    "es_deuterocanonico": false,
+    "capitulos": 25,
+    "testamento": "AT"
+  },
+  {
+    "id": 13,
+    "slug": "1-cronicas",
+    "nombre": "1 Crónicas",
+    "abreviatura": "1 Cro",
+    "grupo": "historicos",
+    "es_deuterocanonico": false,
+    "capitulos": 29,
+    "testamento": "AT"
+  },
+  {
+    "id": 14,
+    "slug": "2-cronicas",
+    "nombre": "2 Crónicas",
+    "abreviatura": "2 Cro",
+    "grupo": "historicos",
+    "es_deuterocanonico": false,
+    "capitulos": 36,
+    "testamento": "AT"
+  },
+  {
+    "id": 15,
+    "slug": "esdras",
+    "nombre": "Esdras",
+    "abreviatura": "Esd",
+    "grupo": "historicos",
+    "es_deuterocanonico": false,
+    "capitulos": 10,
+    "testamento": "AT"
+  },
+  {
+    "id": 16,
+    "slug": "nehemias",
+    "nombre": "Nehemías",
+    "abreviatura": "Neh",
+    "grupo": "historicos",
+    "es_deuterocanonico": false,
+    "capitulos": 13,
+    "testamento": "AT"
+  },
+  {
+    "id": 17,
+    "slug": "tobias",
+    "nombre": "Tobías",
+    "abreviatura": "Tob",
+    "testamento": "AT",
+    "grupo": "historicos",
+    "es_deuterocanonico": true,
+    "capitulos": 14
+  },
+  {
+    "id": 18,
+    "slug": "judit",
+    "nombre": "Judit",
+    "abreviatura": "Jdt",
+    "testamento": "AT",
+    "grupo": "historicos",
+    "es_deuterocanonico": true,
+    "capitulos": 16
+  },
+  {
+    "id": 19,
+    "slug": "ester",
+    "nombre": "Ester",
+    "abreviatura": "Est",
+    "grupo": "historicos",
+    "es_deuterocanonico": false,
+    "capitulos": 10,
+    "nota_numeracion": "El libro de Ester tiene partes escritas en griego. Unas Biblias las ponen dentro de los 10 capítulos (con letras) y otras al final, como capítulos 11 a 16.",
+    "testamento": "AT"
+  },
+  {
+    "id": 20,
+    "slug": "1-macabeos",
+    "nombre": "1 Macabeos",
+    "abreviatura": "1 Mac",
+    "testamento": "AT",
+    "grupo": "historicos",
+    "es_deuterocanonico": true,
+    "capitulos": 16
+  },
+  {
+    "id": 21,
+    "slug": "2-macabeos",
+    "nombre": "2 Macabeos",
+    "abreviatura": "2 Mac",
+    "testamento": "AT",
+    "grupo": "historicos",
+    "es_deuterocanonico": true,
+    "capitulos": 15
+  },
+  {
+    "id": 22,
+    "slug": "job",
+    "nombre": "Job",
+    "abreviatura": "Job",
+    "grupo": "sapienciales",
+    "es_deuterocanonico": false,
+    "capitulos": 42,
+    "testamento": "AT"
+  },
+  {
+    "id": 23,
+    "slug": "salmos",
+    "nombre": "Salmos",
+    "abreviatura": "Sal",
+    "grupo": "sapienciales",
+    "es_deuterocanonico": false,
+    "capitulos": 150,
+    "nota_numeracion": "La numeración de los salmos cambia según la Biblia. La hebrea (la de la mayoría de Biblias de hoy) va casi siempre un número por delante de la griega, que siguió la Vulgata. Por ejemplo, el salmo 23 hebreo es el 22 griego.",
+    "testamento": "AT"
+  },
+  {
+    "id": 24,
+    "slug": "proverbios",
+    "nombre": "Proverbios",
+    "abreviatura": "Pr",
+    "grupo": "sapienciales",
+    "es_deuterocanonico": false,
+    "capitulos": 31,
+    "testamento": "AT"
+  },
+  {
+    "id": 25,
+    "slug": "eclesiastes",
+    "nombre": "Eclesiastés",
+    "abreviatura": "Qo",
+    "grupo": "sapienciales",
+    "es_deuterocanonico": false,
+    "capitulos": 12,
+    "testamento": "AT"
+  },
+  {
+    "id": 26,
+    "slug": "cantar",
+    "nombre": "Cantar de los Cantares",
+    "abreviatura": "Ct",
+    "grupo": "sapienciales",
+    "es_deuterocanonico": false,
+    "capitulos": 8,
+    "testamento": "AT"
+  },
+  {
+    "id": 27,
+    "slug": "sabiduria",
+    "nombre": "Sabiduría",
+    "abreviatura": "Sab",
+    "testamento": "AT",
+    "grupo": "sapienciales",
+    "es_deuterocanonico": true,
+    "capitulos": 19
+  },
+  {
+    "id": 28,
+    "slug": "eclesiastico",
+    "nombre": "Eclesiástico (Sirácida)",
+    "abreviatura": "Sir",
+    "testamento": "AT",
+    "grupo": "sapienciales",
+    "es_deuterocanonico": true,
+    "capitulos": 51
+  },
+  {
+    "id": 29,
+    "slug": "isaias",
+    "nombre": "Isaías",
+    "abreviatura": "Is",
+    "grupo": "profeticos",
+    "es_deuterocanonico": false,
+    "capitulos": 66,
+    "testamento": "AT"
+  },
+  {
+    "id": 30,
+    "slug": "jeremias",
+    "nombre": "Jeremías",
+    "abreviatura": "Jer",
+    "grupo": "profeticos",
+    "es_deuterocanonico": false,
+    "capitulos": 52,
+    "testamento": "AT"
+  },
+  {
+    "id": 31,
+    "slug": "lamentaciones",
+    "nombre": "Lamentaciones",
+    "abreviatura": "Lam",
+    "grupo": "profeticos",
+    "es_deuterocanonico": false,
+    "capitulos": 5,
+    "testamento": "AT"
+  },
+  {
+    "id": 32,
+    "slug": "baruc",
+    "nombre": "Baruc",
+    "abreviatura": "Bar",
+    "testamento": "AT",
+    "grupo": "profeticos",
+    "es_deuterocanonico": true,
+    "capitulos": 6
+  },
+  {
+    "id": 33,
+    "slug": "ezequiel",
+    "nombre": "Ezequiel",
+    "abreviatura": "Ez",
+    "grupo": "profeticos",
+    "es_deuterocanonico": false,
+    "capitulos": 48,
+    "testamento": "AT"
+  },
+  {
+    "id": 34,
+    "slug": "daniel",
+    "nombre": "Daniel",
+    "abreviatura": "Dn",
+    "grupo": "profeticos",
+    "es_deuterocanonico": false,
+    "capitulos": 14,
+    "nota_numeracion": "Daniel incluye partes escritas en griego (por ejemplo, la historia de Susana y la de Bel y el dragón, en los capítulos 13 y 14).",
+    "testamento": "AT"
+  },
+  {
+    "id": 35,
+    "slug": "oseas",
+    "nombre": "Oseas",
+    "abreviatura": "Os",
+    "grupo": "profeticos",
+    "es_deuterocanonico": false,
+    "capitulos": 14,
+    "testamento": "AT"
+  },
+  {
+    "id": 36,
+    "slug": "joel",
+    "nombre": "Joel",
+    "abreviatura": "Jl",
+    "grupo": "profeticos",
+    "es_deuterocanonico": false,
+    "capitulos": 4,
+    "nota_numeracion": "Joel tiene 4 capítulos en unas Biblias y 3 en otras: cambia la división, no el texto.",
+    "testamento": "AT"
+  },
+  {
+    "id": 37,
+    "slug": "amos",
+    "nombre": "Amós",
+    "abreviatura": "Am",
+    "grupo": "profeticos",
+    "es_deuterocanonico": false,
+    "capitulos": 9,
+    "testamento": "AT"
+  },
+  {
+    "id": 38,
+    "slug": "abdias",
+    "nombre": "Abdías",
+    "abreviatura": "Abd",
+    "grupo": "profeticos",
+    "es_deuterocanonico": false,
+    "capitulos": 1,
+    "testamento": "AT"
+  },
+  {
+    "id": 39,
+    "slug": "jonas",
+    "nombre": "Jonás",
+    "abreviatura": "Jon",
+    "grupo": "profeticos",
+    "es_deuterocanonico": false,
+    "capitulos": 4,
+    "testamento": "AT"
+  },
+  {
+    "id": 40,
+    "slug": "miqueas",
+    "nombre": "Miqueas",
+    "abreviatura": "Miq",
+    "grupo": "profeticos",
+    "es_deuterocanonico": false,
+    "capitulos": 7,
+    "testamento": "AT"
+  },
+  {
+    "id": 41,
+    "slug": "nahum",
+    "nombre": "Nahúm",
+    "abreviatura": "Nah",
+    "grupo": "profeticos",
+    "es_deuterocanonico": false,
+    "capitulos": 3,
+    "testamento": "AT"
+  },
+  {
+    "id": 42,
+    "slug": "habacuc",
+    "nombre": "Habacuc",
+    "abreviatura": "Hab",
+    "grupo": "profeticos",
+    "es_deuterocanonico": false,
+    "capitulos": 3,
+    "testamento": "AT"
+  },
+  {
+    "id": 43,
+    "slug": "sofonias",
+    "nombre": "Sofonías",
+    "abreviatura": "Sof",
+    "grupo": "profeticos",
+    "es_deuterocanonico": false,
+    "capitulos": 3,
+    "testamento": "AT"
+  },
+  {
+    "id": 44,
+    "slug": "ageo",
+    "nombre": "Ageo",
+    "abreviatura": "Ag",
+    "grupo": "profeticos",
+    "es_deuterocanonico": false,
+    "capitulos": 2,
+    "testamento": "AT"
+  },
+  {
+    "id": 45,
+    "slug": "zacarias",
+    "nombre": "Zacarías",
+    "abreviatura": "Zac",
+    "grupo": "profeticos",
+    "es_deuterocanonico": false,
+    "capitulos": 14,
+    "testamento": "AT"
+  },
+  {
+    "id": 46,
+    "slug": "malaquias",
+    "nombre": "Malaquías",
+    "abreviatura": "Mal",
+    "grupo": "profeticos",
+    "es_deuterocanonico": false,
+    "capitulos": 3,
+    "nota_numeracion": "Malaquías tiene 3 capítulos en unas Biblias y 4 en otras: cambia la división, no el texto.",
+    "testamento": "AT"
+  },
+  {
+    "id": 47,
+    "slug": "mateo",
+    "nombre": "Mateo",
+    "abreviatura": "Mt",
+    "grupo": "evangelios",
+    "es_deuterocanonico": false,
+    "capitulos": 28,
+    "testamento": "NT"
+  },
+  {
+    "id": 48,
+    "slug": "marcos",
+    "nombre": "Marcos",
+    "abreviatura": "Mc",
+    "grupo": "evangelios",
+    "es_deuterocanonico": false,
+    "capitulos": 16,
+    "testamento": "NT"
+  },
+  {
+    "id": 49,
+    "slug": "lucas",
+    "nombre": "Lucas",
+    "abreviatura": "Lc",
+    "grupo": "evangelios",
+    "es_deuterocanonico": false,
+    "capitulos": 24,
+    "testamento": "NT"
+  },
+  {
+    "id": 50,
+    "slug": "juan",
+    "nombre": "Juan",
+    "abreviatura": "Jn",
+    "grupo": "evangelios",
+    "es_deuterocanonico": false,
+    "capitulos": 21,
+    "testamento": "NT"
+  },
+  {
+    "id": 51,
+    "slug": "hechos",
+    "nombre": "Hechos de los Apóstoles",
+    "abreviatura": "Hch",
+    "grupo": "hechos",
+    "es_deuterocanonico": false,
+    "capitulos": 28,
+    "testamento": "NT"
+  },
+  {
+    "id": 52,
+    "slug": "romanos",
+    "nombre": "Romanos",
+    "abreviatura": "Rom",
+    "grupo": "cartas",
+    "es_deuterocanonico": false,
+    "capitulos": 16,
+    "testamento": "NT"
+  },
+  {
+    "id": 53,
+    "slug": "1-corintios",
+    "nombre": "1 Corintios",
+    "abreviatura": "1 Co",
+    "grupo": "cartas",
+    "es_deuterocanonico": false,
+    "capitulos": 16,
+    "testamento": "NT"
+  },
+  {
+    "id": 54,
+    "slug": "2-corintios",
+    "nombre": "2 Corintios",
+    "abreviatura": "2 Co",
+    "grupo": "cartas",
+    "es_deuterocanonico": false,
+    "capitulos": 13,
+    "testamento": "NT"
+  },
+  {
+    "id": 55,
+    "slug": "galatas",
+    "nombre": "Gálatas",
+    "abreviatura": "Gal",
+    "grupo": "cartas",
+    "es_deuterocanonico": false,
+    "capitulos": 6,
+    "testamento": "NT"
+  },
+  {
+    "id": 56,
+    "slug": "efesios",
+    "nombre": "Efesios",
+    "abreviatura": "Ef",
+    "grupo": "cartas",
+    "es_deuterocanonico": false,
+    "capitulos": 6,
+    "testamento": "NT"
+  },
+  {
+    "id": 57,
+    "slug": "filipenses",
+    "nombre": "Filipenses",
+    "abreviatura": "Flp",
+    "grupo": "cartas",
+    "es_deuterocanonico": false,
+    "capitulos": 4,
+    "testamento": "NT"
+  },
+  {
+    "id": 58,
+    "slug": "colosenses",
+    "nombre": "Colosenses",
+    "abreviatura": "Col",
+    "grupo": "cartas",
+    "es_deuterocanonico": false,
+    "capitulos": 4,
+    "testamento": "NT"
+  },
+  {
+    "id": 59,
+    "slug": "1-tesalonicenses",
+    "nombre": "1 Tesalonicenses",
+    "abreviatura": "1 Tes",
+    "grupo": "cartas",
+    "es_deuterocanonico": false,
+    "capitulos": 5,
+    "testamento": "NT"
+  },
+  {
+    "id": 60,
+    "slug": "2-tesalonicenses",
+    "nombre": "2 Tesalonicenses",
+    "abreviatura": "2 Tes",
+    "grupo": "cartas",
+    "es_deuterocanonico": false,
+    "capitulos": 3,
+    "testamento": "NT"
+  },
+  {
+    "id": 61,
+    "slug": "1-timoteo",
+    "nombre": "1 Timoteo",
+    "abreviatura": "1 Tim",
+    "grupo": "cartas",
+    "es_deuterocanonico": false,
+    "capitulos": 6,
+    "testamento": "NT"
+  },
+  {
+    "id": 62,
+    "slug": "2-timoteo",
+    "nombre": "2 Timoteo",
+    "abreviatura": "2 Tim",
+    "grupo": "cartas",
+    "es_deuterocanonico": false,
+    "capitulos": 4,
+    "testamento": "NT"
+  },
+  {
+    "id": 63,
+    "slug": "tito",
+    "nombre": "Tito",
+    "abreviatura": "Tit",
+    "grupo": "cartas",
+    "es_deuterocanonico": false,
+    "capitulos": 3,
+    "testamento": "NT"
+  },
+  {
+    "id": 64,
+    "slug": "filemon",
+    "nombre": "Filemón",
+    "abreviatura": "Flm",
+    "grupo": "cartas",
+    "es_deuterocanonico": false,
+    "capitulos": 1,
+    "testamento": "NT"
+  },
+  {
+    "id": 65,
+    "slug": "hebreos",
+    "nombre": "Hebreos",
+    "abreviatura": "Hb",
+    "grupo": "cartas",
+    "es_deuterocanonico": false,
+    "capitulos": 13,
+    "testamento": "NT"
+  },
+  {
+    "id": 66,
+    "slug": "santiago",
+    "nombre": "Santiago",
+    "abreviatura": "Sant",
+    "grupo": "cartas",
+    "es_deuterocanonico": false,
+    "capitulos": 5,
+    "testamento": "NT"
+  },
+  {
+    "id": 67,
+    "slug": "1-pedro",
+    "nombre": "1 Pedro",
+    "abreviatura": "1 Pe",
+    "grupo": "cartas",
+    "es_deuterocanonico": false,
+    "capitulos": 5,
+    "testamento": "NT"
+  },
+  {
+    "id": 68,
+    "slug": "2-pedro",
+    "nombre": "2 Pedro",
+    "abreviatura": "2 Pe",
+    "grupo": "cartas",
+    "es_deuterocanonico": false,
+    "capitulos": 3,
+    "testamento": "NT"
+  },
+  {
+    "id": 69,
+    "slug": "1-juan",
+    "nombre": "1 Juan",
+    "abreviatura": "1 Jn",
+    "grupo": "cartas",
+    "es_deuterocanonico": false,
+    "capitulos": 5,
+    "testamento": "NT"
+  },
+  {
+    "id": 70,
+    "slug": "2-juan",
+    "nombre": "2 Juan",
+    "abreviatura": "2 Jn",
+    "grupo": "cartas",
+    "es_deuterocanonico": false,
+    "capitulos": 1,
+    "testamento": "NT"
+  },
+  {
+    "id": 71,
+    "slug": "3-juan",
+    "nombre": "3 Juan",
+    "abreviatura": "3 Jn",
+    "grupo": "cartas",
+    "es_deuterocanonico": false,
+    "capitulos": 1,
+    "testamento": "NT"
+  },
+  {
+    "id": 72,
+    "slug": "judas",
+    "nombre": "Judas",
+    "abreviatura": "Jds",
+    "grupo": "cartas",
+    "es_deuterocanonico": false,
+    "capitulos": 1,
+    "testamento": "NT"
+  },
+  {
+    "id": 73,
+    "slug": "apocalipsis",
+    "nombre": "Apocalipsis",
+    "abreviatura": "Ap",
+    "grupo": "apocalipsis",
+    "es_deuterocanonico": false,
+    "capitulos": 22,
+    "testamento": "NT"
+  }
+]

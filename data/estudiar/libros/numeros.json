@@ -1,0 +1,276 @@
+{
+  "slug": "numeros",
+  "subtitulo": "Pentateuco · 36 capítulos",
+  "ficha": [
+    {
+      "orden": 0,
+      "titulo": "Lo encuentras con dos nombres. ¿Por qué?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "En hebreo se llama Bemidbar, que significa en el desierto. El nombre Números viene de la traducción griega y se debe a los censos del libro."
+        }
+      ]
+    },
+    {
+      "orden": 1,
+      "titulo": "¿Quién lo escribió?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "La tradición lo atribuye a Moisés."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Hoy muchos especialistas piensan que se formó con varias tradiciones, igual que el resto del Pentateuco."
+        }
+      ]
+    },
+    {
+      "orden": 2,
+      "titulo": "Propósito",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Contar la marcha de Israel desde el Sinaí hasta la puerta de la tierra prometida."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Muestra la fidelidad de Dios y las infidelidades del pueblo."
+        }
+      ]
+    },
+    {
+      "orden": 3,
+      "titulo": "Temas principales",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "El desierto",
+            "Las quejas del pueblo",
+            "La fidelidad de Dios",
+            "El liderazgo de Moisés",
+            "La bendición",
+            "La entrada a la tierra"
+          ]
+        }
+      ]
+    },
+    {
+      "orden": 4,
+      "titulo": "Estructura del libro",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "**Cap. 1,1–10,10:** Israel acampa en el Sinaí."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 10,11–21:** de Sinaí a las llanuras de Moab."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 22–36:** el campamento en Moab, antes de entrar en Canaán."
+        }
+      ]
+    },
+    {
+      "orden": 5,
+      "titulo": "Interpretación",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "El desierto es lugar de prueba y también de encuentro con Dios."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Pablo lee el camino del desierto como una advertencia para los cristianos (1 Co 10)."
+        }
+      ]
+    },
+    {
+      "orden": 6,
+      "titulo": "Versículo clave",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "Nm 6,24-26"
+          ]
+        },
+        {
+          "tipo": "nota",
+          "texto": "Léelo en tu Biblia."
+        }
+      ]
+    },
+    {
+      "orden": 7,
+      "titulo": "Impacto",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "La bendición de Nm 6 se usa mucho en la liturgia."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Jesús habla de la serpiente de bronce de este libro cuando habla de su cruz (Jn 3,14)."
+        }
+      ]
+    }
+  ],
+  "preguntas_grupo": [
+    "¿En qué momento de tu vida has sentido que estabas en el desierto? ¿Qué te sostuvo?"
+  ],
+  "breve": {
+    "tipo": "Antiguo Testamento · Pentateuco (la Ley)",
+    "epoca": "Cuenta casi cuarenta años en el desierto, entre el Sinaí y las llanuras de Moab.",
+    "participantes": "Moisés, Arón, Miriam, Josué, Caleb, Balaam y el pueblo.",
+    "ensenanzas": [
+      "El desierto",
+      "La fidelidad de Dios",
+      "La bendición"
+    ]
+  },
+  "conexiones": [
+    {
+      "orden": 1,
+      "desde": "Nm 20,11",
+      "hasta": "1 Co 10,4",
+      "tipo": "lo_cumple",
+      "nota": "Pablo ve en la roca del desierto una imagen de Cristo. Es una lectura de la Tradición.",
+      "es_lectura_de_tradicion": true
+    },
+    {
+      "orden": 2,
+      "desde": "Nm 21,8",
+      "hasta": "Jn 3,14",
+      "tipo": "lo_cumple",
+      "nota": "Jesús mismo compara su cruz con la serpiente levantada.",
+      "es_lectura_de_tradicion": true
+    },
+    {
+      "orden": 3,
+      "desde": "Nm 24,17",
+      "hasta": "Mt 2,2",
+      "tipo": "lo_completa",
+      "nota": "La Tradición une la estrella que anuncia Balaam con la estrella que ven los magos. Es una lectura de la Tradición.",
+      "es_lectura_de_tradicion": true
+    }
+  ],
+  "camino": [
+    {
+      "orden": 1,
+      "titulo": "El censo",
+      "referencias": [
+        "Nm 1"
+      ],
+      "idea": "Dios organiza al pueblo en el Sinaí y lo cuenta tribu por tribu.",
+      "pregunta": "¿Sabes de dónde viene tu familia?",
+      "oracion": "Señor, gracias por mi familia."
+    },
+    {
+      "orden": 2,
+      "titulo": "La bendición",
+      "referencias": [
+        "Nm 6,24-26"
+      ],
+      "idea": "Una bendición que los sacerdotes daban al pueblo y que aún se usa.",
+      "pregunta": "¿A quién quieres bendecir hoy?",
+      "oracion": "Señor, bendice a mi familia."
+    },
+    {
+      "orden": 3,
+      "titulo": "Las quejas en el desierto",
+      "referencias": [
+        "Nm 11 (por verificar)"
+      ],
+      "idea": "El pueblo se queja y añora Egipto. El desierto prueba su confianza.",
+      "pregunta": "¿De qué te quejas más?",
+      "oracion": "Señor, enséñame a confiar."
+    },
+    {
+      "orden": 4,
+      "titulo": "La serpiente de bronce",
+      "referencias": [
+        "Nm 21,4-9"
+      ],
+      "idea": "Quien mira la serpiente levantada queda con vida. Jesús lo compara con su cruz (Jn 3,14).",
+      "pregunta": "¿Qué mirada necesitas levantar hacia Dios?",
+      "oracion": "Señor, que yo mire a tu Hijo."
+    },
+    {
+      "orden": 5,
+      "titulo": "Balaam",
+      "referencias": [
+        "Nm 22–24"
+      ],
+      "idea": "Balaam quiere maldecir a Israel y termina bendiciendo.",
+      "pregunta": "¿Qué bendición te ha llegado sin buscarla?",
+      "oracion": "Señor, gracias por tus bendiciones."
+    }
+  ],
+  "quiz": [
+    {
+      "orden": 1,
+      "enunciado": "¿Qué significa Bemidbar?",
+      "opciones": [
+        "En el desierto",
+        "En el principio",
+        "Palabras",
+        "Y llamó"
+      ],
+      "correcta": 0,
+      "explicacion": "Es el nombre hebreo del libro y quiere decir en el desierto."
+    },
+    {
+      "orden": 2,
+      "enunciado": "¿Por qué se llama Números?",
+      "opciones": [
+        "Por los censos del pueblo",
+        "Por la cantidad de leyes",
+        "Por los años de Moisés",
+        "Por los hijos de Jacob"
+      ],
+      "correcta": 0,
+      "explicacion": "El nombre viene de la traducción griega y se debe a los censos."
+    },
+    {
+      "orden": 3,
+      "enunciado": "¿Qué le pasa a Balaam cuando intenta maldecir a Israel?",
+      "opciones": [
+        "Lo maldice",
+        "Termina bendiciéndolo",
+        "Huye",
+        "Muere"
+      ],
+      "correcta": 1,
+      "explicacion": "De su boca salen bendiciones, no maldiciones (Nm 23–24)."
+    },
+    {
+      "orden": 4,
+      "enunciado": "¿Qué objeto de Nm 21 menciona Jesús en Jn 3,14?",
+      "opciones": [
+        "El arca",
+        "El becerro de oro",
+        "La serpiente levantada",
+        "El maná"
+      ],
+      "correcta": 2,
+      "explicacion": "Jesús compara su cruz con la serpiente que Moisés levantó."
+    },
+    {
+      "orden": 5,
+      "enunciado": "¿Dónde termina el libro?",
+      "opciones": [
+        "En el Sinaí",
+        "En las llanuras de Moab, a la puerta de la tierra prometida",
+        "En Egipto",
+        "En Jerusalén"
+      ],
+      "correcta": 1,
+      "explicacion": "En las llanuras de Moab, antes de entrar en Canaán."
+    }
+  ]
+}

@@ -12,7 +12,8 @@
     "format:check": "prettier --check .",
     "typecheck": "next typegen && tsc --noEmit",
     "test": "vitest run",
-    "chequeo": "node scripts/chequeo.mjs"
+    "chequeo": "node scripts/chequeo.mjs",
+    "sembrar": "node --env-file=.env scripts/estudiar/sembrar.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.23.0",

@@ -1,0 +1,283 @@
+{
+  "slug": "deuteronomio",
+  "subtitulo": "Pentateuco · 34 capítulos",
+  "ficha": [
+    {
+      "orden": 0,
+      "titulo": "Lo encuentras con dos nombres. ¿Por qué?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "En hebreo se llama Debarim, que significa palabras. El nombre Deuteronomio viene del griego y quiere decir segunda ley o repetición de la ley."
+        }
+      ]
+    },
+    {
+      "orden": 1,
+      "titulo": "¿Quién lo escribió?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "La tradición lo atribuye a Moisés, y el libro presenta sus últimos discursos."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Hoy muchos especialistas piensan que se formó con el tiempo, a partir de tradiciones de Israel."
+        }
+      ]
+    },
+    {
+      "orden": 2,
+      "titulo": "Propósito",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Renovar la alianza con Dios antes de entrar a la tierra prometida."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Moisés llama al pueblo a recordar, a amar a Dios y a cumplir su Ley."
+        }
+      ]
+    },
+    {
+      "orden": 3,
+      "titulo": "Temas principales",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "Amar a Dios con todo el corazón",
+            "La alianza",
+            "Recordar",
+            "Elegir la vida",
+            "Cuidar a los pobres"
+          ]
+        }
+      ]
+    },
+    {
+      "orden": 4,
+      "titulo": "Estructura del libro",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "**Cap. 1,1–4,43:** primer discurso de Moisés: recuerda la historia."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 4,44–11:** la alianza y los mandamientos."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 12–28:** el código deuteronómico: leyes para la vida en la tierra."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 29–33:** tercer discurso: el pueblo renueva la alianza."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 34:** la muerte de Moisés."
+        }
+      ]
+    },
+    {
+      "orden": 5,
+      "titulo": "Interpretación",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Dt 6,4-5, la oración llamada Shemá, es el centro del libro: amar a Dios con todo el corazón."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Jesús la llama el primer mandamiento (Mt 22,37)."
+        }
+      ]
+    },
+    {
+      "orden": 6,
+      "titulo": "Versículo clave",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "Dt 6,4-5"
+          ]
+        },
+        {
+          "tipo": "nota",
+          "texto": "Léelo en tu Biblia."
+        }
+      ]
+    },
+    {
+      "orden": 7,
+      "titulo": "Impacto",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Es uno de los libros que más cita el Nuevo Testamento."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Cuando Jesús es tentado en el desierto, responde con tres citas de Deuteronomio (Mt 4)."
+        }
+      ]
+    }
+  ],
+  "preguntas_grupo": [
+    "¿Qué te ayuda a recordar lo que Dios ha hecho por ti y por tu familia?"
+  ],
+  "breve": {
+    "tipo": "Antiguo Testamento · Pentateuco (la Ley)",
+    "epoca": "Moisés habla en las llanuras de Moab, justo antes de que el pueblo entre en la tierra.",
+    "participantes": "Moisés, Josué y el pueblo de Israel.",
+    "ensenanzas": [
+      "Amar a Dios",
+      "Recordar la alianza",
+      "Elegir la vida"
+    ]
+  },
+  "conexiones": [
+    {
+      "orden": 1,
+      "desde": "Dt 6,4-5",
+      "hasta": "Mt 22,37",
+      "tipo": "dice_lo_mismo",
+      "nota": "Jesús cita el Shemá como el mayor mandamiento.",
+      "es_lectura_de_tradicion": false
+    },
+    {
+      "orden": 2,
+      "desde": "Dt 8,3",
+      "hasta": "Mt 4,4",
+      "tipo": "dice_lo_mismo",
+      "nota": "Jesús responde al tentador con este versículo de Deuteronomio.",
+      "es_lectura_de_tradicion": false
+    },
+    {
+      "orden": 3,
+      "desde": "Dt 18,15",
+      "hasta": "Hch 3,22",
+      "tipo": "lo_cumple",
+      "nota": "Pedro aplica la promesa de un profeta como Moisés a Jesús.",
+      "es_lectura_de_tradicion": true
+    }
+  ],
+  "camino": [
+    {
+      "orden": 1,
+      "titulo": "Escucha, Israel",
+      "referencias": [
+        "Dt 6,4-9"
+      ],
+      "idea": "El Shemá llama a amar a Dios con todo el corazón y a transmitirlo en casa.",
+      "pregunta": "¿Cómo enseñas la fe en tu familia?",
+      "oracion": "Señor, que te ame con todo mi ser."
+    },
+    {
+      "orden": 2,
+      "titulo": "No solo de pan",
+      "referencias": [
+        "Dt 8,3"
+      ],
+      "idea": "El pueblo aprende en el desierto que vive de la Palabra de Dios. Jesús lo cita (Mt 4,4).",
+      "pregunta": "¿Qué palabra te alimenta?",
+      "oracion": "Señor, aliméntame con tu Palabra."
+    },
+    {
+      "orden": 3,
+      "titulo": "Recordar",
+      "referencias": [
+        "Dt 8 (por verificar)"
+      ],
+      "idea": "Moisés pide recordar el camino que Dios hizo con el pueblo.",
+      "pregunta": "¿Qué recuerdas con gratitud?",
+      "oracion": "Señor, que no olvide tus beneficios."
+    },
+    {
+      "orden": 4,
+      "titulo": "Elegir la vida",
+      "referencias": [
+        "Dt 30,19 (por verificar)"
+      ],
+      "idea": "Moisés pone ante el pueblo la vida y la muerte y los invita a elegir la vida.",
+      "pregunta": "¿Qué elección tienes hoy?",
+      "oracion": "Señor, ayúdame a elegir la vida."
+    },
+    {
+      "orden": 5,
+      "titulo": "La muerte de Moisés",
+      "referencias": [
+        "Dt 34"
+      ],
+      "idea": "Moisés ve la tierra prometida pero no entra en ella. Josué continúa.",
+      "pregunta": "¿Qué dejarás a quienes vienen después?",
+      "oracion": "Señor, bendice a quienes siguen."
+    }
+  ],
+  "quiz": [
+    {
+      "orden": 1,
+      "enunciado": "¿Qué significa Debarim?",
+      "opciones": [
+        "Palabras",
+        "Salida",
+        "En el desierto",
+        "Origen"
+      ],
+      "correcta": 0,
+      "explicacion": "Es el nombre hebreo y quiere decir palabras."
+    },
+    {
+      "orden": 2,
+      "enunciado": "¿Qué forma tiene el libro?",
+      "opciones": [
+        "Una lista de reyes",
+        "Los últimos discursos de Moisés",
+        "Una carta de Pablo",
+        "Una colección de salmos"
+      ],
+      "correcta": 1,
+      "explicacion": "Es una serie de discursos de Moisés antes de morir."
+    },
+    {
+      "orden": 3,
+      "enunciado": "¿Qué es el Shemá?",
+      "opciones": [
+        "Una ley sobre el Templo",
+        "La oración que llama a amar a Dios con todo el corazón",
+        "Un himno de victoria",
+        "Una genealogía"
+      ],
+      "correcta": 1,
+      "explicacion": "Es Dt 6,4-5, el centro del libro."
+    },
+    {
+      "orden": 4,
+      "enunciado": "¿Qué libro cita Jesús cuando es tentado en el desierto?",
+      "opciones": [
+        "Génesis",
+        "Salmos",
+        "Deuteronomio",
+        "Isaías"
+      ],
+      "correcta": 2,
+      "explicacion": "Responde con tres citas de Deuteronomio (Mt 4)."
+    },
+    {
+      "orden": 5,
+      "enunciado": "¿Qué quiere decir Deuteronomio?",
+      "opciones": [
+        "Primera ley",
+        "Segunda ley o repetición de la ley",
+        "Cantos del desierto",
+        "Libro de los reyes"
+      ],
+      "correcta": 1,
+      "explicacion": "Viene del griego y quiere decir segunda ley."
+    }
+  ]
+}

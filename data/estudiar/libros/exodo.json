@@ -1,0 +1,292 @@
+{
+  "slug": "exodo",
+  "subtitulo": "Pentateuco · 40 capítulos",
+  "ficha": [
+    {
+      "orden": 0,
+      "titulo": "¿Por qué se llama Éxodo?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Éxodo viene del griego y quiere decir salida. Cuenta la salida del pueblo de Israel de Egipto, donde era esclavo."
+        }
+      ]
+    },
+    {
+      "orden": 1,
+      "titulo": "¿Quién lo escribió?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "La tradición lo atribuye a Moisés, que es su figura central."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Hoy muchos especialistas piensan que se formó con varias tradiciones a lo largo de siglos."
+        }
+      ]
+    },
+    {
+      "orden": 2,
+      "titulo": "Propósito",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Contar cómo Dios libera a su pueblo de la esclavitud y hace alianza con él en el Sinaí."
+        },
+        {
+          "tipo": "nota",
+          "texto": "La salida de Egipto es el acontecimiento más importante de la historia de Israel."
+        }
+      ]
+    },
+    {
+      "orden": 3,
+      "titulo": "Temas principales",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "La liberación",
+            "La Pascua",
+            "La alianza",
+            "Los diez mandamientos",
+            "La presencia de Dios",
+            "El culto"
+          ]
+        }
+      ]
+    },
+    {
+      "orden": 4,
+      "titulo": "Estructura del libro",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "**Cap. 1–12,36:** Israel esclavo en Egipto, el llamado de Moisés y las plagas."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 12,37–18:** la salida, el paso del mar y el camino hasta el Sinaí."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 19–24:** la alianza en el Sinaí y la Ley."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 25–40:** las instrucciones y la construcción de la tienda del encuentro (el santuario)."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Esta es una división sencilla. Los especialistas proponen otras."
+        }
+      ]
+    },
+    {
+      "orden": 5,
+      "titulo": "Interpretación",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "La liberación de Egipto se vuelve el modelo de cómo actúa Dios: escucha al que sufre y lo libera."
+        },
+        {
+          "tipo": "nota",
+          "texto": "La Tradición cristiana ha visto en el cordero de la Pascua una imagen de Cristo (1 Co 5,7). Es una lectura de la Tradición."
+        }
+      ]
+    },
+    {
+      "orden": 6,
+      "titulo": "Versículo clave",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "Ex 3,14"
+          ]
+        },
+        {
+          "tipo": "nota",
+          "texto": "Léelo en tu Biblia."
+        }
+      ]
+    },
+    {
+      "orden": 7,
+      "titulo": "Impacto",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "La Pascua y los diez mandamientos nacen aquí."
+        },
+        {
+          "tipo": "nota",
+          "texto": "La Iglesia lee la salida de Egipto como imagen de la liberación que Cristo nos da."
+        }
+      ]
+    }
+  ],
+  "preguntas_grupo": [
+    "¿De qué te ha liberado Dios? ¿Qué te ata todavía?"
+  ],
+  "breve": {
+    "tipo": "Antiguo Testamento · Pentateuco (la Ley)",
+    "epoca": "Cuenta la salida de Egipto. Se discute la fecha, y muchos la sitúan hacia el siglo XIII a.C.",
+    "participantes": "Moisés, Arón, Miriam, el faraón, el pueblo de Israel y Dios.",
+    "ensenanzas": [
+      "Dios libera",
+      "La alianza",
+      "Los diez mandamientos"
+    ]
+  },
+  "conexiones": [
+    {
+      "orden": 1,
+      "desde": "Ex 3,14",
+      "hasta": "Jn 8,58",
+      "tipo": "lo_cumple",
+      "nota": "Jesús usa para sí las palabras del nombre que Dios revela a Moisés. La Tradición ve ahí que Jesús se presenta como Dios.",
+      "es_lectura_de_tradicion": true
+    },
+    {
+      "orden": 2,
+      "desde": "Ex 12,5",
+      "hasta": "1 Co 5,7",
+      "tipo": "lo_cumple",
+      "nota": "Pablo llama a Cristo nuestra Pascua. La Tradición ve en el cordero sin defecto una imagen de él.",
+      "es_lectura_de_tradicion": true
+    },
+    {
+      "orden": 3,
+      "desde": "Ex 16,15",
+      "hasta": "Jn 6,35",
+      "tipo": "lo_cumple",
+      "nota": "El maná del desierto es un pan que Dios da. Jesús dice que él es el pan de vida.",
+      "es_lectura_de_tradicion": true
+    },
+    {
+      "orden": 4,
+      "desde": "Ex 20,12",
+      "hasta": "Ef 6,2",
+      "tipo": "dice_lo_mismo",
+      "nota": "Pablo repite el cuarto mandamiento de los diez.",
+      "es_lectura_de_tradicion": false
+    }
+  ],
+  "camino": [
+    {
+      "orden": 1,
+      "titulo": "Dios escucha al que sufre",
+      "referencias": [
+        "Ex 3,7-10 (por verificar)"
+      ],
+      "idea": "Dios ve la opresión de su pueblo y decide liberarlo.",
+      "pregunta": "¿A quién puedes escuchar hoy?",
+      "oracion": "Señor, que escuche como tú escuchas."
+    },
+    {
+      "orden": 2,
+      "titulo": "El nombre de Dios",
+      "referencias": [
+        "Ex 3,14"
+      ],
+      "idea": "Dios revela su nombre a Moisés: Yo soy el que soy.",
+      "pregunta": "¿Qué nombre le das tú a Dios en tu oración?",
+      "oracion": "Señor, quiero conocerte más."
+    },
+    {
+      "orden": 3,
+      "titulo": "La Pascua",
+      "referencias": [
+        "Ex 12"
+      ],
+      "idea": "El pueblo celebra la noche en que Dios lo libera. La Pascua sigue recordando esa liberación.",
+      "pregunta": "¿Qué libertad quieres agradecer?",
+      "oracion": "Señor, gracias por liberarme."
+    },
+    {
+      "orden": 4,
+      "titulo": "El pan del cielo",
+      "referencias": [
+        "Ex 16"
+      ],
+      "idea": "En el desierto Dios da el maná. Jesús dirá que él es el pan de vida (Jn 6).",
+      "pregunta": "¿De qué te alimentas cada día?",
+      "oracion": "Señor, dame el pan de cada día."
+    },
+    {
+      "orden": 5,
+      "titulo": "Los diez mandamientos",
+      "referencias": [
+        "Ex 20,1-17"
+      ],
+      "idea": "Dios da la Ley después de liberar, como camino de vida para el pueblo.",
+      "pregunta": "¿Cuál mandamiento te cuesta más?",
+      "oracion": "Señor, enséñame a vivir tu Ley."
+    }
+  ],
+  "quiz": [
+    {
+      "orden": 1,
+      "enunciado": "¿Qué significa Éxodo?",
+      "opciones": [
+        "Origen",
+        "Salida",
+        "Palabras",
+        "Ley"
+      ],
+      "correcta": 1,
+      "explicacion": "Viene del griego y quiere decir salida: la salida de Israel de Egipto."
+    },
+    {
+      "orden": 2,
+      "enunciado": "¿Quién es la figura central del libro?",
+      "opciones": [
+        "Abraham",
+        "David",
+        "Moisés",
+        "Josué"
+      ],
+      "correcta": 2,
+      "explicacion": "Moisés, a quien Dios elige para liberar a su pueblo."
+    },
+    {
+      "orden": 3,
+      "enunciado": "¿Dónde hace Dios la alianza con Israel?",
+      "opciones": [
+        "En Jerusalén",
+        "En el monte Sinaí",
+        "En Babilonia",
+        "En Betel"
+      ],
+      "correcta": 1,
+      "explicacion": "En el monte Sinaí, donde se da la Ley."
+    },
+    {
+      "orden": 4,
+      "enunciado": "¿En qué capítulo aparecen los diez mandamientos?",
+      "opciones": [
+        "Capítulo 3",
+        "Capítulo 12",
+        "Capítulo 20",
+        "Capítulo 40"
+      ],
+      "correcta": 2,
+      "explicacion": "En Éxodo 20."
+    },
+    {
+      "orden": 5,
+      "enunciado": "¿Qué celebra la Pascua?",
+      "opciones": [
+        "La liberación de Egipto",
+        "La construcción del Templo",
+        "La creación del mundo",
+        "El regreso del exilio"
+      ],
+      "correcta": 0,
+      "explicacion": "Celebra la liberación de Israel de la esclavitud en Egipto."
+    }
+  ]
+}

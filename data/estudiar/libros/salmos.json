@@ -1,0 +1,293 @@
+{
+  "slug": "salmos",
+  "subtitulo": "Libro de oración · 150 salmos",
+  "ficha": [
+    {
+      "orden": 0,
+      "titulo": "Ojo: la numeración puede cambiar",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Algunas Biblias numeran distinto los salmos. La numeración griega, que siguió la Vulgata, va un número por detrás de la hebrea en casi todo el libro. Por ejemplo, el salmo 23 de la numeración hebrea es el 22 de la griega."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Por eso un mismo salmo puede aparecer con dos números según la edición que tengas."
+        }
+      ]
+    },
+    {
+      "orden": 1,
+      "titulo": "¿Quién lo escribió?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Muchos salmos llevan el nombre de David en su título, pero el libro reúne colecciones de varias épocas y autores."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Una de ellas son los Salmos de las subidas, del 120 al 134."
+        }
+      ]
+    },
+    {
+      "orden": 2,
+      "titulo": "Propósito",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Ofrecer oraciones y cantos para alabar, pedir, dar gracias y lamentarse delante de Dios."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Se ha dicho que los salmos son una escuela de oración."
+        }
+      ]
+    },
+    {
+      "orden": 3,
+      "titulo": "Temas principales",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "La alabanza",
+            "La confianza en Dios",
+            "El lamento",
+            "La acción de gracias",
+            "La justicia de Dios",
+            "El Mesías y su Reino"
+          ]
+        }
+      ]
+    },
+    {
+      "orden": 4,
+      "titulo": "Estructura del libro",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "**Libro 1:** salmos 1–41."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Libro 2:** salmos 42–72."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Libro 3:** salmos 73–89."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Libro 4:** salmos 90–106."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Libro 5:** salmos 107–150."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Cada libro termina con una alabanza final. Los salmos 1 y 2 sirven de entrada, y del 146 al 150 de cierre."
+        }
+      ]
+    },
+    {
+      "orden": 5,
+      "titulo": "Interpretación",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Son la oración de Israel y también la de la Iglesia: se rezan en la misa y en la Liturgia de las Horas."
+        },
+        {
+          "tipo": "nota",
+          "texto": "El Nuevo Testamento los cita muchas veces para hablar de Cristo."
+        }
+      ]
+    },
+    {
+      "orden": 6,
+      "titulo": "Versículo clave",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "Sal 23,1"
+          ]
+        },
+        {
+          "tipo": "nota",
+          "texto": "Dice que el Señor cuida de mí como un pastor. Léelo en tu Biblia. En la numeración griega es el salmo 22."
+        }
+      ]
+    },
+    {
+      "orden": 7,
+      "titulo": "Impacto",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Es uno de los libros más rezados de la Biblia."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Sirve para aprender a hablar con Dios en cualquier estado de ánimo: alegría, miedo o dolor."
+        }
+      ]
+    }
+  ],
+  "preguntas_grupo": [
+    "¿Qué salmo te ha acompañado en un momento difícil? ¿Cómo lo rezas?"
+  ],
+  "breve": {
+    "tipo": "Antiguo Testamento · libro de oración",
+    "epoca": "Colecciones de épocas distintas, desde la monarquía hasta después del exilio.",
+    "participantes": "Quien ora, el rey David (en muchos títulos), otros autores y Dios que escucha.",
+    "ensenanzas": [
+      "Alabar a Dios",
+      "Confiar en Él",
+      "Llevarle el dolor",
+      "Dar gracias"
+    ]
+  },
+  "conexiones": [
+    {
+      "orden": 1,
+      "desde": "Sal 22,2",
+      "hasta": "Mt 27,46",
+      "tipo": "lo_cumple",
+      "nota": "Jesús reza en la cruz el comienzo de este salmo. En la numeración griega es el salmo 21.",
+      "es_lectura_de_tradicion": true
+    },
+    {
+      "orden": 2,
+      "desde": "Sal 110,1",
+      "hasta": "Mt 22,41-46",
+      "tipo": "lo_cumple",
+      "nota": "Jesús cita este versículo, y la carta a los Hebreos lo usa para hablar de su sacerdocio. En la numeración griega es el salmo 109.",
+      "es_lectura_de_tradicion": true
+    },
+    {
+      "orden": 3,
+      "desde": "Sal 8",
+      "hasta": "Hb 2,5-9",
+      "tipo": "lo_completa",
+      "nota": "La carta a los Hebreos retoma este salmo para hablar de Cristo.",
+      "es_lectura_de_tradicion": false
+    }
+  ],
+  "camino": [
+    {
+      "orden": 1,
+      "titulo": "Los salmos son oración",
+      "referencias": [
+        "Sal 1–2"
+      ],
+      "idea": "Los salmos 1 y 2 sirven de entrada al libro. Son una escuela de oración.",
+      "pregunta": "¿Cómo es hoy tu oración?",
+      "oracion": "Señor, enséñame a orar."
+    },
+    {
+      "orden": 2,
+      "titulo": "El Señor es mi pastor",
+      "referencias": [
+        "Sal 23 (22 en la numeración griega)"
+      ],
+      "idea": "Es un salmo de confianza: el Señor cuida de mí.",
+      "pregunta": "¿En qué necesitas hoy ser cuidado?",
+      "oracion": "Señor, tú eres mi pastor y nada me falta."
+    },
+    {
+      "orden": 3,
+      "titulo": "El lamento",
+      "referencias": [
+        "Sal 22 (21 en la numeración griega)"
+      ],
+      "idea": "Jesús reza el comienzo de este salmo en la cruz (Mt 27,46). Los salmos también sirven para llevar a Dios el dolor.",
+      "pregunta": "¿Qué dolor puedes llevar hoy a Dios?",
+      "oracion": "Señor, escucha mi clamor."
+    },
+    {
+      "orden": 4,
+      "titulo": "Los salmos de las subidas",
+      "referencias": [
+        "Sal 120–134"
+      ],
+      "idea": "Son cantos que se rezaban al subir a Jerusalén.",
+      "pregunta": "¿Qué camino de fe estás recorriendo?",
+      "oracion": "Señor, acompáñame en mi camino."
+    },
+    {
+      "orden": 5,
+      "titulo": "Alabanza final",
+      "referencias": [
+        "Sal 146–150"
+      ],
+      "idea": "El libro termina con salmos de alabanza. Cada uno de los cinco libros cierra con una alabanza.",
+      "pregunta": "¿Qué puedes agradecer hoy?",
+      "oracion": "Señor, te alabo por todo lo que me das."
+    }
+  ],
+  "quiz": [
+    {
+      "orden": 1,
+      "enunciado": "¿Cuántos salmos hay?",
+      "opciones": [
+        "50",
+        "100",
+        "150",
+        "200"
+      ],
+      "correcta": 2,
+      "explicacion": "Hay 150 salmos."
+    },
+    {
+      "orden": 2,
+      "enunciado": "¿En cuántos libros se divide el Salterio?",
+      "opciones": [
+        "Tres",
+        "Cinco",
+        "Siete",
+        "Doce"
+      ],
+      "correcta": 1,
+      "explicacion": "En cinco libros. Cada uno termina con una alabanza final."
+    },
+    {
+      "orden": 3,
+      "enunciado": "¿Qué pasa con la numeración de los salmos?",
+      "opciones": [
+        "Es igual en todas las Biblias",
+        "En algunas Biblias va un número por detrás",
+        "Los salmos no tienen número",
+        "Solo cambia el salmo 1"
+      ],
+      "correcta": 1,
+      "explicacion": "La numeración griega y la hebrea difieren casi siempre en uno. Por ejemplo, el salmo 23 hebreo es el 22 griego."
+    },
+    {
+      "orden": 4,
+      "enunciado": "¿Qué es un salmo?",
+      "opciones": [
+        "Una ley",
+        "Una oración o canto",
+        "Una genealogía",
+        "Una carta de Pablo"
+      ],
+      "correcta": 1,
+      "explicacion": "Es una oración o canto: de alabanza, de petición, de gracias o de lamento."
+    },
+    {
+      "orden": 5,
+      "enunciado": "¿Qué salmo reza Jesús en la cruz según Mt 27,46?",
+      "opciones": [
+        "El salmo 22 (numeración hebrea)",
+        "El salmo 1",
+        "El salmo 150",
+        "El salmo 51"
+      ],
+      "correcta": 0,
+      "explicacion": "Jesús reza el comienzo del salmo 22, que en la numeración griega es el 21."
+    }
+  ]
+}

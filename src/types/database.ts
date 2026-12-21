@@ -17,6 +17,51 @@ export type Database = {
   }
   public: {
     Tables: {
+      conexiones: {
+        Row: {
+          desde_ref: string
+          es_lectura_de_tradicion: boolean
+          estado: Database["public"]["Enums"]["estado_contenido"]
+          hasta_ref: string
+          id: number
+          libro_id: number
+          nota: string
+          orden: number
+          tipo: Database["public"]["Enums"]["tipo_conexion"]
+        }
+        ComputedFields: never
+        Insert: {
+          desde_ref: string
+          es_lectura_de_tradicion?: boolean
+          estado?: Database["public"]["Enums"]["estado_contenido"]
+          hasta_ref: string
+          id?: never
+          libro_id: number
+          nota: string
+          orden: number
+          tipo: Database["public"]["Enums"]["tipo_conexion"]
+        }
+        Update: {
+          desde_ref?: string
+          es_lectura_de_tradicion?: boolean
+          estado?: Database["public"]["Enums"]["estado_contenido"]
+          hasta_ref?: string
+          id?: never
+          libro_id?: number
+          nota?: string
+          orden?: number
+          tipo?: Database["public"]["Enums"]["tipo_conexion"]
+        }
+        Relationships: [
+          {
+            foreignKeyName: "conexiones_libro_id_fkey"
+            columns: ["libro_id"]
+            isOneToOne: false
+            referencedRelation: "libros"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       estadisticas_temas: {
         Row: {
           actualizado: string
@@ -33,6 +78,291 @@ export type Database = {
           actualizado?: string
           cantidad?: number
           tema?: string
+        }
+        Relationships: []
+      }
+      ficha_cajas: {
+        Row: {
+          contenido: NonNullable<Json>
+          estado: Database["public"]["Enums"]["estado_contenido"]
+          id: number
+          libro_id: number
+          orden: number
+          titulo: string
+        }
+        ComputedFields: never
+        Insert: {
+          contenido: NonNullable<Json>
+          estado?: Database["public"]["Enums"]["estado_contenido"]
+          id?: never
+          libro_id: number
+          orden: number
+          titulo: string
+        }
+        Update: {
+          contenido?: NonNullable<Json>
+          estado?: Database["public"]["Enums"]["estado_contenido"]
+          id?: never
+          libro_id?: number
+          orden?: number
+          titulo?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "ficha_cajas_libro_id_fkey"
+            columns: ["libro_id"]
+            isOneToOne: false
+            referencedRelation: "libros"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      lecciones: {
+        Row: {
+          estado: Database["public"]["Enums"]["estado_contenido"]
+          id: number
+          idea: string
+          libro_id: number
+          oracion: string
+          orden: number
+          pregunta: string
+          referencias: string[]
+          titulo: string
+        }
+        ComputedFields: never
+        Insert: {
+          estado?: Database["public"]["Enums"]["estado_contenido"]
+          id?: never
+          idea: string
+          libro_id: number
+          oracion: string
+          orden: number
+          pregunta: string
+          referencias: string[]
+          titulo: string
+        }
+        Update: {
+          estado?: Database["public"]["Enums"]["estado_contenido"]
+          id?: never
+          idea?: string
+          libro_id?: number
+          oracion?: string
+          orden?: number
+          pregunta?: string
+          referencias?: string[]
+          titulo?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "lecciones_libro_id_fkey"
+            columns: ["libro_id"]
+            isOneToOne: false
+            referencedRelation: "libros"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      libro_breve: {
+        Row: {
+          ensenanzas: string[]
+          epoca: string
+          estado: Database["public"]["Enums"]["estado_contenido"]
+          libro_id: number
+          participantes: string
+          tipo: string
+        }
+        ComputedFields: never
+        Insert: {
+          ensenanzas: string[]
+          epoca: string
+          estado?: Database["public"]["Enums"]["estado_contenido"]
+          libro_id: number
+          participantes: string
+          tipo: string
+        }
+        Update: {
+          ensenanzas?: string[]
+          epoca?: string
+          estado?: Database["public"]["Enums"]["estado_contenido"]
+          libro_id?: number
+          participantes?: string
+          tipo?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "libro_breve_libro_id_fkey"
+            columns: ["libro_id"]
+            isOneToOne: true
+            referencedRelation: "libros"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      libros: {
+        Row: {
+          abreviatura: string
+          capitulos: number
+          es_deuterocanonico: boolean
+          grupo: string
+          id: number
+          nombre: string
+          nota_numeracion: string | null
+          slug: string
+          subtitulo: string | null
+          testamento: string
+        }
+        ComputedFields: never
+        Insert: {
+          abreviatura: string
+          capitulos: number
+          es_deuterocanonico?: boolean
+          grupo: string
+          id: number
+          nombre: string
+          nota_numeracion?: string | null
+          slug: string
+          subtitulo?: string | null
+          testamento: string
+        }
+        Update: {
+          abreviatura?: string
+          capitulos?: number
+          es_deuterocanonico?: boolean
+          grupo?: string
+          id?: number
+          nombre?: string
+          nota_numeracion?: string | null
+          slug?: string
+          subtitulo?: string | null
+          testamento?: string
+        }
+        Relationships: []
+      }
+      preguntas_grupo: {
+        Row: {
+          estado: Database["public"]["Enums"]["estado_contenido"]
+          id: number
+          libro_id: number
+          orden: number
+          texto: string
+        }
+        ComputedFields: never
+        Insert: {
+          estado?: Database["public"]["Enums"]["estado_contenido"]
+          id?: never
+          libro_id: number
+          orden: number
+          texto: string
+        }
+        Update: {
+          estado?: Database["public"]["Enums"]["estado_contenido"]
+          id?: never
+          libro_id?: number
+          orden?: number
+          texto?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "preguntas_grupo_libro_id_fkey"
+            columns: ["libro_id"]
+            isOneToOne: false
+            referencedRelation: "libros"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      quiz_preguntas: {
+        Row: {
+          correcta: number
+          enunciado: string
+          estado: Database["public"]["Enums"]["estado_contenido"]
+          explicacion: string
+          id: number
+          libro_id: number
+          opciones: string[]
+          orden: number
+        }
+        ComputedFields: never
+        Insert: {
+          correcta: number
+          enunciado: string
+          estado?: Database["public"]["Enums"]["estado_contenido"]
+          explicacion: string
+          id?: never
+          libro_id: number
+          opciones: string[]
+          orden: number
+        }
+        Update: {
+          correcta?: number
+          enunciado?: string
+          estado?: Database["public"]["Enums"]["estado_contenido"]
+          explicacion?: string
+          id?: never
+          libro_id?: number
+          opciones?: string[]
+          orden?: number
+        }
+        Relationships: [
+          {
+            foreignKeyName: "quiz_preguntas_libro_id_fkey"
+            columns: ["libro_id"]
+            isOneToOne: false
+            referencedRelation: "libros"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      tema_conexiones: {
+        Row: {
+          conexion_id: number
+          tema_id: number
+        }
+        ComputedFields: never
+        Insert: {
+          conexion_id: number
+          tema_id: number
+        }
+        Update: {
+          conexion_id?: number
+          tema_id?: number
+        }
+        Relationships: [
+          {
+            foreignKeyName: "tema_conexiones_conexion_id_fkey"
+            columns: ["conexion_id"]
+            isOneToOne: false
+            referencedRelation: "conexiones"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "tema_conexiones_tema_id_fkey"
+            columns: ["tema_id"]
+            isOneToOne: false
+            referencedRelation: "temas"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      temas: {
+        Row: {
+          estado: Database["public"]["Enums"]["estado_contenido"]
+          id: number
+          nombre: string
+          slug: string
+        }
+        ComputedFields: never
+        Insert: {
+          estado?: Database["public"]["Enums"]["estado_contenido"]
+          id?: never
+          nombre: string
+          slug: string
+        }
+        Update: {
+          estado?: Database["public"]["Enums"]["estado_contenido"]
+          id?: never
+          nombre?: string
+          slug?: string
         }
         Relationships: []
       }
@@ -78,7 +408,12 @@ export type Database = {
       registrar_uso: { Args: { p_tema: string }; Returns: undefined }
     }
     Enums: {
-      [_ in never]: never
+      estado_contenido: "borrador_ia" | "en_revision" | "aprobado"
+      tipo_conexion:
+        | "dice_lo_mismo"
+        | "lo_completa"
+        | "lo_cumple"
+        | "lo_contrasta"
     }
     CompositeTypes: {
       [_ in never]: never
@@ -205,6 +540,14 @@ export type CompositeTypes<
 
 export const Constants = {
   public: {
-    Enums: {},
+    Enums: {
+      estado_contenido: ["borrador_ia", "en_revision", "aprobado"],
+      tipo_conexion: [
+        "dice_lo_mismo",
+        "lo_completa",
+        "lo_cumple",
+        "lo_contrasta",
+      ],
+    },
   },
 } as const

@@ -1,0 +1,283 @@
+{
+  "slug": "job",
+  "subtitulo": "Libro sapiencial · 42 capítulos",
+  "ficha": [
+    {
+      "orden": 1,
+      "titulo": "¿Quién lo escribió?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Se desconoce el autor. Se piensa que el libro se compuso entre los siglos VII y V a.C."
+        },
+        {
+          "tipo": "nota",
+          "texto": "El libro presenta a Job como un hombre justo de la tierra de Uz."
+        }
+      ]
+    },
+    {
+      "orden": 2,
+      "titulo": "Propósito",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Enfrentar la pregunta de por qué sufre el inocente."
+        },
+        {
+          "tipo": "nota",
+          "texto": "El libro no la resuelve del todo. Lleva al lector a confiar en Dios incluso cuando no entiende."
+        }
+      ]
+    },
+    {
+      "orden": 3,
+      "titulo": "Temas principales",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "El sufrimiento del inocente",
+            "La fe puesta a prueba",
+            "Los amigos que juzgan mal",
+            "La sabiduría de Dios",
+            "La humildad ante Dios"
+          ]
+        }
+      ]
+    },
+    {
+      "orden": 4,
+      "titulo": "Estructura del libro",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "**Cap. 1–2:** prólogo. Job es probado y llegan tres amigos a consolarlo."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 3–27:** tres rondas de discursos entre Job y sus amigos."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 28:** poema sobre la sabiduría."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 29–31:** Job presenta su causa."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 32–37:** discursos de Elihú."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 38–42,6:** el Señor habla y Job responde."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 42,7-17:** epílogo. Dios restaura a Job."
+        }
+      ]
+    },
+    {
+      "orden": 5,
+      "titulo": "Interpretación",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Los amigos creen que todo sufrimiento es castigo por un pecado. Job rechaza esa explicación, y el libro muestra que no siempre es así."
+        },
+        {
+          "tipo": "nota",
+          "texto": "La tradición cristiana ha mirado a Job como imagen del justo que sufre y confía."
+        }
+      ]
+    },
+    {
+      "orden": 6,
+      "titulo": "Versículo clave",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "Job 1,21"
+          ]
+        },
+        {
+          "tipo": "nota",
+          "texto": "Job responde a la pérdida bendiciendo a Dios."
+        }
+      ]
+    },
+    {
+      "orden": 7,
+      "titulo": "Impacto",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Está entre las grandes obras literarias de todos los tiempos."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Muchas personas lo leen en momentos de dolor."
+        }
+      ]
+    }
+  ],
+  "preguntas_grupo": [
+    "¿Has acompañado a alguien que sufre? ¿Qué te enseñan los amigos de Job sobre cómo acompañar?"
+  ],
+  "breve": {
+    "tipo": "Antiguo Testamento · sapiencial",
+    "epoca": "Entre los siglos VII y V a.C. Se desconoce el autor.",
+    "participantes": "Job, sus tres amigos (Elifaz, Bildad y Sofar), Elihú y el Señor.",
+    "ensenanzas": [
+      "El sufrimiento del inocente",
+      "La fe puesta a prueba",
+      "Confiar sin entenderlo todo"
+    ]
+  },
+  "conexiones": [
+    {
+      "orden": 1,
+      "desde": "Job 28,20-28",
+      "hasta": "Pr 8,22-31",
+      "tipo": "dice_lo_mismo",
+      "nota": "Los dos textos dicen que la sabiduría viene de Dios y que el ser humano no la alcanza por sí solo.",
+      "es_lectura_de_tradicion": false,
+      "tema": "la-sabiduria"
+    },
+    {
+      "orden": 2,
+      "desde": "Job 28,20-28",
+      "hasta": "Sir 1,1-10",
+      "tipo": "dice_lo_mismo",
+      "nota": "Ben Sirá abre su libro con la misma idea: toda sabiduría viene del Señor.",
+      "es_lectura_de_tradicion": false,
+      "tema": "la-sabiduria"
+    },
+    {
+      "orden": 3,
+      "desde": "Job 1–2",
+      "hasta": "Sant 5,11",
+      "tipo": "lo_completa",
+      "nota": "La carta de Santiago recuerda la paciencia de Job como ejemplo para los creyentes.",
+      "es_lectura_de_tradicion": false
+    }
+  ],
+  "camino": [
+    {
+      "orden": 1,
+      "titulo": "Un hombre justo probado",
+      "referencias": [
+        "Job 1–2"
+      ],
+      "idea": "Job lo pierde todo y responde bendiciendo a Dios (1,21). Es el punto de partida de toda la historia.",
+      "pregunta": "¿Cómo reaccionas cuando algo sale mal?",
+      "oracion": "Señor, dame confianza cuando no entiendo."
+    },
+    {
+      "orden": 2,
+      "titulo": "Los amigos que juzgan mal",
+      "referencias": [
+        "Job 3–27"
+      ],
+      "idea": "Los amigos creen que todo sufrimiento es castigo. Job lo rechaza.",
+      "pregunta": "¿Has juzgado alguna vez a alguien que sufría?",
+      "oracion": "Señor, enséñame a acompañar sin juzgar."
+    },
+    {
+      "orden": 3,
+      "titulo": "Dónde está la sabiduría",
+      "referencias": [
+        "Job 28"
+      ],
+      "idea": "Un poema dice que la sabiduría viene de Dios y que el ser humano no la alcanza solo.",
+      "pregunta": "¿Dónde buscas respuestas cuando algo te duele?",
+      "oracion": "Señor, que busque tu sabiduría antes que mis ideas."
+    },
+    {
+      "orden": 4,
+      "titulo": "El Señor habla",
+      "referencias": [
+        "Job 38–42,6"
+      ],
+      "idea": "El Señor se encuentra con Job y le habla. El libro no explica del todo el sufrimiento, pero lo deja ante la grandeza de Dios.",
+      "pregunta": "¿Qué te cuesta confiar a Dios?",
+      "oracion": "Señor, confío en ti aunque no lo entienda todo."
+    },
+    {
+      "orden": 5,
+      "titulo": "Dios restaura",
+      "referencias": [
+        "Job 42,7-17"
+      ],
+      "idea": "En el epílogo el Señor restaura a Job. Santiago lo recuerda como ejemplo de paciencia (Sant 5,11).",
+      "pregunta": "¿A quién conoces que necesite paciencia y esperanza hoy?",
+      "oracion": "Señor, dame paciencia y esperanza."
+    }
+  ],
+  "quiz": [
+    {
+      "orden": 1,
+      "enunciado": "¿Qué problema trata el libro de Job?",
+      "opciones": [
+        "Cómo ganar una guerra",
+        "Por qué sufre el inocente",
+        "Cuándo vendrá el fin del mundo",
+        "Cómo construir el Templo"
+      ],
+      "correcta": 1,
+      "explicacion": "Es la gran pregunta del libro: por qué sufre un hombre justo."
+    },
+    {
+      "orden": 2,
+      "enunciado": "¿Quiénes llegan a consolar a Job?",
+      "opciones": [
+        "Sus hijos",
+        "Tres amigos",
+        "Los profetas",
+        "Los sacerdotes"
+      ],
+      "correcta": 1,
+      "explicacion": "Tres amigos, que luego lo juzgan mal al pensar que su sufrimiento es castigo."
+    },
+    {
+      "orden": 3,
+      "enunciado": "¿Quién escribió Job?",
+      "opciones": [
+        "Moisés",
+        "David",
+        "Se desconoce el autor",
+        "Esdras"
+      ],
+      "correcta": 2,
+      "explicacion": "El autor es desconocido. Se piensa que se compuso entre los siglos VII y V a.C."
+    },
+    {
+      "orden": 4,
+      "enunciado": "¿Cómo termina el libro?",
+      "opciones": [
+        "Job muere",
+        "Job abandona la fe",
+        "Los amigos ganan la discusión",
+        "Dios restaura a Job"
+      ],
+      "correcta": 3,
+      "explicacion": "En el epílogo (42,7-17) el Señor restaura la fortuna de Job."
+    },
+    {
+      "orden": 5,
+      "enunciado": "¿Qué sucede en los capítulos 38 a 42?",
+      "opciones": [
+        "El Señor se encuentra con Job y le habla",
+        "Job se queda sin respuesta de nadie",
+        "Llegan los amigos de Job",
+        "Job escribe una carta"
+      ],
+      "correcta": 0,
+      "explicacion": "El Señor habla a Job. El libro no explica del todo el porqué del sufrimiento, pero lo deja ante la grandeza de Dios."
+    }
+  ]
+}

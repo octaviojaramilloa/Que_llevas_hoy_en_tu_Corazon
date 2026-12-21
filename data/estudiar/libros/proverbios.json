@@ -1,0 +1,285 @@
+{
+  "slug": "proverbios",
+  "subtitulo": "Libro sapiencial · 31 capítulos",
+  "ficha": [
+    {
+      "orden": 1,
+      "titulo": "¿Quién lo escribió?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Muchos refranes se atribuyen a Salomón, pero el libro es una antología de varias colecciones, con otros sabios como Agur y Lemuel."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Se fue armando durante siglos."
+        }
+      ]
+    },
+    {
+      "orden": 2,
+      "titulo": "Propósito",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Enseñar a vivir con prudencia y rectitud, y formar a los jóvenes en la sabiduría."
+        },
+        {
+          "tipo": "nota",
+          "texto": "La base de todo es temer al Señor."
+        }
+      ]
+    },
+    {
+      "orden": 3,
+      "titulo": "Temas principales",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "Temer al Señor",
+            "El camino del sabio y del necio",
+            "Las palabras y la lengua",
+            "El trabajo y la pereza",
+            "La riqueza y los pobres",
+            "La familia"
+          ]
+        }
+      ]
+    },
+    {
+      "orden": 4,
+      "titulo": "Estructura del libro",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "**Cap. 1–9:** discursos sobre el valor de la sabiduría. La Sabiduría habla."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 10–22,16:** primera colección de proverbios de Salomón."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 22,17–24:** dichos de los sabios."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 25–29:** segunda colección de Salomón, copiada bajo el rey Ezequías."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 30:** palabras de Agur."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 31,1-9:** palabras del rey Lemuel."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 31,10-31:** poema de la mujer fuerte."
+        }
+      ]
+    },
+    {
+      "orden": 5,
+      "titulo": "Interpretación",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "La sabiduría empieza con el temor del Señor."
+        },
+        {
+          "tipo": "nota",
+          "texto": "En Pr 8 la Sabiduría habla en primera persona. Sirácida y Sabiduría la retoman, y la Tradición la ha leído como un anuncio del Verbo (Jn 1)."
+        }
+      ]
+    },
+    {
+      "orden": 6,
+      "titulo": "Versículo clave",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "Pr 1,7"
+          ]
+        },
+        {
+          "tipo": "nota",
+          "texto": "Dice que el temor del Señor es el principio de la sabiduría. Léelo en tu Biblia."
+        }
+      ]
+    },
+    {
+      "orden": 7,
+      "titulo": "Impacto",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Tiene un lugar importante en la liturgia de la Iglesia."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Durante siglos ha servido para educar en la sabiduría de la vida diaria."
+        }
+      ]
+    }
+  ],
+  "preguntas_grupo": [
+    "¿Qué proverbio podrías aplicar esta semana en tu trabajo o en tu familia?"
+  ],
+  "breve": {
+    "tipo": "Antiguo Testamento · sapiencial",
+    "epoca": "Se armó durante siglos a partir de la monarquía. Salomón aparece como patrono.",
+    "participantes": "El maestro y su discípulo, la Sabiduría que habla, Agur, el rey Lemuel y la mujer fuerte.",
+    "ensenanzas": [
+      "Temer al Señor",
+      "Camino del sabio y del necio",
+      "Cuidar las palabras"
+    ]
+  },
+  "conexiones": [
+    {
+      "orden": 1,
+      "desde": "Pr 8,22-31",
+      "hasta": "Sir 24,1-12",
+      "tipo": "lo_completa",
+      "nota": "La Sabiduría habla en primera persona. Ben Sirá retoma ese retrato y lo lleva más lejos.",
+      "es_lectura_de_tradicion": false,
+      "tema": "la-sabiduria"
+    },
+    {
+      "orden": 2,
+      "desde": "Pr 8",
+      "hasta": "Sab 7–9",
+      "tipo": "dice_lo_mismo",
+      "nota": "En los dos libros la Sabiduría aparece casi como una persona cercana a Dios.",
+      "es_lectura_de_tradicion": false,
+      "tema": "la-sabiduria"
+    },
+    {
+      "orden": 3,
+      "desde": "Pr 8,22-31",
+      "hasta": "Jn 1,1-14",
+      "tipo": "lo_cumple",
+      "nota": "La tradición cristiana ve en la Sabiduría un eco del Verbo hecho carne. Es una lectura de la Tradición, no un dogma.",
+      "es_lectura_de_tradicion": true,
+      "tema": "la-sabiduria"
+    }
+  ],
+  "camino": [
+    {
+      "orden": 1,
+      "titulo": "Temer al Señor",
+      "referencias": [
+        "Pr 1,7"
+      ],
+      "idea": "Es el principio de la sabiduría. Temer al Señor es respeto y amor.",
+      "pregunta": "¿Qué cambia en tu día si empiezas con respeto y confianza en Dios?",
+      "oracion": "Señor, enséñame tu sabiduría."
+    },
+    {
+      "orden": 2,
+      "titulo": "La Sabiduría habla",
+      "referencias": [
+        "Pr 8,22-31"
+      ],
+      "idea": "La Sabiduría habla en primera persona. Sirácida y Sabiduría la retoman, y la Tradición la ha leído como un eco del Verbo (Jn 1).",
+      "pregunta": "¿Dónde has notado la sabiduría de Dios en tu vida?",
+      "oracion": "Señor, que tu Palabra sea luz en mis decisiones."
+    },
+    {
+      "orden": 3,
+      "titulo": "El sabio y el necio",
+      "referencias": [
+        "Pr 10–22 (por verificar)"
+      ],
+      "idea": "Los proverbios muestran dos caminos y ayudan a elegir con prudencia.",
+      "pregunta": "¿Qué decisión necesita hoy más prudencia?",
+      "oracion": "Señor, guía mis decisiones."
+    },
+    {
+      "orden": 4,
+      "titulo": "Cuidar las palabras",
+      "referencias": [
+        "Pr 10–22 (por verificar)"
+      ],
+      "idea": "El libro insiste en que las palabras construyen o destruyen.",
+      "pregunta": "¿Qué palabra buena puedes decir hoy?",
+      "oracion": "Señor, pon guarda a mi boca."
+    },
+    {
+      "orden": 5,
+      "titulo": "La mujer fuerte",
+      "referencias": [
+        "Pr 31,10-31"
+      ],
+      "idea": "El libro termina con el poema de la mujer fuerte, que une sabiduría y vida diaria.",
+      "pregunta": "¿A quién puedes agradecer por su fortaleza silenciosa?",
+      "oracion": "Señor, bendice a las personas que sostienen mi hogar."
+    }
+  ],
+  "quiz": [
+    {
+      "orden": 1,
+      "enunciado": "¿Qué es un proverbio?",
+      "opciones": [
+        "Un refrán corto con sabiduría",
+        "Una profecía",
+        "Un salmo",
+        "Una carta"
+      ],
+      "correcta": 0,
+      "explicacion": "Es un dicho corto que enseña a vivir bien."
+    },
+    {
+      "orden": 2,
+      "enunciado": "¿A quién se atribuye gran parte del libro?",
+      "opciones": [
+        "A Moisés",
+        "A San Pablo",
+        "A Esdras",
+        "A Salomón"
+      ],
+      "correcta": 3,
+      "explicacion": "A Salomón, aunque el libro reúne colecciones de varios sabios."
+    },
+    {
+      "orden": 3,
+      "enunciado": "¿Qué dice Pr 1,7 que es el principio de la sabiduría?",
+      "opciones": [
+        "La riqueza",
+        "El temor del Señor",
+        "La fuerza",
+        "La edad"
+      ],
+      "correcta": 1,
+      "explicacion": "El temor del Señor, que es respeto y amor a Dios."
+    },
+    {
+      "orden": 4,
+      "enunciado": "¿Con qué poema termina el libro?",
+      "opciones": [
+        "Un canto de victoria",
+        "Un salmo",
+        "Un poema sobre la mujer fuerte",
+        "Un poema de guerra"
+      ],
+      "correcta": 2,
+      "explicacion": "Con el poema de la mujer fuerte, en Pr 31,10-31."
+    },
+    {
+      "orden": 5,
+      "enunciado": "¿Quién habla en primera persona en Pr 8?",
+      "opciones": [
+        "La Sabiduría",
+        "Salomón",
+        "Un profeta",
+        "El rey Lemuel"
+      ],
+      "correcta": 0,
+      "explicacion": "La Sabiduría personificada. Esa figura se repite en Sir 24 y en Sab 7–9."
+    }
+  ]
+}

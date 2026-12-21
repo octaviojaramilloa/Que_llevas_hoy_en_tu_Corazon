@@ -1,0 +1,377 @@
+{
+  "slug": "eclesiastico",
+  "subtitulo": "Libro sapiencial · 51 capítulos · también llamado Sirácida",
+  "ficha": [
+    {
+      "orden": 0,
+      "titulo": "Lo encuentras con dos nombres. ¿Por qué?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Según la Biblia que tengas en las manos, lo verás como Eclesiástico o como Sirácida. Es el mismo libro, y cada nombre tiene su razón."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Eclesiástico** es el nombre que le dio la tradición latina de la Iglesia. Se piensa que quiere decir libro de la Iglesia, porque los cristianos lo leían mucho en sus comunidades."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Sirácida** viene de su autor: Jesús, hijo de Sirá (Sir 50,27). En hebreo, ben significa hijo, por eso también se le dice Ben Sirá."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Es el mismo libro. En inglés se llama Sirach, y en las Biblias en español se abrevia distinto según la edición. No lo confundas con Eclesiastés, que es otro libro."
+        }
+      ]
+    },
+    {
+      "orden": 1,
+      "titulo": "¿Quién lo escribió?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Jesús ben Sirá, un sabio y escriba de Jerusalén. Su nombre aparece en Sir 50,27."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Lo escribió en hebreo hacia 180 a.C. Su nieto lo tradujo al griego en Egipto, hacia 132 a.C."
+        }
+      ]
+    },
+    {
+      "orden": 2,
+      "titulo": "Propósito",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Enseñar a vivir fielmente delante de Dios en lo de todos los días, cuando la cultura griega presionaba al pueblo judío a dejar sus costumbres."
+        }
+      ]
+    },
+    {
+      "orden": 3,
+      "titulo": "Temas principales",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "Temer al Señor",
+            "Buscar la sabiduría",
+            "Honrar a los padres",
+            "La amistad fiel",
+            "La limosna",
+            "Humildad y prudencia al hablar",
+            "La oración y el culto"
+          ]
+        }
+      ]
+    },
+    {
+      "orden": 4,
+      "titulo": "Estructura del libro",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "**Cap. 1–23:** sabiduría para la vida diaria."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 24–42:** la Sabiduría habla de sí misma (cap. 24) y siguen más enseñanzas."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 42–50:** alabanza a Dios por la creación y elogio de los antepasados (cap. 44–50)."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 51:** oración de gratitud y llamado a buscar la sabiduría."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Los especialistas no se ponen de acuerdo en cómo dividirlo. Esta es una división sencilla para estudiar."
+        }
+      ]
+    },
+    {
+      "orden": 5,
+      "titulo": "Interpretación",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "La sabiduría es un don de Dios y se vive en lo concreto: la familia, la amistad, las palabras, el dinero."
+        },
+        {
+          "tipo": "nota",
+          "texto": "En el capítulo 24 la Sabiduría habla de sí misma. La Tradición cristiana la ha leído como un anuncio del Verbo (Jn 1). Es una lectura de la Tradición, no un dogma."
+        }
+      ]
+    },
+    {
+      "orden": 6,
+      "titulo": "Versículo clave",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "Sir 1,1"
+          ]
+        },
+        {
+          "tipo": "nota",
+          "texto": "Dice que toda sabiduría viene del Señor. Léelo en tu Biblia: resume la idea de todo el libro."
+        }
+      ]
+    },
+    {
+      "orden": 7,
+      "titulo": "Impacto",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Es una guía práctica para la vida diaria. La Iglesia usa este libro mucho en su liturgia."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Se conecta con Proverbios, Tobías, Mateo, Juan y Hebreos. Míralo en la pestaña Mapa."
+        }
+      ]
+    }
+  ],
+  "preguntas_grupo": [
+    "¿Qué consejo de Ben Sirá sobre la familia, la amistad o las palabras te gustaría poner en práctica esta semana? ¿Con quién lo conversarías?"
+  ],
+  "breve": {
+    "tipo": "Antiguo Testamento · libro sapiencial (de sabiduría) · deuterocanónico",
+    "epoca": "Hacia 180 a.C., en la época del helenismo, cuando la cultura griega presionaba al pueblo judío. Ben Sirá defiende la sabiduría de Israel.",
+    "participantes": "Jesús ben Sirá, sabio y escriba de Jerusalén, que enseña; y su nieto, que lo tradujo al griego en Egipto.",
+    "ensenanzas": [
+      "Temer al Señor",
+      "Buscar la sabiduría",
+      "Honrar a los padres",
+      "La amistad fiel",
+      "La limosna",
+      "Humildad y prudencia al hablar",
+      "La oración y el culto"
+    ]
+  },
+  "conexiones": [
+    {
+      "orden": 1,
+      "desde": "Sir 3,30",
+      "hasta": "Tob 12,9",
+      "tipo": "dice_lo_mismo",
+      "nota": "Las dos hablan de la limosna que limpia el pecado. Son libros deuterocanónicos que se explican entre sí.",
+      "es_lectura_de_tradicion": false,
+      "tema": "la-limosna"
+    },
+    {
+      "orden": 2,
+      "desde": "Sir 24,1-12",
+      "hasta": "Pr 8,22-31",
+      "tipo": "lo_completa",
+      "nota": "La Sabiduría habla en primera persona. Ben Sirá retoma ese retrato y lo lleva más lejos.",
+      "es_lectura_de_tradicion": false,
+      "tema": "la-sabiduria"
+    },
+    {
+      "orden": 3,
+      "desde": "Sir 9,8-9",
+      "hasta": "Mt 5,28",
+      "tipo": "lo_completa",
+      "nota": "Cuidar la mirada y la compañía frente a la mujer ajena. Jesús lleva la advertencia al corazón.",
+      "es_lectura_de_tradicion": false,
+      "tema": "la-mirada-y-el-corazon"
+    },
+    {
+      "orden": 4,
+      "desde": "Sir 24,1-12",
+      "hasta": "Jn 1,1-14",
+      "tipo": "lo_cumple",
+      "nota": "La tradición cristiana ve en la Sabiduría que habla un eco del Verbo hecho carne. Es una lectura de la Tradición, no un dogma.",
+      "es_lectura_de_tradicion": true,
+      "tema": "la-sabiduria"
+    },
+    {
+      "orden": 5,
+      "desde": "Sir 44–50",
+      "hasta": "Hb 11,1-40",
+      "tipo": "dice_lo_mismo",
+      "nota": "Dos listas de antepasados fieles. La carta a los Hebreos continúa el estilo del elogio.",
+      "es_lectura_de_tradicion": false,
+      "tema": "los-antepasados-fieles"
+    }
+  ],
+  "camino": [
+    {
+      "orden": 1,
+      "titulo": "Quién fue Ben Sirá",
+      "referencias": [
+        "Sir 50,27"
+      ],
+      "idea": "Un sabio y escriba de Jerusalén, hacia el año 180 a.C., que reúne enseñanza para vivir bien con Dios. Su nieto lo tradujo al griego en Egipto.",
+      "pregunta": "¿Quién te enseñó lo más importante de tu fe?",
+      "oracion": "Señor, gracias por quienes me enseñaron a conocerte. Ayúdame a aprender con humildad."
+    },
+    {
+      "orden": 2,
+      "titulo": "Temer al Señor",
+      "referencias": [
+        "Sir 1 (por verificar)"
+      ],
+      "idea": "En este libro, temer al Señor no es miedo. Es respeto y amor que abren el camino de la sabiduría.",
+      "pregunta": "¿Qué cambia en tu día si empiezas con respeto y confianza en Dios?",
+      "oracion": "Señor, enséñame a empezar el día contigo y a confiar en ti."
+    },
+    {
+      "orden": 3,
+      "titulo": "La familia",
+      "referencias": [
+        "Sir 3,1-16 (por verificar)"
+      ],
+      "idea": "Honrar al padre y a la madre aparece como parte de la vida de fe, no solo de la buena educación.",
+      "pregunta": "¿A quién de tu familia puedes honrar hoy con un gesto concreto?",
+      "oracion": "Señor, bendice a mi familia y ayúdame a cuidarla con paciencia."
+    },
+    {
+      "orden": 4,
+      "titulo": "El amigo fiel",
+      "referencias": [
+        "Sir 6,5-17 (por verificar)"
+      ],
+      "idea": "Un amigo fiel es un tesoro que se prueba con el tiempo. El libro invita a elegir bien y a ser fiel.",
+      "pregunta": "¿Eres tú un amigo fiel? ¿Con quién?",
+      "oracion": "Señor, hazme un amigo en quien se pueda confiar."
+    },
+    {
+      "orden": 5,
+      "titulo": "La limosna",
+      "referencias": [
+        "Sir 3,30",
+        "Tob 12,9"
+      ],
+      "idea": "Dos libros deuterocanónicos presentan el dar a los pobres como un camino de perdón. Se complementan.",
+      "pregunta": "¿Qué puedes dar hoy, de tu tiempo o de tus bienes?",
+      "oracion": "Señor, abre mi corazón y mis manos a quien me necesita."
+    },
+    {
+      "orden": 6,
+      "titulo": "La Sabiduría que habla",
+      "referencias": [
+        "Sir 24,1-12",
+        "Pr 8,22-31",
+        "Jn 1,1-14"
+      ],
+      "idea": "La Sabiduría habla en primera persona. La tradición cristiana ve en ella un eco del Verbo. Es una lectura de la Tradición.",
+      "pregunta": "¿Dónde has notado la sabiduría de Dios en tu vida?",
+      "oracion": "Señor, que tu Palabra sea luz en mis decisiones."
+    },
+    {
+      "orden": 7,
+      "titulo": "Elogio de los padres",
+      "referencias": [
+        "Sir 44–50",
+        "Hb 11,1-40"
+      ],
+      "idea": "Ben Sirá recorre a los antepasados fieles, de Abraham a Simón. La carta a los Hebreos hará algo parecido siglos después.",
+      "pregunta": "¿Quién te transmitió la fe? ¿A quién se la transmites tú?",
+      "oracion": "Señor, gracias por los que creyeron antes que yo. Ayúdame a transmitir la fe."
+    }
+  ],
+  "quiz": [
+    {
+      "orden": 1,
+      "enunciado": "¿Quién escribió Eclesiástico?",
+      "opciones": [
+        "El rey Salomón",
+        "Jesús ben Sirá",
+        "El profeta Esdras",
+        "San Pablo"
+      ],
+      "correcta": 1,
+      "explicacion": "Lo escribió Jesús ben Sirá, un sabio de Jerusalén. Su nombre aparece en Sir 50,27."
+    },
+    {
+      "orden": 2,
+      "enunciado": "¿Hacia qué año se escribió?",
+      "opciones": [
+        "Hacia 1000 a.C.",
+        "Hacia 400 a.C.",
+        "Hacia 180 a.C.",
+        "Hacia el año 100 d.C."
+      ],
+      "correcta": 2,
+      "explicacion": "Hacia 180 a.C., en la época del helenismo, casi dos siglos antes de Cristo."
+    },
+    {
+      "orden": 3,
+      "enunciado": "¿Qué significa que sea deuterocanónico?",
+      "opciones": [
+        "Que está en la Biblia católica y se confirmó en un segundo momento",
+        "Que no es inspirado",
+        "Que es del Nuevo Testamento",
+        "Que lo escribió un apóstol"
+      ],
+      "correcta": 0,
+      "explicacion": "Deutero significa segundo. No vale menos: la Iglesia católica lo reconoce como inspirado."
+    },
+    {
+      "orden": 4,
+      "enunciado": "¿Qué pasa en el capítulo 24?",
+      "opciones": [
+        "Ben Sirá cuenta su vida",
+        "Se elogia a los antepasados",
+        "Se explican las reglas del Templo",
+        "La Sabiduría habla de sí misma"
+      ],
+      "correcta": 3,
+      "explicacion": "La Sabiduría habla en primera persona. Es un pasaje clave que se conecta con Pr 8 y con Jn 1."
+    },
+    {
+      "orden": 5,
+      "enunciado": "Eclesiástico y Eclesiastés son...",
+      "opciones": [
+        "El mismo libro con dos nombres",
+        "Dos libros distintos",
+        "Uno del Antiguo y otro del Nuevo Testamento"
+      ],
+      "correcta": 1,
+      "explicacion": "Son dos libros distintos de sabiduría. Los nombres se parecen y por eso se confunden."
+    },
+    {
+      "orden": 6,
+      "enunciado": "¿Cuál es el propósito del libro?",
+      "opciones": [
+        "Contar la historia de los reyes de Israel",
+        "Anunciar el fin del mundo",
+        "Enseñar a vivir fielmente delante de Dios en lo de todos los días",
+        "Explicar las reglas del Templo"
+      ],
+      "correcta": 2,
+      "explicacion": "Ben Sirá escribe para enseñar a vivir con fidelidad a Dios en la vida diaria, en una época en que la cultura griega presionaba al pueblo judío."
+    },
+    {
+      "orden": 7,
+      "enunciado": "¿Cuál de estos es un tema principal del libro?",
+      "opciones": [
+        "Los viajes misioneros de Pablo",
+        "La amistad fiel",
+        "Las visiones del fin del mundo",
+        "La conquista de la Tierra Prometida"
+      ],
+      "correcta": 1,
+      "explicacion": "Sus temas son temer al Señor, buscar la sabiduría, honrar a los padres, la amistad fiel, la limosna, la humildad y prudencia al hablar, y la oración."
+    },
+    {
+      "orden": 8,
+      "enunciado": "¿Cuál es el impacto del libro?",
+      "opciones": [
+        "Reemplaza la Ley de Moisés",
+        "Es una guía práctica para la vida diaria y la Iglesia lo usa mucho en su liturgia",
+        "Solo trata de historia antigua",
+        "No se relaciona con otros libros"
+      ],
+      "correcta": 1,
+      "explicacion": "Es una guía práctica de vida. La Iglesia lo usa mucho en su liturgia y se conecta con Proverbios, Tobías, Mateo, Juan y Hebreos."
+    }
+  ]
+}

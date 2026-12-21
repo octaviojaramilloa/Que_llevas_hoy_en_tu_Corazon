@@ -1,0 +1,284 @@
+{
+  "slug": "levitico",
+  "subtitulo": "Pentateuco · 27 capítulos",
+  "ficha": [
+    {
+      "orden": 0,
+      "titulo": "¿Por qué se llama Levítico?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Los traductores griegos le dieron este nombre porque gran parte del libro trata de asuntos de los sacerdotes, de la tribu de Leví. En hebreo se llama Wayyiqra, que significa y llamó, sus primeras palabras."
+        }
+      ]
+    },
+    {
+      "orden": 1,
+      "titulo": "¿Quién lo escribió?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "La tradición lo atribuye a Moisés, y el libro se presenta como palabras de Dios dadas a él en el Sinaí."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Hoy muchos especialistas piensan que reúne tradiciones de los sacerdotes, ordenadas a lo largo de siglos."
+        }
+      ]
+    },
+    {
+      "orden": 2,
+      "titulo": "Propósito",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Enseñar cómo un pueblo puede vivir cerca de un Dios santo."
+        },
+        {
+          "tipo": "nota",
+          "texto": "La idea central se repite en todo el libro: sean santos, porque yo soy santo."
+        }
+      ]
+    },
+    {
+      "orden": 3,
+      "titulo": "Temas principales",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "La santidad",
+            "Los sacrificios",
+            "Lo puro y lo impuro",
+            "El día de la expiación",
+            "El amor al prójimo",
+            "Las fiestas"
+          ]
+        }
+      ]
+    },
+    {
+      "orden": 4,
+      "titulo": "Estructura del libro",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "**Cap. 1–7:** las leyes de las ofrendas y los sacrificios."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 8–10:** los sacerdotes: Arón y sus hijos."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 11–15:** lo puro y lo impuro."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 16:** el día de la expiación."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 17–27:** leyes de santidad para la vida y el culto."
+        }
+      ]
+    },
+    {
+      "orden": 5,
+      "titulo": "Interpretación",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "En este libro impuro no quiere decir sucio: son normas de culto, no de higiene."
+        },
+        {
+          "tipo": "nota",
+          "texto": "La carta a los Hebreos lee los sacrificios del Templo como una imagen que Cristo cumple con su propia ofrenda (Hb 9–10). Es una lectura de la Tradición."
+        }
+      ]
+    },
+    {
+      "orden": 6,
+      "titulo": "Versículo clave",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "Lv 19,18"
+          ]
+        },
+        {
+          "tipo": "nota",
+          "texto": "Léelo en tu Biblia."
+        }
+      ]
+    },
+    {
+      "orden": 7,
+      "titulo": "Impacto",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Jesús cita Lv 19,18 como el segundo gran mandamiento."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Es un libro difícil para quien lo lee por primera vez, y por eso conviene leerlo con una guía."
+        }
+      ]
+    }
+  ],
+  "preguntas_grupo": [
+    "¿Qué significa para ti vivir como un pueblo santo, en tu familia y en tu comunidad?"
+  ],
+  "breve": {
+    "tipo": "Antiguo Testamento · Pentateuco (la Ley)",
+    "epoca": "Sus leyes se presentan dadas en el Sinaí, después de salir de Egipto.",
+    "participantes": "Dios, Moisés, Arón y sus hijos sacerdotes, y el pueblo.",
+    "ensenanzas": [
+      "La santidad",
+      "El culto",
+      "Amar al prójimo"
+    ]
+  },
+  "conexiones": [
+    {
+      "orden": 1,
+      "desde": "Lv 16,34",
+      "hasta": "Hb 9,12",
+      "tipo": "lo_cumple",
+      "nota": "En el día de la expiación el sumo sacerdote entraba una vez al año al santuario. Hebreos dice que Cristo entró una vez para siempre. Es una lectura de la Tradición.",
+      "es_lectura_de_tradicion": true
+    },
+    {
+      "orden": 2,
+      "desde": "Lv 19,2",
+      "hasta": "1 Pe 1,16",
+      "tipo": "dice_lo_mismo",
+      "nota": "Pedro repite la llamada a la santidad de Levítico y se la dirige a los cristianos.",
+      "es_lectura_de_tradicion": false
+    },
+    {
+      "orden": 3,
+      "desde": "Lv 19,18",
+      "hasta": "Mt 22,39",
+      "tipo": "dice_lo_mismo",
+      "nota": "Jesús cita este versículo como el segundo mandamiento mayor.",
+      "es_lectura_de_tradicion": false
+    }
+  ],
+  "camino": [
+    {
+      "orden": 1,
+      "titulo": "Un Dios santo",
+      "referencias": [
+        "Lv 19,2"
+      ],
+      "idea": "Dios pide a su pueblo ser santo porque él es santo.",
+      "pregunta": "¿Qué significa para ti ser santo hoy?",
+      "oracion": "Señor, hazme santo."
+    },
+    {
+      "orden": 2,
+      "titulo": "Los sacrificios",
+      "referencias": [
+        "Lv 1–7"
+      ],
+      "idea": "Las ofrendas expresan que el pueblo da gracias, pide perdón y busca comunión con Dios.",
+      "pregunta": "¿Qué puedes ofrecer hoy a Dios?",
+      "oracion": "Señor, recibe lo que te ofrezco."
+    },
+    {
+      "orden": 3,
+      "titulo": "El día de la expiación",
+      "referencias": [
+        "Lv 16"
+      ],
+      "idea": "Una vez al año se pide perdón por los pecados del pueblo. Hebreos lo lee a la luz de Cristo.",
+      "pregunta": "¿De qué necesitas pedir perdón?",
+      "oracion": "Señor, ten piedad de mí."
+    },
+    {
+      "orden": 4,
+      "titulo": "Amar al prójimo",
+      "referencias": [
+        "Lv 19,18"
+      ],
+      "idea": "Amar al prójimo como a uno mismo. Jesús lo cita como el segundo mandamiento.",
+      "pregunta": "¿A quién debes amar mejor?",
+      "oracion": "Señor, enséñame a amar."
+    },
+    {
+      "orden": 5,
+      "titulo": "El jubileo",
+      "referencias": [
+        "Lv 25 (por verificar)"
+      ],
+      "idea": "Cada cincuenta años se proclama un año de liberación y descanso.",
+      "pregunta": "¿Qué deuda puedes perdonar?",
+      "oracion": "Señor, enséñame a perdonar."
+    }
+  ],
+  "quiz": [
+    {
+      "orden": 1,
+      "enunciado": "¿Por qué se llama Levítico?",
+      "opciones": [
+        "Por el rey Leví",
+        "Por la tribu de Leví, de la que vienen los sacerdotes",
+        "Por un valle",
+        "Por el río Jordán"
+      ],
+      "correcta": 1,
+      "explicacion": "Porque gran parte trata de los asuntos de los sacerdotes, de la tribu de Leví."
+    },
+    {
+      "orden": 2,
+      "enunciado": "¿Cuál es la idea central del libro?",
+      "opciones": [
+        "Sean santos, porque yo soy santo",
+        "Ganen la guerra",
+        "Construyan una ciudad",
+        "Vayan al exilio"
+      ],
+      "correcta": 0,
+      "explicacion": "Esa frase se repite a lo largo del libro."
+    },
+    {
+      "orden": 3,
+      "enunciado": "¿Qué versículo cita Jesús como el segundo mandamiento mayor?",
+      "opciones": [
+        "Lv 1,1",
+        "Lv 19,18",
+        "Lv 27,34",
+        "Lv 10,1"
+      ],
+      "correcta": 1,
+      "explicacion": "Lv 19,18: amarás a tu prójimo como a ti mismo."
+    },
+    {
+      "orden": 4,
+      "enunciado": "¿Qué significa impuro en el libro?",
+      "opciones": [
+        "Sucio o enfermo",
+        "Una norma de culto, no de higiene",
+        "Un pecado grave",
+        "Un castigo"
+      ],
+      "correcta": 1,
+      "explicacion": "Habla de normas para acercarse al culto, no de limpieza del cuerpo."
+    },
+    {
+      "orden": 5,
+      "enunciado": "¿Qué se celebra en el capítulo 16?",
+      "opciones": [
+        "La Pascua",
+        "El día de la expiación",
+        "La fiesta de las tiendas",
+        "El jubileo"
+      ],
+      "correcta": 1,
+      "explicacion": "El día de la expiación, en que se pide perdón por los pecados del pueblo."
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "slug": "genesis",
+  "subtitulo": "Pentateuco · 50 capítulos",
+  "ficha": [
+    {
+      "orden": 0,
+      "titulo": "Lo encuentras con dos nombres. ¿Por qué?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Génesis es el nombre griego y viene de la palabra origen. En hebreo el libro se llama Bereshit, que son sus primeras palabras y quieren decir en el principio."
+        }
+      ]
+    },
+    {
+      "orden": 1,
+      "titulo": "¿Quién lo escribió?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "La tradición lo atribuye a Moisés, como a todo el Pentateuco."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Hoy muchos especialistas piensan que se formó con varias tradiciones, reunidas a lo largo de siglos."
+        }
+      ]
+    },
+    {
+      "orden": 2,
+      "titulo": "Propósito",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Mostrar quién es Dios, cómo creó el mundo y cómo empezó su relación especial con Israel."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Responde a las preguntas de los orígenes: de dónde venimos, por qué existe el mal y a dónde nos llama Dios."
+        }
+      ]
+    },
+    {
+      "orden": 3,
+      "titulo": "Temas principales",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "Dios crea todo bueno",
+            "La dignidad del ser humano",
+            "El pecado",
+            "La promesa a Abraham",
+            "La fe",
+            "La providencia"
+          ]
+        }
+      ]
+    },
+    {
+      "orden": 4,
+      "titulo": "Estructura del libro",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "**Cap. 1–11:** el origen del mundo y de la humanidad: la creación, el pecado, el diluvio y la torre de Babel."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 12–25:** Abraham y Sara."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 25–36:** Isaac y Jacob."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 37–50:** José y su familia en Egipto."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Esta es una división sencilla. El libro termina con la familia de Jacob en Egipto, lo que prepara el libro del Éxodo."
+        }
+      ]
+    },
+    {
+      "orden": 5,
+      "titulo": "Interpretación",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Los primeros capítulos no son un informe científico: enseñan verdades de fe. Dios crea todo, y lo creado es bueno. El ser humano es imagen de Dios."
+        },
+        {
+          "tipo": "nota",
+          "texto": "El Catecismo dice que los tres primeros capítulos ocupan un lugar único entre los textos sobre la creación (CCC 289). Gn 3,15 se ha leído en la Tradición como un primer anuncio de salvación. Es una lectura de la Tradición."
+        }
+      ]
+    },
+    {
+      "orden": 6,
+      "titulo": "Versículo clave",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "Gn 1,1"
+          ]
+        },
+        {
+          "tipo": "nota",
+          "texto": "Léelo en tu Biblia."
+        }
+      ]
+    },
+    {
+      "orden": 7,
+      "titulo": "Impacto",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Es el comienzo de toda la Biblia. San Pablo cita a Abraham como ejemplo de quien fue justo ante Dios por la fe, siglos antes de la Ley (Rom 4)."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Muchos temas del libro se retoman después: la promesa, la fe y la providencia."
+        }
+      ]
+    }
+  ],
+  "preguntas_grupo": [
+    "¿Qué te dice a ti que Dios haya creado todo bueno? ¿Cómo lo cuidas?"
+  ],
+  "breve": {
+    "tipo": "Antiguo Testamento · Pentateuco (la Ley)",
+    "epoca": "Va desde los orígenes hasta José en Egipto. Se formó con varias tradiciones a lo largo de siglos.",
+    "participantes": "Dios, Adán y Eva, Noé, Abraham y Sara, Isaac, Jacob y José.",
+    "ensenanzas": [
+      "Dios crea todo bueno",
+      "La promesa a Abraham",
+      "La fe"
+    ]
+  },
+  "conexiones": [
+    {
+      "orden": 1,
+      "desde": "Gn 1,1",
+      "hasta": "Jn 1,1-3",
+      "tipo": "lo_completa",
+      "nota": "Juan empieza con las mismas palabras que Génesis y dice que todo fue hecho por medio del Verbo. Completa la imagen de la creación.",
+      "es_lectura_de_tradicion": false
+    },
+    {
+      "orden": 2,
+      "desde": "Gn 3,15",
+      "hasta": "Gal 4,4",
+      "tipo": "lo_cumple",
+      "nota": "La Tradición lee Gn 3,15 como un primer anuncio de la salvación que llega con el Hijo nacido de mujer. Es una lectura de la Tradición, no un dogma.",
+      "es_lectura_de_tradicion": true
+    },
+    {
+      "orden": 3,
+      "desde": "Gn 15,6",
+      "hasta": "Rom 4,3",
+      "tipo": "dice_lo_mismo",
+      "nota": "Pablo cita este versículo para decir que Abraham fue justo por su fe, antes de que existiera la Ley.",
+      "es_lectura_de_tradicion": false
+    },
+    {
+      "orden": 4,
+      "desde": "Gn 22,2",
+      "hasta": "Rom 8,32",
+      "tipo": "lo_cumple",
+      "nota": "La Tradición ve en Isaac, el hijo único que se ofrece, una imagen del Hijo que el Padre entrega. Es una lectura de la Tradición.",
+      "es_lectura_de_tradicion": true
+    }
+  ],
+  "camino": [
+    {
+      "orden": 1,
+      "titulo": "Dios crea todo bueno",
+      "referencias": [
+        "Gn 1"
+      ],
+      "idea": "El primer capítulo dice que Dios crea con su palabra y que todo lo que hace es bueno. El ser humano es imagen de Dios.",
+      "pregunta": "¿Qué de lo creado te hace dar gracias a Dios hoy?",
+      "oracion": "Señor, gracias por todo lo que has creado."
+    },
+    {
+      "orden": 2,
+      "titulo": "El pecado y la promesa",
+      "referencias": [
+        "Gn 3"
+      ],
+      "idea": "El pecado rompe la relación con Dios y con los demás, pero Dios no abandona al ser humano. La Tradición lee Gn 3,15 como un primer anuncio de salvación.",
+      "pregunta": "¿Qué te cuesta reconocer ante Dios?",
+      "oracion": "Señor, perdóname y guíame."
+    },
+    {
+      "orden": 3,
+      "titulo": "Dios llama a Abraham",
+      "referencias": [
+        "Gn 12,1-3"
+      ],
+      "idea": "Dios llama a Abraham a salir de su tierra y le promete una gran descendencia y bendición para todos los pueblos.",
+      "pregunta": "¿A qué te está llamando Dios hoy?",
+      "oracion": "Señor, dame valor para decir sí."
+    },
+    {
+      "orden": 4,
+      "titulo": "La fe de Abraham",
+      "referencias": [
+        "Gn 15,6"
+      ],
+      "idea": "Abraham cree a Dios, y eso se le cuenta como justicia. Pablo lo retoma en Rom 4.",
+      "pregunta": "¿En qué te cuesta confiar en Dios?",
+      "oracion": "Señor, aumenta mi fe."
+    },
+    {
+      "orden": 5,
+      "titulo": "José y la providencia",
+      "referencias": [
+        "Gn 37–50 (por verificar)"
+      ],
+      "idea": "José es vendido por sus hermanos, pero Dios saca un bien de lo que sucedió.",
+      "pregunta": "¿Dónde ves que Dios sacó un bien de algo difícil?",
+      "oracion": "Señor, enséñame a confiar en tu plan."
+    }
+  ],
+  "quiz": [
+    {
+      "orden": 1,
+      "enunciado": "¿Qué significa Bereshit, el nombre hebreo del libro?",
+      "opciones": [
+        "En el principio",
+        "En el desierto",
+        "Palabras",
+        "Salida"
+      ],
+      "correcta": 0,
+      "explicacion": "Son las primeras palabras del libro, y quieren decir en el principio."
+    },
+    {
+      "orden": 2,
+      "enunciado": "¿Qué enseñan los primeros capítulos?",
+      "opciones": [
+        "Un informe científico sobre el origen del universo",
+        "Verdades de fe: Dios crea todo y lo creado es bueno",
+        "La lista de los reyes de Israel",
+        "Las leyes del Templo"
+      ],
+      "correcta": 1,
+      "explicacion": "Enseñan verdades de fe sobre Dios, el ser humano y el mundo."
+    },
+    {
+      "orden": 3,
+      "enunciado": "¿De quién habla la segunda gran parte del libro?",
+      "opciones": [
+        "De Moisés y el Éxodo",
+        "De Abraham y sus descendientes",
+        "De los jueces",
+        "De los profetas"
+      ],
+      "correcta": 1,
+      "explicacion": "De Abraham y su familia: Isaac, Jacob y José."
+    },
+    {
+      "orden": 4,
+      "enunciado": "¿Por qué Pablo cita a Abraham en Rom 4?",
+      "opciones": [
+        "Porque guardó la Ley de Moisés",
+        "Porque fue justo ante Dios por la fe, antes de la Ley",
+        "Porque fue rey",
+        "Porque escribió el libro"
+      ],
+      "correcta": 1,
+      "explicacion": "Pablo lo pone como ejemplo de fe, siglos antes de que se diera la Ley."
+    },
+    {
+      "orden": 5,
+      "enunciado": "¿Dónde termina el libro?",
+      "opciones": [
+        "En Jerusalén",
+        "En el monte Sinaí",
+        "Con la familia de Jacob en Egipto",
+        "En Babilonia"
+      ],
+      "correcta": 2,
+      "explicacion": "Termina con la familia de Jacob en Egipto, lo que prepara el Éxodo."
+    }
+  ]
+}

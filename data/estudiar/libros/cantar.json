@@ -1,0 +1,271 @@
+{
+  "slug": "cantar",
+  "subtitulo": "Libro sapiencial · 8 capítulos",
+  "ficha": [
+    {
+      "orden": 0,
+      "titulo": "Lo encuentras con varios nombres",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Cantar de los Cantares quiere decir el cantar más hermoso. También se le llama Cantar de Salomón o Cantares."
+        }
+      ]
+    },
+    {
+      "orden": 1,
+      "titulo": "¿Quién lo escribió?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "El libro lleva el nombre de Salomón, pero se discute si él lo escribió. Salomón aparece como personaje."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Parece una colección de poemas de amor compuesta por un sabio."
+        }
+      ]
+    },
+    {
+      "orden": 2,
+      "titulo": "Propósito",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Celebrar el amor entre un hombre y una mujer como un don de Dios."
+        },
+        {
+          "tipo": "nota",
+          "texto": "La tradición lo lee también como imagen del amor de Dios con su pueblo."
+        }
+      ]
+    },
+    {
+      "orden": 3,
+      "titulo": "Temas principales",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "El amor y el deseo",
+            "La fidelidad",
+            "La belleza",
+            "La búsqueda del amado",
+            "El amor fuerte como la muerte"
+          ]
+        }
+      ]
+    },
+    {
+      "orden": 4,
+      "titulo": "Estructura del libro",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "**Cap. 1–3:** el deseo y el cortejo."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 4–5:** la unión y la admiración mutua."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 6–8:** el amor se renueva y se afirma."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Los especialistas la dividen de formas distintas. Esta es una manera sencilla de leerla."
+        }
+      ]
+    },
+    {
+      "orden": 5,
+      "titulo": "Interpretación",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Primero habla del amor humano. Desde antiguo, judíos y cristianos lo leyeron también como el amor de Dios con su pueblo."
+        },
+        {
+          "tipo": "nota",
+          "texto": "En la tradición cristiana se ha leído como la unión de Cristo con la Iglesia y, con san Bernardo, de Cristo con cada alma."
+        }
+      ]
+    },
+    {
+      "orden": 6,
+      "titulo": "Versículo clave",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "Ct 8,6"
+          ]
+        },
+        {
+          "tipo": "nota",
+          "texto": "Dice que el amor es fuerte como la muerte. Léelo en tu Biblia."
+        }
+      ]
+    },
+    {
+      "orden": 7,
+      "titulo": "Impacto",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Muestra que el amor humano es bueno y viene de Dios."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Ha inspirado a muchos autores espirituales, como san Bernardo."
+        }
+      ]
+    }
+  ],
+  "preguntas_grupo": [
+    "¿Cómo cuidan el amor en tu familia? ¿Qué cambia si piensas que el amor es un don de Dios?"
+  ],
+  "breve": {
+    "tipo": "Antiguo Testamento · sapiencial",
+    "epoca": "Se discute la fecha y el autor. Lleva el nombre de Salomón.",
+    "participantes": "La amada, el amado y las hijas de Jerusalén.",
+    "ensenanzas": [
+      "El amor humano como don",
+      "La fidelidad",
+      "El amor de Dios con su pueblo"
+    ]
+  },
+  "conexiones": [
+    {
+      "orden": 1,
+      "desde": "Ct 1–8",
+      "hasta": "Is 62,5",
+      "tipo": "dice_lo_mismo",
+      "nota": "Los profetas usan también la imagen del esposo y la esposa para hablar del amor de Dios por su pueblo.",
+      "es_lectura_de_tradicion": false
+    },
+    {
+      "orden": 2,
+      "desde": "Ct 1–8",
+      "hasta": "Ef 5,25-32",
+      "tipo": "lo_completa",
+      "nota": "El Nuevo Testamento usa la imagen del esposo y la esposa para hablar de Cristo y la Iglesia.",
+      "es_lectura_de_tradicion": false
+    }
+  ],
+  "camino": [
+    {
+      "orden": 1,
+      "titulo": "El cantar más hermoso",
+      "referencias": [
+        "Ct 1–3"
+      ],
+      "idea": "El título quiere decir el cantar más hermoso. Empieza con el deseo y el cortejo.",
+      "pregunta": "¿Qué admiras de las personas que amas?",
+      "oracion": "Señor, enséñame a amar con ternura."
+    },
+    {
+      "orden": 2,
+      "titulo": "El amor humano es don",
+      "referencias": [
+        "Ct 4–5"
+      ],
+      "idea": "El libro celebra el amor humano como algo bueno que viene de Dios.",
+      "pregunta": "¿Cómo cuidas tu relación más importante?",
+      "oracion": "Señor, bendice el amor de las familias."
+    },
+    {
+      "orden": 3,
+      "titulo": "La búsqueda del amado",
+      "referencias": [
+        "Ct 1–8"
+      ],
+      "idea": "Los amantes se buscan una y otra vez, y esa búsqueda se ha leído también como la búsqueda de Dios.",
+      "pregunta": "¿Qué estás buscando de Dios?",
+      "oracion": "Señor, quiero buscarte con todo el corazón."
+    },
+    {
+      "orden": 4,
+      "titulo": "El amor fuerte como la muerte",
+      "referencias": [
+        "Ct 8,6"
+      ],
+      "idea": "Es el punto más alto del poema: el amor es fuerte.",
+      "pregunta": "¿Qué amor te ha sostenido en un momento difícil?",
+      "oracion": "Señor, gracias por quienes me aman."
+    },
+    {
+      "orden": 5,
+      "titulo": "Cristo y la Iglesia",
+      "referencias": [
+        "Is 62,5 y Ef 5,25-32"
+      ],
+      "idea": "La tradición lo ha leído como el amor de Dios con su pueblo y de Cristo con la Iglesia. Es una lectura de la Tradición.",
+      "pregunta": "¿Cómo es tu amor a la Iglesia?",
+      "oracion": "Señor, enséñame a amar a tu Iglesia."
+    }
+  ],
+  "quiz": [
+    {
+      "orden": 1,
+      "enunciado": "¿Qué significa el título?",
+      "opciones": [
+        "El cantar más hermoso",
+        "El cantar de la guerra",
+        "El cantar de los reyes",
+        "El cantar del desierto"
+      ],
+      "correcta": 0,
+      "explicacion": "Quiere decir el cantar más hermoso, el cantar por excelencia."
+    },
+    {
+      "orden": 2,
+      "enunciado": "¿Qué celebra el libro?",
+      "opciones": [
+        "La victoria militar",
+        "La Ley",
+        "El amor entre un hombre y una mujer",
+        "El Templo"
+      ],
+      "correcta": 2,
+      "explicacion": "Es una colección de poemas de amor."
+    },
+    {
+      "orden": 3,
+      "enunciado": "¿Cómo lo ha leído también la tradición cristiana?",
+      "opciones": [
+        "Como un libro de leyes",
+        "Como el amor de Cristo con su Iglesia",
+        "Como historia de reyes",
+        "Como un calendario"
+      ],
+      "correcta": 1,
+      "explicacion": "Como la unión de Cristo con la Iglesia y, para san Bernardo, de Cristo con cada alma."
+    },
+    {
+      "orden": 4,
+      "enunciado": "¿Se sabe con certeza quién lo escribió?",
+      "opciones": [
+        "Sí, Moisés",
+        "Sí, Pablo",
+        "No, se discute: lleva el nombre de Salomón pero él aparece como personaje",
+        "Sí, Salomón sin duda"
+      ],
+      "correcta": 2,
+      "explicacion": "Se discute. Lleva el nombre de Salomón, pero él aparece como personaje del poema."
+    },
+    {
+      "orden": 5,
+      "enunciado": "¿Cuántos capítulos tiene?",
+      "opciones": [
+        "31",
+        "8",
+        "51",
+        "150"
+      ],
+      "correcta": 1,
+      "explicacion": "Tiene 8 capítulos."
+    }
+  ]
+}
