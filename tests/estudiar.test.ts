@@ -1,13 +1,8 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { z } from "zod";
-import {
-  bloquesSchema,
-  estadoDeConjunto,
-  etiquetaEstado,
-  GRUPOS,
-  RELACIONES,
-} from "@/lib/estudiar/modelos";
+import { bloquesSchema } from "@/lib/estudiar/bloques-esquema";
+import { estadoDeConjunto, etiquetaEstado, GRUPOS, RELACIONES } from "@/lib/estudiar/modelos";
 import { avanzarQuiz, mensajeResultado, QUIZ_INICIAL, type EstadoQuiz } from "@/lib/estudiar/quiz";
 
 const leer = (ruta: string): unknown => JSON.parse(readFileSync(ruta, "utf8"));

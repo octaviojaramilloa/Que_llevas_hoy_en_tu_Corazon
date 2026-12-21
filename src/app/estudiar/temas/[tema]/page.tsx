@@ -50,6 +50,7 @@ export default async function PaginaTema({ params }: PageProps<"/estudiar/temas/
         Cada tarjeta une dos pasajes que hablan de este tema. Léelos uno después del otro.
       </p>
 
+      <h2 className="sr-only">Conexiones del tema</h2>
       <ul className="space-y-4">
         {tema.conexiones.map((c) => (
           <li key={`${c.libro.slug}-${c.orden}`}>

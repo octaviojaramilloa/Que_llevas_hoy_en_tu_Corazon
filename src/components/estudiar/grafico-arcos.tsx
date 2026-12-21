@@ -3,7 +3,7 @@
 import { useState, type KeyboardEvent } from "react";
 import { calcularArcos, LIENZO, type Punto } from "@/lib/estudiar/arcos";
 import { RELACIONES, type Conexion } from "@/lib/estudiar/modelos";
-import type { Pasaje } from "@/lib/estudiar/pasajes";
+import type { Pasaje } from "@/lib/estudiar/pasajes-vista";
 import { LeeLosDos } from "./lee-los-dos";
 import { TarjetaConexion } from "./tarjeta-conexion";
 

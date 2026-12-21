@@ -1,4 +1,4 @@
-import { EDICION_PASAJES, VERSICULOS_A_LA_VISTA, type Pasaje } from "@/lib/estudiar/pasajes";
+import { EDICION_PASAJES, VERSICULOS_A_LA_VISTA, type Pasaje } from "@/lib/estudiar/pasajes-vista";
 
 /** Los dos pasajes, uno después del otro, con su texto de la Torres Amat (1882). */
 export function LeeLosDos({

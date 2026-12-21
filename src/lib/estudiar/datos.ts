@@ -2,13 +2,8 @@ import "server-only";
 import { cacheLife, cacheTag } from "next/cache";
 import { obtenerClientePublico } from "@/lib/supabase/publico";
 import type { Database } from "@/types/database";
-import {
-  bloquesSchema,
-  type GrupoLibro,
-  type LibroCatalogo,
-  type LibroCompleto,
-  type Tema,
-} from "./modelos";
+import { bloquesSchema } from "./bloques-esquema";
+import { type GrupoLibro, type LibroCatalogo, type LibroCompleto, type Tema } from "./modelos";
 
 // Lectura del contenido de estudio desde Supabase, con la clave pública. El resultado se guarda en
 // caché (cambia poco: solo cuando se siembra o, en la Fase 4, cuando un revisor aprueba algo).

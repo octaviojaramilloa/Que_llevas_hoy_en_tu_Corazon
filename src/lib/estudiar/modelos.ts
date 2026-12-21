@@ -1,20 +1,15 @@
-import { z } from "zod";
 import type { Database } from "@/types/database";
 
 // Tipos y reglas del contenido de "Estudiar la Biblia". Un solo lugar para cada cosa: las pantallas
-// importan de aquí los nombres, colores y etiquetas, y nunca los repiten.
+// importan de aquí los nombres, colores y etiquetas, y nunca los repiten. Sin zod: este archivo
+// también lo usan pantallas que corren en el celular, y no hace falta mandarles esa herramienta.
 
 export type EstadoContenido = Database["public"]["Enums"]["estado_contenido"];
 export type TipoConexion = Database["public"]["Enums"]["tipo_conexion"];
 
-/** Bloques de texto de las cajas de la ficha. Sin HTML: solo texto con **negrita**. */
-export const bloqueSchema = z.discriminatedUnion("tipo", [
-  z.object({ tipo: z.literal("p"), texto: z.string().min(1) }),
-  z.object({ tipo: z.literal("nota"), texto: z.string().min(1) }),
-  z.object({ tipo: z.literal("etiquetas"), etiquetas: z.array(z.string().min(1)).min(1) }),
-]);
-export const bloquesSchema = z.array(bloqueSchema).min(1);
-export type Bloque = z.infer<typeof bloqueSchema>;
+import type { Bloque } from "./bloques-esquema";
+
+export type { Bloque };
 
 export type GrupoLibro =
   | "pentateuco"
