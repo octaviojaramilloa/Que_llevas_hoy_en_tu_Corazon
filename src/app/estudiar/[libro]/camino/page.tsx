@@ -2,7 +2,12 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Pastillas } from "@/components/estudiar/bloques";
 import { Desplegable } from "@/components/estudiar/desplegable";
+import Link from "next/link";
+import { Suspense } from "react";
+import { MarcarPaso } from "@/components/estudiar/marcar-paso";
+import { pasosHechos } from "@/lib/cuenta/progreso";
 import { obtenerLibro } from "@/lib/estudiar/datos";
+import type { Leccion } from "@/lib/estudiar/modelos";
 
 export async function generateMetadata({
   params,
@@ -15,7 +20,7 @@ export async function generateMetadata({
 export default async function Camino({ params }: PageProps<"/estudiar/[libro]/camino">) {
   const datos = await obtenerLibro((await params).libro);
   if (!datos) notFound();
-  const { camino } = datos;
+  const { camino, libro } = datos;
 
   return (
     <>
@@ -25,10 +30,42 @@ export default async function Camino({ params }: PageProps<"/estudiar/[libro]/ca
         Biblia.
       </p>
 
+      {/* Sin esperar la sesión se ven los pasos; los botones de "hecho" llegan después. */}
+      <Suspense fallback={<Pasos camino={camino} libroId={libro.id} hechos={undefined} />}>
+        <PasosConProgreso camino={camino} libroId={libro.id} />
+      </Suspense>
+    </>
+  );
+}
+
+async function PasosConProgreso({ camino, libroId }: { camino: Leccion[]; libroId: number }) {
+  return <Pasos camino={camino} libroId={libroId} hechos={await pasosHechos(libroId)} />;
+}
+
+/**
+ * Los pasos del Camino. `hechos`: undefined mientras se lee la sesión, null si no hay cuenta, o
+ * la lista de pasos ya hechos.
+ */
+function Pasos({
+  camino,
+  libroId,
+  hechos,
+}: {
+  camino: Leccion[];
+  libroId: number;
+  hechos: number[] | null | undefined;
+}) {
+  return (
+    <>
+      {hechos && hechos.length > 0 && (
+        <p className="mb-3 text-[14px] font-semibold text-verde">
+          Llevas {hechos.length} de {camino.length} pasos.
+        </p>
+      )}
       {camino.map((paso, i) => (
         <Desplegable
           key={paso.orden}
-          marca={String(paso.orden)}
+          marca={hechos?.includes(paso.orden) ? "✓" : String(paso.orden)}
           titulo={paso.titulo}
           abierto={i === 0}
         >
@@ -45,13 +82,25 @@ export default async function Camino({ params }: PageProps<"/estudiar/[libro]/ca
             <p className="rounded-2xl bg-oracion px-4 py-3 text-[14.5px] text-azul italic">
               {paso.oracion}
             </p>
+            {hechos && (
+              <MarcarPaso
+                libroId={libroId}
+                orden={paso.orden}
+                hechoAlInicio={hechos.includes(paso.orden)}
+              />
+            )}
           </div>
         </Desplegable>
       ))}
 
-      <p className="mt-4 text-[13px] text-texto-suave">
-        Pronto podrás crear tu cuenta y la app recordará los pasos que ya hiciste.
-      </p>
+      {hechos === null && (
+        <p className="mt-4 text-[13.5px] text-texto-suave">
+          <Link href="/cuenta" className="font-semibold text-azul underline">
+            Entra a tu cuenta
+          </Link>{" "}
+          para que la app recuerde los pasos que ya hiciste.
+        </p>
+      )}
     </>
   );
 }

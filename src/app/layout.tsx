@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
+import Link from "next/link";
 import { Pestanas } from "@/components/pestanas";
 import "./globals.css";
 
@@ -30,6 +31,20 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <div className="mx-auto max-w-[640px] px-5 pt-6 pb-[70px]">
           <Pestanas />
           {children}
+          <footer className="mt-10 flex flex-wrap justify-center gap-x-5 gap-y-1 text-[13px]">
+            <Link
+              href="/cuenta"
+              className="inline-flex min-h-11 items-center font-semibold text-azul hover:underline"
+            >
+              Mi cuenta
+            </Link>
+            <Link
+              href="/privacidad"
+              className="inline-flex min-h-11 items-center text-texto-suave hover:underline"
+            >
+              Política de tratamiento de datos
+            </Link>
+          </footer>
         </div>
       </body>
     </html>

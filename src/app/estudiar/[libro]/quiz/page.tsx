@@ -21,5 +21,5 @@ export default async function Quiz({ params }: PageProps<"/estudiar/[libro]/quiz
     correcta,
     explicacion,
   }));
-  return <QuizLibro preguntas={preguntas} />;
+  return <QuizLibro preguntas={preguntas} libroId={datos.libro.id} />;
 }

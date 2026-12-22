@@ -35,6 +35,12 @@ export default async function EstudiarLaBiblia() {
       </header>
 
       <SelectorVista activa="libro" />
+      <p className="-mt-3 mb-6 text-center text-[13.5px] text-texto-suave">
+        <Link href="/cuenta" className="font-semibold text-azul underline">
+          Mi cuenta
+        </Link>
+        : guarda tu avance en el Camino y tus puntajes del quiz.
+      </p>
 
       {GRUPOS.map(({ grupo, titulo, descripcion }) => (
         <GrupoDeLibros

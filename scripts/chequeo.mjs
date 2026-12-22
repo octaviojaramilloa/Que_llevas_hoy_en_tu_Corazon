@@ -205,6 +205,36 @@ function revisarTextos() {
   );
 }
 
+// 10) Privacidad de las cuentas: dos cuentas de prueba no pueden verse ni cambiarse entre sí.
+function revisarPrivacidad() {
+  if (!process.env.SUPABASE_SECRET_KEY || !process.env.SUPABASE_URL) {
+    anotar("Privacidad de las cuentas", "omitido", "faltan las variables de Supabase en .env");
+    return;
+  }
+  const r = correr("node scripts/probar-privacidad.mjs");
+  const bien = (r.salida.match(/✅/g) ?? []).length;
+  const mal = r.salida.split("\n").filter((l) => l.startsWith("❌"));
+  anotar(
+    "Privacidad de las cuentas",
+    r.ok && mal.length === 0 && bien > 0 ? "ok" : "falla",
+    mal.length || !r.ok
+      ? `${mal.join(" | ") || ultimas(r.salida, 5)}`
+      : `${bien} comprobaciones: nadie ve ni cambia los datos de otra persona`,
+  );
+}
+
+// 11) Datos del responsable del tratamiento (Ley 1581): obligatorios antes de publicar cuentas.
+function revisarResponsable() {
+  const definido = !readFileSync("src/lib/cuenta/politica.ts", "utf8").includes("definido: false");
+  anotar(
+    "Política de datos",
+    definido ? "ok" : "aviso",
+    definido
+      ? "tiene los datos del responsable"
+      : "faltan el responsable, el correo de contacto y la revisión de un abogado (src/lib/cuenta/politica.ts)",
+  );
+}
+
 async function principal() {
   console.log("\nCHEQUEO DE CALIDAD\n");
   pasoComando("Tipos de TypeScript", "npm run typecheck", "sin errores de tipos");
@@ -234,6 +264,8 @@ async function principal() {
 
   buscarSecretos();
   await revisarSupabase();
+  revisarPrivacidad();
+  revisarResponsable();
   await lighthouse();
   revisarTextos();
 

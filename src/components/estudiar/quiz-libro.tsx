@@ -1,6 +1,8 @@
 "use client";
 
-import { useReducer } from "react";
+import Link from "next/link";
+import { useEffect, useReducer, useState } from "react";
+import { guardarResultadoQuiz, type ResultadoGuardar } from "@/app/cuenta/acciones";
 import { Boton } from "@/components/boton";
 import { Tarjeta } from "@/components/tarjeta";
 import { avanzarQuiz, mensajeResultado, QUIZ_INICIAL } from "@/lib/estudiar/quiz";
@@ -13,7 +15,13 @@ export interface PreguntaParaJugar {
 }
 
 /** El quiz de un libro: una pregunta a la vez, barra de avance y resultado final. */
-export function QuizLibro({ preguntas }: { preguntas: PreguntaParaJugar[] }) {
+export function QuizLibro({
+  preguntas,
+  libroId,
+}: {
+  preguntas: PreguntaParaJugar[];
+  libroId: number;
+}) {
   const [estado, despachar] = useReducer(avanzarQuiz, QUIZ_INICIAL);
   const total = preguntas.length;
 
@@ -36,6 +44,7 @@ export function QuizLibro({ preguntas }: { preguntas: PreguntaParaJugar[] }) {
           <p className="mt-1.5 text-[15px] text-texto-medio">
             {mensajeResultado(estado.aciertos, total)}
           </p>
+          <GuardarResultado libroId={libroId} puntaje={estado.aciertos} total={total} />
         </Tarjeta>
         <Boton type="button" className="w-full" onClick={() => despachar({ tipo: "repetir" })}>
           Repetir el quiz
@@ -137,5 +146,51 @@ function OpcionQuiz({ texto, resultado, deshabilitada, alElegir }: OpcionProps) 
       {resultado === "correcta" && <span aria-label="Respuesta correcta">✓</span>}
       {resultado === "incorrecta" && <span aria-label="Tu respuesta, incorrecta">✗</span>}
     </button>
+  );
+}
+
+/** Al terminar, guarda el puntaje en la cuenta (si hay) y dice qué pasó. */
+function GuardarResultado({
+  libroId,
+  puntaje,
+  total,
+}: {
+  libroId: number;
+  puntaje: number;
+  total: number;
+}) {
+  const [resultado, setResultado] = useState<ResultadoGuardar | null>(null);
+  useEffect(() => {
+    let vigente = true;
+    guardarResultadoQuiz({ libroId, puntaje, total })
+      .then((r) => vigente && setResultado(r))
+      .catch(() => vigente && setResultado({ guardado: false, motivo: "error" }));
+    return () => {
+      vigente = false;
+    };
+  }, [libroId, puntaje, total]);
+
+  if (!resultado) return null;
+  return (
+    <p className="mt-3 text-[13.5px] text-texto-suave">
+      {resultado.guardado ? (
+        <>
+          Guardado en{" "}
+          <Link href="/cuenta/progreso" className="font-semibold text-azul underline">
+            Mi progreso
+          </Link>
+          .
+        </>
+      ) : resultado.motivo === "sin-cuenta" ? (
+        <>
+          <Link href="/cuenta" className="font-semibold text-azul underline">
+            Entra a tu cuenta
+          </Link>{" "}
+          para guardar tus puntajes.
+        </>
+      ) : (
+        "No se pudo guardar el puntaje esta vez."
+      )}
+    </p>
   );
 }

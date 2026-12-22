@@ -238,6 +238,52 @@ export type Database = {
         }
         Relationships: []
       }
+      perfiles: {
+        Row: {
+          acepta_tratamiento_datos: boolean
+          actualizado: string
+          apellidos: string
+          celular: string | null
+          ciudad: string | null
+          comunidad: string | null
+          correo: string
+          creado: string
+          fecha_aceptacion: string
+          id: string
+          nombres: string
+          parroquia: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          acepta_tratamiento_datos: boolean
+          actualizado?: string
+          apellidos: string
+          celular?: string | null
+          ciudad?: string | null
+          comunidad?: string | null
+          correo: string
+          creado?: string
+          fecha_aceptacion?: string
+          id: string
+          nombres: string
+          parroquia?: string | null
+        }
+        Update: {
+          acepta_tratamiento_datos?: boolean
+          actualizado?: string
+          apellidos?: string
+          celular?: string | null
+          ciudad?: string | null
+          comunidad?: string | null
+          correo?: string
+          creado?: string
+          fecha_aceptacion?: string
+          id?: string
+          nombres?: string
+          parroquia?: string | null
+        }
+        Relationships: []
+      }
       preguntas_grupo: {
         Row: {
           estado: Database["public"]["Enums"]["estado_contenido"]
@@ -264,6 +310,75 @@ export type Database = {
         Relationships: [
           {
             foreignKeyName: "preguntas_grupo_libro_id_fkey"
+            columns: ["libro_id"]
+            isOneToOne: false
+            referencedRelation: "libros"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      progreso_lecciones: {
+        Row: {
+          completada_en: string
+          leccion_orden: number
+          libro_id: number
+          usuario_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          completada_en?: string
+          leccion_orden: number
+          libro_id: number
+          usuario_id: string
+        }
+        Update: {
+          completada_en?: string
+          leccion_orden?: number
+          libro_id?: number
+          usuario_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "progreso_lecciones_libro_id_fkey"
+            columns: ["libro_id"]
+            isOneToOne: false
+            referencedRelation: "libros"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      progreso_quiz: {
+        Row: {
+          libro_id: number
+          mejor_en: string
+          mejor_puntaje: number
+          total: number
+          ultimo_en: string
+          ultimo_puntaje: number
+          usuario_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          libro_id: number
+          mejor_en?: string
+          mejor_puntaje: number
+          total: number
+          ultimo_en?: string
+          ultimo_puntaje: number
+          usuario_id: string
+        }
+        Update: {
+          libro_id?: number
+          mejor_en?: string
+          mejor_puntaje?: number
+          total?: number
+          ultimo_en?: string
+          ultimo_puntaje?: number
+          usuario_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "progreso_quiz_libro_id_fkey"
             columns: ["libro_id"]
             isOneToOne: false
             referencedRelation: "libros"
@@ -404,6 +519,10 @@ export type Database = {
           permitido: boolean
           usados: number
         }[]
+      }
+      guardar_quiz: {
+        Args: { p_libro_id: number; p_puntaje: number; p_total: number }
+        Returns: undefined
       }
       registrar_uso: { Args: { p_tema: string }; Returns: undefined }
     }
