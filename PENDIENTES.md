@@ -128,25 +128,24 @@ solo aparecen como checklist resumido. Ver también `HISTORIAL.md` para el regis
   Meta), no del usuario final. Habrá que cambiar la lógica de límite a **por número de teléfono**
   cuando se construya esta integración.
 
-### 3. Cuentas de usuario con Supabase (en preparación, sin código todavía)
-- **Hecho (2026-12-20):** el usuario creó una cuenta de Supabase con el Gmail dedicado del
-  proyecto (no la cuenta personal/de trabajo, que tiene la org "Alta Gerencia" y el proyecto "GPS"),
-  organización "Estudiandolabiblia" (Free) y un proyecto nuevo. Configuración recomendada al crearlo:
-  nombre `un-momento-con-la-palabra`, región West US (cerca de Render, que corre en Oregón por
-  defecto), Data API encendida, **auto-grant de tablas apagado**, **RLS automático encendido**.
-  La contraseña de la base la guarda el usuario (nunca en el chat ni en el repo).
-- **Decidido (2026-12-20):**
-  - Objetivo de las cuentas: **solo historial "Tu camino" sincronizado entre dispositivos**. El
-    límite de mensajes sigue por IP y no hay favoritos (por ahora).
-  - Conexión: el usuario va a **cambiar el conector de Supabase en claude.ai a la cuenta nueva**
-    (se pierde acceso a GPS desde el conector; aceptado).
-- **Siguiente paso:** con el conector cambiado, diseñar la tabla del historial (con RLS por
-  usuario) y el login, mostrarle el plan al usuario antes de tocar código.
-- Recomendación dada: cuentas **opcionales** (la app debe seguir usándose sin registrarse), login
-  con enlace por correo o Google, y cuidado de privacidad (lo que escribe la gente es muy personal:
-  aviso de privacidad, RLS por usuario, opción de borrar la cuenta).
-- Relacionado: posible mover el repo de GitHub a una organización o cuenta separada para el
-  proyecto (opciones explicadas al usuario, sin decidir; si se mueve hay que reconectar Render).
+### 3. Cuentas de usuario (Fase 3 hecha el 2026-12-21; falta lo de abajo para publicarla)
+Construida y probada (19 pasos en el navegador + 14 de privacidad con dos cuentas de prueba), en la
+versión de prueba de Vercel. **Antes de pasarla a producción hace falta, de parte del dueño:**
+1. **Responsable del tratamiento:** nombre (persona o entidad) y correo de contacto. Se ponen en
+   `src/lib/cuenta/politica.ts` (y `definido: true`); el chequeo avisa mientras falten.
+2. **Revisión legal** de `/privacidad` y del texto de la casilla de autorización con alguien que
+   sepa de la Ley 1581 (lo pide el documento de requisitos). Hoy es un borrador de IA.
+3. **Proveedor de correo (SMTP):** el de Supabase solo manda unos pocos correos por hora y solo a
+   miembros del equipo. Opciones a presentarle: Resend, Brevo, Gmail con contraseña de aplicación
+   (preguntar antes de elegir).
+4. **Panel de Supabase → Authentication → URL Configuration:** Site URL
+   `https://un-momento-con-la-palabra.vercel.app` y Redirect URLs
+   `https://un-momento-con-la-palabra.vercel.app/**` (más `http://localhost:3000/**`).
+5. **Panel de Supabase → Authentication → Emails:** en "Magic link" y "Confirm signup", el enlace
+   debe ser `{{ .SiteURL }}/auth/confirmar?token_hash={{ .TokenHash }}&type=email` (así funciona
+   aunque se abra en otro navegador o en la app del correo), y el texto en español.
+- Ideas para después: sincronizar "Tu camino" de "Hablando con Dios" con la cuenta (era el objetivo
+  decidido el 2026-12-20; la Fase 3 se hizo primero para "Estudiar la Biblia").
 
 ### 4. Otras ideas mencionadas, sin decidir
 - Conseguir un dominio propio para la app (en vez de `onrender.com`).

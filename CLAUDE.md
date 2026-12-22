@@ -65,6 +65,14 @@ palabra-de-hoy-app/
 ├── src/lib/estudiar/           # modelos.ts (nombres, colores, estados, grupos), datos.ts ("use cache"), quiz.ts, arcos.ts,
 │                               #   pasajes.ts (texto Torres Amat de data/estudiar/pasajes.json), epocas.ts
 ├── src/components/estudiar/    # Desplegable, Bloques, EtiquetaEstado, PestanasLibro, QuizLibro, GraficoArcos
+├── src/app/cuenta/, auth/confirmar/, privacidad/  # Fase 3: cuentas (acciones.ts = acciones del servidor)
+├── src/lib/cuenta/             # usuario.ts (sesión con getUser), progreso.ts, validacion.ts, politica.ts
+├── src/lib/supabase/sesion.ts  # Cliente con la sesión de la persona (cookies); RLS decide qué ve
+├── src/proxy.ts                # Renueva la sesión solo si hay cookie de Supabase (los anónimos no pagan nada)
+├── src/app/cuenta/, auth/confirmar/, privacidad/  # Fase 3: cuentas (acciones.ts = acciones del servidor)
+├── src/lib/cuenta/             # usuario.ts (sesión con getUser), progreso.ts, validacion.ts, politica.ts
+├── src/lib/supabase/sesion.ts  # Cliente con la sesión de la persona (cookies); RLS decide qué ve
+├── src/proxy.ts                # Renueva la sesión solo si hay cookie de Supabase (los anónimos no pagan nada)
 ├── src/types/database.ts       # Tipos generados desde Supabase (regenerar tras cada migración)
 ├── supabase/migrations/        # Cada cambio de la base, versionado. Aplicar con el conector de Supabase
 ├── tests/                      # Vitest
@@ -211,9 +219,15 @@ parecidos no siempre devuelven la misma cita.
   usuario; falta que la valide): 73 libros, 12 con ficha/mapa/camino/quiz desde Supabase, modo
   oscuro. Informe: `informes/2026-12-21-fase-1-estudiar.md`. Fase 2 hecha (falta validarla): arcos con texto Torres Amat en "Lee los dos pasajes", explicación
   de cada grupo, vista "Por tema" (`/estudiar/temas`), épocas y autor de Eclesiástico (`epocas.json`).
-- 🚧 Cuentas de usuario: proyecto de Supabase creado (2026-12-20, cuenta con Gmail dedicado del
-  proyecto, RLS automático encendido). Falta decidir para qué son las cuentas y cómo conectarlo;
-  sin código todavía. Ver `PENDIENTES.md` #3.
+- 🚧 **Cuentas, Fase 3** (2026-12-21, falta validarla): entrar con enlace al correo (sin
+  contraseña), perfil (nombres, apellidos y correo obligatorios; celular, ciudad, parroquia y
+  comunidad opcionales) con casilla de autorización aparte (Ley 1581: parroquia y comunidad son
+  datos sensibles), ver/corregir/borrar datos y cuenta, "Marcar como hecho" en el Camino, puntaje
+  del quiz (mejor y último) y "Mi progreso". Solo en la versión de prueba de Vercel; producción
+  sigue en la Fase 2 hasta tener: responsable y contacto (`src/lib/cuenta/politica.ts`), revisión
+  legal de `/privacidad`, proveedor de correo (SMTP) y los ajustes del panel de Supabase.
+  "Tu camino" de "Hablando con Dios" sigue en el celular (sin sincronizar). Informe:
+  `informes/2026-12-21-fase-3-cuentas.md`. Ver `PENDIENTES.md` #3.
 - ❌ Reconsiderar un "Palabra del día" con revisión humana antes de publicar (se quitó la versión
   automática por seguridad; la idea en sí no se descartó).
 

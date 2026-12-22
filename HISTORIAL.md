@@ -305,3 +305,20 @@ Detalle y decisiones pendientes en `PENDIENTES.md`.
 15. **Pareja repetida en "Por tema".** Una sesión en la nube hizo la misma vista a la vez; se
     conservó la del computador. De la otra solo se tomó esta corrección: en "La Sabiduría" la pareja
     Pr 8,22-31 / Sir 24,1-12 salía dos veces (una al revés) y ahora sale una.
+16. **Fase 3: cuentas.** El usuario dijo "arranquemos con la fase 3":
+    - Entrar sin contraseña, con un enlace al correo. Perfil con casilla de autorización aparte y
+      sin marcar; parroquia y comunidad explicadas como datos sensibles y voluntarios.
+    - "Mis datos" para ver, corregir y borrar todo (borrar la cuenta borra perfil y progreso).
+    - "Marcar como hecho" en cada paso del Camino, puntaje del quiz guardado (mejor y último) y
+      pantalla "Mi progreso". Sin cuenta todo se sigue leyendo igual.
+    - Base: tablas `perfiles`, `progreso_lecciones`, `progreso_quiz` con RLS (cada uno solo lo
+      suyo; sin autorización no se guarda nada). El progreso se guarda por libro + número de paso,
+      no por el id de la lección, porque `npm run sembrar` cambia los id.
+    - Pruebas: 19 pasos en el navegador (dos vueltas seguidas), `npm run probar:privacidad` (14
+      comprobaciones con dos cuentas de prueba, ahora dentro del chequeo) y 8 pruebas nuevas.
+    - Arreglos encontrados al probar: el formulario se vaciaba si había un error; una sesión vieja
+      de una cuenta borrada seguía sirviendo (ahora se le pregunta a Supabase cada vez).
+    - Se añadió `.gitattributes` (fin de línea LF) porque Git en Windows cambiaba los archivos al
+      juntar cambios y Prettier los marcaba.
+    - Producción sigue en la Fase 2: faltan responsable, revisión legal, correo y panel de
+      Supabase (`PENDIENTES.md` #3).
