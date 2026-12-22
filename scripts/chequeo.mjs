@@ -225,13 +225,15 @@ function revisarPrivacidad() {
 
 // 11) Datos del responsable del tratamiento (Ley 1581): obligatorios antes de publicar cuentas.
 function revisarResponsable() {
-  const definido = !readFileSync("src/lib/cuenta/politica.ts", "utf8").includes("definido: false");
+  const definido = !readFileSync("src/lib/cuenta/politica.ts", "utf8").includes(
+    "REVISION_LEGAL: boolean = false",
+  );
   anotar(
     "Política de datos",
     definido ? "ok" : "aviso",
     definido
-      ? "tiene los datos del responsable"
-      : "faltan el responsable, el correo de contacto y la revisión de un abogado (src/lib/cuenta/politica.ts)",
+      ? "tiene responsable y revisión legal"
+      : "falta la revisión de un abogado (src/lib/cuenta/politica.ts)",
   );
 }
 

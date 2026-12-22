@@ -224,8 +224,9 @@ parecidos no siempre devuelven la misma cita.
   comunidad opcionales) con casilla de autorización aparte (Ley 1581: parroquia y comunidad son
   datos sensibles), ver/corregir/borrar datos y cuenta, "Marcar como hecho" en el Camino, puntaje
   del quiz (mejor y último) y "Mi progreso". Solo en la versión de prueba de Vercel; producción
-  sigue en la Fase 2 hasta tener: responsable y contacto (`src/lib/cuenta/politica.ts`), revisión
-  legal de `/privacidad`, proveedor de correo (SMTP) y los ajustes del panel de Supabase.
+  sigue en la Fase 2 hasta tener: revisión legal de `/privacidad` (`REVISION_LEGAL` en
+  `src/lib/cuenta/politica.ts`), conectar Brevo (correo, en pausa) y las
+  plantillas de correo de Supabase.
   "Tu camino" de "Hablando con Dios" sigue en el celular (sin sincronizar). Informe:
   `informes/2026-12-21-fase-3-cuentas.md`. Ver `PENDIENTES.md` #3.
 - ❌ Reconsiderar un "Palabra del día" con revisión humana antes de publicar (se quitó la versión

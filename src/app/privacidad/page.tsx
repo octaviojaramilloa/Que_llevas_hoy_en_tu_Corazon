@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Tarjeta } from "@/components/tarjeta";
-import { RESPONSABLE, VERSION_POLITICA } from "@/lib/cuenta/politica";
+import { RESPONSABLE, REVISION_LEGAL, VERSION_POLITICA } from "@/lib/cuenta/politica";
 
 export const metadata: Metadata = {
   title: "Política de tratamiento de datos · Un momento con la Palabra",
@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 /**
  * Política de tratamiento de datos personales (Ley 1581 de 2012 y Decreto 1377 de 2013).
- * BORRADOR escrito por IA: falta la revisión de un abogado y los datos del responsable.
+ * BORRADOR escrito por IA: falta la revisión de un abogado.
  */
 export default function Privacidad() {
   return (
@@ -22,13 +22,13 @@ export default function Privacidad() {
         <p className="mt-1 text-[13.5px] text-texto-suave">Versión del {VERSION_POLITICA}</p>
       </header>
 
-      {!RESPONSABLE.definido && (
+      {!REVISION_LEGAL && (
         <aside
           aria-label="Aviso"
           className="mb-5 rounded-[18px] border border-borde bg-cita px-4 py-3 text-[13.5px] text-texto-medio"
         >
           <strong className="font-semibold text-texto">Borrador. </strong>
-          Este texto todavía no lo revisa un abogado y faltan los datos del responsable.
+          Este texto todavía no lo revisa un abogado.
         </aside>
       )}
 

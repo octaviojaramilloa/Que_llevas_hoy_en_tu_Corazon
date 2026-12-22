@@ -1,11 +1,14 @@
-// Datos del responsable del tratamiento (Ley 1581 de 2012). FALTAN: los debe dar el dueño del
-// proyecto antes de publicar las cuentas. Mientras `definido` sea false, la política se muestra
-// como borrador y `npm run chequeo` lo avisa.
+// Datos del responsable del tratamiento (Ley 1581 de 2012), dados por el dueño el 2026-12-22.
 export const RESPONSABLE = {
-  definido: false,
-  nombre: "quien administra «Un momento con la Palabra» (por definir)",
-  contacto: "(correo de contacto por definir)",
+  nombre: "Octavio Jaramillo",
+  contacto: "estudiandolabibliaoja@gmail.com",
 } as const;
 
+/**
+ * Pasar a true solo cuando un abogado haya revisado la política y el texto de la autorización.
+ * Mientras sea false, la política se muestra como borrador y `npm run chequeo` lo avisa.
+ */
+export const REVISION_LEGAL: boolean = false;
+
 /** Fecha de la versión vigente de la política. */
-export const VERSION_POLITICA = "21 de diciembre de 2026 (borrador)";
+export const VERSION_POLITICA = "22 de diciembre de 2026 (borrador)";

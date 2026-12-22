@@ -322,3 +322,13 @@ Detalle y decisiones pendientes en `PENDIENTES.md`.
       juntar cambios y Prettier los marcaba.
     - Producción sigue en la Fase 2: faltan responsable, revisión legal, correo y panel de
       Supabase (`PENDIENTES.md` #3).
+
+## Sesión — 2026-12-22
+
+1. **Datos del responsable en la política.** Se pusieron el nombre del dueño y el correo del
+   proyecto. La página sigue marcada como borrador hasta la revisión del abogado, que ahora se
+   controla aparte (`REVISION_LEGAL`). Pruebas: 131 pasan, tipos y lint sin errores.
+2. **Supabase:** el dueño configuró Site URL y Redirect URLs. Las plantillas de correo no se pueden
+   editar sin conectar antes un servicio de correo.
+3. **Correo:** con Gmail no se pudo; el dueño eligió Brevo. Cuenta creada y remitente verificado.
+   Quedó en pausa antes de pasar la clave a Supabase (`PENDIENTES.md` #3).
