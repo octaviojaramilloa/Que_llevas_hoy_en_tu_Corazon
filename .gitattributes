@@ -1,0 +1,5 @@
+# Siempre fin de línea LF (el de Prettier), también en Windows.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.ico binary
