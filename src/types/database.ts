@@ -245,13 +245,11 @@ export type Database = {
           apellidos: string
           celular: string | null
           ciudad: string | null
-          comunidad: string | null
           correo: string
           creado: string
           fecha_aceptacion: string
           id: string
           nombres: string
-          parroquia: string | null
         }
         ComputedFields: never
         Insert: {
@@ -260,13 +258,11 @@ export type Database = {
           apellidos: string
           celular?: string | null
           ciudad?: string | null
-          comunidad?: string | null
           correo: string
           creado?: string
           fecha_aceptacion?: string
           id: string
           nombres: string
-          parroquia?: string | null
         }
         Update: {
           acepta_tratamiento_datos?: boolean
@@ -274,13 +270,11 @@ export type Database = {
           apellidos?: string
           celular?: string | null
           ciudad?: string | null
-          comunidad?: string | null
           correo?: string
           creado?: string
           fecha_aceptacion?: string
           id?: string
           nombres?: string
-          parroquia?: string | null
         }
         Relationships: []
       }
@@ -434,11 +428,9 @@ export type Database = {
           apellidos: string
           celular: string | null
           ciudad: string | null
-          comunidad: string | null
           correo: string
           creado: string
           nombres: string
-          parroquia: string | null
         }
         ComputedFields: never
         Insert: {
@@ -446,22 +438,18 @@ export type Database = {
           apellidos: string
           celular?: string | null
           ciudad?: string | null
-          comunidad?: string | null
           correo: string
           creado?: string
           nombres: string
-          parroquia?: string | null
         }
         Update: {
           acepta_tratamiento_datos?: boolean
           apellidos?: string
           celular?: string | null
           ciudad?: string | null
-          comunidad?: string | null
           correo?: string
           creado?: string
           nombres?: string
-          parroquia?: string | null
         }
         Relationships: []
       }

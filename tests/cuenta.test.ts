@@ -32,8 +32,6 @@ describe("perfil", () => {
       apellidos: "Pérez",
       celular: null,
       ciudad: null,
-      parroquia: null,
-      comunidad: null,
     });
   });
   it("pide nombres y apellidos", () => {
@@ -53,7 +51,7 @@ describe("perfil", () => {
   });
   it("pone límite de largo a cada dato", () => {
     const r = leerFormularioPerfil(
-      formulario({ nombres: "A", apellidos: "B", parroquia: "x".repeat(121) }),
+      formulario({ nombres: "A", apellidos: "B", ciudad: "x".repeat(81) }),
     );
     expect(r.success).toBe(false);
   });

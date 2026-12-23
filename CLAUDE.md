@@ -221,9 +221,9 @@ parecidos no siempre devuelven la misma cita.
   de cada grupo, vista "Por tema" (`/estudiar/temas`), épocas y autor de Eclesiástico (`epocas.json`).
 - 🚧 **Cuentas, Fase 3** (2026-12-21, falta validarla): registro con el formulario primero
   (`/cuenta/crear`; los datos esperan en `registros_pendientes` hasta confirmar el correo, máximo
-  24 horas) y entrar con enlace al correo (sin contraseña; el dueño no quiere códigos), perfil (nombres, apellidos y correo obligatorios; celular, ciudad, parroquia y
-  comunidad opcionales) con casilla de autorización aparte (Ley 1581: parroquia y comunidad son
-  datos sensibles), ver/corregir/borrar datos y cuenta, "Marcar como hecho" en el Camino, puntaje
+  24 horas) y entrar con enlace al correo (sin contraseña; el dueño no quiere códigos), perfil (nombres, apellidos y correo obligatorios; celular y ciudad
+  opcionales; **sin parroquia ni comunidad**, decisión del dueño, 2026-12-23) con casilla de
+  autorización aparte y mayoría de edad (Ley 1581), ver/corregir/borrar datos y cuenta, "Marcar como hecho" en el Camino, puntaje
   del quiz (mejor y último) y "Mi progreso". Solo en la versión de prueba de Vercel; producción
   sigue en la Fase 2 hasta tener: revisión legal de `/privacidad` (`REVISION_LEGAL` en
   `src/lib/cuenta/politica.ts`), y resolver el rastreo de clics de Brevo en

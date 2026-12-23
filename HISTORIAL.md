@@ -343,5 +343,10 @@ Detalle y decisiones pendientes en `PENDIENTES.md`.
    formulario, correo de confirmación y la cuenta queda creada. Los datos esperan en una tabla
    privada (`registros_pendientes`) que se limpia sola a las 24 horas. Llenar el formulario con el
    correo de otra persona no cambia su cuenta. Se descartó usar un código en vez del enlace.
-4. **Prueba real del dueño:** llenó el formulario, confirmó desde el correo y su cuenta quedó creada
-   (en local). Las cuentas siguen sin publicarse.
+4. **Prueba real, sin terminar:** el dueño llenó el formulario y le llegó el correo, pero no se
+   completó la confirmación (se vio en la base: el registro seguía en espera). Falta repetirla.
+5. **Política nueva y formulario más corto.** El dueño entregó un texto nuevo de la política (10
+   puntos) y pidió quitar parroquia y comunidad: se quitaron del formulario y de la base. La casilla
+   ahora también declara ser mayor de 18 años. Los correos que nunca se confirman se borran solos.
+6. **Tres aclaraciones en la política**, aprobadas por el dueño: algunos mensajes van a la IA de
+   Anthropic, la IP se guarda cifrada para el límite diario y el administrador puede ver los datos.

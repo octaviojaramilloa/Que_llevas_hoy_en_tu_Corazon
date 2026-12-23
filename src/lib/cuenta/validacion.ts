@@ -36,8 +36,6 @@ export const perfilSchema = z.object({
     })
     .transform((t) => (t === "" ? null : t)),
   ciudad: opcional(80, "Ciudad"),
-  parroquia: opcional(120, "Parroquia"),
-  comunidad: opcional(120, "Comunidad"),
 });
 
 export type DatosPerfil = z.infer<typeof perfilSchema>;
@@ -53,8 +51,6 @@ export function leerFormularioPerfil(formulario: FormData) {
     apellidos: campo("apellidos"),
     celular: campo("celular"),
     ciudad: campo("ciudad"),
-    parroquia: campo("parroquia"),
-    comunidad: campo("comunidad"),
   });
 }
 

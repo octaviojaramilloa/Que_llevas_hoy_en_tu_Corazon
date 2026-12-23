@@ -1,6 +1,7 @@
 // Datos del responsable del tratamiento (Ley 1581 de 2012), dados por el dueño el 2026-12-22.
 export const RESPONSABLE = {
   nombre: "Octavio Jaramillo",
+  domicilio: "Manizales, Caldas, Colombia",
   contacto: "estudiandolabibliaoja@gmail.com",
 } as const;
 

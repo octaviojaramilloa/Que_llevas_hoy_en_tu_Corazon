@@ -59,8 +59,6 @@ async function Contenido() {
               apellidos: perfil.apellidos,
               celular: perfil.celular,
               ciudad: perfil.ciudad,
-              parroquia: perfil.parroquia,
-              comunidad: perfil.comunidad,
               fechaAceptacion: perfil.fecha_aceptacion,
             }
           }

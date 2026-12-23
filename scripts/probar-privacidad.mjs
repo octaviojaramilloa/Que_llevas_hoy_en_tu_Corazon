@@ -47,7 +47,6 @@ try {
       apellidos: "M",
       correo: "x@x.co",
       acepta_tratamiento_datos: true,
-      parroquia: "Secreta " + X.id.slice(0, 4),
     });
     if (r.error) throw r.error;
     await X.c

@@ -136,6 +136,11 @@ versión de prueba de Vercel. **Antes de pasarla a producción hace falta, de pa
 2. **Revisión legal** de `/privacidad` y del texto de la casilla de autorización con alguien que
    sepa de la Ley 1581 (lo pide el documento de requisitos). Hoy es un borrador de IA.
    El dueño la hará después con un abogado; al terminar, poner `REVISION_LEGAL` en `true`.
+   - Texto nuevo del dueño (2026-12-23), más tres aclaraciones: la IA, la IP cifrada y el acceso del
+     administrador. Para confirmar con el abogado: que existan los acuerdos de datos con Supabase,
+     Vercel, Brevo y Anthropic (el punto 6 lo afirma), y cuánto tiempo guardar la IP cifrada (hoy no
+     se borra sola).
+   - Falta que el dueño repita la prueba real del registro (la primera no llegó a confirmarse).
 3. ✅ (2026-12-23) **Proveedor de correo: Brevo**, conectado a Supabase por SMTP (plan gratis, 300
    correos al día). Probado: el correo llegó a la bandeja principal y el enlace dejó entrar (en
    local). Brevo ya figura en `/privacidad`, punto 5. Queda por resolver antes de abrir las cuentas:

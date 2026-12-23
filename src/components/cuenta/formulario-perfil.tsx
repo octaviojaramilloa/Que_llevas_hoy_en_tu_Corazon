@@ -14,8 +14,6 @@ export interface PerfilEditable {
   apellidos: string;
   celular: string | null;
   ciudad: string | null;
-  parroquia: string | null;
-  comunidad: string | null;
   fechaAceptacion: string;
 }
 
@@ -100,28 +98,6 @@ export function FormularioPerfil({
         maxLength={80}
       />
 
-      <fieldset className="rounded-2xl border border-borde p-4">
-        <legend className="px-1 text-[14px] font-semibold text-texto">Tu comunidad de fe</legend>
-        <p className="mb-3 text-[13px] leading-relaxed text-texto-suave">
-          Estos dos datos muestran tu fe, por eso la ley los trata como datos sensibles. Responder
-          es voluntario: puedes dejarlos en blanco y usar la app igual.
-        </p>
-        <div className="space-y-4">
-          <Campo
-            id="parroquia"
-            etiqueta="Parroquia"
-            defaultValue={v("parroquia")}
-            maxLength={120}
-          />
-          <Campo
-            id="comunidad"
-            etiqueta="Comunidad o grupo"
-            defaultValue={v("comunidad")}
-            maxLength={120}
-          />
-        </div>
-      </fieldset>
-
       {nuevo ? (
         <label className="flex cursor-pointer items-start gap-3 rounded-2xl bg-cita p-4">
           <input
@@ -133,14 +109,12 @@ export function FormularioPerfil({
             className="mt-1 size-5 flex-none accent-azul"
           />
           <span className="text-[13.5px] leading-relaxed text-texto-medio">
-            Autorizo a {responsable} a tratar mis datos personales, incluidos los datos sensibles
-            que yo decida dar (parroquia y comunidad), solo para crear mi cuenta y guardar mi avance
-            de estudio, como explica la{" "}
+            Soy mayor de 18 años y autorizo a {responsable} a tratar mis datos personales para crear
+            mi cuenta, guardar mi avance de estudio y los demás fines que explica la{" "}
             <Link href="/privacidad" className="font-semibold text-azul underline">
               política de tratamiento de datos
             </Link>
-            . Sé que dar datos sensibles es voluntario y que puedo ver, corregir o borrar mis datos
-            cuando quiera.
+            . Sé que puedo ver, corregir o borrar mis datos cuando quiera.
           </span>
         </label>
       ) : (

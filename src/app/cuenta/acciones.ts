@@ -60,7 +60,7 @@ async function mandarCorreo(correo: string): Promise<string | null> {
 }
 
 const FALTA_AUTORIZACION =
-  "Para crear tu cuenta necesitamos tu autorización para tratar tus datos. Marca la casilla.";
+  "Para crear tu cuenta necesitamos que seas mayor de 18 años y autorices el uso de tus datos. Marca la casilla.";
 
 /**
  * Registro: recibe el formulario completo y manda el correo de confirmación. La cuenta queda
