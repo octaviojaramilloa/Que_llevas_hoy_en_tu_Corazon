@@ -219,14 +219,15 @@ parecidos no siempre devuelven la misma cita.
   usuario; falta que la valide): 73 libros, 12 con ficha/mapa/camino/quiz desde Supabase, modo
   oscuro. Informe: `informes/2026-12-21-fase-1-estudiar.md`. Fase 2 hecha (falta validarla): arcos con texto Torres Amat en "Lee los dos pasajes", explicación
   de cada grupo, vista "Por tema" (`/estudiar/temas`), épocas y autor de Eclesiástico (`epocas.json`).
-- 🚧 **Cuentas, Fase 3** (2026-12-21, falta validarla): entrar con enlace al correo (sin
-  contraseña), perfil (nombres, apellidos y correo obligatorios; celular, ciudad, parroquia y
+- 🚧 **Cuentas, Fase 3** (2026-12-21, falta validarla): registro con el formulario primero
+  (`/cuenta/crear`; los datos esperan en `registros_pendientes` hasta confirmar el correo, máximo
+  24 horas) y entrar con enlace al correo (sin contraseña; el dueño no quiere códigos), perfil (nombres, apellidos y correo obligatorios; celular, ciudad, parroquia y
   comunidad opcionales) con casilla de autorización aparte (Ley 1581: parroquia y comunidad son
   datos sensibles), ver/corregir/borrar datos y cuenta, "Marcar como hecho" en el Camino, puntaje
   del quiz (mejor y último) y "Mi progreso". Solo en la versión de prueba de Vercel; producción
   sigue en la Fase 2 hasta tener: revisión legal de `/privacidad` (`REVISION_LEGAL` en
-  `src/lib/cuenta/politica.ts`), conectar Brevo (correo, en pausa) y las
-  plantillas de correo de Supabase.
+  `src/lib/cuenta/politica.ts`), y resolver el rastreo de clics de Brevo en
+  el enlace de entrada (Brevo y las plantillas de correo ya están conectados, 2026-12-23).
   "Tu camino" de "Hablando con Dios" sigue en el celular (sin sincronizar). Informe:
   `informes/2026-12-21-fase-3-cuentas.md`. Ver `PENDIENTES.md` #3.
 - ❌ Reconsiderar un "Palabra del día" con revisión humana antes de publicar (se quitó la versión

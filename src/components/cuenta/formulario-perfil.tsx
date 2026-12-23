@@ -2,9 +2,10 @@
 
 import Link from "next/link";
 import { useActionState } from "react";
-import { guardarPerfil, type EstadoFormulario } from "@/app/cuenta/acciones";
+import { crearCuenta, guardarPerfil, type EstadoFormulario } from "@/app/cuenta/acciones";
 import { Boton } from "@/components/boton";
 import { AvisoFormulario, Campo } from "./campo";
+import { RevisaTuCorreo } from "./revisa-tu-correo";
 
 const INICIAL: EstadoFormulario = { estado: "inicio" };
 
@@ -20,7 +21,8 @@ export interface PerfilEditable {
 
 /**
  * Datos de la persona. La primera vez (sin perfil) pide la autorización expresa en una casilla
- * aparte y sin marcar. Después, la misma pantalla sirve para ver y corregir los datos.
+ * aparte y sin marcar. Sin `correo` es el registro: también lo pide, y al enviar llega un mensaje
+ * para confirmarlo. Después, la misma pantalla sirve para ver y corregir los datos.
  */
 export function FormularioPerfil({
   perfil,
@@ -28,21 +30,30 @@ export function FormularioPerfil({
   responsable,
 }: {
   perfil: PerfilEditable | null;
-  correo: string;
+  correo: string | null;
   responsable: string;
 }) {
-  const [estado, accion, enviando] = useActionState(guardarPerfil, INICIAL);
+  const [estado, accion, enviando] = useActionState(
+    correo === null ? crearCuenta : guardarPerfil,
+    INICIAL,
+  );
   const nuevo = perfil === null;
   // Si hubo un error, se vuelve a mostrar lo que la persona escribió.
   const v = (campo: keyof PerfilEditable) =>
     estado.valores?.[campo] ?? (perfil?.[campo] as string | null | undefined) ?? "";
 
+  if (correo === null && estado.estado === "ok") {
+    return <RevisaTuCorreo correo={estado.mensaje ?? ""} nuevo />;
+  }
+
   return (
     <form action={accion} className="space-y-4">
-      <div>
-        <p className="mb-1.5 text-[14px] font-semibold text-texto">Correo</p>
-        <p className="text-[15px] text-texto-medio">{correo}</p>
-      </div>
+      {correo !== null && (
+        <div>
+          <p className="mb-1.5 text-[14px] font-semibold text-texto">Correo</p>
+          <p className="text-[15px] text-texto-medio">{correo}</p>
+        </div>
+      )}
       <Campo
         id="nombres"
         etiqueta="Nombres"
@@ -59,6 +70,19 @@ export function FormularioPerfil({
         maxLength={80}
         required
       />
+      {correo === null && (
+        <Campo
+          id="correo"
+          etiqueta="Correo"
+          type="email"
+          autoComplete="email"
+          inputMode="email"
+          placeholder="nombre@gmail.com"
+          defaultValue={estado.valores?.correo}
+          maxLength={254}
+          required
+        />
+      )}
       <Campo
         id="celular"
         etiqueta="Celular"

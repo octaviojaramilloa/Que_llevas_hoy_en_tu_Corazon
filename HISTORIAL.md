@@ -332,3 +332,16 @@ Detalle y decisiones pendientes en `PENDIENTES.md`.
    editar sin conectar antes un servicio de correo.
 3. **Correo:** con Gmail no se pudo; el dueño eligió Brevo. Cuenta creada y remitente verificado.
    Quedó en pausa antes de pasar la clave a Supabase (`PENDIENTES.md` #3).
+
+## Sesión — 2026-12-23
+
+1. **Brevo conectado.** El dueño creó la clave SMTP, la puso en Supabase y cambió las dos plantillas
+   de correo. Prueba real: el correo llegó a la bandeja principal y el enlace dejó entrar en local.
+2. **Hallazgo:** Brevo reemplaza el enlace por uno de rastreo. Queda por resolver antes de abrir las
+   cuentas (`PENDIENTES.md` #3). Se agregó Brevo a la política de privacidad.
+3. **Registro al derecho, idea del dueño.** Antes: correo, enlace y después el formulario. Ahora:
+   formulario, correo de confirmación y la cuenta queda creada. Los datos esperan en una tabla
+   privada (`registros_pendientes`) que se limpia sola a las 24 horas. Llenar el formulario con el
+   correo de otra persona no cambia su cuenta. Se descartó usar un código en vez del enlace.
+4. **Prueba real del dueño:** llenó el formulario, confirmó desde el correo y su cuenta quedó creada
+   (en local). Las cuentas siguen sin publicarse.

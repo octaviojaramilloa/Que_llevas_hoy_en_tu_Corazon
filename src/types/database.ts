@@ -428,6 +428,43 @@ export type Database = {
           },
         ]
       }
+      registros_pendientes: {
+        Row: {
+          acepta_tratamiento_datos: boolean
+          apellidos: string
+          celular: string | null
+          ciudad: string | null
+          comunidad: string | null
+          correo: string
+          creado: string
+          nombres: string
+          parroquia: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          acepta_tratamiento_datos: boolean
+          apellidos: string
+          celular?: string | null
+          ciudad?: string | null
+          comunidad?: string | null
+          correo: string
+          creado?: string
+          nombres: string
+          parroquia?: string | null
+        }
+        Update: {
+          acepta_tratamiento_datos?: boolean
+          apellidos?: string
+          celular?: string | null
+          ciudad?: string | null
+          comunidad?: string | null
+          correo?: string
+          creado?: string
+          nombres?: string
+          parroquia?: string | null
+        }
+        Relationships: []
+      }
       tema_conexiones: {
         Row: {
           conexion_id: number

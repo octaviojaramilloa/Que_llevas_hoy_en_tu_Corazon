@@ -2,6 +2,7 @@
 
 import { cookies, headers } from "next/headers";
 import { redirect } from "next/navigation";
+import { guardarPendiente } from "@/lib/cuenta/registro";
 import { obtenerPerfil, obtenerUsuario } from "@/lib/cuenta/usuario";
 import {
   correoSchema,
@@ -43,7 +44,65 @@ async function direccionDelSitio(): Promise<string> {
   return `${protocolo}://${host}`;
 }
 
-/** Envía el enlace para entrar (si la cuenta no existe, Supabase la crea). */
+/** Pide a Supabase que mande el correo con el enlace. Devuelve el mensaje de error, o null. */
+async function mandarCorreo(correo: string): Promise<string | null> {
+  const db = await obtenerClienteSesion();
+  const { error } = await db.auth.signInWithOtp({
+    email: correo,
+    options: { emailRedirectTo: `${await direccionDelSitio()}/auth/confirmar` },
+  });
+  if (!error) return null;
+  // No se muestra el detalle técnico. El caso más común es pedir muchos enlaces seguidos.
+  console.error("mandarCorreo:", error.status, error.code);
+  return error.status === 429
+    ? "Pediste varios enlaces seguidos. Espera unos minutos y vuelve a intentarlo."
+    : "No pudimos enviar el correo en este momento. Inténtalo de nuevo en un rato.";
+}
+
+const FALTA_AUTORIZACION =
+  "Para crear tu cuenta necesitamos tu autorización para tratar tus datos. Marca la casilla.";
+
+/**
+ * Registro: recibe el formulario completo y manda el correo de confirmación. La cuenta queda
+ * creada cuando la persona toca el enlace (ver auth/confirmar). Responde lo mismo si el correo ya
+ * tiene cuenta, para no revelar quién usa la app.
+ */
+export async function crearCuenta(
+  _anterior: EstadoFormulario,
+  formulario: FormData,
+): Promise<EstadoFormulario> {
+  const valores = valoresDe(formulario);
+  const correo = correoSchema.safeParse(formulario.get("correo") ?? "");
+  const datos = leerFormularioPerfil(formulario);
+  const errores = [
+    ...(datos.error?.issues ?? []).map((i) => i.message),
+    ...(correo.error?.issues ?? []).map((i) => i.message),
+  ];
+  if (formulario.get("autorizo") !== "si") errores.push(FALTA_AUTORIZACION);
+  if (!correo.success || !datos.success || errores.length > 0) {
+    return { estado: "error", mensaje: errores.join(" "), valores };
+  }
+
+  const servidor = obtenerClienteServidor();
+  if (!servidor) {
+    return {
+      estado: "error",
+      mensaje: "No se pueden crear cuentas en este momento. Inténtalo de nuevo en un rato.",
+      valores,
+    };
+  }
+  // Primero el correo: su límite de envíos evita que alguien llene la base de registros falsos.
+  // Si después no se guardan los datos, el enlace sirve igual y la app los pide al entrar.
+  const error = await mandarCorreo(correo.data);
+  if (error) return { estado: "error", mensaje: error, valores };
+  await guardarPendiente(servidor, correo.data, datos.data);
+  return { estado: "ok", mensaje: correo.data };
+}
+
+/**
+ * Envía el enlace para entrar. Si el correo no tiene cuenta también lo envía (no se revela quién
+ * tiene cuenta); al entrar, la app le pide los datos que faltan.
+ */
 export async function enviarEnlace(
   _anterior: EstadoFormulario,
   formulario: FormData,
@@ -57,23 +116,8 @@ export async function enviarEnlace(
     };
   }
 
-  const db = await obtenerClienteSesion();
-  const { error } = await db.auth.signInWithOtp({
-    email: correo.data,
-    options: { emailRedirectTo: `${await direccionDelSitio()}/auth/confirmar` },
-  });
-  if (error) {
-    // No se muestra el detalle técnico. El caso más común es pedir muchos enlaces seguidos.
-    console.error("enviarEnlace:", error.status, error.code);
-    return {
-      estado: "error",
-      valores: valoresDe(formulario),
-      mensaje:
-        error.status === 429
-          ? "Pediste varios enlaces seguidos. Espera unos minutos y vuelve a intentarlo."
-          : "No pudimos enviar el correo en este momento. Inténtalo de nuevo en un rato.",
-    };
-  }
+  const error = await mandarCorreo(correo.data);
+  if (error) return { estado: "error", mensaje: error, valores: valoresDe(formulario) };
   return { estado: "ok", mensaje: correo.data };
 }
 
@@ -102,8 +146,7 @@ export async function guardarPerfil(
       return {
         estado: "error",
         valores: valoresDe(formulario),
-        mensaje:
-          "Para crear tu cuenta necesitamos tu autorización para tratar tus datos. Marca la casilla.",
+        mensaje: FALTA_AUTORIZACION,
       };
     }
     const { error } = await db.from("perfiles").insert({

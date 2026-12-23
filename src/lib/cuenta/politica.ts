@@ -11,4 +11,4 @@ export const RESPONSABLE = {
 export const REVISION_LEGAL: boolean = false;
 
 /** Fecha de la versión vigente de la política. */
-export const VERSION_POLITICA = "22 de diciembre de 2026 (borrador)";
+export const VERSION_POLITICA = "23 de diciembre de 2026 (borrador)";

@@ -85,6 +85,22 @@ try {
   ok(!!fecha.error, "Nadie puede cambiar a mano la fecha de su autorización");
   const sinSesion = await anon.from("perfiles").select("*");
   ok(!!sinSesion.error || sinSesion.data?.length === 0, "Sin sesión no se ve ningún perfil");
+  for (const [quien, c] of [
+    ["Sin sesión", anon],
+    ["Con sesión", A.c],
+  ]) {
+    const leerPend = await c.from("registros_pendientes").select("*");
+    const crearPend = await c.from("registros_pendientes").insert({
+      correo: "prueba-rls-c@ejemplo.com",
+      nombres: "N",
+      apellidos: "M",
+      acepta_tratamiento_datos: true,
+    });
+    ok(
+      !!leerPend.error && !!crearPend.error,
+      `${quien} no se ven ni se escriben los registros sin confirmar`,
+    );
+  }
   const quizMalo = await A.c.rpc("guardar_quiz", { p_libro_id: 50, p_puntaje: 9, p_total: 8 });
   ok(!!quizMalo.error, "No se puede guardar un puntaje imposible (9 de 8)");
   await A.c.rpc("guardar_quiz", { p_libro_id: 50, p_puntaje: 6, p_total: 8 });

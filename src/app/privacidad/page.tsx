@@ -78,10 +78,11 @@ export default function Privacidad() {
 
         <Seccion titulo="5. Dónde se guardan">
           <p>
-            Usamos dos proveedores que guardan y procesan los datos por nosotros: Supabase (base de
-            datos y envío del enlace de entrada) y Vercel (donde funciona la app). Sus servidores
-            están en Estados Unidos, así que tus datos se transmiten fuera de Colombia. Ellos solo
-            pueden usarlos para prestarnos ese servicio.
+            Usamos tres proveedores que guardan y procesan los datos por nosotros: Supabase (base de
+            datos y cuentas) y Vercel (donde funciona la app), con servidores en Estados Unidos, y
+            Brevo (envío del correo para entrar), con servidores en la Unión Europea. Brevo recibe
+            tu correo y registra si abres el mensaje o tocas el enlace. Así, tus datos se transmiten
+            fuera de Colombia. Ellos solo pueden usarlos para prestarnos ese servicio.
           </p>
         </Seccion>
 
@@ -120,6 +121,8 @@ export default function Privacidad() {
 
         <Seccion titulo="9. Vigencia">
           <p>
+            Cuando llenas el formulario para crear tu cuenta, guardamos tus datos en espera hasta
+            que confirmes tu correo; si no lo confirmas, los borramos más o menos a las 24 horas.
             Guardamos tus datos mientras tengas tu cuenta. Si la borras, se borran tus datos y tu
             avance. Si cambiamos esta política, lo avisaremos en la app.
           </p>

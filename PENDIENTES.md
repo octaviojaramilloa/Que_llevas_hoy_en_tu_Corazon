@@ -3,7 +3,7 @@
 Detalle extendido de los pendientes que en `CLAUDE.md` (sección 6, "Estado actual del proyecto")
 solo aparecen como checklist resumido. Ver también `HISTORIAL.md` para el registro sesión por sesión.
 
-Última actualización: 2026-12-22
+Última actualización: 2026-12-23
 
 ## Ya hecho
 
@@ -136,29 +136,25 @@ versión de prueba de Vercel. **Antes de pasarla a producción hace falta, de pa
 2. **Revisión legal** de `/privacidad` y del texto de la casilla de autorización con alguien que
    sepa de la Ley 1581 (lo pide el documento de requisitos). Hoy es un borrador de IA.
    El dueño la hará después con un abogado; al terminar, poner `REVISION_LEGAL` en `true`.
-3. ⏸️ **Proveedor de correo: Brevo** (elegido por el dueño el 2026-12-22; plan gratis, 300 correos
-   al día; con Gmail directo no se pudo). **En pausa por pedido del dueño.** Estado:
-   - ✅ Cuenta creada y remitente (el correo del proyecto) verificado.
-   - Sin confirmar: verificación del teléfono en Brevo (sin ella no deja enviar).
-   - Falta: generar la clave SMTP en https://app.brevo.com/settings/keys/smtp (el dueño la copia
-     directo a Supabase; nunca en el chat) y llenar Supabase → Authentication → Emails → SMTP
-     Settings: host `smtp-relay.brevo.com`, puerto `587`, usuario = el "Login" que muestra Brevo,
-     contraseña = la clave SMTP, nombre del remitente "Un momento con la Palabra".
-   - Aviso de DKIM de Brevo: normal con un remitente @gmail.com, no se puede firmar. Los correos
-     pueden caer en spam. Antes de abrir las cuentas al público conviene un dominio propio (tiene
-     costo; lo decide el dueño).
-   - Al conectarlo: agregar a Brevo como proveedor en `/privacidad` (punto 5), antes de la revisión
-     del abogado.
+3. ✅ (2026-12-23) **Proveedor de correo: Brevo**, conectado a Supabase por SMTP (plan gratis, 300
+   correos al día). Probado: el correo llegó a la bandeja principal y el enlace dejó entrar (en
+   local). Brevo ya figura en `/privacidad`, punto 5. Queda por resolver antes de abrir las cuentas:
+   - **Rastreo de clics:** Brevo cambia el enlace de entrada por uno suyo (`sendibt2.com`), así que
+     la llave de entrada pasa por ellos. No se encontró cómo apagarlo en el plan gratis. El dueño
+     **descartó usar un código** (2026-12-23): el enlace es más fácil para quien sabe poco de
+     tecnología. Queda dicho en `/privacidad`; preguntarle al abogado y a Brevo.
+   - **Dominio propio:** con un remitente @gmail.com no se puede firmar (DKIM) y algunos correos
+     pueden caer en spam. Tiene costo; lo decide el dueño.
 4. ✅ (2026-12-22, lo hizo el dueño) **Supabase → Authentication → URL Configuration:** Site URL
    `https://un-momento-con-la-palabra.vercel.app` y Redirect URLs
    `https://un-momento-con-la-palabra.vercel.app/**` y `http://localhost:3000/**`.
-5. **Supabase → Authentication → Emails → Templates** (Supabase no deja editarlas hasta terminar el
-   punto 3). En "Magic link" y "Confirm signup", asunto "Tu enlace para entrar a Un momento con la
-   Palabra" y este contenido:
+5. **Supabase → Authentication → Emails → Templates.** ✅ (2026-12-23, las cambió el dueño) "Magic
+   link" para entrar y "Confirm signup" para confirmar, esta con asunto "Confirma tu correo · Un
+   momento con la Palabra" y este contenido:
    ```html
    <h2>Un momento con la Palabra</h2>
-   <p>Toca este enlace para entrar a tu cuenta:</p>
-   <p><a href="{{ .SiteURL }}/auth/confirmar?token_hash={{ .TokenHash }}&type=email">Entrar a mi cuenta</a></p>
+   <p>Ya casi está lista tu cuenta. Toca este enlace para confirmar tu correo:</p>
+   <p><a href="{{ .SiteURL }}/auth/confirmar?token_hash={{ .TokenHash }}&type=email">Confirmar mi correo</a></p>
    <p>Si no lo pediste, puedes ignorar este correo.</p>
    ```
    Ojo al probar: el enlace lleva a la dirección pública, donde `/auth/confirmar` no existe hasta
