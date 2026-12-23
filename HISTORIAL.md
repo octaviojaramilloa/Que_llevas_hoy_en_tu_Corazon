@@ -357,3 +357,11 @@ Detalle y decisiones pendientes en `PENDIENTES.md`.
 9. **Prueba real del registro, completa:** formulario, correo y cuenta creada, comprobado en la base.
    Costó varios intentos porque el enlace llevaba a la app pública (cuentas escondidas) y Gmail
    juntaba los correos viejos. Las plantillas ahora usan `{{ .RedirectTo }}`.
+10. **Marcos completo para leer.** Se copiaron los 677 versículos de las fotos
+    de la Torres Amat de 1882 y se compararon palabra por palabra con el texto digital; esa
+    comparación encontró un error de copia (Mc 16,7), ya corregido. Pantalla nueva
+    `/estudiar/leer/marcos/1`. Siguen Juan, Mateo y Lucas.
+11. **Marcos con el mismo esquema de los demás libros** (pedido del dueño): ficha, mapa, camino y
+    quiz, más la pestaña "Leer" y un quiz de 5 preguntas por capítulo (80 en total). Todo lo escribió
+    una IA y sale como "Borrador IA". El dueño lo vio y pidió publicarlo.
+    La ficha muestra el texto del versículo clave en los libros que ya lo tienen copiado.

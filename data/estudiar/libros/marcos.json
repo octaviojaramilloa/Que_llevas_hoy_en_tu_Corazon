@@ -1,0 +1,301 @@
+{
+  "slug": "marcos",
+  "subtitulo": "Evangelio · 16 capítulos",
+  "ficha": [
+    {
+      "orden": 0,
+      "titulo": "Se llama Evangelio según san Marcos. ¿Por qué?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Evangelio viene del griego y quiere decir buena noticia. Es la buena noticia de Jesús, y así se presenta el libro desde su primera línea (Mc 1,1)."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Se dice según san Marcos porque el Evangelio es uno solo, el de Jesús, y cuatro libros lo cuentan: Mateo, Marcos, Lucas y Juan."
+        }
+      ]
+    },
+    {
+      "orden": 1,
+      "titulo": "¿Quién lo escribió?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "La tradición lo atribuye a Marcos, compañero de san Pedro, que puso por escrito lo que Pedro predicaba."
+        },
+        {
+          "tipo": "nota",
+          "texto": "El libro no trae el nombre de su autor. El dato viene de la Tradición antigua de la Iglesia. Muchos especialistas piensan que se escribió hacia los años 65 a 70 y que fue el primero de los cuatro Evangelios."
+        }
+      ]
+    },
+    {
+      "orden": 2,
+      "titulo": "Propósito",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Mostrar quién es Jesús: el Cristo, el Hijo de Dios. Lo dice desde la primera línea (Mc 1,1)."
+        },
+        {
+          "tipo": "nota",
+          "texto": "También enseña qué es ser discípulo: seguir a Jesús por el camino de la cruz."
+        }
+      ]
+    },
+    {
+      "orden": 3,
+      "titulo": "Temas principales",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "El reino de Dios",
+            "Jesús, Hijo de Dios",
+            "La fe",
+            "Seguir a Jesús",
+            "El servicio",
+            "La cruz y la resurrección"
+          ]
+        }
+      ]
+    },
+    {
+      "orden": 4,
+      "titulo": "Estructura del libro",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "**Mc 1,1-13:** Juan el Bautista, el bautismo de Jesús y las tentaciones."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Mc 1,14 a 8,26:** Jesús anuncia el reino en Galilea, enseña con parábolas y cura enfermos."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Mc 8,27 a 10,52:** el camino a Jerusalén. Jesús anuncia tres veces su muerte y su resurrección."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 11–13:** Jesús en Jerusalén y en el Templo."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 14–16:** la última cena, la pasión, la muerte y la resurrección."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Esta es una división sencilla. En el centro del libro, Pedro reconoce a Jesús como el Cristo (Mc 8,29)."
+        }
+      ]
+    },
+    {
+      "orden": 5,
+      "titulo": "Interpretación",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "En Marcos, Jesús pide varias veces que no cuenten quién es. Solo se le entiende bien al mirar la cruz: allí un centurión romano lo reconoce como Hijo de Dios (Mc 15,39)."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Cuando el texto habla de los hermanos de Jesús (Mc 3,31 y 6,3), la Iglesia entiende parientes cercanos, no otros hijos de María (CCC 500). El final, Mc 16,9-20, falta en algunos manuscritos muy antiguos, pero la Iglesia lo recibe como parte de la Sagrada Escritura."
+        }
+      ]
+    },
+    {
+      "orden": 6,
+      "titulo": "Versículo clave",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "Mc 10,45"
+          ]
+        },
+        {
+          "tipo": "nota",
+          "texto": "Jesús resume aquí su misión: servir y dar la vida por todos."
+        }
+      ]
+    },
+    {
+      "orden": 7,
+      "titulo": "Impacto",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Es el Evangelio más corto. Muchos especialistas piensan que Mateo y Lucas lo usaron para escribir los suyos."
+        },
+        {
+          "tipo": "nota",
+          "texto": "En la misa de los domingos, la Iglesia lo lee sobre todo en el ciclo B, uno de cada tres años."
+        }
+      ]
+    }
+  ],
+  "preguntas_grupo": [
+    "Jesús pregunta a sus discípulos quién dicen ellos que es Él (Mc 8,29). ¿Qué le responderías tú hoy?"
+  ],
+  "breve": {
+    "tipo": "Nuevo Testamento · Evangelio",
+    "epoca": "Cuenta la vida pública de Jesús, su muerte y su resurrección, hacia el año 30. Muchos especialistas piensan que se escribió hacia los años 65 a 70.",
+    "participantes": "Jesús, Juan el Bautista, Pedro y los doce, los enfermos que Jesús cura, los fariseos y los escribas, Pilato, María Magdalena y las otras mujeres.",
+    "ensenanzas": [
+      "Jesús es el Hijo de Dios",
+      "El reino de Dios está cerca",
+      "Seguir a Jesús es servir"
+    ]
+  },
+  "conexiones": [
+    {
+      "orden": 1,
+      "desde": "Mc 12,29-30",
+      "hasta": "Dt 6,4-5",
+      "tipo": "dice_lo_mismo",
+      "nota": "Un escriba pregunta cuál es el primer mandamiento. Jesús responde con las palabras del Deuteronomio: amar a Dios con todo el corazón.",
+      "es_lectura_de_tradicion": false
+    },
+    {
+      "orden": 2,
+      "desde": "Mc 12,31",
+      "hasta": "Lv 19,18",
+      "tipo": "dice_lo_mismo",
+      "nota": "El segundo mandamiento viene del Levítico: amar al prójimo como a uno mismo. Jesús lo une al amor a Dios.",
+      "es_lectura_de_tradicion": false
+    },
+    {
+      "orden": 3,
+      "desde": "Mc 12,36",
+      "hasta": "Sal 110,1",
+      "tipo": "lo_cumple",
+      "nota": "Jesús cita este salmo para enseñar que el Mesías es más que un hijo de David: David mismo lo llama Señor. La Iglesia lo lee como un anuncio de Cristo.",
+      "es_lectura_de_tradicion": true
+    },
+    {
+      "orden": 4,
+      "desde": "Mc 15,34",
+      "hasta": "Sal 22,2",
+      "tipo": "dice_lo_mismo",
+      "nota": "En la cruz, Jesús ora con las primeras palabras de este salmo, que empieza en el dolor y termina en la confianza en Dios.",
+      "es_lectura_de_tradicion": false
+    }
+  ],
+  "camino": [
+    {
+      "orden": 1,
+      "titulo": "Jesús llama",
+      "referencias": [
+        "Mc 1,14-20"
+      ],
+      "idea": "Jesús anuncia que el reino de Dios está cerca y llama a unos pescadores. Ellos dejan las redes y lo siguen.",
+      "pregunta": "¿Qué te pide dejar Jesús para seguirlo mejor?",
+      "oracion": "Señor, ayúdame a escuchar tu llamada y a seguirte."
+    },
+    {
+      "orden": 2,
+      "titulo": "La tempestad calmada",
+      "referencias": [
+        "Mc 4,35-40"
+      ],
+      "idea": "En medio de la tormenta, los discípulos se asustan y Jesús duerme en la barca. Él calma el viento y les pregunta por su fe.",
+      "pregunta": "¿Qué tormenta quieres poner hoy en manos de Jesús?",
+      "oracion": "Señor, cuando tenga miedo, recuérdame que estás conmigo."
+    },
+    {
+      "orden": 3,
+      "titulo": "¿Quién es Jesús?",
+      "referencias": [
+        "Mc 8,27-35"
+      ],
+      "idea": "Pedro reconoce que Jesús es el Cristo. Enseguida Jesús anuncia su muerte y su resurrección, e invita a cargar la cruz y seguirlo.",
+      "pregunta": "¿Quién es Jesús para ti?",
+      "oracion": "Señor, enséñame a seguirte también cuando cuesta."
+    },
+    {
+      "orden": 4,
+      "titulo": "El ciego Bartimeo",
+      "referencias": [
+        "Mc 10,46-52"
+      ],
+      "idea": "Bartimeo grita a Jesús aunque lo manden callar. Jesús lo escucha, le devuelve la vista y él lo sigue por el camino.",
+      "pregunta": "Si Jesús te preguntara qué quieres que haga por ti, ¿qué le dirías?",
+      "oracion": "Jesús, hijo de David, ten misericordia de mí."
+    },
+    {
+      "orden": 5,
+      "titulo": "La cruz y la resurrección",
+      "referencias": [
+        "Mc 15,33-39",
+        "Mc 16,1-8"
+      ],
+      "idea": "Jesús muere en la cruz y un centurión lo reconoce como Hijo de Dios. El primer día de la semana, las mujeres encuentran el sepulcro abierto y oyen la noticia: ha resucitado.",
+      "pregunta": "¿Dónde necesitas hoy la esperanza de la resurrección?",
+      "oracion": "Señor resucitado, llena mi vida de tu esperanza."
+    }
+  ],
+  "quiz": [
+    {
+      "orden": 1,
+      "enunciado": "Según la tradición, ¿de quién fue compañero Marcos?",
+      "opciones": [
+        "De Moisés",
+        "De san Pedro",
+        "De Juan el Bautista",
+        "De Pilato"
+      ],
+      "correcta": 1,
+      "explicacion": "La tradición dice que Marcos puso por escrito lo que san Pedro predicaba."
+    },
+    {
+      "orden": 2,
+      "enunciado": "¿Qué anuncia Jesús al comenzar en Galilea?",
+      "opciones": [
+        "Que va a reconstruir el Templo",
+        "Que Roma va a caer",
+        "Que hay que volver a Egipto",
+        "Que el reino de Dios está cerca"
+      ],
+      "correcta": 3,
+      "explicacion": "Jesús anuncia que el reino de Dios está cerca y llama a la conversión (Mc 1,15)."
+    },
+    {
+      "orden": 3,
+      "enunciado": "¿Qué responde Pedro cuando Jesús pregunta quién dicen ellos que es Él?",
+      "opciones": [
+        "Que es el Cristo",
+        "Que es Elías",
+        "Que es Juan el Bautista",
+        "Que no lo sabe"
+      ],
+      "correcta": 0,
+      "explicacion": "Pedro responde que Jesús es el Cristo, es decir, el Mesías (Mc 8,29)."
+    },
+    {
+      "orden": 4,
+      "enunciado": "¿Qué dos mandamientos une Jesús en Mc 12?",
+      "opciones": [
+        "Guardar el sábado y ayunar",
+        "No robar y no mentir",
+        "Amar a Dios y amar al prójimo",
+        "Pagar tributo y dar limosna"
+      ],
+      "correcta": 2,
+      "explicacion": "Jesús une el amor a Dios, del Deuteronomio, con el amor al prójimo, del Levítico (Mc 12,29-31)."
+    },
+    {
+      "orden": 5,
+      "enunciado": "¿Quién reconoce a Jesús como Hijo de Dios al verlo morir en la cruz?",
+      "opciones": [
+        "Pilato",
+        "Un centurión romano",
+        "Un escriba",
+        "Bartimeo"
+      ],
+      "correcta": 1,
+      "explicacion": "El centurión que estaba allí lo dice al verlo morir (Mc 15,39)."
+    }
+  ]
+}

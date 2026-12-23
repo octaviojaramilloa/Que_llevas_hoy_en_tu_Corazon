@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { cuentasActivas } from "@/lib/cuenta/activas";
+import { LIBROS_PARA_LEER } from "@/lib/estudiar/biblia";
 import { obtenerCatalogo } from "@/lib/estudiar/datos";
 import { EtiquetaEstado } from "@/components/estudiar/etiqueta-estado";
 import { SelectorVista } from "@/components/estudiar/selector-vista";
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
 export default async function EstudiarLaBiblia() {
   const libros = await obtenerCatalogo();
   const conContenido = libros.filter((l) => l.tieneContenido).length;
+  const paraLeer = libros.filter((l) => LIBROS_PARA_LEER.includes(l.slug)).map((l) => l.nombre);
 
   return (
     <main>
@@ -30,8 +32,8 @@ export default async function EstudiarLaBiblia() {
           Estudiar la Biblia
         </h1>
         <p className="text-[14.5px] text-texto-suave">
-          Los 73 libros de la Biblia católica. Ya puedes estudiar {conContenido}; los demás vienen
-          pronto.
+          Los 73 libros de la Biblia católica. Ya puedes estudiar {conContenido} y leer completo{" "}
+          {new Intl.ListFormat("es").format(paraLeer)}; los demás vienen pronto.
         </p>
       </header>
 
@@ -71,8 +73,9 @@ function GrupoDeLibros({
   descripcion: string;
   libros: LibroCatalogo[];
 }) {
-  const listos = libros.filter((l) => l.tieneContenido);
-  const pronto = libros.filter((l) => !l.tieneContenido);
+  const seLee = (l: LibroCatalogo) => LIBROS_PARA_LEER.includes(l.slug);
+  const listos = libros.filter((l) => l.tieneContenido || seLee(l));
+  const pronto = libros.filter((l) => !l.tieneContenido && !seLee(l));
 
   return (
     <section className="mb-7" aria-labelledby={`grupo-${libros[0]?.grupo}`}>
@@ -91,7 +94,7 @@ function GrupoDeLibros({
           {listos.map((l) => (
             <li key={l.id}>
               <Link
-                href={`/estudiar/${l.slug}`}
+                href={l.tieneContenido ? `/estudiar/${l.slug}` : `/estudiar/leer/${l.slug}/1`}
                 className="flex min-h-14 items-center gap-3 rounded-[18px] bg-superficie px-4 py-3 shadow-item transition-shadow hover:shadow-suave focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-azul"
               >
                 <span
@@ -102,8 +105,10 @@ function GrupoDeLibros({
                 </span>
                 <span className="flex-1">
                   <span className="block text-[15.5px] font-semibold text-texto">{l.nombre}</span>
-                  {l.subtitulo && (
-                    <span className="block text-[13px] text-texto-suave">{l.subtitulo}</span>
+                  {(l.subtitulo || seLee(l)) && (
+                    <span className="block text-[13px] text-texto-suave">
+                      {l.subtitulo ?? `Para leer completo: ${l.capitulos} capítulos`}
+                    </span>
                   )}
                 </span>
                 <span aria-hidden="true" className="text-azul">

@@ -3,7 +3,12 @@ import { notFound } from "next/navigation";
 import { Bloques } from "@/components/estudiar/bloques";
 import { Desplegable } from "@/components/estudiar/desplegable";
 import { Tarjeta } from "@/components/tarjeta";
+import { Versiculos } from "@/components/estudiar/lee-los-dos";
 import { obtenerLibro } from "@/lib/estudiar/datos";
+import type { Bloque } from "@/lib/estudiar/modelos";
+import { EDICION_PASAJES, obtenerPasaje } from "@/lib/estudiar/pasajes";
+
+const CAJA_VERSICULO_CLAVE = 6;
 
 export async function generateMetadata({
   params,
@@ -35,7 +40,11 @@ export default async function Ficha({ params }: PageProps<"/estudiar/[libro]">) 
           titulo={caja.titulo}
           abierto={i === 0 && (caja.orden === 0 || !tieneCajaExtra)}
         >
-          <Bloques bloques={caja.bloques} />
+          {caja.orden === CAJA_VERSICULO_CLAVE ? (
+            <VersiculoClave bloques={caja.bloques} />
+          ) : (
+            <Bloques bloques={caja.bloques} />
+          )}
         </Desplegable>
       ))}
 
@@ -52,5 +61,33 @@ export default async function Ficha({ params }: PageProps<"/estudiar/[libro]">) 
         </>
       )}
     </>
+  );
+}
+
+/** El versículo clave con su texto a la vista; si aún no está copiado, solo la cita y la nota. */
+function VersiculoClave({ bloques }: { bloques: Bloque[] }) {
+  const citas = bloques.flatMap((b) => (b.tipo === "etiquetas" ? b.etiquetas : []));
+  const pasajes = citas.flatMap((cita) => {
+    const pasaje = obtenerPasaje(cita);
+    return pasaje ? [{ cita, pasaje }] : [];
+  });
+  if (pasajes.length === 0) return <Bloques bloques={bloques} />;
+  // Con el texto a la vista ya sobra el "Léelo en tu Biblia.".
+  const notas = bloques.filter((b) => b.tipo !== "etiquetas" && b.texto !== "Léelo en tu Biblia.");
+
+  return (
+    <div className="space-y-2.5">
+      <Bloques bloques={bloques.filter((b) => b.tipo === "etiquetas")} />
+      {pasajes.map(({ cita, pasaje }) => (
+        <blockquote key={cita} className="rounded-[14px] bg-cita p-3.5">
+          <Versiculos pasaje={pasaje} />
+          <footer className="mt-2 text-[12.5px] text-texto-suave">
+            {pasaje.refEdicion && `En esta edición: ${pasaje.refEdicion}. `}Texto: {EDICION_PASAJES}
+            .
+          </footer>
+        </blockquote>
+      ))}
+      {notas.length > 0 && <Bloques bloques={notas} />}
+    </div>
   );
 }

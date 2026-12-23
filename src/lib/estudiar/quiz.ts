@@ -34,7 +34,12 @@ export function avanzarQuiz(estado: EstadoQuiz, accion: AccionQuiz): EstadoQuiz 
 }
 
 /** Mensaje final según el puntaje (como en el prototipo: "muy bien" si falla 2 o menos). */
-export function mensajeResultado(aciertos: number, total: number): string {
+export function mensajeResultado(aciertos: number, total: number, deCapitulo = false): string {
+  if (deCapitulo) {
+    return aciertos >= total - 1
+      ? "Muy bien. Leíste con atención este capítulo."
+      : "Vuelve a leer el capítulo y repite el quiz. Así se aprende.";
+  }
   return aciertos >= total - 2
     ? "Muy bien. Ya conoces lo básico de este libro."
     : "Vuelve a la ficha y repite el quiz. Así se aprende.";

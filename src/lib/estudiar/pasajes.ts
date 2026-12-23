@@ -1,12 +1,13 @@
 import "server-only";
 import { z } from "zod";
 import archivo from "../../../data/estudiar/pasajes.json";
+import { pasajeDeLibro } from "./biblia";
 import { EDICION_PASAJES, type Pasaje } from "./pasajes-vista";
 
 export { EDICION_PASAJES, VERSICULOS_A_LA_VISTA, type Pasaje } from "./pasajes-vista";
 
 // Texto bíblico de los pasajes de las conexiones. Sale de data/estudiar/pasajes.json, copiado de
-// las fotos de la Torres Amat de 1882 (ver data/fuentes/). Nunca se escribe de memoria ni con IA.
+// las fotos de la Torres Amat de 1882 (ver data/fuentes/), o del libro completo si ya está (biblia.ts). Nunca se escribe de memoria ni con IA.
 
 const pasajeSchema = z.object({
   /** La cita con la numeración de esta edición, solo si es distinta (la Vulgata numera distinto). */
@@ -29,7 +30,8 @@ if (datos.edicion !== EDICION_PASAJES) {
 /** El texto de una cita, o undefined si es un pasaje largo (capítulos enteros) que no se copia. */
 export function obtenerPasaje(referencia: string): Pasaje | undefined {
   const p = datos.pasajes[referencia];
-  return p && { ...(p.refEdicion ? { refEdicion: p.refEdicion } : {}), versiculos: p.versiculos };
+  if (!p) return pasajeDeLibro(referencia);
+  return { ...(p.refEdicion ? { refEdicion: p.refEdicion } : {}), versiculos: p.versiculos };
 }
 
 /** Todos los textos que necesitan unas conexiones, para mandarlos juntos a la pantalla. */

@@ -1,0 +1,1046 @@
+{
+  "slug": "marcos",
+  "estado": "borrador_ia",
+  "capitulos": [
+    {
+      "n": 1,
+      "preguntas": [
+        {
+          "versiculos": "1,4-5",
+          "enunciado": "¿Qué hacía Juan en el desierto?",
+          "opciones": [
+            "Construía un altar",
+            "Cuidaba ovejas",
+            "Enseñaba a los escribas",
+            "Bautizaba y predicaba penitencia"
+          ],
+          "correcta": 3,
+          "explicacion": "Juan bautizaba y predicaba el bautismo de penitencia, y la gente confesaba sus pecados. (Mc 1,4-5)"
+        },
+        {
+          "versiculos": "1,9-11",
+          "enunciado": "¿Qué se oye del cielo cuando Jesús es bautizado?",
+          "opciones": [
+            "Que Él es el Hijo querido",
+            "Que debe ir a Roma",
+            "Que Juan es el Mesías",
+            "Que llegó el fin del mundo"
+          ],
+          "correcta": 0,
+          "explicacion": "La voz del cielo dice que Jesús es el Hijo querido, y el Espíritu desciende en forma de paloma. (Mc 1,9-11)"
+        },
+        {
+          "versiculos": "1,12-13",
+          "enunciado": "¿Cuánto tiempo estuvo Jesús en el desierto?",
+          "opciones": [
+            "Tres días",
+            "Cuarenta días",
+            "Siete días",
+            "Un año"
+          ],
+          "correcta": 1,
+          "explicacion": "Estuvo allí cuarenta días y fue tentado por Satanás. (Mc 1,12-13)"
+        },
+        {
+          "versiculos": "1,16-18",
+          "enunciado": "¿Qué hacían Simón y Andrés cuando Jesús los llamó?",
+          "opciones": [
+            "Cobraban tributos",
+            "Sembraban trigo",
+            "Echaban las redes al mar",
+            "Oraban en el templo"
+          ],
+          "correcta": 2,
+          "explicacion": "Eran pescadores. Jesús les prometió hacerlos pescadores de hombres. (Mc 1,16-18)"
+        },
+        {
+          "versiculos": "1,40-42",
+          "enunciado": "¿Qué hace Jesús con el leproso que le pide ayuda?",
+          "opciones": [
+            "Lo toca y lo cura",
+            "Le pide que vuelva otro día",
+            "Lo manda a Jerusalén sin curarlo",
+            "Le da dinero"
+          ],
+          "correcta": 0,
+          "explicacion": "Jesús se compadece, extiende la mano, lo toca y queda curado. (Mc 1,40-42)"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "preguntas": [
+        {
+          "versiculos": "2,3-4",
+          "enunciado": "¿Cómo hacen llegar al paralítico hasta Jesús?",
+          "opciones": [
+            "Lo entran por la ventana",
+            "Esperan a que salga la gente",
+            "Lo bajan por el techo",
+            "Lo llevan en una barca"
+          ],
+          "correcta": 2,
+          "explicacion": "Había tanta gente que descubrieron el techo y descolgaron la camilla. (Mc 2,3-4)"
+        },
+        {
+          "versiculos": "2,5",
+          "enunciado": "¿Qué le dice Jesús primero al paralítico?",
+          "opciones": [
+            "Que vuelva al otro día",
+            "Que sus pecados están perdonados",
+            "Que vaya al templo",
+            "Que pague un tributo"
+          ],
+          "correcta": 1,
+          "explicacion": "Al ver la fe de quienes lo traían, Jesús le perdona los pecados. Después lo cura. (Mc 2,5)"
+        },
+        {
+          "versiculos": "2,14",
+          "enunciado": "¿Qué hacía Leví cuando Jesús lo llamó?",
+          "opciones": [
+            "Estaba en el banco de los tributos",
+            "Pescaba en el mar",
+            "Leía la Ley",
+            "Cuidaba un sembrado"
+          ],
+          "correcta": 0,
+          "explicacion": "Leví cobraba los tributos. Se levantó y siguió a Jesús. (Mc 2,14)"
+        },
+        {
+          "versiculos": "2,16-17",
+          "enunciado": "¿A quiénes dice Jesús que vino a llamar?",
+          "opciones": [
+            "A los sabios",
+            "A los reyes",
+            "A los que ayunan",
+            "A los pecadores"
+          ],
+          "correcta": 3,
+          "explicacion": "Los sanos no necesitan médico, sino los enfermos: Jesús vino a llamar a los pecadores. (Mc 2,16-17)"
+        },
+        {
+          "versiculos": "2,27-28",
+          "enunciado": "¿Qué enseña Jesús sobre el sábado?",
+          "opciones": [
+            "Que ya no existe",
+            "Que solo es para los sacerdotes",
+            "Que el hombre se hizo para el sábado",
+            "Que se hizo para el bien del hombre"
+          ],
+          "correcta": 3,
+          "explicacion": "El sábado se hizo para el hombre, y no el hombre para el sábado. (Mc 2,27-28)"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "preguntas": [
+        {
+          "versiculos": "3,1-5",
+          "enunciado": "¿A quién cura Jesús en la sinagoga un sábado?",
+          "opciones": [
+            "A un ciego",
+            "A un hombre con la mano seca",
+            "A la hija de Jairo",
+            "A un leproso"
+          ],
+          "correcta": 1,
+          "explicacion": "Jesús le pide que extienda la mano, y queda sana. (Mc 3,1-5)"
+        },
+        {
+          "versiculos": "3,14-15",
+          "enunciado": "¿Cuántos escogió Jesús para tenerlos consigo y enviarlos a predicar?",
+          "opciones": [
+            "Siete",
+            "Tres",
+            "Doce",
+            "Cuarenta"
+          ],
+          "correcta": 2,
+          "explicacion": "Escogió doce para que estuvieran con Él y salieran a predicar. (Mc 3,14-15)"
+        },
+        {
+          "versiculos": "3,16",
+          "enunciado": "¿Qué nombre le puso Jesús a Simón?",
+          "opciones": [
+            "Boanerges",
+            "Leví",
+            "Tadeo",
+            "Pedro"
+          ],
+          "correcta": 3,
+          "explicacion": "A Simón le puso el nombre de Pedro. (Mc 3,16)"
+        },
+        {
+          "versiculos": "3,24-25",
+          "enunciado": "¿Qué dice Jesús de un reino dividido?",
+          "opciones": [
+            "Que no puede subsistir",
+            "Que será más fuerte",
+            "Que necesita dos reyes",
+            "Que vencerá a Satanás"
+          ],
+          "correcta": 0,
+          "explicacion": "Con esa comparación responde a los escribas, que lo acusaban de obrar con el poder del demonio. (Mc 3,24-25)"
+        },
+        {
+          "versiculos": "3,35",
+          "enunciado": "¿Quién es hermano, hermana y madre de Jesús, según sus palabras?",
+          "opciones": [
+            "Solo quien nació en Nazaret",
+            "Solo quien sabe la Ley",
+            "Quien hace la voluntad de Dios",
+            "Quien tiene muchos bienes"
+          ],
+          "correcta": 2,
+          "explicacion": "Jesús abre su familia a todo el que hace la voluntad de Dios. (Mc 3,35)"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "preguntas": [
+        {
+          "versiculos": "4,3-8",
+          "enunciado": "En la parábola del sembrador, ¿dónde da fruto el grano?",
+          "opciones": [
+            "En la buena tierra",
+            "Junto al camino",
+            "Entre las espinas",
+            "Sobre el pedregal"
+          ],
+          "correcta": 0,
+          "explicacion": "El que cae en buena tierra da treinta, sesenta y hasta ciento por uno. (Mc 4,3-8)"
+        },
+        {
+          "versiculos": "4,14",
+          "enunciado": "¿Qué siembra el sembrador?",
+          "opciones": [
+            "El trigo del rey",
+            "La Ley de Roma",
+            "La sal",
+            "La palabra"
+          ],
+          "correcta": 3,
+          "explicacion": "Jesús explica que el sembrador siembra la palabra. (Mc 4,14)"
+        },
+        {
+          "versiculos": "4,18-19",
+          "enunciado": "¿Qué representan las espinas?",
+          "opciones": [
+            "Las persecuciones de los romanos",
+            "A los ángeles",
+            "Los afanes y las riquezas que ahogan la palabra",
+            "Las leyes del sábado"
+          ],
+          "correcta": 2,
+          "explicacion": "Los afanes, las riquezas y otros deseos ahogan la palabra y la dejan sin fruto. (Mc 4,18-19)"
+        },
+        {
+          "versiculos": "4,30-32",
+          "enunciado": "¿Con qué semilla pequeña compara Jesús el reino de Dios?",
+          "opciones": [
+            "Con el grano de uva",
+            "Con el grano de mostaza",
+            "Con la semilla de higo",
+            "Con la aceituna"
+          ],
+          "correcta": 1,
+          "explicacion": "Es muy pequeña al sembrarla, pero crece y las aves descansan a su sombra. (Mc 4,30-32)"
+        },
+        {
+          "versiculos": "4,37-39",
+          "enunciado": "¿Qué hace Jesús durante la tempestad en el mar?",
+          "opciones": [
+            "Salta de la barca",
+            "Calma el viento y el mar",
+            "Rema con los discípulos",
+            "Pide otra barca"
+          ],
+          "correcta": 1,
+          "explicacion": "Los discípulos lo despiertan, Él le habla al viento y llega la calma. (Mc 4,37-39)"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "preguntas": [
+        {
+          "versiculos": "5,9",
+          "enunciado": "¿Qué nombre da el espíritu inmundo cuando Jesús le pregunta?",
+          "opciones": [
+            "Beelzebub",
+            "Barrabás",
+            "Boanerges",
+            "Legión"
+          ],
+          "correcta": 3,
+          "explicacion": "Dice que se llama Legión, porque son muchos. (Mc 5,9)"
+        },
+        {
+          "versiculos": "5,12-13",
+          "enunciado": "¿A dónde entran los espíritus inmundos cuando salen del hombre?",
+          "opciones": [
+            "A una piara de cerdos",
+            "A los sepulcros",
+            "A una higuera",
+            "A una barca"
+          ],
+          "correcta": 0,
+          "explicacion": "Entran en los cerdos, que se precipitan en el mar. (Mc 5,12-13)"
+        },
+        {
+          "versiculos": "5,22-23",
+          "enunciado": "¿Qué le pide Jairo a Jesús?",
+          "opciones": [
+            "Que le perdone una deuda",
+            "Que vaya a poner la mano sobre su hija enferma",
+            "Que predique en su casa",
+            "Que le devuelva la vista"
+          ],
+          "correcta": 1,
+          "explicacion": "Jairo, jefe de la sinagoga, le ruega por su hija, que está muy grave. (Mc 5,22-23)"
+        },
+        {
+          "versiculos": "5,25-29",
+          "enunciado": "¿Qué hace la mujer enferma para curarse?",
+          "opciones": [
+            "Lava sus pies",
+            "Lo llama a gritos",
+            "Toca el vestido de Jesús",
+            "Le lleva un perfume"
+          ],
+          "correcta": 2,
+          "explicacion": "Creía que le bastaba con tocar su vestido, y quedó curada. (Mc 5,25-29)"
+        },
+        {
+          "versiculos": "5,41-42",
+          "enunciado": "¿Qué pasa cuando Jesús toma de la mano a la hija de Jairo?",
+          "opciones": [
+            "La muchacha se levanta y camina",
+            "Sigue dormida hasta el otro día",
+            "Pide ver a los discípulos",
+            "Empieza a predicar"
+          ],
+          "correcta": 0,
+          "explicacion": "Jesús le manda levantarse y ella se pone en pie. Tenía doce años. (Mc 5,41-42)"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "preguntas": [
+        {
+          "versiculos": "6,1-4",
+          "enunciado": "¿Cómo reciben a Jesús en su patria?",
+          "opciones": [
+            "Lo proclaman rey",
+            "Le hacen una fiesta",
+            "Se escandalizan y no le creen",
+            "Le piden que sea sacerdote"
+          ],
+          "correcta": 2,
+          "explicacion": "Allí conocían a su familia y no le creyeron. Jesús se admira de su incredulidad. (Mc 6,1-4)"
+        },
+        {
+          "versiculos": "6,7",
+          "enunciado": "¿Cómo envía Jesús a los doce a predicar?",
+          "opciones": [
+            "Todos juntos",
+            "De dos en dos",
+            "Uno por uno",
+            "De cuatro en cuatro"
+          ],
+          "correcta": 1,
+          "explicacion": "Los envía de dos en dos, con poder sobre los espíritus inmundos. (Mc 6,7)"
+        },
+        {
+          "versiculos": "6,22-25",
+          "enunciado": "¿Qué pide la hija de Herodías al rey Herodes?",
+          "opciones": [
+            "La cabeza de Juan Bautista",
+            "La mitad del reino",
+            "Un collar de oro",
+            "La libertad de Juan"
+          ],
+          "correcta": 0,
+          "explicacion": "Lo pide por consejo de su madre, y Herodes manda matar a Juan. (Mc 6,22-25)"
+        },
+        {
+          "versiculos": "6,41-44",
+          "enunciado": "¿Con qué da de comer Jesús a cinco mil hombres?",
+          "opciones": [
+            "Con siete panes",
+            "Con doce canastos de trigo",
+            "Con doscientos denarios",
+            "Con cinco panes y dos peces"
+          ],
+          "correcta": 3,
+          "explicacion": "Todos comieron, y sobraron doce canastos llenos. (Mc 6,41-44)"
+        },
+        {
+          "versiculos": "6,48-50",
+          "enunciado": "¿Cómo llega Jesús hasta la barca de sus discípulos en la noche?",
+          "opciones": [
+            "Nadando",
+            "En otra barca",
+            "Por un puente",
+            "Caminando sobre el mar"
+          ],
+          "correcta": 3,
+          "explicacion": "Ellos se asustan, y Jesús les pide que tengan ánimo y no teman. (Mc 6,48-50)"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "preguntas": [
+        {
+          "versiculos": "7,2-5",
+          "enunciado": "¿Qué critican los fariseos de algunos discípulos?",
+          "opciones": [
+            "Que no pagan tributo",
+            "Que comen sin lavarse las manos",
+            "Que pescan en sábado",
+            "Que no saben leer"
+          ],
+          "correcta": 1,
+          "explicacion": "Era una tradición de los antiguos que los fariseos cumplían con mucho cuidado. (Mc 7,2-5)"
+        },
+        {
+          "versiculos": "7,6",
+          "enunciado": "¿A qué profeta cita Jesús al responder a los fariseos?",
+          "opciones": [
+            "A Jeremías",
+            "A Elías",
+            "A Isaías",
+            "A Daniel"
+          ],
+          "correcta": 2,
+          "explicacion": "Isaías habla de un pueblo que honra a Dios con los labios, pero tiene lejos el corazón. (Mc 7,6)"
+        },
+        {
+          "versiculos": "7,20-23",
+          "enunciado": "Según Jesús, ¿de dónde sale lo que mancha a la persona?",
+          "opciones": [
+            "De la comida",
+            "Del polvo del camino",
+            "De los vasos sin lavar",
+            "Del corazón"
+          ],
+          "correcta": 3,
+          "explicacion": "Del interior del corazón salen los malos pensamientos y las malas acciones. (Mc 7,20-23)"
+        },
+        {
+          "versiculos": "7,26-29",
+          "enunciado": "¿Qué pide a Jesús la mujer sirofenicia?",
+          "opciones": [
+            "Que libre a su hija del demonio",
+            "Que cure a su esposo",
+            "Que le dé pan",
+            "Que la lleve a Jerusalén"
+          ],
+          "correcta": 0,
+          "explicacion": "Ella insiste con humildad y confianza, y su hija queda libre. (Mc 7,26-29)"
+        },
+        {
+          "versiculos": "7,32-35",
+          "enunciado": "¿Qué hace Jesús por el hombre que le presentan en Decápoli?",
+          "opciones": [
+            "Le devuelve la vista",
+            "Le cura una mano",
+            "Le devuelve el oído y el habla",
+            "Le perdona una deuda"
+          ],
+          "correcta": 2,
+          "explicacion": "Era sordo y mudo. Jesús lo cura y él habla claramente. (Mc 7,32-35)"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "preguntas": [
+        {
+          "versiculos": "8,5-9",
+          "enunciado": "¿Cuántos panes tenían esta vez para dar de comer a la gente?",
+          "opciones": [
+            "Siete",
+            "Cinco",
+            "Doce",
+            "Dos"
+          ],
+          "correcta": 0,
+          "explicacion": "Con siete panes y algunos peces comieron cerca de cuatro mil, y sobraron siete espuertas. (Mc 8,5-9)"
+        },
+        {
+          "versiculos": "8,22-25",
+          "enunciado": "¿A quién cura Jesús en Betsaida?",
+          "opciones": [
+            "A un leproso",
+            "A un paralítico",
+            "A una mujer con fiebre",
+            "A un ciego"
+          ],
+          "correcta": 3,
+          "explicacion": "Primero ve a los hombres como árboles, y después recobra la vista del todo. (Mc 8,22-25)"
+        },
+        {
+          "versiculos": "8,29",
+          "enunciado": "¿Qué responde Pedro cuando Jesús pregunta quién es Él?",
+          "opciones": [
+            "Que es Elías",
+            "Que es Juan Bautista",
+            "Que es el Cristo",
+            "Que es un escriba"
+          ],
+          "correcta": 2,
+          "explicacion": "Pedro responde por todos: Jesús es el Cristo, el Mesías. (Mc 8,29)"
+        },
+        {
+          "versiculos": "8,31",
+          "enunciado": "¿Qué anuncia Jesús a sus discípulos después?",
+          "opciones": [
+            "Que será rey en Roma",
+            "Que va a sufrir, morir y resucitar",
+            "Que volverá a Nazaret",
+            "Que construirá una casa"
+          ],
+          "correcta": 1,
+          "explicacion": "Es el primer anuncio de su pasión y de su resurrección a los tres días. (Mc 8,31)"
+        },
+        {
+          "versiculos": "8,34",
+          "enunciado": "¿Qué debe hacer quien quiere seguir a Jesús?",
+          "opciones": [
+            "Aprender griego",
+            "Negarse a sí mismo y cargar su cruz",
+            "Vivir en el desierto",
+            "Juntar riquezas"
+          ],
+          "correcta": 1,
+          "explicacion": "Seguir a Jesús es negarse a sí mismo, cargar la cruz y caminar tras Él. (Mc 8,34)"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "preguntas": [
+        {
+          "versiculos": "9,1",
+          "enunciado": "¿A quiénes lleva Jesús al monte donde se transfigura?",
+          "opciones": [
+            "A los doce",
+            "A Andrés y Felipe",
+            "A Mateo y Tomás",
+            "A Pedro, Santiago y Juan"
+          ],
+          "correcta": 3,
+          "explicacion": "Lleva solo a tres discípulos a un monte elevado. (Mc 9,1)"
+        },
+        {
+          "versiculos": "9,3",
+          "enunciado": "¿Quiénes aparecen conversando con Jesús en el monte?",
+          "opciones": [
+            "Elías y Moisés",
+            "Abraham y David",
+            "Isaías y Jeremías",
+            "Juan Bautista y Jacob"
+          ],
+          "correcta": 0,
+          "explicacion": "Elías y Moisés aparecen hablando con Él. (Mc 9,3)"
+        },
+        {
+          "versiculos": "9,22-23",
+          "enunciado": "¿Qué le dice a Jesús el padre del muchacho enfermo?",
+          "opciones": [
+            "Que ya perdió la esperanza",
+            "Que cree, y que ayude su incredulidad",
+            "Que no necesita ayuda",
+            "Que buscará a otro maestro"
+          ],
+          "correcta": 1,
+          "explicacion": "Es una oración muy sincera: cree, y pide ayuda para creer más. (Mc 9,22-23)"
+        },
+        {
+          "versiculos": "9,33-34",
+          "enunciado": "¿Sobre qué discutían los discípulos en el camino?",
+          "opciones": [
+            "Sobre dónde dormir",
+            "Sobre el precio del pan",
+            "Sobre quién era el mayor",
+            "Sobre el sábado"
+          ],
+          "correcta": 2,
+          "explicacion": "Jesús les enseña que quien quiera ser el primero debe ser el servidor de todos. (Mc 9,33-34)"
+        },
+        {
+          "versiculos": "9,35-36",
+          "enunciado": "¿A quién pone Jesús en medio de sus discípulos como ejemplo?",
+          "opciones": [
+            "A un niño",
+            "A un sacerdote",
+            "A un soldado",
+            "A un rico"
+          ],
+          "correcta": 0,
+          "explicacion": "Quien recibe a un niño por amor a Jesús, lo recibe a Él. (Mc 9,35-36)"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "preguntas": [
+        {
+          "versiculos": "10,7-9",
+          "enunciado": "¿Qué enseña Jesús sobre el matrimonio?",
+          "opciones": [
+            "Que solo dura unos años",
+            "Que es una costumbre de Roma",
+            "Que el hombre no separe lo que Dios unió",
+            "Que no hace falta"
+          ],
+          "correcta": 2,
+          "explicacion": "Los dos llegan a ser una sola carne, como Dios quiso desde el principio. (Mc 10,7-9)"
+        },
+        {
+          "versiculos": "10,13-16",
+          "enunciado": "¿Qué hace Jesús con los niños que le presentan?",
+          "opciones": [
+            "Los manda a la escuela",
+            "Los abraza y los bendice",
+            "Les pide que esperen",
+            "Los envía a predicar"
+          ],
+          "correcta": 1,
+          "explicacion": "Dice que de los que son como ellos es el reino de Dios. (Mc 10,13-16)"
+        },
+        {
+          "versiculos": "10,21-22",
+          "enunciado": "¿Por qué se va triste el hombre que quería la vida eterna?",
+          "opciones": [
+            "Porque tenía muchos bienes",
+            "Porque estaba enfermo",
+            "Porque no sabía la Ley",
+            "Porque Jesús no lo quiso mirar"
+          ],
+          "correcta": 0,
+          "explicacion": "Jesús lo mira con cariño y le pide dar sus bienes a los pobres y seguirlo. (Mc 10,21-22)"
+        },
+        {
+          "versiculos": "10,45",
+          "enunciado": "¿A qué dice Jesús que vino?",
+          "opciones": [
+            "A que le sirvieran",
+            "A gobernar a las naciones",
+            "A cambiar los tributos",
+            "A servir y a dar su vida"
+          ],
+          "correcta": 3,
+          "explicacion": "No vino a que le sirvieran, sino a servir y a dar su vida por la redención de muchos. (Mc 10,45)"
+        },
+        {
+          "versiculos": "10,46-52",
+          "enunciado": "¿Qué pide Bartimeo a Jesús?",
+          "opciones": [
+            "Una limosna",
+            "Un manto nuevo",
+            "Un lugar a su derecha",
+            "Poder ver"
+          ],
+          "correcta": 3,
+          "explicacion": "Jesús le dice que su fe lo ha curado, y Bartimeo lo sigue por el camino. (Mc 10,46-52)"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "preguntas": [
+        {
+          "versiculos": "11,7",
+          "enunciado": "¿En qué animal entra Jesús a Jerusalén?",
+          "opciones": [
+            "En un caballo",
+            "En un pollino",
+            "En un camello",
+            "En un buey"
+          ],
+          "correcta": 1,
+          "explicacion": "Sus discípulos trajeron un pollino y Jesús montó en él. (Mc 11,7)"
+        },
+        {
+          "versiculos": "11,8",
+          "enunciado": "¿Qué hace la gente al paso de Jesús?",
+          "opciones": [
+            "Cierra las puertas",
+            "Le lanza piedras",
+            "Tiende vestidos y ramas en el camino",
+            "Se queda en silencio"
+          ],
+          "correcta": 2,
+          "explicacion": "Lo aclaman con Hosanna, y bendicen al que viene en nombre del Señor. (Mc 11,8)"
+        },
+        {
+          "versiculos": "11,13-14",
+          "enunciado": "¿Qué encuentra Jesús en la higuera?",
+          "opciones": [
+            "Muchos higos",
+            "Un nido",
+            "Flores",
+            "Solo hojas"
+          ],
+          "correcta": 3,
+          "explicacion": "Tenía hojas, pero ningún fruto. (Mc 11,13-14)"
+        },
+        {
+          "versiculos": "11,15-17",
+          "enunciado": "¿A quiénes echa Jesús del templo?",
+          "opciones": [
+            "A los que vendían y compraban",
+            "A los niños",
+            "A los enfermos",
+            "A los extranjeros"
+          ],
+          "correcta": 0,
+          "explicacion": "Recuerda que el templo es casa de oración para todas las gentes. (Mc 11,15-17)"
+        },
+        {
+          "versiculos": "11,25",
+          "enunciado": "¿Qué pide Jesús hacer al orar, si tenemos algo contra alguien?",
+          "opciones": [
+            "Evitarlo",
+            "Contárselo a todos",
+            "Perdonarlo",
+            "Dejar de orar"
+          ],
+          "correcta": 2,
+          "explicacion": "Hay que perdonar, para que también el Padre nos perdone. (Mc 11,25)"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "preguntas": [
+        {
+          "versiculos": "12,6-8",
+          "enunciado": "En la parábola de la viña, ¿a quién envía el dueño al final?",
+          "opciones": [
+            "A su hijo",
+            "A un soldado",
+            "A un juez",
+            "A un vecino"
+          ],
+          "correcta": 0,
+          "explicacion": "Los labradores matan al hijo. Jesús habla así de lo que le va a pasar a Él. (Mc 12,6-8)"
+        },
+        {
+          "versiculos": "12,17",
+          "enunciado": "¿Qué responde Jesús sobre el tributo a César?",
+          "opciones": [
+            "No pagar nunca",
+            "Pagar el doble",
+            "Preguntarle a Herodes",
+            "Dar a César lo que es de César y a Dios lo que es de Dios"
+          ],
+          "correcta": 3,
+          "explicacion": "Con esa respuesta los dejó maravillados. (Mc 12,17)"
+        },
+        {
+          "versiculos": "12,29-30",
+          "enunciado": "¿Cuál es el primero de los mandamientos?",
+          "opciones": [
+            "No trabajar en sábado",
+            "Pagar tributo",
+            "Amar a Dios con todo el corazón",
+            "Ayunar cada semana"
+          ],
+          "correcta": 2,
+          "explicacion": "Amar a Dios con todo el corazón, el alma, la mente y las fuerzas. (Mc 12,29-30)"
+        },
+        {
+          "versiculos": "12,31",
+          "enunciado": "¿Y cuál es el segundo?",
+          "opciones": [
+            "No hablar con extraños",
+            "Amar al prójimo como a uno mismo",
+            "Dar un sacrificio",
+            "Lavarse las manos"
+          ],
+          "correcta": 1,
+          "explicacion": "Jesús dice que no hay otro mandamiento mayor que estos dos. (Mc 12,31)"
+        },
+        {
+          "versiculos": "12,42-44",
+          "enunciado": "¿Por qué dice Jesús que la viuda pobre dio más que todos?",
+          "opciones": [
+            "Porque dio oro",
+            "Porque dio todo lo que tenía",
+            "Porque dio dos veces",
+            "Porque lo dijo en voz alta"
+          ],
+          "correcta": 1,
+          "explicacion": "Los demás dieron de lo que les sobraba; ella dio todo su sustento. (Mc 12,42-44)"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "preguntas": [
+        {
+          "versiculos": "13,1-2",
+          "enunciado": "¿Qué anuncia Jesús sobre los grandes edificios del templo?",
+          "opciones": [
+            "Que serán más altos",
+            "Que serán de Herodes",
+            "Que nunca caerán",
+            "Que no quedará piedra sobre piedra"
+          ],
+          "correcta": 3,
+          "explicacion": "Un discípulo admiraba el templo, y Jesús anuncia su destrucción. (Mc 13,1-2)"
+        },
+        {
+          "versiculos": "13,5-6",
+          "enunciado": "¿De qué pide Jesús que se cuiden primero?",
+          "opciones": [
+            "De que nadie los engañe",
+            "De los viajes largos",
+            "Del frío",
+            "De los pobres"
+          ],
+          "correcta": 0,
+          "explicacion": "Muchos vendrán usando su nombre y engañarán a muchos. (Mc 13,5-6)"
+        },
+        {
+          "versiculos": "13,11",
+          "enunciado": "Cuando los lleven ante las autoridades, ¿quién hablará por los discípulos?",
+          "opciones": [
+            "Un abogado",
+            "El Espíritu Santo",
+            "Pedro",
+            "El sumo sacerdote"
+          ],
+          "correcta": 1,
+          "explicacion": "No deben preocuparse por lo que dirán: hablará el Espíritu Santo. (Mc 13,11)"
+        },
+        {
+          "versiculos": "13,31",
+          "enunciado": "¿Qué dice Jesús que no pasará nunca?",
+          "opciones": [
+            "El cielo",
+            "La tierra",
+            "Sus palabras",
+            "El templo"
+          ],
+          "correcta": 2,
+          "explicacion": "El cielo y la tierra faltarán, pero no faltarán sus palabras. (Mc 13,31)"
+        },
+        {
+          "versiculos": "13,33-37",
+          "enunciado": "¿Qué pide Jesús al final de este capítulo?",
+          "opciones": [
+            "Velar y estar alerta",
+            "Huir a Roma",
+            "Guardar dinero",
+            "Contar los días"
+          ],
+          "correcta": 0,
+          "explicacion": "Nadie sabe el día ni la hora, por eso pide velar y orar. (Mc 13,33-37)"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "preguntas": [
+        {
+          "versiculos": "14,3",
+          "enunciado": "¿Qué hace una mujer con Jesús en Betania?",
+          "opciones": [
+            "Le lava la ropa",
+            "Le regala un manto",
+            "Derrama perfume sobre su cabeza",
+            "Le sirve vino"
+          ],
+          "correcta": 2,
+          "explicacion": "Jesús dice que hizo una obra buena y que se adelantó a preparar su cuerpo para la sepultura. (Mc 14,3)"
+        },
+        {
+          "versiculos": "14,22-24",
+          "enunciado": "¿Qué dice Jesús del pan y del cáliz en la cena?",
+          "opciones": [
+            "Que son un recuerdo de Egipto",
+            "Que son su cuerpo y su sangre",
+            "Que son para los sacerdotes",
+            "Que son los últimos de la casa"
+          ],
+          "correcta": 1,
+          "explicacion": "Es la institución de la Eucaristía: su cuerpo, y su sangre derramada por muchos. (Mc 14,22-24)"
+        },
+        {
+          "versiculos": "14,32-36",
+          "enunciado": "¿Qué hace Jesús en Getsemaní?",
+          "opciones": [
+            "Ora al Padre",
+            "Enseña a la multitud",
+            "Cura a un ciego",
+            "Duerme"
+          ],
+          "correcta": 0,
+          "explicacion": "En su angustia, pide que se haga lo que quiere el Padre. (Mc 14,32-36)"
+        },
+        {
+          "versiculos": "14,44-45",
+          "enunciado": "¿Con qué señal entrega Judas a Jesús?",
+          "opciones": [
+            "Con una moneda",
+            "Con un grito",
+            "Con una antorcha",
+            "Con un beso"
+          ],
+          "correcta": 3,
+          "explicacion": "Judas había dicho que aquel a quien besara era Jesús. (Mc 14,44-45)"
+        },
+        {
+          "versiculos": "14,66-72",
+          "enunciado": "¿Cuántas veces niega Pedro a Jesús?",
+          "opciones": [
+            "Una",
+            "Dos",
+            "Siete",
+            "Tres"
+          ],
+          "correcta": 3,
+          "explicacion": "Al oír cantar el gallo por segunda vez, Pedro recuerda las palabras de Jesús y llora. (Mc 14,66-72)"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "preguntas": [
+        {
+          "versiculos": "15,6-15",
+          "enunciado": "¿A quién pide el pueblo que suelten en lugar de Jesús?",
+          "opciones": [
+            "A Judas",
+            "A Barrabás",
+            "A Simón Cireneo",
+            "A uno de los ladrones"
+          ],
+          "correcta": 1,
+          "explicacion": "Pilato suelta a Barrabás y entrega a Jesús para que sea crucificado. (Mc 15,6-15)"
+        },
+        {
+          "versiculos": "15,17",
+          "enunciado": "¿Qué ponen los soldados en la cabeza de Jesús?",
+          "opciones": [
+            "Un casco",
+            "Una corona de oro",
+            "Una corona de espinas",
+            "Un velo blanco"
+          ],
+          "correcta": 2,
+          "explicacion": "Se burlan de Él vistiéndolo de púrpura y con una corona de espinas. (Mc 15,17)"
+        },
+        {
+          "versiculos": "15,21",
+          "enunciado": "¿Quién es obligado a llevar la cruz de Jesús?",
+          "opciones": [
+            "José de Arimatea",
+            "Pedro",
+            "Bartimeo",
+            "Simón Cireneo"
+          ],
+          "correcta": 3,
+          "explicacion": "Venía de una granja y lo obligaron a cargar la cruz. (Mc 15,21)"
+        },
+        {
+          "versiculos": "15,39",
+          "enunciado": "¿Quién reconoce al morir Jesús que era Hijo de Dios?",
+          "opciones": [
+            "El centurión",
+            "Pilato",
+            "Un escriba",
+            "Herodes"
+          ],
+          "correcta": 0,
+          "explicacion": "El centurión estaba allí y lo vio morir. (Mc 15,39)"
+        },
+        {
+          "versiculos": "15,43-46",
+          "enunciado": "¿Quién pide a Pilato el cuerpo de Jesús para sepultarlo?",
+          "opciones": [
+            "Simón Pedro",
+            "Jairo",
+            "José de Arimatea",
+            "Santiago"
+          ],
+          "correcta": 2,
+          "explicacion": "Lo envolvió en una sábana y lo puso en un sepulcro abierto en la peña. (Mc 15,43-46)"
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "preguntas": [
+        {
+          "versiculos": "16,1-2",
+          "enunciado": "¿Para qué van las mujeres al sepulcro?",
+          "opciones": [
+            "Para embalsamar a Jesús",
+            "Para cerrar la entrada",
+            "Para esperar a Pilato",
+            "Para llevar flores"
+          ],
+          "correcta": 0,
+          "explicacion": "María Magdalena, María la madre de Santiago y Salomé habían comprado aromas. (Mc 16,1-2)"
+        },
+        {
+          "versiculos": "16,3-4",
+          "enunciado": "¿Qué encuentran al llegar?",
+          "opciones": [
+            "Soldados en la puerta",
+            "El sepulcro cerrado",
+            "A los once discípulos",
+            "La piedra ya apartada"
+          ],
+          "correcta": 3,
+          "explicacion": "Se preguntaban quién les quitaría la piedra, y ya estaba apartada. (Mc 16,3-4)"
+        },
+        {
+          "versiculos": "16,6",
+          "enunciado": "¿Qué noticia les da el joven vestido de blanco?",
+          "opciones": [
+            "Que se llevaron a Jesús a Roma",
+            "Que deben volver a casa y olvidar",
+            "Que Jesús ha resucitado",
+            "Que Jesús está enfermo"
+          ],
+          "correcta": 2,
+          "explicacion": "Jesús no está allí: ha resucitado. (Mc 16,6)"
+        },
+        {
+          "versiculos": "16,9",
+          "enunciado": "Según este capítulo, ¿a quién se aparece Jesús primero?",
+          "opciones": [
+            "A Pedro",
+            "A María Magdalena",
+            "A Pilato",
+            "A Tomás"
+          ],
+          "correcta": 1,
+          "explicacion": "El primer día de la semana se aparece primero a María Magdalena. (Mc 16,9)"
+        },
+        {
+          "versiculos": "16,15",
+          "enunciado": "¿Qué encargo da Jesús a los once?",
+          "opciones": [
+            "Quedarse en silencio",
+            "Predicar el Evangelio por todo el mundo",
+            "Reconstruir el templo",
+            "Volver a pescar"
+          ],
+          "correcta": 1,
+          "explicacion": "Los envía a todo el mundo, a anunciar el Evangelio a todas las criaturas. (Mc 16,15)"
+        }
+      ]
+    }
+  ]
+}

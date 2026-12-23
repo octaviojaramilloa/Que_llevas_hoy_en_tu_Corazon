@@ -1,5 +1,6 @@
 // Siembra (carga) el contenido de "Estudiar la Biblia" desde data/estudiar/ a Supabase.
 // Uso: npm run sembrar            (usa SUPABASE_URL y SUPABASE_SECRET_KEY del archivo .env)
+//      npm run sembrar -- marcos  (solo ese libro; los demás quedan como están)
 //
 // Se puede correr las veces que haga falta: deja la base igual a los archivos. Para no borrar el
 // trabajo del revisor, se niega a tocar un libro que ya tenga contenido revisado o aprobado
@@ -16,6 +17,7 @@ const TABLAS_DE_LIBRO = [
   "quiz_preguntas",
 ];
 const forzar = process.argv.includes("--forzar");
+const soloLibro = process.argv.slice(2).find((a) => !a.startsWith("--"));
 
 const url = process.env.SUPABASE_URL;
 const clave = process.env.SUPABASE_SECRET_KEY;
@@ -115,6 +117,9 @@ async function principal() {
     .filter((f) => f.endsWith(".json"))
     .map((f) => leer(`data/estudiar/libros/${f}`));
 
+  const elegidos = contenidos.filter((c) => !soloLibro || c.slug === soloLibro);
+  if (!elegidos.length) throw new Error(`No hay contenido para ${soloLibro}`);
+
   await sembrarCatalogo(libros, contenidos);
   const filasTemas = await ok(
     db.from("temas").upsert(temas, { onConflict: "slug" }).select("id, slug"),
@@ -123,11 +128,11 @@ async function principal() {
   const temaIds = Object.fromEntries(filasTemas.map((t) => [t.slug, t.id]));
 
   const idPorSlug = Object.fromEntries(libros.map((l) => [l.slug, l.id]));
-  for (const c of contenidos) {
+  for (const c of elegidos) {
     if (!idPorSlug[c.slug]) throw new Error(`El libro ${c.slug} no está en el catálogo`);
     await sembrarLibro(c, idPorSlug[c.slug], temaIds);
   }
-  console.log(`Listo: ${contenidos.length} libros con contenido, todo como borrador de IA.`);
+  console.log(`Listo: ${elegidos.length} libros con contenido, todo como borrador de IA.`);
 }
 
 principal().catch((e) => {

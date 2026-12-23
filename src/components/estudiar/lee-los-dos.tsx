@@ -78,7 +78,7 @@ function TextoPasaje({
   );
 }
 
-function Versiculos({ pasaje }: { pasaje: Pasaje }) {
+export function Versiculos({ pasaje }: { pasaje: Pasaje }) {
   const conNumero = pasaje.versiculos.length > 1;
   return (
     <p className="mt-1 text-[15px] leading-relaxed text-texto">

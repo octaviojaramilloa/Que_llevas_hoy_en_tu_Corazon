@@ -64,6 +64,9 @@ palabra-de-hoy-app/
 ├── src/lib/supabase/publico.ts # Cliente con clave pública: lee el contenido de estudio (RLS)
 ├── src/lib/estudiar/           # modelos.ts (nombres, colores, estados, grupos), datos.ts ("use cache"), quiz.ts, arcos.ts,
 │                               #   pasajes.ts (texto Torres Amat de data/estudiar/pasajes.json), epocas.ts
+├── data/estudiar/quiz-capitulos/ # Un quiz por capítulo (archivo, no Supabase; borrador de IA; el puntaje no se guarda)
+├── src/app/estudiar/leer/      # Lectura de libros completos, un capítulo por página (biblia.ts; hoy solo Marcos).
+│                               #   Texto: scripts/biblia/armar.mjs, desde la copia en data/fuentes/
 ├── src/components/estudiar/    # Desplegable, Bloques, EtiquetaEstado, PestanasLibro, QuizLibro, GraficoArcos
 ├── src/app/cuenta/, auth/confirmar/, privacidad/  # Fase 3: cuentas (acciones.ts = acciones del servidor)
 ├── src/lib/cuenta/             # usuario.ts (sesión con getUser), progreso.ts, validacion.ts, politica.ts

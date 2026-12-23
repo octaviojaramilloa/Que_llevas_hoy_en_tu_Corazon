@@ -1,0 +1,51 @@
+{
+  "notas": {
+    "4": "En otras Biblias el versículo 40 está partido en dos: 40 y 41.",
+    "8": "En otras Biblias el versículo 39 es el primero del capítulo 9.",
+    "9": "En otras Biblias los versículos de este capítulo llevan un número más: aquí el 1 es el 2 de ellas."
+  },
+  "revisadas": {
+    "1,7": [["es mas poderoso", "es más poderoso"]],
+    "1,19": [["poco mas", "poco más"]],
+    "2,9": [["es mas", "es más"]],
+    "4,25": [["aun mas:", "aún más:"]],
+    "4,30": [["compararemos *aun*", "compararemos *aún*"]],
+    "4,31": [["la mas", "la más"]],
+    "5,35": [
+      ["Estando aun", "Estando aún"],
+      ["¿para que", "¿para qué"]
+    ],
+    "6,36": [["comprar que", "comprar qué"]],
+    "6,51": [["mucho mas", "mucho más"]],
+    "6,52": [["*aun*", "*aún*"]],
+    "7,12": [["hacer mas", "hacer más"]],
+    "7,36": [["cuanto mas", "cuanto más"]],
+    "7,37": [["tanto mas", "tanto más"]],
+    "8,1": [["teniendo que", "teniendo qué"]],
+    "8,2": [["tienen que", "tienen qué"]],
+    "8,14": [["tenian mas", "tenian más"]],
+    "8,17": [["¿aun", "¿aún"]],
+    "8,31": [["como convenia", "cómo convenia"]],
+    "9,7": [["nadie mas", "nadie más"]],
+    "9,24": [["vuelvas mas", "vuelvas más"]],
+    "9,42": [["mas te vale", "más te vale"]],
+    "9,44": [["mas te vale", "más te vale"]],
+    "9,46": [["mas te vale", "más te vale"]],
+    "10,21": [["falta aun", "falta aún"]],
+    "10,25": [["Mas fácil", "Más fácil"]],
+    "10,48": [["mucho mas", "mucho más"]],
+    "11,10": [["lo mas", "lo más"]],
+    "11,13": [["*aun*", "*aún*"]],
+    "12,33": [["vale mas", "vale más"]],
+    "12,34": [["hacerle mas", "hacerle más"]],
+    "12,40": [["con mas", "con más"]],
+    "12,43": [["echado mas", "echado más"]],
+    "13,7": [["llegado aun", "llegado aún"]],
+    "14,5": [["en mas", "en más"]],
+    "14,25": [["hoy mas", "hoy más"]],
+    "14,27": [["díjoles aun", "díjoles aún"]],
+    "14,31": [["mas y mas", "más y más"]],
+    "15,5": [["nada mas", "nada más"]],
+    "15,11": [["pidiese mas", "pidiese más"]]
+  }
+}

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { EtiquetaEstado } from "@/components/estudiar/etiqueta-estado";
 import { PestanasLibro } from "@/components/estudiar/pestanas-libro";
+import { LIBROS_PARA_LEER } from "@/lib/estudiar/biblia";
 import { obtenerCatalogo, obtenerLibro } from "@/lib/estudiar/datos";
 import { estadoDeConjunto } from "@/lib/estudiar/modelos";
 
@@ -55,7 +56,7 @@ export default async function LayoutLibro({ children, params }: LayoutProps<"/es
         </aside>
       )}
 
-      <PestanasLibro slug={libro.slug} />
+      <PestanasLibro slug={libro.slug} seLee={LIBROS_PARA_LEER.includes(libro.slug)} />
       {children}
     </main>
   );

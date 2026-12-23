@@ -19,11 +19,14 @@ export function QuizLibro({
   preguntas,
   libroId,
   conCuentas,
+  deCapitulo = false,
 }: {
   preguntas: PreguntaParaJugar[];
   libroId: number;
   /** false cuando las cuentas están escondidas: el puntaje se muestra pero no se guarda. */
   conCuentas: boolean;
+  /** true si las preguntas son de un solo capítulo (cambia el mensaje final). */
+  deCapitulo?: boolean;
 }) {
   const [estado, despachar] = useReducer(avanzarQuiz, QUIZ_INICIAL);
   const total = preguntas.length;
@@ -45,7 +48,7 @@ export function QuizLibro({
             {estado.aciertos} de {total}
           </p>
           <p className="mt-1.5 text-[15px] text-texto-medio">
-            {mensajeResultado(estado.aciertos, total)}
+            {mensajeResultado(estado.aciertos, total, deCapitulo)}
           </p>
           {conCuentas && (
             <GuardarResultado libroId={libroId} puntaje={estado.aciertos} total={total} />

@@ -37,3 +37,19 @@ La app muestra las dos citas.
 
 Los pasajes de capítulos enteros (por ejemplo Ct 1–8, Sir 44–50, Hb 11,1-40) no se copian: la app
 invita a leerlos completos en la Biblia.
+
+## Libros completos para leer
+
+**`torres-amat-1882-marcos.tsv`** (2026-12-23): los 677 versículos de Marcos (tomo IV, imágenes 46 a
+66), copiados de la foto de cada página y comparados palabra por palabra con el OCR de Internet
+Archive; donde no coincidían se volvió a mirar la foto. Lo que va *entre asteriscos* está en cursiva
+en el libro: son palabras que Torres Amat añadió para explicar. No se copiaron los resúmenes de cada
+capítulo ni las notas al pie.
+
+`node scripts/biblia/armar.mjs marcos` arma `data/estudiar/biblia/marcos.json`. Las reglas de
+ortografía están en `scripts/biblia/ortografia.mjs`, y las palabras de doble sentido revisadas en su
+frase, en `scripts/biblia/marcos.json`. El programa se detiene si alguna palabra deja de ser la misma.
+Los nombres se escriben como hoy (`Capharnaum` → `Cafarnaúm`, `Joseph` → `José`), `espiró` pasa a
+`expiró`, y las frases en arameo quedan como están impresas (`Talitha cumi`, `Ephphetha`).
+
+**Numeración (Vulgata):** Mc 4,40 es 4,40-41 en otras Biblias; 8,39 es 9,1; y 9,1-49 es 9,2-50.

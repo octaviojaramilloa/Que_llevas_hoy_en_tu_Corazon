@@ -57,7 +57,15 @@ solo aparecen como checklist resumido. Ver también `HISTORIAL.md` para el regis
     - El usuario **quiere la Biblia de Jerusalén** (2026-12-20). Tiene derechos de autor (Desclée
       de Brouwer), así que hace falta el permiso por escrito de la editorial y los textos copiados del
       libro real. No se descargan PDF piratas y no se escriben versículos de memoria.
-    - Correo de permiso a Desclée de Brouwer: borrador listo (2026-12-21); lo envía el usuario.
+    - Correo de permiso a Desclée de Brouwer: texto nuevo el 2026-12-23, para `eb@edesclee.com`
+      (dirección dada por el usuario). **Enviado por el usuario el 2026-12-23**; si no contestan,
+      insistir hacia el 2027-01-13. Pide dos etapas: ahora unos 160 pasajes
+      breves, y más adelante **la Biblia completa** (el usuario quiere que se pueda leer y estudiar
+      entera en la app). Alternativa sin permiso: la Torres Amat completa, revisada libro por libro.
+      **En marcha, Evangelios primero:** Marcos publicado (2026-12-23), con
+      ficha, mapa, camino, quiz y un quiz por capítulo (borrador de IA, por revisar). Para cargar un
+      libro nuevo en la base real: `npm run sembrar -- <libro>`, y después subir a `main`;
+      siguen Juan, Mateo y Lucas. Método en `data/fuentes/README.md`.
       Cuando llegue el permiso: copiar los textos del libro (no de memoria), cambiar `edicion`, y
       revisar si las reflexiones calzan con la nueva traducción.
 - ✅ **Paso 5 (Vercel), 2026-12-21:** proyecto `un-momento-con-la-palabra` en "octaviojaramilloa's
