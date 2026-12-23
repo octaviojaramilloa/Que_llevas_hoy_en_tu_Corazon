@@ -1,5 +1,6 @@
 import "server-only";
 import { z } from "zod";
+import juan from "../../../data/estudiar/quiz-capitulos/juan.json";
 import marcos from "../../../data/estudiar/quiz-capitulos/marcos.json";
 
 // El quiz de cada capítulo de los libros que se leen completos. Lo escribió una IA: se muestra como
@@ -29,7 +30,7 @@ const quizSchema = z.object({
   ),
 });
 
-const QUICES = new Map([marcos].map((q) => [q.slug, quizSchema.parse(q)]));
+const QUICES = new Map([marcos, juan].map((q) => [q.slug, quizSchema.parse(q)]));
 
 /** Las preguntas de un capítulo, o null si no tiene quiz. */
 export function obtenerQuizCapitulo(slug: string, capitulo: string) {

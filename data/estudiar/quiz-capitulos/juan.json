@@ -1,0 +1,1371 @@
+{
+  "slug": "juan",
+  "estado": "borrador_ia",
+  "capitulos": [
+    {
+      "n": 1,
+      "preguntas": [
+        {
+          "versiculos": "1,1-3",
+          "enunciado": "Según el comienzo del Evangelio, ¿quién estaba con Dios desde el principio?",
+          "opciones": [
+            "El Verbo",
+            "Moisés",
+            "Juan el Bautista",
+            "Elías"
+          ],
+          "correcta": 0,
+          "explicacion": "El Verbo estaba en Dios y era Dios. Por Él fueron hechas todas las cosas. (Jn 1,1-3)"
+        },
+        {
+          "versiculos": "1,14",
+          "enunciado": "¿Qué dice Juan que hizo el Verbo?",
+          "opciones": [
+            "Escribió la Ley",
+            "Se quedó lejos del mundo",
+            "Construyó el templo",
+            "Se hizo carne y habitó en medio de nosotros"
+          ],
+          "correcta": 3,
+          "explicacion": "El Hijo de Dios se hizo hombre y vivió entre nosotros. (Jn 1,14)"
+        },
+        {
+          "versiculos": "1,29",
+          "enunciado": "¿Cómo llama Juan el Bautista a Jesús al verlo venir?",
+          "opciones": [
+            "Rey de Roma",
+            "Hijo de Leví",
+            "Cordero de Dios",
+            "Maestro de la Ley"
+          ],
+          "correcta": 2,
+          "explicacion": "Lo señala como el Cordero de Dios que quita los pecados del mundo. (Jn 1,29)"
+        },
+        {
+          "versiculos": "1,41-42",
+          "enunciado": "¿Quién llevó a Simón Pedro a donde estaba Jesús?",
+          "opciones": [
+            "Nicodemo",
+            "Su hermano Andrés",
+            "Natanael",
+            "Un fariseo"
+          ],
+          "correcta": 1,
+          "explicacion": "Andrés le cuenta que hallaron al Mesías y lo lleva a Jesús. (Jn 1,41-42)"
+        },
+        {
+          "versiculos": "1,48",
+          "enunciado": "¿Dónde vio Jesús a Natanael antes de que Felipe lo llamara?",
+          "opciones": [
+            "En una barca",
+            "Debajo de la higuera",
+            "En el templo",
+            "Junto a un pozo"
+          ],
+          "correcta": 1,
+          "explicacion": "Natanael se admira de que Jesús lo conozca y lo reconoce como Hijo de Dios. (Jn 1,48)"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "preguntas": [
+        {
+          "versiculos": "2,1",
+          "enunciado": "¿En qué lugar se celebran las bodas a las que va Jesús?",
+          "opciones": [
+            "En Caná de Galilea",
+            "En Jerusalén",
+            "En Belén",
+            "En Samaria"
+          ],
+          "correcta": 0,
+          "explicacion": "Allí estaban también su madre y sus discípulos. (Jn 2,1)"
+        },
+        {
+          "versiculos": "2,5",
+          "enunciado": "¿Qué dice la madre de Jesús a los sirvientes?",
+          "opciones": [
+            "Que compren más vino",
+            "Que despidan a la gente",
+            "Que esperen al otro día",
+            "Que hagan lo que Él les diga"
+          ],
+          "correcta": 3,
+          "explicacion": "María confía en su Hijo y pide a los sirvientes que lo obedezcan. (Jn 2,5)"
+        },
+        {
+          "versiculos": "2,7-10",
+          "enunciado": "¿Qué hace Jesús en las bodas?",
+          "opciones": [
+            "Multiplica los panes",
+            "Cura a un ciego",
+            "Convierte el agua en vino",
+            "Lava los pies a los novios"
+          ],
+          "correcta": 2,
+          "explicacion": "Fue el primero de sus milagros, y sus discípulos creyeron más en Él. (Jn 2,7-10)"
+        },
+        {
+          "versiculos": "2,14-16",
+          "enunciado": "¿Qué hace Jesús con los que vendían en el templo?",
+          "opciones": [
+            "Les compra palomas",
+            "Les da la razón",
+            "Los echa fuera",
+            "Les cobra tributo"
+          ],
+          "correcta": 2,
+          "explicacion": "Jesús no quiere que la casa de su Padre sea una casa de tráfico. (Jn 2,14-16)"
+        },
+        {
+          "versiculos": "2,19-21",
+          "enunciado": "¿De qué templo hablaba Jesús al decir que lo levantaría en tres días?",
+          "opciones": [
+            "Del templo de Samaria",
+            "De su cuerpo",
+            "De la casa de Pedro",
+            "De la sinagoga"
+          ],
+          "correcta": 1,
+          "explicacion": "Los discípulos lo entendieron cuando Jesús resucitó. (Jn 2,19-21)"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "preguntas": [
+        {
+          "versiculos": "3,1-2",
+          "enunciado": "¿Cuándo va Nicodemo a ver a Jesús?",
+          "opciones": [
+            "De noche",
+            "Al mediodía",
+            "En la fiesta",
+            "Al amanecer del sábado"
+          ],
+          "correcta": 0,
+          "explicacion": "Era un fariseo, varón principal entre los judíos. (Jn 3,1-2)"
+        },
+        {
+          "versiculos": "3,3-5",
+          "enunciado": "¿Qué dice Jesús que hace falta para entrar en el reino de Dios?",
+          "opciones": [
+            "Ser rico",
+            "Saber toda la Ley",
+            "Vivir en Jerusalén",
+            "Nacer de nuevo"
+          ],
+          "correcta": 3,
+          "explicacion": "Se nace de nuevo por el agua y el Espíritu Santo: es el bautismo. (Jn 3,3-5)"
+        },
+        {
+          "versiculos": "3,14",
+          "enunciado": "¿Con qué compara Jesús que Él sea levantado en alto?",
+          "opciones": [
+            "Con el arca de Noé",
+            "Con la torre de Babel",
+            "Con la zarza",
+            "Con la serpiente de bronce de Moisés"
+          ],
+          "correcta": 3,
+          "explicacion": "Así anuncia su muerte en la cruz, que da la vida a quien cree. (Jn 3,14)"
+        },
+        {
+          "versiculos": "3,16",
+          "enunciado": "¿Por qué dio Dios a su Hijo?",
+          "opciones": [
+            "Porque quería condenarlo",
+            "Porque se lo pidió Nicodemo",
+            "Porque amó tanto al mundo",
+            "Porque el templo se cayó"
+          ],
+          "correcta": 2,
+          "explicacion": "Lo dio para que quien cree en Él no perezca y viva para siempre. (Jn 3,16)"
+        },
+        {
+          "versiculos": "3,30",
+          "enunciado": "¿Qué dice Juan el Bautista de Jesús y de sí mismo?",
+          "opciones": [
+            "Que los dos son iguales",
+            "Que conviene que Jesús crezca y él mengüe",
+            "Que él es el Cristo",
+            "Que ya no va a bautizar"
+          ],
+          "correcta": 1,
+          "explicacion": "Juan sabe que es el amigo del esposo, y se alegra de que la gente vaya a Jesús. (Jn 3,30)"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "preguntas": [
+        {
+          "versiculos": "4,7",
+          "enunciado": "¿Qué pide Jesús a la mujer samaritana?",
+          "opciones": [
+            "Que le dé de beber",
+            "Que le dé pan",
+            "Que le muestre el camino",
+            "Que llame a los discípulos"
+          ],
+          "correcta": 0,
+          "explicacion": "Jesús estaba cansado del camino y se sentó junto al pozo. (Jn 4,7)"
+        },
+        {
+          "versiculos": "4,13-14",
+          "enunciado": "¿Qué agua ofrece Jesús?",
+          "opciones": [
+            "Una que quita la sed para siempre",
+            "Agua del mar",
+            "Agua del Jordán",
+            "Agua que cura la lepra"
+          ],
+          "correcta": 0,
+          "explicacion": "Será como un manantial que llega hasta la vida eterna. (Jn 4,13-14)"
+        },
+        {
+          "versiculos": "4,23-24",
+          "enunciado": "¿Cómo quiere el Padre que lo adoren?",
+          "opciones": [
+            "Solo en Jerusalén",
+            "Solo en el monte",
+            "Con muchos sacrificios",
+            "En espíritu y en verdad"
+          ],
+          "correcta": 3,
+          "explicacion": "No depende de un lugar: Dios es espíritu y busca adoradores de verdad. (Jn 4,23-24)"
+        },
+        {
+          "versiculos": "4,34",
+          "enunciado": "¿Cuál es la comida de Jesús, según dice a sus discípulos?",
+          "opciones": [
+            "El pan de la ciudad",
+            "El trigo de los campos",
+            "Hacer la voluntad del que lo envió",
+            "Los peces del lago"
+          ],
+          "correcta": 2,
+          "explicacion": "Los discípulos le ofrecen comida, y Él les habla de su misión. (Jn 4,34)"
+        },
+        {
+          "versiculos": "4,46-50",
+          "enunciado": "¿Por quién pide ayuda el señor de la corte?",
+          "opciones": [
+            "Por su esposa",
+            "Por su hijo enfermo",
+            "Por su criado",
+            "Por su padre"
+          ],
+          "correcta": 1,
+          "explicacion": "Creyó en la palabra de Jesús, y su hijo quedó sano. (Jn 4,46-50)"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "preguntas": [
+        {
+          "versiculos": "5,5",
+          "enunciado": "¿Cuánto tiempo llevaba enfermo el hombre de la piscina?",
+          "opciones": [
+            "Doce años",
+            "Treinta y ocho años",
+            "Siete días",
+            "Cuarenta días"
+          ],
+          "correcta": 1,
+          "explicacion": "Estaba junto a la piscina y nadie lo ayudaba a entrar en el agua. (Jn 5,5)"
+        },
+        {
+          "versiculos": "5,8-9",
+          "enunciado": "¿Qué le manda Jesús a ese hombre?",
+          "opciones": [
+            "Que se levante, tome su camilla y ande",
+            "Que vuelva al otro día",
+            "Que se bañe siete veces",
+            "Que vaya a Galilea"
+          ],
+          "correcta": 0,
+          "explicacion": "De repente se halló sano y caminó. (Jn 5,8-9)"
+        },
+        {
+          "versiculos": "5,10",
+          "enunciado": "¿Por qué se molestan los judíos con el hombre curado?",
+          "opciones": [
+            "Porque no pagó",
+            "Porque hizo ruido",
+            "Porque era samaritano",
+            "Porque llevaba la camilla en sábado"
+          ],
+          "correcta": 3,
+          "explicacion": "Decían que no era lícito llevar la camilla ese día. (Jn 5,10)"
+        },
+        {
+          "versiculos": "5,24",
+          "enunciado": "¿Qué tiene quien escucha la palabra de Jesús y cree?",
+          "opciones": [
+            "Muchos bienes",
+            "Un puesto en el templo",
+            "La vida eterna",
+            "Fama entre los hombres"
+          ],
+          "correcta": 2,
+          "explicacion": "Jesús dice que ya ha pasado de la muerte a la vida. (Jn 5,24)"
+        },
+        {
+          "versiculos": "5,46",
+          "enunciado": "¿Quién escribió de Jesús, según Él mismo dice?",
+          "opciones": [
+            "Herodes",
+            "Nicodemo",
+            "Moisés",
+            "Pilato"
+          ],
+          "correcta": 2,
+          "explicacion": "Si creyeran a Moisés, creerían también a Jesús, porque escribió de Él. (Jn 5,46)"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "preguntas": [
+        {
+          "versiculos": "6,9-10",
+          "enunciado": "¿Qué tenía el muchacho cuando había cinco mil hombres por alimentar?",
+          "opciones": [
+            "Siete panes",
+            "Cinco panes y dos peces",
+            "Una red llena",
+            "Doce cestos"
+          ],
+          "correcta": 1,
+          "explicacion": "Jesús dio gracias y repartió, y todos quedaron saciados. (Jn 6,9-10)"
+        },
+        {
+          "versiculos": "6,15",
+          "enunciado": "¿Por qué se retira Jesús solo al monte?",
+          "opciones": [
+            "Porque querían hacerlo rey",
+            "Porque tenía frío",
+            "Porque lo echaron",
+            "Porque buscaba leña"
+          ],
+          "correcta": 0,
+          "explicacion": "Jesús no vino a ser un rey como los de este mundo. (Jn 6,15)"
+        },
+        {
+          "versiculos": "6,19-20",
+          "enunciado": "¿Cómo ven los discípulos venir a Jesús en el mar?",
+          "opciones": [
+            "En otra barca",
+            "Nadando",
+            "Por la orilla",
+            "Andando sobre las olas"
+          ],
+          "correcta": 3,
+          "explicacion": "Se asustan, y Él les dice que no teman. (Jn 6,19-20)"
+        },
+        {
+          "versiculos": "6,35",
+          "enunciado": "¿Qué dice Jesús que es Él?",
+          "opciones": [
+            "El dueño del trigo",
+            "El hijo de Elías",
+            "El guardián del maná",
+            "El pan de vida"
+          ],
+          "correcta": 3,
+          "explicacion": "Quien va a Él no tendrá hambre, y quien cree en Él no tendrá sed. (Jn 6,35)"
+        },
+        {
+          "versiculos": "6,69-70",
+          "enunciado": "¿Qué responde Pedro cuando Jesús pregunta si también quieren irse?",
+          "opciones": [
+            "Que se irán mañana",
+            "Que tienen miedo",
+            "Que solo Jesús tiene palabras de vida eterna",
+            "Que prefieren pescar"
+          ],
+          "correcta": 2,
+          "explicacion": "Pedro habla por los doce y confiesa que Jesús es el Cristo. (Jn 6,69-70)"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "preguntas": [
+        {
+          "versiculos": "7,2",
+          "enunciado": "¿Qué fiesta estaba cerca?",
+          "opciones": [
+            "La de la Pascua",
+            "La de los Tabernáculos",
+            "La de las bodas",
+            "La de la cosecha de uvas"
+          ],
+          "correcta": 1,
+          "explicacion": "Jesús sube a Jerusalén en secreto, después de sus parientes. (Jn 7,2)"
+        },
+        {
+          "versiculos": "7,16",
+          "enunciado": "¿De quién dice Jesús que es su doctrina?",
+          "opciones": [
+            "Del que lo ha enviado",
+            "De los fariseos",
+            "De los romanos",
+            "De sus hermanos"
+          ],
+          "correcta": 0,
+          "explicacion": "Jesús enseña lo que ha recibido del Padre. (Jn 7,16)"
+        },
+        {
+          "versiculos": "7,37",
+          "enunciado": "¿Qué invita Jesús a hacer a quien tenga sed?",
+          "opciones": [
+            "Ir a Él y beber",
+            "Ir al pozo de Jacob",
+            "Esperar la lluvia",
+            "Comprar vino"
+          ],
+          "correcta": 0,
+          "explicacion": "Lo dice en voz alta el último día de la fiesta. (Jn 7,37)"
+        },
+        {
+          "versiculos": "7,38-39",
+          "enunciado": "¿De quién hablaba Jesús con los ríos de agua viva?",
+          "opciones": [
+            "De Moisés",
+            "De Juan el Bautista",
+            "De los ángeles",
+            "Del Espíritu Santo"
+          ],
+          "correcta": 3,
+          "explicacion": "Lo recibirían los que creyeran en Él. (Jn 7,38-39)"
+        },
+        {
+          "versiculos": "7,50-51",
+          "enunciado": "¿Quién defiende a Jesús ante los fariseos?",
+          "opciones": [
+            "Caifás",
+            "Judas",
+            "Nicodemo",
+            "Pilato"
+          ],
+          "correcta": 2,
+          "explicacion": "Nicodemo pregunta si la ley condena a alguien sin oírlo primero. (Jn 7,50-51)"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "preguntas": [
+        {
+          "versiculos": "8,7",
+          "enunciado": "¿Qué responde Jesús a los que acusan a la mujer?",
+          "opciones": [
+            "Que la lleven a Roma",
+            "Que tire la primera piedra quien no tenga pecado",
+            "Que ella pague un tributo",
+            "Que vuelvan mañana"
+          ],
+          "correcta": 1,
+          "explicacion": "Uno tras otro se fueron, comenzando por los más viejos. (Jn 8,7)"
+        },
+        {
+          "versiculos": "8,10-11",
+          "enunciado": "¿Qué dice Jesús a la mujer cuando quedan solos?",
+          "opciones": [
+            "Que se esconda",
+            "Que no la condena y que no peque más",
+            "Que pida perdón a los escribas",
+            "Que deje su casa"
+          ],
+          "correcta": 1,
+          "explicacion": "Jesús la perdona y la invita a una vida nueva. (Jn 8,10-11)"
+        },
+        {
+          "versiculos": "8,12",
+          "enunciado": "¿Qué dice Jesús que es Él?",
+          "opciones": [
+            "La luz del mundo",
+            "La sal del mar",
+            "El rey de Samaria",
+            "La voz del desierto"
+          ],
+          "correcta": 0,
+          "explicacion": "Quien lo sigue no camina a oscuras. (Jn 8,12)"
+        },
+        {
+          "versiculos": "8,31-32",
+          "enunciado": "¿Qué hará libres a los discípulos?",
+          "opciones": [
+            "El dinero",
+            "La fuerza",
+            "El templo",
+            "La verdad"
+          ],
+          "correcta": 3,
+          "explicacion": "Si perseveran en la doctrina de Jesús, conocerán la verdad. (Jn 8,31-32)"
+        },
+        {
+          "versiculos": "8,58",
+          "enunciado": "¿Qué dice Jesús de sí mismo y de Abraham?",
+          "opciones": [
+            "Que nunca oyó de Abraham",
+            "Que Abraham era su hermano",
+            "Que antes que Abraham, Él existe",
+            "Que Abraham vive en Nazaret"
+          ],
+          "correcta": 2,
+          "explicacion": "Jesús afirma que es Dios. Por eso toman piedras para tirárselas. (Jn 8,58)"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "preguntas": [
+        {
+          "versiculos": "9,1-3",
+          "enunciado": "¿Por qué era ciego aquel hombre, según Jesús?",
+          "opciones": [
+            "Por culpa de sus padres",
+            "Por sus pecados",
+            "Para que se vieran en él las obras de Dios",
+            "Por no ir al templo"
+          ],
+          "correcta": 2,
+          "explicacion": "Jesús corrige la idea de que la ceguera era un castigo. (Jn 9,1-3)"
+        },
+        {
+          "versiculos": "9,6-7",
+          "enunciado": "¿Dónde le manda Jesús que se lave?",
+          "opciones": [
+            "En el Jordán",
+            "En la piscina de Siloé",
+            "En el mar",
+            "En su casa"
+          ],
+          "correcta": 1,
+          "explicacion": "Jesús puso lodo en sus ojos. El hombre fue, se lavó y volvió con vista. (Jn 9,6-7)"
+        },
+        {
+          "versiculos": "9,14-16",
+          "enunciado": "¿Por qué critican algunos fariseos a Jesús?",
+          "opciones": [
+            "Porque lo hizo en sábado",
+            "Porque cobró dinero",
+            "Porque usó aceite",
+            "Porque era de noche"
+          ],
+          "correcta": 0,
+          "explicacion": "Decían que no guardaba el sábado. (Jn 9,14-16)"
+        },
+        {
+          "versiculos": "9,25",
+          "enunciado": "¿Qué responde el hombre curado a los que lo interrogan?",
+          "opciones": [
+            "Que no conoce a nadie",
+            "Que todo fue un sueño",
+            "Que lo curó un fariseo",
+            "Que antes era ciego y ahora ve"
+          ],
+          "correcta": 3,
+          "explicacion": "Da testimonio con sencillez de lo que le pasó. (Jn 9,25)"
+        },
+        {
+          "versiculos": "9,35-38",
+          "enunciado": "¿Qué hace el hombre cuando Jesús le dice quién es?",
+          "opciones": [
+            "Se va a su casa",
+            "Pide otra señal",
+            "Llama a sus padres",
+            "Cree en Él y lo adora"
+          ],
+          "correcta": 3,
+          "explicacion": "Jesús lo buscó cuando lo habían echado fuera. (Jn 9,35-38)"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "preguntas": [
+        {
+          "versiculos": "10,3",
+          "enunciado": "¿Cómo llama el pastor a sus ovejas?",
+          "opciones": [
+            "Con una trompeta",
+            "Por su color",
+            "Por su nombre",
+            "Con golpes"
+          ],
+          "correcta": 2,
+          "explicacion": "Ellas conocen su voz y lo siguen. (Jn 10,3)"
+        },
+        {
+          "versiculos": "10,9",
+          "enunciado": "¿Qué dice Jesús que es Él para las ovejas?",
+          "opciones": [
+            "El muro",
+            "La puerta",
+            "El río",
+            "El camino al mercado"
+          ],
+          "correcta": 1,
+          "explicacion": "Quien entra por Él se salvará y hallará pastos. (Jn 10,9)"
+        },
+        {
+          "versiculos": "10,11",
+          "enunciado": "¿Qué hace el buen pastor por sus ovejas?",
+          "opciones": [
+            "Da su vida",
+            "Las vende",
+            "Las cambia por otras",
+            "Las deja solas"
+          ],
+          "correcta": 0,
+          "explicacion": "Jesús es el buen Pastor, que sacrifica su vida por nosotros. (Jn 10,11)"
+        },
+        {
+          "versiculos": "10,12-13",
+          "enunciado": "¿Qué hace el mercenario cuando viene el lobo?",
+          "opciones": [
+            "Huye",
+            "Lo enfrenta",
+            "Llama al pastor",
+            "Cierra la puerta"
+          ],
+          "correcta": 0,
+          "explicacion": "Es asalariado y no le interesan las ovejas. (Jn 10,12-13)"
+        },
+        {
+          "versiculos": "10,30",
+          "enunciado": "¿Qué dice Jesús de su Padre y de sí mismo?",
+          "opciones": [
+            "Que no se conocen",
+            "Que viven lejos",
+            "Que piensan distinto",
+            "Que son una misma cosa"
+          ],
+          "correcta": 3,
+          "explicacion": "Jesús afirma su unidad con el Padre. (Jn 10,30)"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "preguntas": [
+        {
+          "versiculos": "11,1-3",
+          "enunciado": "¿Quién estaba enfermo en Betania?",
+          "opciones": [
+            "Nicodemo",
+            "Andrés",
+            "Lázaro",
+            "Felipe"
+          ],
+          "correcta": 2,
+          "explicacion": "Era hermano de Marta y María, y amigo de Jesús. (Jn 11,1-3)"
+        },
+        {
+          "versiculos": "11,25",
+          "enunciado": "¿Qué dice Jesús a Marta que es Él?",
+          "opciones": [
+            "El juez de Betania",
+            "La resurrección y la vida",
+            "El último profeta",
+            "El hermano de Lázaro"
+          ],
+          "correcta": 1,
+          "explicacion": "Quien cree en Él, aunque haya muerto, vivirá. (Jn 11,25)"
+        },
+        {
+          "versiculos": "11,33-35",
+          "enunciado": "¿Qué le pasa a Jesús al ver llorar a María?",
+          "opciones": [
+            "Se enoja con ella",
+            "Se conmueve y llora",
+            "Se va de Betania",
+            "Se queda dormido"
+          ],
+          "correcta": 1,
+          "explicacion": "Jesús comparte nuestro dolor. (Jn 11,33-35)"
+        },
+        {
+          "versiculos": "11,39",
+          "enunciado": "¿Cuántos días llevaba muerto Lázaro?",
+          "opciones": [
+            "Cuatro",
+            "Uno",
+            "Dos",
+            "Siete"
+          ],
+          "correcta": 0,
+          "explicacion": "Lo recuerda Marta cuando Jesús pide quitar la piedra. (Jn 11,39)"
+        },
+        {
+          "versiculos": "11,43-44",
+          "enunciado": "¿Qué pasa cuando Jesús llama a Lázaro?",
+          "opciones": [
+            "Nadie responde",
+            "Se oye un trueno",
+            "Llega un ángel",
+            "Sale vivo del sepulcro"
+          ],
+          "correcta": 3,
+          "explicacion": "Jesús lo llama con voz muy alta, y Lázaro sale, atado con fajas. (Jn 11,43-44)"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "preguntas": [
+        {
+          "versiculos": "12,3",
+          "enunciado": "¿Qué hace María de Betania con el perfume?",
+          "opciones": [
+            "Lo vende",
+            "Lo guarda para Lázaro",
+            "Lo derrama en los pies de Jesús",
+            "Lo da a Judas"
+          ],
+          "correcta": 2,
+          "explicacion": "Después los enjuga con sus cabellos, y la casa se llena de fragancia. (Jn 12,3)"
+        },
+        {
+          "versiculos": "12,4-6",
+          "enunciado": "¿Quién se queja de que no se vendiera el perfume?",
+          "opciones": [
+            "Pedro",
+            "Marta",
+            "Judas Iscariote",
+            "Lázaro"
+          ],
+          "correcta": 2,
+          "explicacion": "Lo decía porque tomaba dinero de la bolsa, no por amor a los pobres. (Jn 12,4-6)"
+        },
+        {
+          "versiculos": "12,12-13",
+          "enunciado": "¿Con qué salen a recibir a Jesús en Jerusalén?",
+          "opciones": [
+            "Con antorchas",
+            "Con ramos de palmas",
+            "Con espadas",
+            "Con flores blancas"
+          ],
+          "correcta": 1,
+          "explicacion": "Gritaban Hosanna y bendecían al que viene en nombre del Señor. (Jn 12,12-13)"
+        },
+        {
+          "versiculos": "12,24",
+          "enunciado": "¿Qué pasa con el grano de trigo que muere en la tierra?",
+          "opciones": [
+            "Produce mucho fruto",
+            "Se pierde",
+            "Lo comen las aves",
+            "Se vuelve piedra"
+          ],
+          "correcta": 0,
+          "explicacion": "Jesús habla así de su muerte, que da vida a muchos. (Jn 12,24)"
+        },
+        {
+          "versiculos": "12,47",
+          "enunciado": "¿A qué dice Jesús que vino al mundo?",
+          "opciones": [
+            "A juzgarlo",
+            "A gobernarlo",
+            "A destruirlo",
+            "A salvarlo"
+          ],
+          "correcta": 3,
+          "explicacion": "No vino a juzgar al mundo, sino a salvarlo. (Jn 12,47)"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "preguntas": [
+        {
+          "versiculos": "13,4-5",
+          "enunciado": "¿Qué hace Jesús durante la cena?",
+          "opciones": [
+            "Reparte monedas",
+            "Escribe una carta",
+            "Canta con Pedro",
+            "Lava los pies a sus discípulos"
+          ],
+          "correcta": 3,
+          "explicacion": "El Maestro toma el lugar del servidor. (Jn 13,4-5)"
+        },
+        {
+          "versiculos": "13,8-9",
+          "enunciado": "¿Qué hace Pedro al principio?",
+          "opciones": [
+            "Lava los pies a Jesús",
+            "Se va de la casa",
+            "No quiere que Jesús le lave los pies",
+            "Pide más agua"
+          ],
+          "correcta": 2,
+          "explicacion": "Cuando Jesús le explica, Pedro pide que le lave también las manos y la cabeza. (Jn 13,8-9)"
+        },
+        {
+          "versiculos": "13,14-15",
+          "enunciado": "¿Qué pide Jesús después de lavarles los pies?",
+          "opciones": [
+            "Que no lo cuenten",
+            "Que hagan lo mismo entre ellos",
+            "Que laven la mesa",
+            "Que ayunen"
+          ],
+          "correcta": 1,
+          "explicacion": "Les ha dado ejemplo de servicio. (Jn 13,14-15)"
+        },
+        {
+          "versiculos": "13,34-35",
+          "enunciado": "¿En qué conocerán todos que somos discípulos de Jesús?",
+          "opciones": [
+            "En que nos amamos unos a otros",
+            "En la ropa",
+            "En los ayunos",
+            "En lo que sabemos"
+          ],
+          "correcta": 0,
+          "explicacion": "Es el mandamiento nuevo: amarnos como Él nos amó. (Jn 13,34-35)"
+        },
+        {
+          "versiculos": "13,38",
+          "enunciado": "¿Qué le anuncia Jesús a Pedro?",
+          "opciones": [
+            "Que lo negará tres veces",
+            "Que será rico",
+            "Que no volverá a pescar",
+            "Que irá a Roma mañana"
+          ],
+          "correcta": 0,
+          "explicacion": "Será antes de que cante el gallo. (Jn 13,38)"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "preguntas": [
+        {
+          "versiculos": "14,1-2",
+          "enunciado": "¿Qué hay en la casa del Padre?",
+          "opciones": [
+            "Una sola puerta cerrada",
+            "Un gran mercado",
+            "Doce tronos vacíos",
+            "Muchas habitaciones"
+          ],
+          "correcta": 3,
+          "explicacion": "Jesús va a prepararnos un lugar. (Jn 14,1-2)"
+        },
+        {
+          "versiculos": "14,6",
+          "enunciado": "¿Qué responde Jesús a Tomás sobre el camino?",
+          "opciones": [
+            "Que siga a Pedro",
+            "Que nadie lo sabe",
+            "Que Él es el camino, la verdad y la vida",
+            "Que mire las estrellas"
+          ],
+          "correcta": 2,
+          "explicacion": "Nadie llega al Padre sino por Jesús. (Jn 14,6)"
+        },
+        {
+          "versiculos": "14,8-9",
+          "enunciado": "¿Qué dice Jesús cuando Felipe pide ver al Padre?",
+          "opciones": [
+            "Que lo verá en el templo",
+            "Que quien lo ve a Él, ve al Padre",
+            "Que no se puede preguntar",
+            "Que espere tres años"
+          ],
+          "correcta": 1,
+          "explicacion": "Jesús nos muestra cómo es Dios. (Jn 14,8-9)"
+        },
+        {
+          "versiculos": "14,26",
+          "enunciado": "¿Quién enseñará todo a los discípulos?",
+          "opciones": [
+            "Los escribas",
+            "El Espíritu Santo",
+            "Caifás",
+            "Moisés"
+          ],
+          "correcta": 1,
+          "explicacion": "El Consolador les recordará lo que Jesús dijo. (Jn 14,26)"
+        },
+        {
+          "versiculos": "14,27",
+          "enunciado": "¿Qué les deja Jesús?",
+          "opciones": [
+            "Su paz",
+            "Su manto",
+            "Su casa",
+            "Su barca"
+          ],
+          "correcta": 0,
+          "explicacion": "No es como la paz que da el mundo. (Jn 14,27)"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "preguntas": [
+        {
+          "versiculos": "15,1",
+          "enunciado": "¿Con qué se compara Jesús?",
+          "opciones": [
+            "Con la higuera",
+            "Con el olivo",
+            "Con el cedro",
+            "Con la vid"
+          ],
+          "correcta": 3,
+          "explicacion": "El Padre es el labrador. (Jn 15,1)"
+        },
+        {
+          "versiculos": "15,5",
+          "enunciado": "¿Qué son los discípulos en esa comparación?",
+          "opciones": [
+            "Las raíces",
+            "Las hojas secas",
+            "Los sarmientos",
+            "Los obreros"
+          ],
+          "correcta": 2,
+          "explicacion": "Unidos a Jesús dan mucho fruto; sin Él no pueden hacer nada. (Jn 15,5)"
+        },
+        {
+          "versiculos": "15,13",
+          "enunciado": "¿Cuál es el amor más grande?",
+          "opciones": [
+            "Dar regalos",
+            "Hablar bien",
+            "Dar la vida por los amigos",
+            "No equivocarse"
+          ],
+          "correcta": 2,
+          "explicacion": "Jesús lo cumplió al morir por nosotros. (Jn 15,13)"
+        },
+        {
+          "versiculos": "15,15",
+          "enunciado": "¿Cómo llama Jesús a sus discípulos?",
+          "opciones": [
+            "Siervos",
+            "Amigos",
+            "Extraños",
+            "Soldados"
+          ],
+          "correcta": 1,
+          "explicacion": "Les ha contado lo que oyó de su Padre. (Jn 15,15)"
+        },
+        {
+          "versiculos": "15,16",
+          "enunciado": "¿Quién eligió a quién?",
+          "opciones": [
+            "Jesús eligió a los discípulos",
+            "Ellos eligieron a Jesús",
+            "Los eligió Pilato",
+            "Se eligieron por suerte"
+          ],
+          "correcta": 0,
+          "explicacion": "Los eligió para que vayan y den fruto que dure. (Jn 15,16)"
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "preguntas": [
+        {
+          "versiculos": "16,7",
+          "enunciado": "¿A quién enviará Jesús cuando se vaya?",
+          "opciones": [
+            "A Nicodemo",
+            "A un ejército",
+            "A Elías",
+            "Al Consolador"
+          ],
+          "correcta": 3,
+          "explicacion": "Es el Espíritu Santo, el Abogado. (Jn 16,7)"
+        },
+        {
+          "versiculos": "16,13",
+          "enunciado": "¿Qué hará el Espíritu de verdad?",
+          "opciones": [
+            "Ocultar la Ley",
+            "Castigar a Pedro",
+            "Cerrar el templo",
+            "Enseñar la verdad"
+          ],
+          "correcta": 3,
+          "explicacion": "No hablará por su cuenta, sino que dirá lo que habrá oído. (Jn 16,13)"
+        },
+        {
+          "versiculos": "16,20",
+          "enunciado": "¿En qué se convertirá la tristeza de los discípulos?",
+          "opciones": [
+            "En enojo",
+            "En olvido",
+            "En gozo",
+            "En miedo"
+          ],
+          "correcta": 2,
+          "explicacion": "Jesús les anuncia que volverán a verlo. (Jn 16,20)"
+        },
+        {
+          "versiculos": "16,21",
+          "enunciado": "¿Con quién compara Jesús esa tristeza que termina en alegría?",
+          "opciones": [
+            "Con un pescador",
+            "Con una mujer que da a luz",
+            "Con un sembrador",
+            "Con un pastor"
+          ],
+          "correcta": 1,
+          "explicacion": "Cuando nace el niño, ya no se acuerda de la angustia. (Jn 16,21)"
+        },
+        {
+          "versiculos": "16,33",
+          "enunciado": "¿Por qué pueden tener confianza los discípulos?",
+          "opciones": [
+            "Porque Jesús ha vencido al mundo",
+            "Porque no tendrán problemas",
+            "Porque son muchos",
+            "Porque Roma los cuida"
+          ],
+          "correcta": 0,
+          "explicacion": "Tendrán tribulaciones, pero en Jesús hallan la paz. (Jn 16,33)"
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "preguntas": [
+        {
+          "versiculos": "17,1",
+          "enunciado": "¿Qué hace Jesús en este capítulo?",
+          "opciones": [
+            "Ora a su Padre",
+            "Cura a un enfermo",
+            "Discute con Pilato",
+            "Cuenta una parábola"
+          ],
+          "correcta": 0,
+          "explicacion": "Levanta los ojos al cielo y ora antes de su pasión. (Jn 17,1)"
+        },
+        {
+          "versiculos": "17,3",
+          "enunciado": "¿En qué consiste la vida eterna?",
+          "opciones": [
+            "En vivir muchos años",
+            "En no enfermarse",
+            "En tener una casa",
+            "En conocer a Dios y a Jesucristo"
+          ],
+          "correcta": 3,
+          "explicacion": "Lo dice Jesús en su oración al Padre. (Jn 17,3)"
+        },
+        {
+          "versiculos": "17,15",
+          "enunciado": "¿Qué pide Jesús para sus discípulos?",
+          "opciones": [
+            "Que los saque del mundo",
+            "Que los haga ricos",
+            "Que el Padre los guarde del mal",
+            "Que nadie los conozca"
+          ],
+          "correcta": 2,
+          "explicacion": "No pide sacarlos del mundo, sino que los preserve del mal. (Jn 17,15)"
+        },
+        {
+          "versiculos": "17,20",
+          "enunciado": "¿Por quiénes ruega Jesús, además de sus discípulos?",
+          "opciones": [
+            "Solo por los sacerdotes",
+            "Por los que creerán por su predicación",
+            "Por los ángeles",
+            "Por los soldados"
+          ],
+          "correcta": 1,
+          "explicacion": "Jesús oró también por nosotros. (Jn 17,20)"
+        },
+        {
+          "versiculos": "17,21",
+          "enunciado": "¿Qué desea Jesús para todos los que creen?",
+          "opciones": [
+            "Que vivan separados",
+            "Que sean uno",
+            "Que sean los primeros",
+            "Que hablen una sola lengua"
+          ],
+          "correcta": 1,
+          "explicacion": "Así el mundo creerá que el Padre lo ha enviado. (Jn 17,21)"
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "preguntas": [
+        {
+          "versiculos": "18,1-3",
+          "enunciado": "¿Dónde prenden a Jesús?",
+          "opciones": [
+            "En un huerto",
+            "En el templo",
+            "En una barca",
+            "En la casa de Marta"
+          ],
+          "correcta": 0,
+          "explicacion": "Estaba al otro lado del torrente Cedrón. Judas conocía el sitio. (Jn 18,1-3)"
+        },
+        {
+          "versiculos": "18,10",
+          "enunciado": "¿Qué hace Simón Pedro con su espada?",
+          "opciones": [
+            "La tira al río",
+            "La entrega a Judas",
+            "La esconde",
+            "Hiere a un criado llamado Malco"
+          ],
+          "correcta": 3,
+          "explicacion": "Jesús le manda guardar la espada. (Jn 18,10)"
+        },
+        {
+          "versiculos": "18,17",
+          "enunciado": "¿A quién responde Pedro que no es discípulo de Jesús?",
+          "opciones": [
+            "A Pilato",
+            "A Caifás",
+            "A la criada portera",
+            "A Nicodemo"
+          ],
+          "correcta": 2,
+          "explicacion": "Fue la primera de las tres veces que lo negó. (Jn 18,17)"
+        },
+        {
+          "versiculos": "18,36",
+          "enunciado": "¿Qué dice Jesús a Pilato de su reino?",
+          "opciones": [
+            "Que está en Galilea",
+            "Que es más grande que Roma",
+            "Que no es de este mundo",
+            "Que ya terminó"
+          ],
+          "correcta": 2,
+          "explicacion": "Si fuera de este mundo, los suyos lo habrían defendido. (Jn 18,36)"
+        },
+        {
+          "versiculos": "18,39-40",
+          "enunciado": "¿A quién prefieren soltar en vez de Jesús?",
+          "opciones": [
+            "A Malco",
+            "A Barrabás",
+            "A Judas",
+            "A Lázaro"
+          ],
+          "correcta": 1,
+          "explicacion": "Pilato no hallaba delito en Jesús, pero gritaron por Barrabás. (Jn 18,39-40)"
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "preguntas": [
+        {
+          "versiculos": "19,2",
+          "enunciado": "¿Qué ponen los soldados en la cabeza de Jesús?",
+          "opciones": [
+            "Una corona de espinas",
+            "Un casco",
+            "Una corona de oro",
+            "Un velo"
+          ],
+          "correcta": 0,
+          "explicacion": "También lo visten de púrpura para burlarse. (Jn 19,2)"
+        },
+        {
+          "versiculos": "19,19",
+          "enunciado": "¿Qué decía el letrero de la cruz?",
+          "opciones": [
+            "Jesús, hijo de Leví",
+            "El maestro de Galilea",
+            "El amigo de César",
+            "Jesús Nazareno, Rey de los judíos"
+          ],
+          "correcta": 3,
+          "explicacion": "Estaba escrito en hebreo, en griego y en latín. (Jn 19,19)"
+        },
+        {
+          "versiculos": "19,26-27",
+          "enunciado": "¿A quién confía Jesús a su madre?",
+          "opciones": [
+            "A Pilato",
+            "A Nicodemo",
+            "A un soldado",
+            "Al discípulo que Él amaba"
+          ],
+          "correcta": 3,
+          "explicacion": "Le dice que ahí tiene a su madre. La Iglesia ve ahí a María como madre de todos. (Jn 19,26-27)"
+        },
+        {
+          "versiculos": "19,34",
+          "enunciado": "¿Qué sale del costado de Jesús?",
+          "opciones": [
+            "Vino",
+            "Aceite",
+            "Sangre y agua",
+            "Nada"
+          ],
+          "correcta": 2,
+          "explicacion": "Un soldado lo abrió con la lanza cuando ya había muerto. (Jn 19,34)"
+        },
+        {
+          "versiculos": "19,38-40",
+          "enunciado": "¿Quiénes sepultan a Jesús?",
+          "opciones": [
+            "Pedro y Andrés",
+            "José de Arimatea y Nicodemo",
+            "Felipe y Tomás",
+            "Anás y Caifás"
+          ],
+          "correcta": 1,
+          "explicacion": "Envolvieron su cuerpo en lienzos con aromas, en un sepulcro nuevo. (Jn 19,38-40)"
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "preguntas": [
+        {
+          "versiculos": "20,1",
+          "enunciado": "¿Quién va primero al sepulcro el domingo?",
+          "opciones": [
+            "María Magdalena",
+            "Marta",
+            "Nicodemo",
+            "Tomás"
+          ],
+          "correcta": 0,
+          "explicacion": "Todavía estaba oscuro, y vio que habían quitado la piedra. (Jn 20,1)"
+        },
+        {
+          "versiculos": "20,15-16",
+          "enunciado": "¿Cuándo reconoce María Magdalena a Jesús?",
+          "opciones": [
+            "Cuando la llama por su nombre",
+            "Cuando ve su manto",
+            "Cuando parte el pan",
+            "Cuando le da la mano"
+          ],
+          "correcta": 0,
+          "explicacion": "Antes pensaba que era el hortelano. (Jn 20,15-16)"
+        },
+        {
+          "versiculos": "20,22-23",
+          "enunciado": "¿Qué da Jesús a sus discípulos al soplar sobre ellos?",
+          "opciones": [
+            "Una espada",
+            "La Ley de Moisés",
+            "Un pan",
+            "El Espíritu Santo"
+          ],
+          "correcta": 3,
+          "explicacion": "Les da también el poder de perdonar los pecados. La Iglesia ve ahí el sacramento de la Confesión. (Jn 20,22-23)"
+        },
+        {
+          "versiculos": "20,28",
+          "enunciado": "¿Qué dice Tomás al ver a Jesús resucitado?",
+          "opciones": [
+            "¿Quién eres tú?",
+            "No lo creo",
+            "¡Señor mío, y Dios mío!",
+            "Vamos a Galilea"
+          ],
+          "correcta": 2,
+          "explicacion": "Tomás, que dudaba, reconoce a Jesús como su Dios. (Jn 20,28)"
+        },
+        {
+          "versiculos": "20,29",
+          "enunciado": "¿A quiénes llama Jesús bienaventurados?",
+          "opciones": [
+            "A los que ven milagros",
+            "A los que creen sin haber visto",
+            "A los más fuertes",
+            "A los que no preguntan"
+          ],
+          "correcta": 1,
+          "explicacion": "Esas palabras son también para nosotros. (Jn 20,29)"
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "preguntas": [
+        {
+          "versiculos": "21,3-6",
+          "enunciado": "¿Qué pasa cuando echan la red a la derecha del barco?",
+          "opciones": [
+            "Se rompe",
+            "Se llena de peces",
+            "Sale vacía",
+            "Se pierde"
+          ],
+          "correcta": 1,
+          "explicacion": "No habían pescado nada en toda la noche, hasta que Jesús les habló. (Jn 21,3-6)"
+        },
+        {
+          "versiculos": "21,7",
+          "enunciado": "¿Qué hace Pedro al saber que es el Señor?",
+          "opciones": [
+            "Se echa al mar",
+            "Se esconde",
+            "Sigue pescando",
+            "Se pone a llorar"
+          ],
+          "correcta": 0,
+          "explicacion": "No espera a llegar en la barca. (Jn 21,7)"
+        },
+        {
+          "versiculos": "21,9-12",
+          "enunciado": "¿Qué les tiene preparado Jesús en la orilla?",
+          "opciones": [
+            "Una barca nueva",
+            "Ropa seca",
+            "Un cáliz",
+            "Brasas con pescado y pan"
+          ],
+          "correcta": 3,
+          "explicacion": "Los invita a comer con Él. (Jn 21,9-12)"
+        },
+        {
+          "versiculos": "21,15-17",
+          "enunciado": "¿Qué pregunta Jesús tres veces a Pedro?",
+          "opciones": [
+            "Si tiene hambre",
+            "Si sabe pescar",
+            "Si lo ama",
+            "Si tiene miedo"
+          ],
+          "correcta": 2,
+          "explicacion": "Pedro lo había negado tres veces, y ahora le dice tres veces que lo ama. (Jn 21,15-17)"
+        },
+        {
+          "versiculos": "21,17",
+          "enunciado": "¿Qué encargo recibe Pedro?",
+          "opciones": [
+            "Reparar las redes",
+            "Volver a Jerusalén",
+            "Apacentar las ovejas de Jesús",
+            "Escribir el Evangelio"
+          ],
+          "correcta": 2,
+          "explicacion": "Jesús le confía el cuidado de su Iglesia. (Jn 21,17)"
+        }
+      ]
+    }
+  ]
+}

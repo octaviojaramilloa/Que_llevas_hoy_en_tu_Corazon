@@ -365,3 +365,7 @@ Detalle y decisiones pendientes en `PENDIENTES.md`.
     quiz, más la pestaña "Leer" y un quiz de 5 preguntas por capítulo (80 en total). Todo lo escribió
     una IA y sale como "Borrador IA". El dueño lo vio y pidió publicarlo.
     La ficha muestra el texto del versículo clave en los 13 libros con contenido.
+12. **Juan completo, con el mismo esquema:** 879 versículos copiados de las fotos y comparados con el
+    texto digital, ficha, mapa, camino, quiz y 21 quices de capítulo (105 preguntas, borrador de IA).
+    De paso se corrigió "Dijole" por "Díjole" en 5 textos de "Hablando con Dios", y dos detalles de
+    ortografía en Marcos ("He aquí", "galileo").

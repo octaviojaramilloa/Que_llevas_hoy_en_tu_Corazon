@@ -57,3 +57,11 @@ Los nombres se escriben como hoy (`Capharnaum` → `Cafarnaúm`, `Joseph` → `J
 `expiró`, y las frases en arameo quedan como están impresas (`Talitha cumi`, `Ephphetha`).
 
 **Numeración (Vulgata):** Mc 4,40 es 4,40-41 en otras Biblias; 8,39 es 9,1; y 9,1-49 es 9,2-50.
+
+**`torres-amat-1882-juan.tsv`** (2026-12-23): los 879 versículos de Juan (tomo IV, imágenes 106 a
+133), con el mismo método. En Jn 2,22 el libro dice "paladras", error de imprenta: se escribió
+"palabras". En Jn 4,44 no se ve el punto final en la foto y se puso. Las palabras de doble sentido
+están en `scripts/biblia/juan.json`.
+
+**Numeración de Juan (Vulgata):** Jn 6,51-52 es 6,51 en otras Biblias, y 6,53-72 es 6,52-71; Jn 11,56
+es 11,56-57.

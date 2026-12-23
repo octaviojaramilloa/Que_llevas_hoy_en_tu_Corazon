@@ -9,40 +9,58 @@ const lista = (s) => s.trim().split(/\s+/);
 const GRAFIAS = {
   abiathar: "abiatar",
   alpheo: "alfeo",
+  annás: "anás",
   arimathéa: "arimatea",
   bartholomé: "bartolomé",
   bartiméo: "bartimeo",
   bethania: "betania",
+  bethlehem: "belén",
   bethsaida: "betsaida",
+  caiphás: "caifás",
   capharnaum: "cafarnaúm",
+  cephas: "cefas",
   cesaréa: "cesarea",
   chananéo: "cananeo",
   christo: "cristo",
   christos: "cristos",
+  cleophas: "cleofás",
   corban: "corbán",
   cyreneo: "cireneo",
   dalmanutha: "dalmanuta",
+  didymo: "dídimo",
+  ennon: "enón",
+  ephrem: "efrem",
   espirado: "expirado",
   espiró: "expiró",
   galiléa: "galilea",
+  gabbatha: "gabbata",
   galiléo: "galileo",
+  galiléos: "galileos",
   genezareth: "genesaret",
   gethsemaní: "getsemaní",
   gólgotha: "gólgota",
+  hydrias: "hidrias",
   iduméa: "idumea",
   israél: "israel",
   jerichó: "jericó",
   jerusalem: "jerusalén",
   joseph: "josé",
   judéa: "judea",
+  lithóstrotos: "litóstrotos",
+  malcho: "malco",
+  martha: "marta",
   matheo: "mateo",
   moysés: "moisés",
   myrrha: "mirra",
+  nathanael: "natanael",
   nazareth: "nazaret",
   phariséos: "fariseos",
   phelipe: "felipe",
   philippo: "filipo",
+  prorumpiendo: "prorrumpiendo",
   sadducéos: "saduceos",
+  sichar: "sicar",
+  sichem: "siquem",
   synagoga: "sinagoga",
   synagogas: "sinagogas",
   syrophenicia: "sirofenicia",
@@ -57,7 +75,8 @@ const GRAFIAS = {
 
 /** Grupos de personas: hoy van en minúscula. */
 const EN_MINUSCULA = new Set(
-  lista("fariseos escribas saduceos herodianos judíos gentiles gentil sirofenicia"),
+  lista(`fariseos escribas saduceos herodianos judíos judío gentiles gentil sirofenicia
+    galileo galileos samaritana samaritano samaritanos romanos israelita levitas`),
 );
 
 /** Tildes que hoy se quitan. */
@@ -65,7 +84,11 @@ const SIN_TILDE = lista(`
   á é ó ú fué vió dió crió pié piés tí vé dés fuése véle dínos hácia órden jóven imágen sábiamente
   éste ésta tomáreis añadióles arrendóla besóle diólos echóse encaminóse extendióla hallólos
   interrogóle levantóse llamólos mandóles marchóse preguntóle quedóle respondióle respondióles
-  retiróse secóse viólos`);
+  retiróse secóse viólos
+  aplicóle conturbóse derramóle dióles encargóse estremecióse hallóle huyóse inclinóse iráse lavóse
+  mostróles partióse preguntóles quedóse repartiólos replicóle replicóles sentóse subióse vióle
+  vistióse volvióse díme díles hé orígen crímen ódio sér fé fuí dí ví judáica
+  observáreis perdonáreis perseveráreis`);
 
 /** Tildes que hoy se ponen (palabra de hoy; la antigua es la misma sin esa tilde). */
 const CON_TILDE = lista(`
@@ -80,7 +103,17 @@ const CON_TILDE = lista(`
   acordáis andáis caigáis comprendéis conocéis creáis entendéis entenderéis escandalizaréis
   encontraréis estáis habéis hacéis hallaréis habláis lloráis molestáis observáis obraréis
   perdonáis podéis deseáis desatáis discurráis estorbéis sepáis seáis seréis sabéis sazonaréis
-  queréis tendréis tenéis teméis turbéis veáis veréis vengáis beberéis reposaréis creísteis judíos`);
+  queréis tendréis tenéis teméis turbéis veáis veréis vengáis beberéis reposaréis creísteis judíos
+  alegraríais tendrías amaría amaríais ardía cabrían ceñías concurrían conocía corrían creeríais defendía
+  dejaríais descendía dirigían escribía habría habrían hablaría mías moriría pedía perseguían
+  querían querías salían servía tendríais tendrían veían vivían volvía proseguían
+  frío ríos refrán latín desdén oírle oírlo salomón cedrón traída
+  acabáis acordéis adoráis adoraréis amáis améis apedreáis buscáis buscaréis andéis confiáis
+  confirméis conoceréis conozcáis contristaréis creéis creeréis daréis debéis dejáis dejaréis
+  diréis escandalicéis escucháis estéis gocéis habréis hagáis halléis intentáis juzgáis llamáis
+  lloraréis llevéis moriréis padecéis pediréis pensáis penséis permanecéis perseveraréis plañiréis
+  practiquéis procuráis pretendéis quebraréis quedéis queráis recibáis recibiréis reconozcáis
+  reflexionáis tratáis traéis vayáis vendréis viviréis volveréis tengáis entendéis`);
 
 const quitar = (s) => s.replace(/[áéíóú]/g, (l) => ({ á: "a", é: "e", í: "i", ó: "o", ú: "u" })[l]);
 
@@ -138,11 +171,15 @@ const esqueleto = (s) =>
     .replace(/espiro/g, "expiro")
     .replace(/ph/g, "f")
     .replace(/th/g, "t")
-    .replace(/ch(?=r|anan|\b)/g, "c")
+    .replace(/ch(?=r|anan|ar\b|o\b|\b)/g, "c")
     .replace(/jericho/g, "jerico")
     .replace(/pp/g, "p")
     .replace(/dd/g, "d")
     .replace(/rrh/g, "rr")
+    .replace(/bethlehem|betlehem/g, "belen")
+    .replace(/sichem/g, "siquem")
+    .replace(/nn/g, "n")
+    .replace(/prorump/g, "prorrump")
     .replace(/y/g, "i")
     .replace(/[^\p{L}ñü]/gu, "");
 

@@ -3,52 +3,84 @@ import { describe, expect, it } from "vitest";
 import { obtenerCapitulo, paginasDeLectura } from "@/lib/estudiar/biblia";
 import { actualizar, comprobar } from "../scripts/biblia/ortografia.mjs";
 
-const CAPITULOS_MARCOS = [45, 28, 35, 40, 43, 56, 37, 39, 49, 52, 33, 44, 37, 72, 47, 20];
+const LIBROS = [
+  {
+    slug: "marcos",
+    nombre: "Marcos",
+    abreviatura: "Mc",
+    capitulos: [45, 28, 35, 40, 43, 56, 37, 39, 49, 52, 33, 44, 37, 72, 47, 20],
+    versiculos: 677,
+  },
+  {
+    slug: "juan",
+    nombre: "Juan",
+    abreviatura: "Jn",
+    capitulos: [51, 25, 36, 54, 47, 72, 53, 59, 41, 42, 56, 50, 38, 31, 27, 33, 26, 40, 42, 31, 25],
+    versiculos: 879,
+  },
+];
 
-const fuente = readFileSync("data/fuentes/torres-amat-1882-marcos.tsv", "utf8")
-  .trimEnd()
-  .split("\n")
-  .slice(1)
-  .map((l) => l.split("\t") as [string, string, string]);
-const { revisadas } = JSON.parse(readFileSync("scripts/biblia/marcos.json", "utf8")) as {
-  revisadas: Record<string, [string, string][]>;
-};
+it("las páginas de lectura son las de los libros completos", () => {
+  const cuantas = LIBROS.reduce((total, l) => total + l.capitulos.length, 0);
+  expect(paginasDeLectura()).toHaveLength(cuantas);
+});
 
-describe("Marcos completo", () => {
-  it("tiene los 16 capítulos con todos sus versículos, en orden", () => {
-    expect(paginasDeLectura()).toHaveLength(16);
-    CAPITULOS_MARCOS.forEach((cuantos, i) => {
-      const numeros = obtenerCapitulo("marcos", String(i + 1))?.capitulo.versiculos.map((v) => v.n);
-      expect(numeros).toEqual(Array.from({ length: cuantos }, (_, k) => k + 1));
-    });
-  });
-
-  it("lo que se ve sale, sin cambiar palabras, de la copia del libro impreso", () => {
-    expect(fuente).toHaveLength(677);
-    for (const [cita, , impreso] of fuente) {
-      const ref = cita.replace("Mc ", "");
-      const [c = "", n] = ref.split(",");
-      const texto = obtenerCapitulo("marcos", c)?.capitulo.versiculos[Number(n) - 1]?.texto ?? "";
-      expect(texto).toBe(actualizar(impreso, revisadas[ref]));
-      expect(() => comprobar(impreso, texto)).not.toThrow();
-      expect(texto.split("*").length % 2, `cursivas de ${cita}`).toBe(1);
-      expect(texto).not.toMatch(/Jehov|[áéóú] (?=\p{L})(?<=(^| )[áéóú] )/iu);
-    }
-  });
-
-  it("coincide con los versículos de Marcos que ya usa «Hablando con Dios»", () => {
-    const { versiculos } = JSON.parse(readFileSync("data/versiculos.json", "utf8")) as {
-      versiculos: { opciones: { ref: string; refEdicion?: string; texto: string }[] }[];
+describe.each(LIBROS)(
+  "$nombre completo",
+  ({ slug, nombre, abreviatura, capitulos, versiculos }) => {
+    const fuente = readFileSync(`data/fuentes/torres-amat-1882-${slug}.tsv`, "utf8")
+      .trimEnd()
+      .split("\n")
+      .slice(1)
+      .map((l) => l.split("\t") as [string, string, string]);
+    const { revisadas } = JSON.parse(readFileSync(`scripts/biblia/${slug}.json`, "utf8")) as {
+      revisadas: Record<string, [string, string][]>;
     };
-    const deMarcos = versiculos.flatMap((t) => t.opciones).filter((o) => /^Marcos/.test(o.ref));
-    expect(deMarcos.length).toBeGreaterThan(0);
-    for (const o of deMarcos) {
-      const [c = "", n] = (o.refEdicion ?? o.ref).replace("Marcos ", "").split(":");
-      const v = obtenerCapitulo("marcos", c)?.capitulo.versiculos[Number(n) - 1];
-      expect(v?.texto.replaceAll("*", "")).toBe(o.texto);
-    }
-  });
 
+    it("tiene todos sus capítulos y versículos, en orden", () => {
+      capitulos.forEach((cuantos, i) => {
+        const numeros = obtenerCapitulo(slug, String(i + 1))?.capitulo.versiculos.map((v) => v.n);
+        expect(numeros).toEqual(Array.from({ length: cuantos }, (_, k) => k + 1));
+      });
+      expect(obtenerCapitulo(slug, String(capitulos.length + 1))).toBeNull();
+    });
+
+    it("lo que se ve sale, sin cambiar palabras, de la copia del libro impreso", () => {
+      expect(fuente).toHaveLength(versiculos);
+      for (const [cita, , impreso] of fuente) {
+        const ref = cita.replace(`${abreviatura} `, "");
+        const [c = "", n] = ref.split(",");
+        const texto = obtenerCapitulo(slug, c)?.capitulo.versiculos[Number(n) - 1]?.texto ?? "";
+        expect(texto).toBe(actualizar(impreso, revisadas[ref]));
+        expect(() => comprobar(impreso, texto)).not.toThrow();
+        expect(texto.split("*").length % 2, `cursivas de ${cita}`).toBe(1);
+        expect(texto).not.toMatch(/Jehov|[áéóú] (?=\p{L})(?<=(^| )[áéóú] )/iu);
+      }
+    });
+
+    it("coincide con los versículos que ya usa «Hablando con Dios»", () => {
+      const base = JSON.parse(readFileSync("data/versiculos.json", "utf8")) as {
+        versiculos: { opciones: { ref: string; refEdicion?: string; texto: string }[] }[];
+      };
+      const suyos = base.versiculos
+        .flatMap((t) => t.opciones)
+        .filter((o) => o.ref.startsWith(`${nombre} `));
+      expect(suyos.length).toBeGreaterThan(0);
+      for (const o of suyos) {
+        const [c = "", rango = ""] = (o.refEdicion ?? o.ref).replace(`${nombre} `, "").split(":");
+        const [desde = 0, hasta = desde] = rango.split("-").map(Number);
+        const texto = obtenerCapitulo(slug, c)
+          ?.capitulo.versiculos.slice(desde - 1, hasta)
+          .map((v) => v.texto.replaceAll("*", ""))
+          .join(" ");
+        // Un versículo puede empezar con mayúscula en medio de la frase: no cuenta como diferencia.
+        expect(texto?.replace(/[:;,]$/, ".").toLowerCase(), o.ref).toBe(o.texto.toLowerCase());
+      }
+    });
+  },
+);
+
+describe("controles del texto", () => {
   it("no inventa capítulos ni libros", () => {
     for (const [l, c] of [
       ["marcos", "17"],
@@ -65,31 +97,34 @@ describe("Marcos completo", () => {
   });
 });
 
-describe("quiz de cada capítulo de Marcos", async () => {
+describe("quiz de cada capítulo", async () => {
   const { capitulosConQuiz, obtenerQuizCapitulo } = await import("@/lib/estudiar/quiz-capitulos");
   const { mensajeResultado } = await import("@/lib/estudiar/quiz");
 
-  it("hay 5 preguntas en cada uno de los 16 capítulos", () => {
-    expect(capitulosConQuiz("marcos")).toEqual(Array.from({ length: 16 }, (_, i) => i + 1));
-    for (const n of capitulosConQuiz("marcos")) {
-      expect(obtenerQuizCapitulo("marcos", String(n))?.preguntas).toHaveLength(5);
+  it.each(LIBROS)("$nombre: 5 preguntas en cada capítulo", ({ slug, capitulos }) => {
+    expect(capitulosConQuiz(slug)).toEqual(capitulos.map((_, i) => i + 1));
+    for (const n of capitulosConQuiz(slug)) {
+      expect(obtenerQuizCapitulo(slug, String(n))?.preguntas).toHaveLength(5);
     }
   });
 
-  it("cada respuesta señala versículos que existen en ese capítulo, y es borrador", () => {
-    for (const n of capitulosConQuiz("marcos")) {
-      const quiz = obtenerQuizCapitulo("marcos", String(n))!;
-      expect(quiz.estado).toBe("borrador_ia");
-      for (const p of quiz.preguntas) {
-        const [cap = "", rango = ""] = p.versiculos.split(",");
-        const [desde, hasta = desde] = rango.split("-").map(Number);
-        expect(cap).toBe(String(n));
-        expect(desde).toBeLessThanOrEqual(hasta!);
-        expect(hasta).toBeLessThanOrEqual(CAPITULOS_MARCOS[n - 1]!);
-        expect(p.explicacion).toContain(`(Mc ${p.versiculos})`);
+  it.each(LIBROS)(
+    "$nombre: cada respuesta señala versículos que existen, y es borrador",
+    ({ slug, abreviatura, capitulos }) => {
+      for (const n of capitulosConQuiz(slug)) {
+        const quiz = obtenerQuizCapitulo(slug, String(n))!;
+        expect(quiz.estado).toBe("borrador_ia");
+        for (const p of quiz.preguntas) {
+          const [cap = "", rango = ""] = p.versiculos.split(",");
+          const [desde, hasta = desde] = rango.split("-").map(Number);
+          expect(cap).toBe(String(n));
+          expect(desde).toBeLessThanOrEqual(hasta!);
+          expect(hasta).toBeLessThanOrEqual(capitulos[n - 1]!);
+          expect(p.explicacion).toContain(`(${abreviatura} ${p.versiculos})`);
+        }
       }
-    }
-  });
+    },
+  );
 
   it("el mensaje final invita a volver al capítulo", () => {
     expect(mensajeResultado(4, 5, true)).toMatch(/Muy bien/);

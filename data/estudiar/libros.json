@@ -503,7 +503,8 @@
     "grupo": "evangelios",
     "es_deuterocanonico": false,
     "capitulos": 21,
-    "testamento": "NT"
+    "testamento": "NT",
+    "nota_numeracion": "Aquí se usa la numeración de la Torres Amat. En otras Biblias, desde Jn 6,52 los versículos del capítulo 6 llevan un número menos."
   },
   {
     "id": 51,

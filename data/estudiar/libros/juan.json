@@ -1,0 +1,297 @@
+{
+  "slug": "juan",
+  "subtitulo": "Evangelio · 21 capítulos",
+  "ficha": [
+    {
+      "orden": 0,
+      "titulo": "Empieza distinto a los otros Evangelios. ¿Por qué?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Mateo y Lucas cuentan el nacimiento de Jesús, y Marcos empieza con Juan el Bautista. Este Evangelio va más atrás: empieza en el principio, junto a Dios (Jn 1,1)."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Llama Verbo a Jesús. Verbo quiere decir Palabra: Jesús es la Palabra de Dios que se hizo hombre (Jn 1,14)."
+        }
+      ]
+    },
+    {
+      "orden": 1,
+      "titulo": "¿Quién lo escribió?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "La Tradición lo atribuye al apóstol san Juan, hijo de Zebedeo."
+        },
+        {
+          "tipo": "nota",
+          "texto": "El libro habla de un discípulo a quien Jesús amaba y dice que su testimonio es verdadero (Jn 21,24), pero no da su nombre. Muchos especialistas piensan que tomó su forma final hacia los años 90 a 100, con ayuda de sus discípulos."
+        }
+      ]
+    },
+    {
+      "orden": 2,
+      "titulo": "Propósito",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "El libro mismo lo dice: se escribió para que creamos que Jesús es el Cristo, el Hijo de Dios, y para que creyendo tengamos vida (Jn 20,31)."
+        }
+      ]
+    },
+    {
+      "orden": 3,
+      "titulo": "Temas principales",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "Creer en Jesús",
+            "La vida eterna",
+            "La luz y las tinieblas",
+            "El amor de unos a otros",
+            "El Espíritu Santo",
+            "El pan de vida"
+          ]
+        }
+      ]
+    },
+    {
+      "orden": 4,
+      "titulo": "Estructura del libro",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "**Jn 1,1-18:** el comienzo. El Verbo de Dios se hace hombre."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Jn 1,19 a 12,50:** los signos. Jesús hace milagros que muestran quién es, desde las bodas de Caná hasta la resurrección de Lázaro."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 13–17:** la última cena. Jesús lava los pies a sus discípulos, se despide y ora por ellos."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 18–19:** la pasión y la muerte."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 20–21:** Jesús resucitado se aparece a los suyos."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Esta es una división sencilla."
+        }
+      ]
+    },
+    {
+      "orden": 5,
+      "titulo": "Interpretación",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Juan llama signos a los milagros, porque señalan quién es Jesús. Después de dar pan a la multitud, Jesús dice que Él es el pan de vida, y habla de comer su carne y beber su sangre. La Iglesia lee ahí el anuncio de la Eucaristía."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Cuando este Evangelio habla de los judíos que se oponen a Jesús, se refiere muchas veces a las autoridades de entonces. La Iglesia enseña que no se puede culpar al pueblo judío de la muerte de Jesús (CCC 597). El relato de la mujer adúltera (Jn 7,53 a 8,11) falta en algunos manuscritos muy antiguos, pero la Iglesia lo recibe como parte de la Sagrada Escritura."
+        }
+      ]
+    },
+    {
+      "orden": 6,
+      "titulo": "Versículo clave",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "Jn 3,16"
+          ]
+        },
+        {
+          "tipo": "nota",
+          "texto": "Resume la buena noticia: Dios nos ama y nos da a su Hijo para que tengamos vida."
+        }
+      ]
+    },
+    {
+      "orden": 7,
+      "titulo": "Impacto",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "La Iglesia toma de aquí palabras que oímos con frecuencia, como Cordero de Dios, que Juan el Bautista dice de Jesús (Jn 1,29)."
+        },
+        {
+          "tipo": "nota",
+          "texto": "En la misa se lee sobre todo en Cuaresma y en el tiempo de Pascua. Su símbolo es el águila."
+        }
+      ]
+    }
+  ],
+  "preguntas_grupo": [
+    "Jesús pregunta a Marta si cree que Él es la resurrección y la vida (Jn 11,25-26). ¿Qué le responderías tú? ¿Quién te ha ayudado a creer?"
+  ],
+  "breve": {
+    "tipo": "Nuevo Testamento · Evangelio",
+    "epoca": "Cuenta la vida pública de Jesús, su muerte y su resurrección, hacia el año 30. Muchos especialistas piensan que tomó su forma final hacia los años 90 a 100.",
+    "participantes": "Jesús, su madre, Juan el Bautista, Pedro, el discípulo amado, Nicodemo, la samaritana, Marta, María y Lázaro, Pilato, María Magdalena y Tomás.",
+    "ensenanzas": [
+      "Jesús es la Palabra de Dios hecha hombre",
+      "Quien cree en Jesús tiene vida eterna",
+      "Amarnos unos a otros como Jesús nos amó"
+    ]
+  },
+  "conexiones": [
+    {
+      "orden": 1,
+      "desde": "Jn 1,1-3",
+      "hasta": "Gn 1,1",
+      "tipo": "lo_completa",
+      "nota": "Juan empieza como el Génesis, en el principio, y añade que todo fue hecho por medio del Verbo, que es Jesús.",
+      "es_lectura_de_tradicion": false
+    },
+    {
+      "orden": 2,
+      "desde": "Jn 3,14",
+      "hasta": "Nm 21,8",
+      "tipo": "lo_cumple",
+      "nota": "Quien miraba la serpiente de bronce en el desierto vivía. Jesús compara con ella su cruz: quien cree en Él tiene vida eterna.",
+      "es_lectura_de_tradicion": true
+    },
+    {
+      "orden": 3,
+      "desde": "Jn 6,35",
+      "hasta": "Ex 16,15",
+      "tipo": "lo_cumple",
+      "nota": "Dios dio el maná a su pueblo en el desierto. Jesús dice que Él es el verdadero pan que da la vida.",
+      "es_lectura_de_tradicion": true
+    },
+    {
+      "orden": 4,
+      "desde": "Jn 8,58",
+      "hasta": "Ex 3,14",
+      "tipo": "lo_cumple",
+      "nota": "Jesús habla de sí con palabras que recuerdan el nombre que Dios reveló a Moisés. La Tradición ve ahí que Jesús es Dios.",
+      "es_lectura_de_tradicion": true
+    }
+  ],
+  "camino": [
+    {
+      "orden": 1,
+      "titulo": "La Palabra se hizo hombre",
+      "referencias": [
+        "Jn 1,1-18"
+      ],
+      "idea": "Jesús es la Palabra de Dios, que estaba con Él desde el principio. Se hizo hombre y vino a vivir en medio de nosotros.",
+      "pregunta": "¿Dónde notas que Dios está cerca de ti?",
+      "oracion": "Señor Jesús, luz del mundo, ilumina mi vida."
+    },
+    {
+      "orden": 2,
+      "titulo": "El agua viva",
+      "referencias": [
+        "Jn 4,5-26"
+      ],
+      "idea": "Jesús, cansado, pide agua a una mujer samaritana. Él le ofrece un agua que quita la sed para siempre, y ella descubre quién es.",
+      "pregunta": "¿De qué tienes sed hoy?",
+      "oracion": "Señor, dame de tu agua viva."
+    },
+    {
+      "orden": 3,
+      "titulo": "El pan de vida",
+      "referencias": [
+        "Jn 6,35-59"
+      ],
+      "idea": "Jesús dice que Él es el pan de vida, y que quien lo come vivirá para siempre. Es el alimento que recibimos en la Eucaristía.",
+      "pregunta": "¿Cómo te preparas para recibir a Jesús?",
+      "oracion": "Señor, aumenta mi hambre de ti."
+    },
+    {
+      "orden": 4,
+      "titulo": "Lavar los pies",
+      "referencias": [
+        "Jn 13,1-17",
+        "Jn 13,34-35"
+      ],
+      "idea": "En la última cena, Jesús lava los pies a sus discípulos y les da un mandamiento nuevo: amarse unos a otros como Él los amó.",
+      "pregunta": "¿A quién puedes servir esta semana?",
+      "oracion": "Jesús, enséñame a servir con humildad."
+    },
+    {
+      "orden": 5,
+      "titulo": "Señor mío y Dios mío",
+      "referencias": [
+        "Jn 20,19-31"
+      ],
+      "idea": "Jesús resucitado da la paz a los suyos y sopla sobre ellos el Espíritu Santo. Tomás duda, pero al verlo reconoce a su Señor y su Dios.",
+      "pregunta": "¿Qué duda quieres contarle a Jesús?",
+      "oracion": "Señor mío y Dios mío, creo en ti. Ayúdame a creer más."
+    }
+  ],
+  "quiz": [
+    {
+      "orden": 1,
+      "enunciado": "Según la Tradición, ¿quién escribió este Evangelio?",
+      "opciones": [
+        "Juan el Bautista",
+        "San Pablo",
+        "El apóstol san Juan",
+        "Nicodemo"
+      ],
+      "correcta": 2,
+      "explicacion": "La Tradición lo atribuye al apóstol Juan, hijo de Zebedeo. Juan el Bautista es otra persona."
+    },
+    {
+      "orden": 2,
+      "enunciado": "¿Para qué se escribió el libro?",
+      "opciones": [
+        "Para que creamos en Jesús y tengamos vida",
+        "Para contar la historia de Roma",
+        "Para enseñar a pescar",
+        "Para explicar los sacrificios"
+      ],
+      "correcta": 0,
+      "explicacion": "Lo dice el mismo libro casi al final (Jn 20,31)."
+    },
+    {
+      "orden": 3,
+      "enunciado": "¿Cómo llama Juan a Jesús al comienzo?",
+      "opciones": [
+        "El Profeta",
+        "El Rey de Roma",
+        "El Escriba",
+        "El Verbo"
+      ],
+      "correcta": 3,
+      "explicacion": "Verbo quiere decir Palabra: Jesús es la Palabra de Dios hecha hombre (Jn 1,1 y 1,14)."
+    },
+    {
+      "orden": 4,
+      "enunciado": "¿Qué dice Jesús de sí mismo después de dar pan a la multitud?",
+      "opciones": [
+        "Que es un panadero",
+        "Que es el pan de vida",
+        "Que es un nuevo Moisés",
+        "Que ya no hará milagros"
+      ],
+      "correcta": 1,
+      "explicacion": "Jesús dice que Él es el pan de vida y que quien va a Él no tendrá hambre (Jn 6,35)."
+    },
+    {
+      "orden": 5,
+      "enunciado": "¿Cuál es el mandamiento nuevo de Jesús?",
+      "opciones": [
+        "Ayunar todos los días",
+        "No salir en sábado",
+        "Amarnos como Él nos amó",
+        "Pagar el tributo"
+      ],
+      "correcta": 2,
+      "explicacion": "Jesús lo da en la última cena, después de lavar los pies a sus discípulos (Jn 13,34)."
+    }
+  ]
+}

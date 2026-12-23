@@ -1,5 +1,6 @@
 import "server-only";
 import { z } from "zod";
+import juan from "../../../data/estudiar/biblia/juan.json";
 import marcos from "../../../data/estudiar/biblia/marcos.json";
 import { EDICION_PASAJES, type Pasaje } from "./pasajes-vista";
 
@@ -23,7 +24,7 @@ const libroSchema = z.object({
     .min(1),
 });
 
-const LIBROS = new Map([marcos].map((l) => [l.slug, libroSchema.parse(l)]));
+const LIBROS = new Map([marcos, juan].map((l) => [l.slug, libroSchema.parse(l)]));
 
 /** Slugs de los libros que ya se pueden leer completos. */
 export const LIBROS_PARA_LEER: readonly string[] = [...LIBROS.keys()];
@@ -42,7 +43,7 @@ export function obtenerCapitulo(slug: string, capitulo: string) {
   return libro && encontrado ? { capitulo: encontrado, total: libro.capitulos.length } : null;
 }
 
-const SLUG_POR_ABREVIATURA: Record<string, string> = { Mc: "marcos" };
+const SLUG_POR_ABREVIATURA: Record<string, string> = { Mc: "marcos", Jn: "juan" };
 
 /** El texto de una cita corta ("Mc 12,29-30") de un libro completo, sin las marcas de cursiva. */
 export function pasajeDeLibro(referencia: string): Pasaje | undefined {

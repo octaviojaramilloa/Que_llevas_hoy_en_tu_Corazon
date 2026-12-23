@@ -1,0 +1,62 @@
+{
+  "notas": {
+    "6": "En otras Biblias los versículos 51 y 52 van juntos en el 51. Por eso, desde ahí, aquí llevan un número más.",
+    "11": "En otras Biblias el versículo 56 está partido en dos: 56 y 57."
+  },
+  "revisadas": {
+    "2,10": [["el mas", "el más"]],
+    "2,11": [["*mas*", "*más*"]],
+    "2,22": [["*con mas", "*con más"]],
+    "3,19": [["amaron mas", "amaron más"]],
+    "4,1": [
+      ["juntaba mas", "juntaba más"],
+      ["bautizaba mas", "bautizaba más"]
+    ],
+    "4,15": [["yo mas", "yo más"]],
+    "4,41": [["muchos mas", "muchos más"]],
+    "5,17": [["ni mas", "ni más"]],
+    "6,22": [["habia mas", "habia más"]],
+    "7,31": [["ventura mas", "ventura más"]],
+    "7,37": [["el mas", "el más"]],
+    "8,11": [["peques mas", "peques más"]],
+    "10,10": [["en mas", "en más"]],
+    "11,6": [
+      ["*mas*", "*más*"],
+      ["quedóse aun", "quedóse aún"]
+    ],
+    "12,28": [["todavía mas", "todavía más"]],
+    "12,43": [["amaron mas", "amaron más"]],
+    "13,10": [["lavarse mas", "lavarse más"]],
+    "13,16": [["siervo mas", "siervo más"]],
+    "13,25": [["*mas*", "*más*"]],
+    "15,2": [["dé mas", "dé más"]],
+    "15,13": [["amor mas", "amor más"]],
+    "17,11": [["estoy mas", "estoy más"]],
+    "19,8": [["llenó mas", "llenó más"]],
+    "19,11": [["pecado mas", "pecado más"]],
+    "19,12": [
+      ["con mas", "con más"],
+      ["*aun ", "*aún "]
+    ],
+    "20,4": [["corrió mas", "corrió más"]],
+    "21,15": [["tú mas", "tú más"]],
+    "21,18": [["eras mas", "eras más"]],
+    "2,4": [["aun no", "aún no"]],
+    "7,8": [["aun no", "aún no"]],
+    "7,30": [["aun no", "aún no"]],
+    "7,39": [["aun no", "aún no"]],
+    "8,20": [["aun no", "aún no"]],
+    "11,30": [["aun estaba", "aún estaba"]],
+    "11,56": [["*aun*", "*aún*"]],
+    "12,35": [["luz aun", "luz aún"]],
+    "13,33": [["aun estoy", "aún estoy"]],
+    "14,9": [["aun no", "aún no"]],
+    "20,9": [["aun no", "aún no"]],
+    "8,57": [["Aun no", "Aún no"]],
+    "14,19": [["Aun resta", "Aún resta"]],
+    "16,12": [["Aun tengo", "Aún tengo"]],
+    "4,11": [["con que", "con qué"]],
+    "21,23": [["tí que", "tí qué"]],
+    "11,36": [["Mirad como", "Mirad cómo"]]
+  }
+}
