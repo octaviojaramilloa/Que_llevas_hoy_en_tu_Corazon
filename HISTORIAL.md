@@ -353,3 +353,7 @@ Detalle y decisiones pendientes en `PENDIENTES.md`.
 7. **La app nueva reemplazó a la vieja.** El dueño la miró en su celular y aprobó. Se agregó un
    interruptor que esconde las cuentas en la app pública hasta la revisión del abogado, se quitó
    `render.yaml` y `main` pasó a ser la app en Next.js. Nadie usaba el link viejo: no se redirige.
+8. **App vieja apagada** (Render suspendido por el dueño; comprobado).
+9. **Prueba real del registro, completa:** formulario, correo y cuenta creada, comprobado en la base.
+   Costó varios intentos porque el enlace llevaba a la app pública (cuentas escondidas) y Gmail
+   juntaba los correos viejos. Las plantillas ahora usan `{{ .RedirectTo }}`.

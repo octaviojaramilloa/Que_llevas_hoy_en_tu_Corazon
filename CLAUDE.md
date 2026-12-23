@@ -200,7 +200,7 @@ parecidos no siempre devuelven la misma cita.
 - ✅ Rediseño visual "Cielo sereno" (Inter + azul cielo).
 - ✅ Repo en GitHub: https://github.com/octaviojaramilloa/Que_llevas_hoy_en_tu_Corazon
 - ✅ Publicada en Vercel desde `main`: https://un-momento-con-la-palabra.vercel.app. La versión vieja
-  de Render se retira (la suspende el dueño; nadie la usaba, no hace falta redirigir).
+  de Render está suspendida (2026-12-23; nadie la usaba).
 - ✅ Sistema de documentación de proyecto (este archivo + HISTORIAL.md + PENDIENTES.md).
 - ✅ Keywords del terremoto de Colombia (10-ago-2026) sumadas a *Miedo* y *Refugio*; botón para
   compartir la app por WhatsApp.

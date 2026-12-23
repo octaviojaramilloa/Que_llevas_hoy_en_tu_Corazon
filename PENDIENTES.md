@@ -38,8 +38,7 @@ solo aparecen como checklist resumido. Ver también `HISTORIAL.md` para el regis
 
 ### ★ Paso 0 — Mudanza a Next.js + Vercel (✅ TERMINADA el 2026-12-23)
 - **Paso 7 hecho:** `main` ya es la app en Next.js y Vercel la publica sola con cada subida a `main`.
-  Falta que el dueño suspenda el servicio viejo en Render (Settings → Suspend Web Service). Lo que
-  sigue en esta sección es el registro de la mudanza.
+  El servicio viejo de Render quedó suspendido (comprobado). Lo que sigue en esta sección es el registro de la mudanza.
 - Hechos (2026-12-20): pasos 1 a 4. Ver `informes/2026-12-20-paso-0-pasos-1-a-4.md`.
 - Falta, en orden:
   1. ✅ (2026-12-21) Variables de Supabase en `.env`. Chequeo con 0 fallas y 0 avisos (RLS
@@ -143,7 +142,6 @@ versión de prueba de Vercel. **Antes de pasarla a producción hace falta, de pa
      administrador. Para confirmar con el abogado: que existan los acuerdos de datos con Supabase,
      Vercel, Brevo y Anthropic (el punto 6 lo afirma), y cuánto tiempo guardar la IP cifrada (hoy no
      se borra sola).
-   - Falta que el dueño repita la prueba real del registro (la primera no llegó a confirmarse).
 3. ✅ (2026-12-23) **Proveedor de correo: Brevo**, conectado a Supabase por SMTP (plan gratis, 300
    correos al día). Probado: el correo llegó a la bandeja principal y el enlace dejó entrar (en
    local). Brevo ya figura en `/privacidad`, punto 5. Queda por resolver antes de abrir las cuentas:
@@ -156,17 +154,15 @@ versión de prueba de Vercel. **Antes de pasarla a producción hace falta, de pa
 4. ✅ (2026-12-22, lo hizo el dueño) **Supabase → Authentication → URL Configuration:** Site URL
    `https://un-momento-con-la-palabra.vercel.app` y Redirect URLs
    `https://un-momento-con-la-palabra.vercel.app/**` y `http://localhost:3000/**`.
-5. **Supabase → Authentication → Emails → Templates.** ✅ (2026-12-23, las cambió el dueño) "Magic
-   link" para entrar y "Confirm signup" para confirmar, esta con asunto "Confirma tu correo · Un
-   momento con la Palabra" y este contenido:
+5. ✅ (2026-12-23) **Supabase → Authentication → Emails → Templates.** "Magic link" (entrar) y
+   "Confirm sign up" (confirmar) usan esta línea, que lleva a la misma app donde se pidió el enlace
+   (local o pública), siempre que la dirección esté en Redirect URLs:
    ```html
-   <h2>Un momento con la Palabra</h2>
-   <p>Ya casi está lista tu cuenta. Toca este enlace para confirmar tu correo:</p>
-   <p><a href="{{ .SiteURL }}/auth/confirmar?token_hash={{ .TokenHash }}&type=email">Confirmar mi correo</a></p>
-   <p>Si no lo pediste, puedes ignorar este correo.</p>
+   <p><a href="{{ .RedirectTo }}?token_hash={{ .TokenHash }}&type=email">Entrar a mi cuenta</a></p>
    ```
-   Ojo al probar: el enlace lleva a la dirección pública, donde `/auth/confirmar` no existe hasta
-   publicar las cuentas.
+   Asuntos: "Entra a tu cuenta · Un momento con la Palabra" y "Confirma tu correo · Un momento con la
+   Palabra". Son distintos a propósito: con el mismo asunto, Gmail junta los correos y es fácil
+   abrir un enlace viejo.
 - Ideas para después: sincronizar "Tu camino" de "Hablando con Dios" con la cuenta (era el objetivo
   decidido el 2026-12-20; la Fase 3 se hizo primero para "Estudiar la Biblia").
 
