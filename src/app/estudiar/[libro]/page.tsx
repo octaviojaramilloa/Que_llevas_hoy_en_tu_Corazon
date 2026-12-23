@@ -72,8 +72,15 @@ function VersiculoClave({ bloques }: { bloques: Bloque[] }) {
     return pasaje ? [{ cita, pasaje }] : [];
   });
   if (pasajes.length === 0) return <Bloques bloques={bloques} />;
-  // Con el texto a la vista ya sobra el "Léelo en tu Biblia.".
-  const notas = bloques.filter((b) => b.tipo !== "etiquetas" && b.texto !== "Léelo en tu Biblia.");
+  // Con el texto a la vista ya sobra el "Léelo en tu Biblia" de la nota.
+  const notas = bloques.flatMap((b) => {
+    if (b.tipo === "etiquetas") return [];
+    const texto = b.texto
+      .replace(/Léelo en tu Biblia: (.)/, (_, letra: string) => letra.toUpperCase())
+      .replace(/Léelo en tu Biblia\.\s*/, "")
+      .trim();
+    return texto ? [{ ...b, texto }] : [];
+  });
 
   return (
     <div className="space-y-2.5">

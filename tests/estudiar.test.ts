@@ -252,9 +252,15 @@ describe("texto de los pasajes (Torres Amat 1882)", async () => {
   // Pasajes de capítulos enteros (o casi): no se copian, se invita a leerlos en la Biblia.
   const esLargo = (r: string) => r.includes("–") || !r.includes(",") || r === "Hb 11,1-40";
 
-  it("el versículo clave de Marcos y de Génesis se puede leer en la ficha", () => {
-    expect(obtenerPasaje("Mc 10,45")?.versiculos[0]?.texto).toMatch(/dar su vida/);
-    expect(obtenerPasaje("Gn 1,1")).toBeDefined();
+  it("el versículo clave de cada libro se puede leer en la ficha", () => {
+    expect(contenidos).toHaveLength(13);
+    for (const c of contenidos) {
+      const caja = c.ficha.find((f) => f.orden === 6)!;
+      const citas = caja.contenido.flatMap((b) => (b.tipo === "etiquetas" ? b.etiquetas : []));
+      expect(citas.length, c.slug).toBeGreaterThan(0);
+      for (const cita of citas) expect(obtenerPasaje(cita), cita).toBeDefined();
+    }
+    expect(obtenerPasaje("Sal 23,1")?.refEdicion).toBe("Sal 22,1");
   });
 
   it("dice de qué edición católica sale", () => {

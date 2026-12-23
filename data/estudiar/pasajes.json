@@ -833,6 +833,79 @@
           "texto": "Porque la limosna libra de la muerte, y es la que purga los pecados, y alcanza la misericordia y la vida eterna."
         }
       ]
+    },
+    "Nm 6,24-26": {
+      "versiculos": [
+        {
+          "n": 24,
+          "texto": "El Señor te bendiga y te guarde:"
+        },
+        {
+          "n": 25,
+          "texto": "El Señor te muestre apacible su rostro, y haya misericordia de ti."
+        },
+        {
+          "n": 26,
+          "texto": "Vuelva el Señor su rostro hacia ti, y te conceda la paz."
+        }
+      ]
+    },
+    "Job 1,21": {
+      "versiculos": [
+        {
+          "n": 21,
+          "texto": "Y dijo: Desnudo salí del vientre de mi madre, y desnudo volveré a ella. El Señor me lo dio todo; el Señor me lo ha quitado: se ha hecho lo que es de su agrado: bendito sea el nombre del Señor."
+        }
+      ]
+    },
+    "Pr 1,7": {
+      "versiculos": [
+        {
+          "n": 7,
+          "texto": "El temor del Señor es el principio de la sabiduría. Los insensatos desprecian la sabiduría y la doctrina."
+        }
+      ]
+    },
+    "Qo 3,1": {
+      "versiculos": [
+        {
+          "n": 1,
+          "texto": "Todas las cosas tienen su tiempo, y todo lo que hay debajo del cielo pasa en el término que se le ha prescrito."
+        }
+      ]
+    },
+    "Ct 8,6": {
+      "versiculos": [
+        {
+          "n": 6,
+          "texto": "Así, pues, ponme por sello sobre tu corazón, ponme por marca sobre tu brazo: porque el amor es fuerte como la muerte, implacables como el infierno los celos; sus brasas, brasas ardientes, y un volcán de llamas."
+        }
+      ]
+    },
+    "Sab 3,1": {
+      "versiculos": [
+        {
+          "n": 1,
+          "texto": "Las almas empero de los justos están en la mano de Dios; y no llegará a ellas el tormento de la muerte eterna."
+        }
+      ]
+    },
+    "Sal 23,1": {
+      "refEdicion": "Sal 22,1",
+      "versiculos": [
+        {
+          "n": 1,
+          "texto": "El Señor me pastorea, nada me faltará."
+        }
+      ]
+    },
+    "Sir 1,1": {
+      "versiculos": [
+        {
+          "n": 1,
+          "texto": "Toda sabiduría viene del Señor Dios, y con él estuvo siempre y existe antes de los siglos."
+        }
+      ]
     }
   }
 }

@@ -38,6 +38,10 @@ La app muestra las dos citas.
 Los pasajes de capítulos enteros (por ejemplo Ct 1–8, Sir 44–50, Hb 11,1-40) no se copian: la app
 invita a leerlos completos en la Biblia.
 
+**Versículos clave de la ficha** (2026-12-23): se añadieron al final del mismo archivo los de Números,
+Job, Salmos, Proverbios, Eclesiastés, Cantar y Sabiduría (el de Eclesiástico ya estaba). Mismo
+método. En Sal 22,1 (Sal 23,1 hoy) no se copió el título "Salmo de David.".
+
 ## Libros completos para leer
 
 **`torres-amat-1882-marcos.tsv`** (2026-12-23): los 677 versículos de Marcos (tomo IV, imágenes 46 a

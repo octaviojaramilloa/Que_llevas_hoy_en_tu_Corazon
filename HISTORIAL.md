@@ -364,4 +364,4 @@ Detalle y decisiones pendientes en `PENDIENTES.md`.
 11. **Marcos con el mismo esquema de los demás libros** (pedido del dueño): ficha, mapa, camino y
     quiz, más la pestaña "Leer" y un quiz de 5 preguntas por capítulo (80 en total). Todo lo escribió
     una IA y sale como "Borrador IA". El dueño lo vio y pidió publicarlo.
-    La ficha muestra el texto del versículo clave en los libros que ya lo tienen copiado.
+    La ficha muestra el texto del versículo clave en los 13 libros con contenido.
