@@ -65,8 +65,7 @@ solo aparecen como checklist resumido. Ver también `HISTORIAL.md` para el regis
       **En marcha, Evangelios primero:** Marcos publicado (2026-12-23), con
       ficha, mapa, camino, quiz y un quiz por capítulo (borrador de IA, por revisar). Para cargar un
       libro nuevo en la base real: `npm run sembrar -- <libro>`, y después subir a `main`;
-      **Juan** copiado y con el mismo esquema (2026-12-23), guardado en GitHub; falta cargarlo en la
-      base real y publicarlo en `main`. Siguen Mateo y Lucas. Método en `data/fuentes/README.md`.
+      **Juan** publicado con el mismo esquema (2026-12-23). Siguen Mateo y Lucas. Método en `data/fuentes/README.md`.
       Cuando llegue el permiso: copiar los textos del libro (no de memoria), cambiar `edicion`, y
       revisar si las reflexiones calzan con la nueva traducción.
 - ✅ **Paso 5 (Vercel), 2026-12-21:** proyecto `un-momento-con-la-palabra` en "octaviojaramilloa's
