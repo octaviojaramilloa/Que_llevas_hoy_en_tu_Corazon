@@ -5,6 +5,7 @@ import { Desplegable } from "@/components/estudiar/desplegable";
 import Link from "next/link";
 import { Suspense } from "react";
 import { MarcarPaso } from "@/components/estudiar/marcar-paso";
+import { cuentasActivas } from "@/lib/cuenta/activas";
 import { pasosHechos } from "@/lib/cuenta/progreso";
 import { obtenerLibro } from "@/lib/estudiar/datos";
 import type { Leccion } from "@/lib/estudiar/modelos";
@@ -31,9 +32,13 @@ export default async function Camino({ params }: PageProps<"/estudiar/[libro]/ca
       </p>
 
       {/* Sin esperar la sesión se ven los pasos; los botones de "hecho" llegan después. */}
-      <Suspense fallback={<Pasos camino={camino} libroId={libro.id} hechos={undefined} />}>
-        <PasosConProgreso camino={camino} libroId={libro.id} />
-      </Suspense>
+      {cuentasActivas() ? (
+        <Suspense fallback={<Pasos camino={camino} libroId={libro.id} hechos={undefined} />}>
+          <PasosConProgreso camino={camino} libroId={libro.id} />
+        </Suspense>
+      ) : (
+        <Pasos camino={camino} libroId={libro.id} hechos={undefined} />
+      )}
     </>
   );
 }
@@ -43,7 +48,7 @@ async function PasosConProgreso({ camino, libroId }: { camino: Leccion[]; libroI
 }
 
 /**
- * Los pasos del Camino. `hechos`: undefined mientras se lee la sesión, null si no hay cuenta, o
+ * Los pasos del Camino. `hechos`: undefined mientras se lee la sesión (o con las cuentas escondidas), null si no hay cuenta, o
  * la lista de pasos ya hechos.
  */
 function Pasos({

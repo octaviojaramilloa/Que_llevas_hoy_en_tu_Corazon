@@ -18,9 +18,12 @@ export interface PreguntaParaJugar {
 export function QuizLibro({
   preguntas,
   libroId,
+  conCuentas,
 }: {
   preguntas: PreguntaParaJugar[];
   libroId: number;
+  /** false cuando las cuentas están escondidas: el puntaje se muestra pero no se guarda. */
+  conCuentas: boolean;
 }) {
   const [estado, despachar] = useReducer(avanzarQuiz, QUIZ_INICIAL);
   const total = preguntas.length;
@@ -44,7 +47,9 @@ export function QuizLibro({
           <p className="mt-1.5 text-[15px] text-texto-medio">
             {mensajeResultado(estado.aciertos, total)}
           </p>
-          <GuardarResultado libroId={libroId} puntaje={estado.aciertos} total={total} />
+          {conCuentas && (
+            <GuardarResultado libroId={libroId} puntaje={estado.aciertos} total={total} />
+          )}
         </Tarjeta>
         <Boton type="button" className="w-full" onClick={() => despachar({ tipo: "repetir" })}>
           Repetir el quiz

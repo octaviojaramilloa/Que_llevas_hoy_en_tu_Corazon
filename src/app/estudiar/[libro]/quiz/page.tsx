@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { QuizLibro } from "@/components/estudiar/quiz-libro";
+import { cuentasActivas } from "@/lib/cuenta/activas";
 import { obtenerLibro } from "@/lib/estudiar/datos";
 
 export async function generateMetadata({
@@ -21,5 +22,5 @@ export default async function Quiz({ params }: PageProps<"/estudiar/[libro]/quiz
     correcta,
     explicacion,
   }));
-  return <QuizLibro preguntas={preguntas} libroId={datos.libro.id} />;
+  return <QuizLibro conCuentas={cuentasActivas()} preguntas={preguntas} libroId={datos.libro.id} />;
 }

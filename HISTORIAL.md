@@ -350,3 +350,6 @@ Detalle y decisiones pendientes en `PENDIENTES.md`.
    ahora también declara ser mayor de 18 años. Los correos que nunca se confirman se borran solos.
 6. **Tres aclaraciones en la política**, aprobadas por el dueño: algunos mensajes van a la IA de
    Anthropic, la IP se guarda cifrada para el límite diario y el administrador puede ver los datos.
+7. **La app nueva reemplazó a la vieja.** El dueño la miró en su celular y aprobó. Se agregó un
+   interruptor que esconde las cuentas en la app pública hasta la revisión del abogado, se quitó
+   `render.yaml` y `main` pasó a ser la app en Next.js. Nadie usaba el link viejo: no se redirige.

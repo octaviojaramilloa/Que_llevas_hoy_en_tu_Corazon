@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Tarjeta } from "@/components/tarjeta";
+import { cuentasActivas } from "@/lib/cuenta/activas";
 import { RESPONSABLE, REVISION_LEGAL, VERSION_POLITICA } from "@/lib/cuenta/politica";
 
 export const metadata: Metadata = {
@@ -41,10 +42,7 @@ export default function Privacidad() {
           </p>
           <p>
             Canal de contacto y atención de solicitudes: {RESPONSABLE.contacto} y el módulo interno{" "}
-            <Link href="/cuenta/perfil" className="font-semibold text-azul underline">
-              Mis datos
-            </Link>{" "}
-            dentro de la aplicación.
+            <MisDatos /> dentro de la aplicación.
           </p>
         </Seccion>
 
@@ -205,12 +203,9 @@ export default function Privacidad() {
 
         <Seccion titulo="9. Procedimiento y plazos para ejercer tus derechos">
           <p>
-            Puedes gestionar tus datos directamente en{" "}
-            <Link href="/cuenta/perfil" className="font-semibold text-azul underline">
-              Mis datos
-            </Link>{" "}
-            (consultar, corregir o eliminar tu cuenta y avance) o escribir a {RESPONSABLE.contacto}{" "}
-            indicando tu nombre, correo registrado y la solicitud concreta.
+            Puedes gestionar tus datos directamente en <MisDatos /> (consultar, corregir o eliminar
+            tu cuenta y avance) o escribir a {RESPONSABLE.contacto} indicando tu nombre, correo
+            registrado y la solicitud concreta.
           </p>
           <Lista>
             <li>
@@ -268,4 +263,14 @@ function Seccion({ titulo, children }: { titulo: string; children: React.ReactNo
 
 function Lista({ children }: { children: React.ReactNode }) {
   return <ul className="list-disc space-y-1 pl-5">{children}</ul>;
+}
+
+/** Enlace a "Mis datos"; con las cuentas escondidas es solo texto. */
+function MisDatos() {
+  if (!cuentasActivas()) return <>Mis datos</>;
+  return (
+    <Link href="/cuenta/perfil" className="font-semibold text-azul underline">
+      Mis datos
+    </Link>
+  );
 }

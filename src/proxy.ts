@@ -1,5 +1,6 @@
 import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
+import { cuentasActivas } from "@/lib/cuenta/activas";
 
 /**
  * Renueva la sesión de quien ya entró a su cuenta, antes de mostrar cualquier pantalla. Si la
@@ -9,6 +10,13 @@ import { NextResponse, type NextRequest } from "next/server";
  * No protege pantallas por sí solo: cada pantalla y cada acción vuelve a comprobar la sesión.
  */
 export async function proxy(request: NextRequest) {
+  // Con las cuentas escondidas, sus pantallas responden "No encontramos esta página" (404).
+  if (!cuentasActivas()) {
+    return /^\/(cuenta|auth)(\/|$)/.test(request.nextUrl.pathname)
+      ? NextResponse.rewrite(new URL("/no-disponible", request.url))
+      : NextResponse.next();
+  }
+
   const tieneSesion = request.cookies
     .getAll()
     .some((c) => c.name.startsWith("sb-") && c.name.includes("-auth-token"));

@@ -36,7 +36,10 @@ solo aparecen como checklist resumido. Ver también `HISTORIAL.md` para el regis
 
 ## Pendiente / en progreso
 
-### ★ Paso 0 — Mudanza a Next.js + Vercel (EN CURSO, rama `migracion-nextjs`)
+### ★ Paso 0 — Mudanza a Next.js + Vercel (✅ TERMINADA el 2026-12-23)
+- **Paso 7 hecho:** `main` ya es la app en Next.js y Vercel la publica sola con cada subida a `main`.
+  Falta que el dueño suspenda el servicio viejo en Render (Settings → Suspend Web Service). Lo que
+  sigue en esta sección es el registro de la mudanza.
 - Hechos (2026-12-20): pasos 1 a 4. Ver `informes/2026-12-20-paso-0-pasos-1-a-4.md`.
 - Falta, en orden:
   1. ✅ (2026-12-21) Variables de Supabase en `.env`. Chequeo con 0 fallas y 0 avisos (RLS

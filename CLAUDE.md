@@ -33,10 +33,10 @@ Principios que no se negocian:
 
 ## 2. Arquitectura
 
-> **Mudanza en curso (Paso 0, desde 2026-12-20):** en la rama `migracion-nextjs` la app se rehízo
-> en Next.js para unirla con "Estudiar la Biblia" (ver `C:\Users\octav\Downloads\PROMPT-Claude-Code-Biblia.md`,
-> el documento de requisitos de esa parte). La rama `main` sigue con la versión Express publicada
-> en Render hasta que el usuario apruebe el cambio. Esta sección describe la rama nueva.
+> **Mudanza terminada (2026-12-23):** la app en Next.js reemplazó a la versión Express. `main` es la
+> rama oficial: **todo lo que se suba a `main` se publica solo** en
+> https://un-momento-con-la-palabra.vercel.app. Las demás ramas crean versiones de prueba. La versión
+> Express quedó en el historial de git (commit `8ed8ed5`).
 
 Stack: **Next.js 16 (App Router, Cache Components) + TypeScript estricto + Tailwind 4**, pensada
 para publicarse en **Vercel** (cuenta del usuario "octaviojaramilloa's projects"). Base de datos y
@@ -199,22 +199,19 @@ parecidos no siempre devuelven la misma cita.
 - ✅ Función "Palabra del día" eliminada (YouTube/cron/reflexión libre de IA).
 - ✅ Rediseño visual "Cielo sereno" (Inter + azul cielo).
 - ✅ Repo en GitHub: https://github.com/octaviojaramilloa/Que_llevas_hoy_en_tu_Corazon
-- ✅ Desplegado en Render (plan gratis, vía `render.yaml`):
-  https://un-momento-con-la-palabra.onrender.com
+- ✅ Publicada en Vercel desde `main`: https://un-momento-con-la-palabra.vercel.app. La versión vieja
+  de Render se retira (la suspende el dueño; nadie la usaba, no hace falta redirigir).
 - ✅ Sistema de documentación de proyecto (este archivo + HISTORIAL.md + PENDIENTES.md).
 - ✅ Keywords del terremoto de Colombia (10-ago-2026) sumadas a *Miedo* y *Refugio*; botón para
   compartir la app por WhatsApp.
 - ✅ Contador de uso (total + por tema): funciona ya con respaldo en memoria (sin cuenta externa),
   detrás de `ADMIN_TOKEN` en `GET /api/estadisticas`. Falta cargar `ADMIN_TOKEN` para poder
   consultarlo. Pasar a persistente entre redeploys (Upstash) queda pospuesto — ver `PENDIENTES.md` #0.
-- ⏸️ Upgrade de plan en Render (evitar cold-start ~50s): **en pausa**, el usuario no puede asumir
-  costos por ahora. Seguimos en el plan gratis. Ver `PENDIENTES.md` #1.
+- El dueño no puede asumir costos por ahora (Vercel, Supabase y Brevo en plan gratis).
 - 🚧 Integración con WhatsApp: idea acordada (reactiva, mismo flujo que la web), proveedor sin decidir
   (Twilio vs Meta Cloud API). Detalle en `PENDIENTES.md`.
 - ❌ Dominio propio (hoy usa el subdominio gratis de Render).
-- 🚧 **Paso 0 — mudanza a Next.js + Vercel** (rama `migracion-nextjs`): pasos 1 a 4 hechos y con
-  chequeo de calidad en verde (`informes/2026-12-20-paso-0-pasos-1-a-4.md`). Variables de Supabase
-  en `.env` listas y paso 5 hecho: https://un-momento-con-la-palabra.vercel.app (2026-12-21). Falta: 6 (informe final), 7 (reemplazar `main` y redirigir Render).
+- ✅ **Paso 0 — mudanza a Next.js + Vercel**, terminada el 2026-12-23.
 - 🚧 **"Estudiar la Biblia", Fase 1** (2026-12-21, hecha sin visto bueno previo por pedido del
   usuario; falta que la valide): 73 libros, 12 con ficha/mapa/camino/quiz desde Supabase, modo
   oscuro. Informe: `informes/2026-12-21-fase-1-estudiar.md`. Fase 2 hecha (falta validarla): arcos con texto Torres Amat en "Lee los dos pasajes", explicación
@@ -224,8 +221,8 @@ parecidos no siempre devuelven la misma cita.
   24 horas) y entrar con enlace al correo (sin contraseña; el dueño no quiere códigos), perfil (nombres, apellidos y correo obligatorios; celular y ciudad
   opcionales; **sin parroquia ni comunidad**, decisión del dueño, 2026-12-23) con casilla de
   autorización aparte y mayoría de edad (Ley 1581), ver/corregir/borrar datos y cuenta, "Marcar como hecho" en el Camino, puntaje
-  del quiz (mejor y último) y "Mi progreso". Solo en la versión de prueba de Vercel; producción
-  sigue en la Fase 2 hasta tener: revisión legal de `/privacidad` (`REVISION_LEGAL` en
+  del quiz (mejor y último) y "Mi progreso". **Escondidas en la app pública** con el interruptor
+  `src/lib/cuenta/activas.ts` (se abren con `CUENTAS_PUBLICAS=si` en Vercel) hasta tener: revisión legal de `/privacidad` (`REVISION_LEGAL` en
   `src/lib/cuenta/politica.ts`), y resolver el rastreo de clics de Brevo en
   el enlace de entrada (Brevo y las plantillas de correo ya están conectados, 2026-12-23).
   "Tu camino" de "Hablando con Dios" sigue en el celular (sin sincronizar). Informe:

@@ -1,4 +1,5 @@
-import { describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
+import { cuentasActivas } from "@/lib/cuenta/activas";
 import {
   correoSchema,
   leerFormularioPerfil,
@@ -68,5 +69,21 @@ describe("progreso", () => {
     expect(pasoSchema.safeParse({ libroId: 74, orden: 1, hecho: true }).success).toBe(false);
     expect(pasoSchema.safeParse({ libroId: 50, orden: 0, hecho: true }).success).toBe(false);
     expect(pasoSchema.safeParse({ libroId: 50, orden: 3, hecho: false }).success).toBe(true);
+  });
+});
+
+describe("interruptor de las cuentas", () => {
+  afterEach(() => vi.unstubAllEnvs());
+  it("en la app pública están escondidas mientras no se diga lo contrario", () => {
+    vi.stubEnv("VERCEL_ENV", "production");
+    vi.stubEnv("CUENTAS_PUBLICAS", "");
+    expect(cuentasActivas()).toBe(false);
+    vi.stubEnv("CUENTAS_PUBLICAS", "si");
+    expect(cuentasActivas()).toBe(true);
+  });
+  it("en las versiones de prueba siempre están encendidas", () => {
+    vi.stubEnv("VERCEL_ENV", "preview");
+    vi.stubEnv("CUENTAS_PUBLICAS", "");
+    expect(cuentasActivas()).toBe(true);
   });
 });

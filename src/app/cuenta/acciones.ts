@@ -2,6 +2,7 @@
 
 import { cookies, headers } from "next/headers";
 import { redirect } from "next/navigation";
+import { cuentasActivas } from "@/lib/cuenta/activas";
 import { guardarPendiente } from "@/lib/cuenta/registro";
 import { obtenerPerfil, obtenerUsuario } from "@/lib/cuenta/usuario";
 import {
@@ -46,6 +47,8 @@ async function direccionDelSitio(): Promise<string> {
 
 /** Pide a Supabase que mande el correo con el enlace. Devuelve el mensaje de error, o null. */
 async function mandarCorreo(correo: string): Promise<string | null> {
+  // Las acciones se pueden llamar sin pasar por la pantalla: aquí también se revisa el interruptor.
+  if (!cuentasActivas()) return "Las cuentas todavía no están disponibles.";
   const db = await obtenerClienteSesion();
   const { error } = await db.auth.signInWithOtp({
     email: correo,
