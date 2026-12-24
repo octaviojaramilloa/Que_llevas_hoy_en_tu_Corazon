@@ -70,8 +70,7 @@ ponerlo en los libros del prototipo cuando su texto esté copiado.
       **En marcha, Evangelios primero:** Marcos publicado (2026-12-23), con
       ficha, mapa, camino, quiz y un quiz por capítulo (borrador de IA, por revisar). Para cargar un
       libro nuevo en la base real: `npm run sembrar -- <libro>`, y después subir a `main`;
-      **Juan** publicado con el mismo esquema (2026-12-23). **Mateo y Lucas** preparados (2026-12-24), subidos a `main` (lectura y quiz por capítulo).
-      **Falta sembrar** la ficha, el mapa, el camino y el quiz del libro (`npm run sembrar -- mateo` y `-- lucas`). Método en `data/fuentes/README.md`.
+      **Juan** publicado con el mismo esquema (2026-12-23). **Mateo y Lucas** preparados (2026-12-24), publicados con el mismo esquema (sembrados en la base el 2026-12-24). Método en `data/fuentes/README.md`.
       Cuando llegue el permiso: copiar los textos del libro (no de memoria), cambiar `edicion`, y
       revisar si las reflexiones calzan con la nueva traducción.
 - ✅ **Paso 5 (Vercel), 2026-12-21:** proyecto `un-momento-con-la-palabra` en "octaviojaramilloa's
