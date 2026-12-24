@@ -7,6 +7,8 @@ git; aquí queda el resumen legible de qué se hizo, por qué, y qué problemas 
 
 ## Hechos de los Apóstoles — 2026-12-24
 
+Publicado en `main` y sembrado en la base.
+
 Los 28 capítulos (1.004 versículos) copiados de las fotos de la Torres Amat, ficha, mapa con «El
 libro en breve» y 5 conexiones, camino con un versículo para aprender en cada paso, quiz del libro y
 140 preguntas por capítulo (borrador de IA). Las reglas de ortografía nuevas también pusieron una
