@@ -94,3 +94,7 @@ con la de otras Biblias.
 **`torres-amat-1882-2-corintios.tsv`** (2026-12-24): los 255 versículos de 2 Corintios (tomo IV,
 imágenes 229 a 244), copiados de las fotos y comparados con el texto digital. El capítulo 13 tiene 13
 versículos, como la Vulgata (otras Biblias cuentan 13 o 14 según la edición).
+
+**`torres-amat-1882-galatas.tsv`** (2026-12-24): los 149 versículos de Gálatas (tomo IV, imágenes
+245 a 253), copiados de las fotos y comparados con el texto digital. En Gál 6,8 el libro imprime
+“siempra” (errata): se escribió “siembra”. La numeración coincide con la de otras Biblias.

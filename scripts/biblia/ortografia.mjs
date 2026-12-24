@@ -246,6 +246,8 @@ const GRAFIAS = {
   estéphanas: "estéfanas",
   sugetos: "sujetos",
   corinthios: "corintios",
+  antiochia: "antioquía",
+  prorumpe: "prorrumpe",
 };
 
 /** Grupos de personas: hoy van en minúscula. */
@@ -307,7 +309,9 @@ const CON_TILDE = lista(`
   viváis procedéis aprendáis reinéis estimáis tratéis toleráis agraviáis defraudáis ganéis guardáis
   juntáis congregáis conserváis habríais hablaréis anunciaréis representaréis pentecostés murmuréis
   reconoceréis deberíais hallaríais ratifiquéis comuniquéis reconciliéis recogía teníais ejercitéis
-  aguantáis diría mantenéis cometáis obréis decaído glorían tróade`);
+  aguantáis diría mantenéis cometáis obréis decaído glorían tróade
+  abandonáis judaísmo parecían provendría conocíais servíais tornáis habíais mordéis roéis destruyáis
+  satisfaréis cumpliréis circuncidéis`);
 
 const quitar = (s) => s.replace(/[áéíóú]/g, (l) => ({ á: "a", é: "e", í: "i", ó: "o", ú: "u" })[l]);
 

@@ -1,0 +1,396 @@
+{
+  "slug": "galatas",
+  "estado": "borrador_ia",
+  "capitulos": [
+    {
+      "n": 1,
+      "preguntas": [
+        {
+          "versiculos": "1,1",
+          "enunciado": "¿Por quién dice Pablo que fue constituido apóstol?",
+          "opciones": [
+            "Por Jesucristo y por Dios Padre",
+            "Por los hombres",
+            "Por el emperador",
+            "Por los ancianos de Galacia"
+          ],
+          "correcta": 0,
+          "explicacion": "No lo es por autoridad de hombre alguno. (Gál 1,1)"
+        },
+        {
+          "versiculos": "1,6",
+          "enunciado": "¿De qué se maravilla Pablo?",
+          "opciones": [
+            "De que hayan construido un templo",
+            "De que le escriban tanto",
+            "De que no viajen",
+            "De que tan pronto sigan otro evangelio"
+          ],
+          "correcta": 3,
+          "explicacion": "Algunos querían trastornar el Evangelio. (Gál 1,6)"
+        },
+        {
+          "versiculos": "1,12",
+          "enunciado": "¿Cómo recibió Pablo el Evangelio que predica?",
+          "opciones": [
+            "Lo aprendió en una escuela griega",
+            "Lo inventó él mismo",
+            "Por revelación de Cristo",
+            "Lo compró"
+          ],
+          "correcta": 2,
+          "explicacion": "No es cosa humana. (Gál 1,12)"
+        },
+        {
+          "versiculos": "1,13",
+          "enunciado": "¿Qué hacía Pablo antes con la Iglesia de Dios?",
+          "opciones": [
+            "La dirigía",
+            "La perseguía",
+            "La ignoraba",
+            "La sostenía con dinero"
+          ],
+          "correcta": 1,
+          "explicacion": "Era muy celoso de las tradiciones de sus padres. (Gál 1,13)"
+        },
+        {
+          "versiculos": "1,18",
+          "enunciado": "¿A quién fue a visitar a Jerusalén después de tres años?",
+          "opciones": [
+            "A Tomás",
+            "A Pedro",
+            "A Felipe",
+            "A Apolo"
+          ],
+          "correcta": 1,
+          "explicacion": "Estuvo con él quince días. (Gál 1,18)"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "preguntas": [
+        {
+          "versiculos": "2,1",
+          "enunciado": "¿Con quién volvió Pablo a Jerusalén catorce años después?",
+          "opciones": [
+            "Con Bernabé, llevando a Tito",
+            "Con Lucas y Marcos",
+            "Con Silas solo",
+            "Con Apolo"
+          ],
+          "correcta": 0,
+          "explicacion": "Fue movido por una revelación. (Gál 2,1)"
+        },
+        {
+          "versiculos": "2,9",
+          "enunciado": "¿Quiénes eran tenidos por columnas de la Iglesia?",
+          "opciones": [
+            "Andrés, Mateo y Tomás",
+            "Lucas, Marcos y Bernabé",
+            "Aquila, Priscila y Apolo",
+            "Santiago, Cefas y Juan"
+          ],
+          "correcta": 3,
+          "explicacion": "Les dieron la mano en señal de acuerdo. (Gál 2,9)"
+        },
+        {
+          "versiculos": "2,10",
+          "enunciado": "¿Qué les recomendaron que tuvieran presentes?",
+          "opciones": [
+            "A los reyes",
+            "A los sabios",
+            "A los pobres",
+            "A los soldados"
+          ],
+          "correcta": 2,
+          "explicacion": "Pablo procuró hacerlo con esmero. (Gál 2,10)"
+        },
+        {
+          "versiculos": "2,16",
+          "enunciado": "¿Por qué se justifica el hombre, según Pablo?",
+          "opciones": [
+            "Por las solas obras de la Ley",
+            "Por su riqueza",
+            "Por la fe de Jesucristo",
+            "Por su linaje"
+          ],
+          "correcta": 2,
+          "explicacion": "Por eso creemos en Cristo Jesús. (Gál 2,16)"
+        },
+        {
+          "versiculos": "2,20",
+          "enunciado": "¿Quién dice Pablo que vive en él?",
+          "opciones": [
+            "Moisés",
+            "Cristo",
+            "Abraham",
+            "La Ley"
+          ],
+          "correcta": 1,
+          "explicacion": "Vive en la fe del Hijo de Dios, que lo amó. (Gál 2,20)"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "preguntas": [
+        {
+          "versiculos": "3,1",
+          "enunciado": "¿Cómo llama Pablo a los gálatas en su reproche?",
+          "opciones": [
+            "Insensatos",
+            "Sabios",
+            "Fuertes",
+            "Fieles perfectos"
+          ],
+          "correcta": 0,
+          "explicacion": "Se habían dejado fascinar. (Gál 3,1)"
+        },
+        {
+          "versiculos": "3,6",
+          "enunciado": "¿Qué se le reputó a Abraham por justicia?",
+          "opciones": [
+            "Sus riquezas",
+            "Sus guerras",
+            "Su edad",
+            "Su fe"
+          ],
+          "correcta": 3,
+          "explicacion": "Creyó a Dios. (Gál 3,6)"
+        },
+        {
+          "versiculos": "3,13",
+          "enunciado": "¿De qué nos redimió Jesucristo?",
+          "opciones": [
+            "De la obligación de amar",
+            "Del trabajo",
+            "De la esperanza",
+            "De la maldición de la Ley"
+          ],
+          "correcta": 3,
+          "explicacion": "Se hizo por nosotros objeto de maldición. (Gál 3,13)"
+        },
+        {
+          "versiculos": "3,24",
+          "enunciado": "¿Qué fue la Ley para llevarnos a Cristo?",
+          "opciones": [
+            "Nuestro enemigo",
+            "Nuestro rey",
+            "Nuestro ayo",
+            "Nuestro juez final"
+          ],
+          "correcta": 2,
+          "explicacion": "Nos condujo para ser justificados por la fe. (Gál 3,24)"
+        },
+        {
+          "versiculos": "3,28",
+          "enunciado": "¿Qué distinciones se superan en Cristo?",
+          "opciones": [
+            "Solo ricos y pobres",
+            "Judío y griego, siervo y libre, hombre y mujer",
+            "Solo sabios e ignorantes",
+            "Ninguna"
+          ],
+          "correcta": 1,
+          "explicacion": "Todos son una cosa en Jesucristo. (Gál 3,28)"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "preguntas": [
+        {
+          "versiculos": "4,4",
+          "enunciado": "¿Qué hizo Dios cuando se cumplió el tiempo?",
+          "opciones": [
+            "Envió a su Hijo, formado de una mujer",
+            "Envió un diluvio",
+            "Dio una nueva Ley en piedra",
+            "Cerró el templo"
+          ],
+          "correcta": 0,
+          "explicacion": "Nació sujeto a la Ley. (Gál 4,4)"
+        },
+        {
+          "versiculos": "4,6",
+          "enunciado": "¿Cómo nos hace clamar el Espíritu de su Hijo?",
+          "opciones": [
+            "Abba, Padre",
+            "Rey de reyes",
+            "Señor de los ejércitos",
+            "Juez severo"
+          ],
+          "correcta": 0,
+          "explicacion": "Somos hijos. (Gál 4,6)"
+        },
+        {
+          "versiculos": "4,7",
+          "enunciado": "Si ya no eres siervo sino hijo, ¿qué eres también?",
+          "opciones": [
+            "Juez de la Ley",
+            "Dueño del templo",
+            "Extranjero",
+            "Heredero de Dios"
+          ],
+          "correcta": 3,
+          "explicacion": "Lo eres por Cristo. (Gál 4,7)"
+        },
+        {
+          "versiculos": "4,19",
+          "enunciado": "¿Cómo llama Pablo a los fieles en su preocupación?",
+          "opciones": [
+            "Señores míos",
+            "Jueces míos",
+            "Hijitos míos",
+            "Extraños"
+          ],
+          "correcta": 2,
+          "explicacion": "Padece por ellos como dolores de parto. (Gál 4,19)"
+        },
+        {
+          "versiculos": "4,22",
+          "enunciado": "¿Cuántos hijos se dice que tuvo Abraham en esta alegoría?",
+          "opciones": [
+            "Doce",
+            "Dos, uno de la esclava y otro de la libre",
+            "Uno solo",
+            "Ninguno"
+          ],
+          "correcta": 1,
+          "explicacion": "Representan los dos testamentos. (Gál 4,22)"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "preguntas": [
+        {
+          "versiculos": "5,1",
+          "enunciado": "¿Qué pide Pablo ante el yugo de la servidumbre?",
+          "opciones": [
+            "Aceptarlo en silencio",
+            "Mantenerse firmes",
+            "Huir de la ciudad",
+            "Volver a la esclavitud"
+          ],
+          "correcta": 1,
+          "explicacion": "No dejarse oprimir de nuevo. (Gál 5,1)"
+        },
+        {
+          "versiculos": "5,6",
+          "enunciado": "¿Qué es lo que vale en Cristo Jesús?",
+          "opciones": [
+            "La fe que obra animada de la caridad",
+            "La circuncisión",
+            "El linaje",
+            "La elocuencia"
+          ],
+          "correcta": 0,
+          "explicacion": "No importa ser circunciso o no. (Gál 5,6)"
+        },
+        {
+          "versiculos": "5,9",
+          "enunciado": "¿Qué hace un poco de levadura?",
+          "opciones": [
+            "No cambia nada",
+            "Se pierde",
+            "Seca el pan",
+            "Fermenta toda la masa"
+          ],
+          "correcta": 3,
+          "explicacion": "Un pequeño error se extiende. (Gál 5,9)"
+        },
+        {
+          "versiculos": "5,14",
+          "enunciado": "¿En qué precepto se encierra toda la Ley?",
+          "opciones": [
+            "No comerás carne",
+            "Guardarás el sábado sobre todo",
+            "Amarás a tu prójimo como a ti mismo",
+            "Pagarás tributo"
+          ],
+          "correcta": 2,
+          "explicacion": "Así lo resume Pablo. (Gál 5,14)"
+        },
+        {
+          "versiculos": "5,22",
+          "enunciado": "¿Cuál es el primer fruto del espíritu que Pablo nombra?",
+          "opciones": [
+            "La riqueza",
+            "La fama",
+            "La caridad",
+            "La fuerza"
+          ],
+          "correcta": 2,
+          "explicacion": "Le siguen el gozo y la paz. (Gál 5,22)"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "preguntas": [
+        {
+          "versiculos": "6,2",
+          "enunciado": "¿Qué pide Pablo hacer con las cargas unos de otros?",
+          "opciones": [
+            "Ignorarlas",
+            "Llevarlas, para cumplir la ley de Cristo",
+            "Cobrar por ellas",
+            "Juzgarlas"
+          ],
+          "correcta": 1,
+          "explicacion": "Así se cumple la Ley de Cristo. (Gál 6,2)"
+        },
+        {
+          "versiculos": "6,7",
+          "enunciado": "¿Qué dice Pablo de Dios y la burla?",
+          "opciones": [
+            "Que Dios no puede ser burlado",
+            "Que no le importa",
+            "Que se le engaña fácilmente",
+            "Que solo mira lo externo"
+          ],
+          "correcta": 0,
+          "explicacion": "Lo que uno siembre, eso recogerá. (Gál 6,7)"
+        },
+        {
+          "versiculos": "6,9",
+          "enunciado": "¿Qué pasa si no nos cansamos de hacer el bien?",
+          "opciones": [
+            "Perderemos todo",
+            "Nada cambia",
+            "Los demás se enfadan",
+            "A su tiempo recogeremos el fruto"
+          ],
+          "correcta": 3,
+          "explicacion": "Hay que perseverar. (Gál 6,9)"
+        },
+        {
+          "versiculos": "6,11",
+          "enunciado": "¿Cómo dice Pablo que escribió la carta?",
+          "opciones": [
+            "Por boca de un ángel",
+            "En tablas de piedra",
+            "No la escribió",
+            "De su propio puño"
+          ],
+          "correcta": 3,
+          "explicacion": "Llama la atención sobre su letra. (Gál 6,11)"
+        },
+        {
+          "versiculos": "6,14",
+          "enunciado": "¿En qué quiere Pablo gloriarse solamente?",
+          "opciones": [
+            "En su ciencia",
+            "En sus viajes",
+            "En la cruz de nuestro Señor Jesucristo",
+            "En sus discípulos"
+          ],
+          "correcta": 2,
+          "explicacion": "Para él el mundo está crucificado. (Gál 6,14)"
+        }
+      ]
+    }
+  ]
+}

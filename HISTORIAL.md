@@ -401,3 +401,5 @@ Detalle y decisiones pendientes en `PENDIENTES.md`.
 16. **2 Corintios completo, con el mismo esquema:** 255 versículos (tomo IV, imágenes 229 a 244), ficha,
     mapa, camino, quiz y 13 quices de capítulo (65 preguntas, borrador de IA). "Troade" pasó a
     "Tróade" en Hechos.
+17. **Gálatas completo, con el mismo esquema:** 149 versículos (tomo IV, imágenes 245 a 253), ficha,
+    mapa, camino, quiz y 6 quices de capítulo (30 preguntas, borrador de IA).

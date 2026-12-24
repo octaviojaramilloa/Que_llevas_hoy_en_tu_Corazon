@@ -1,0 +1,295 @@
+{
+  "slug": "galatas",
+  "subtitulo": "Carta de san Pablo · 6 capítulos",
+  "ficha": [
+    {
+      "orden": 0,
+      "titulo": "¿Qué nos hace libres?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Algunos predicaban a los gálatas que no bastaba la fe en Cristo. San Pablo responde que somos justificados por la fe y llamados a una libertad que sirve por amor (Gál 5,13)."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Galacia era una provincia del Asia menor."
+        }
+      ]
+    },
+    {
+      "orden": 1,
+      "titulo": "¿Quién la escribió?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "San Pablo, apóstol por Jesucristo y por Dios Padre (Gál 1,1). El final lo escribe de su propio puño (Gál 6,11)."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Se suele fechar entre los años 49 y 56; los estudiosos no coinciden en el lugar."
+        }
+      ]
+    },
+    {
+      "orden": 2,
+      "titulo": "Propósito",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Defender el Evangelio que había anunciado y su misión de apóstol, frente a quienes querían imponer la circuncisión y la Ley antigua."
+        }
+      ]
+    },
+    {
+      "orden": 3,
+      "titulo": "Temas principales",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "Un solo Evangelio",
+            "La justificación por la fe",
+            "La libertad cristiana",
+            "Hijos de Dios",
+            "Los frutos del Espíritu"
+          ]
+        }
+      ]
+    },
+    {
+      "orden": 4,
+      "titulo": "Estructura de la carta",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "**Cap. 1–2:** Pablo cuenta su vocación y defiende el Evangelio."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 3–4:** la fe, la promesa a Abraham y la condición de hijos."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 5–6:** la libertad, los frutos del Espíritu y los consejos finales."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Esta es una división sencilla."
+        }
+      ]
+    },
+    {
+      "orden": 5,
+      "titulo": "Interpretación",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "La Iglesia enseña que la justificación es obra de la gracia de Dios, y que la fe obra animada por la caridad (Gál 5,6; CCC 1814-1816)."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Los frutos del Espíritu de Gál 5,22-23 aparecen en el Catecismo (CCC 1832)."
+        }
+      ]
+    },
+    {
+      "orden": 6,
+      "titulo": "Versículo clave",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "Gál 2,20"
+          ]
+        },
+        {
+          "tipo": "nota",
+          "texto": "Ya no soy yo el que vivo: Cristo vive en mí."
+        }
+      ]
+    },
+    {
+      "orden": 7,
+      "titulo": "Impacto",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "La lista de los frutos del Espíritu es muy usada en la catequesis sobre la Confirmación y la vida cristiana."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Gál 4,4, sobre el Hijo nacido de una mujer, se lee en la solemnidad de María, Madre de Dios."
+        }
+      ]
+    }
+  ],
+  "preguntas_grupo": [
+    "Pablo pide llevar las cargas unos de otros (Gál 6,2). ¿Qué carga de alguien de nuestra comunidad podemos ayudar a llevar esta semana?"
+  ],
+  "breve": {
+    "tipo": "Nuevo Testamento · Carta de san Pablo",
+    "epoca": "Escrita entre los años 49 y 56; los estudiosos no coinciden en el lugar.",
+    "participantes": "Pablo, Bernabé, Tito, Pedro, Santiago, Juan y las Iglesias de Galacia.",
+    "ensenanzas": [
+      "Somos justificados por la fe en Cristo",
+      "En Cristo somos hijos y herederos",
+      "La libertad se vive sirviendo por amor"
+    ]
+  },
+  "conexiones": [
+    {
+      "orden": 1,
+      "desde": "Gál 4,4",
+      "hasta": "Lc 2,6-7",
+      "tipo": "dice_lo_mismo",
+      "nota": "Lucas cuenta el nacimiento de Jesús de María. Pablo dice que Dios envió a su Hijo, nacido de una mujer.",
+      "es_lectura_de_tradicion": false
+    },
+    {
+      "orden": 2,
+      "desde": "Gál 5,14",
+      "hasta": "Mt 22,39-40",
+      "tipo": "dice_lo_mismo",
+      "nota": "Jesús resume la Ley en el amor a Dios y al prójimo. Pablo recuerda el mandamiento del amor al prójimo.",
+      "es_lectura_de_tradicion": false
+    },
+    {
+      "orden": 3,
+      "desde": "Gál 4,6",
+      "hasta": "Rom 8,15",
+      "tipo": "dice_lo_mismo",
+      "nota": "En las dos cartas el Espíritu nos hace llamar a Dios Abba, Padre.",
+      "es_lectura_de_tradicion": false
+    },
+    {
+      "orden": 4,
+      "desde": "Gál 3,6-7",
+      "hasta": "Rom 4,3",
+      "tipo": "dice_lo_mismo",
+      "nota": "Pablo pone a Abraham como ejemplo de la fe en las dos cartas.",
+      "es_lectura_de_tradicion": false
+    },
+    {
+      "orden": 5,
+      "desde": "Gál 5,22-23",
+      "hasta": "Jn 15,4-5",
+      "tipo": "lo_completa",
+      "nota": "Jesús dice que quien permanece en él da mucho fruto. Pablo nombra los frutos del Espíritu.",
+      "es_lectura_de_tradicion": false
+    }
+  ],
+  "camino": [
+    {
+      "orden": 1,
+      "titulo": "Un solo Evangelio",
+      "referencias": [
+        "Gál 1,6-12"
+      ],
+      "idea": "Pablo recibió el Evangelio por revelación de Cristo y no admite otro distinto.",
+      "pregunta": "¿Qué voces te alejan del Evangelio y cuáles te acercan?",
+      "oracion": "Señor, mantenme fiel a tu Palabra."
+    },
+    {
+      "orden": 2,
+      "titulo": "Cristo vive en mí",
+      "referencias": [
+        "Gál 2,15-21"
+      ],
+      "idea": "No nos salvamos solos: vivimos de la fe en el Hijo de Dios que nos amó.",
+      "pregunta": "¿Qué cambia hoy si Cristo vive en ti?",
+      "oracion": "Señor Jesús, vive en mí."
+    },
+    {
+      "orden": 3,
+      "titulo": "Hijos y herederos",
+      "referencias": [
+        "Gál 4,4-7"
+      ],
+      "idea": "Dios envió a su Hijo para que fuéramos hijos y pudiéramos llamarlo Padre.",
+      "pregunta": "¿Cómo le hablas a Dios: con miedo o con confianza?",
+      "oracion": "Abba, Padre, enséñame a confiar en ti."
+    },
+    {
+      "orden": 4,
+      "titulo": "Los frutos del Espíritu",
+      "referencias": [
+        "Gál 5,13-26"
+      ],
+      "idea": "La libertad cristiana es para servir por amor, y el Espíritu da sus frutos.",
+      "pregunta": "¿Cuál de esos frutos necesitas pedir hoy?",
+      "oracion": "Espíritu Santo, haz crecer en mí tus frutos."
+    },
+    {
+      "orden": 5,
+      "titulo": "No cansarse de hacer el bien",
+      "referencias": [
+        "Gál 6,1-10"
+      ],
+      "idea": "Llevamos las cargas unos de otros y perseveramos en el bien.",
+      "pregunta": "¿A quién puedes ayudar a cargar su peso esta semana?",
+      "oracion": "Señor, dame paciencia para no cansarme de hacer el bien."
+    }
+  ],
+  "quiz": [
+    {
+      "orden": 1,
+      "enunciado": "¿De quién recibió Pablo su misión de apóstol?",
+      "opciones": [
+        "De Jesucristo y de Dios Padre",
+        "De los gálatas",
+        "Del emperador",
+        "De un concilio de sabios"
+      ],
+      "correcta": 0,
+      "explicacion": "Lo dice en el saludo (Gál 1,1)."
+    },
+    {
+      "orden": 2,
+      "enunciado": "¿Por qué se justifica el hombre?",
+      "opciones": [
+        "Por sus riquezas",
+        "Por su linaje",
+        "Por la fe de Jesucristo",
+        "Por las solas obras de la Ley"
+      ],
+      "correcta": 2,
+      "explicacion": "No por las obras solas de la Ley (Gál 2,16)."
+    },
+    {
+      "orden": 3,
+      "enunciado": "¿Qué clama en nosotros el Espíritu del Hijo?",
+      "opciones": [
+        "Señor, sálvate",
+        "Abba, Padre",
+        "Hosanna",
+        "Amén"
+      ],
+      "correcta": 1,
+      "explicacion": "Somos hijos (Gál 4,6)."
+    },
+    {
+      "orden": 4,
+      "enunciado": "¿En qué precepto se encierra la Ley?",
+      "opciones": [
+        "Amarás a tu prójimo como a ti mismo",
+        "No trabajarás",
+        "Ofrecerás sacrificios",
+        "Te circuncidarás"
+      ],
+      "correcta": 0,
+      "explicacion": "Es el resumen que da Pablo (Gál 5,14)."
+    },
+    {
+      "orden": 5,
+      "enunciado": "¿En qué se gloría Pablo?",
+      "opciones": [
+        "En su ciencia",
+        "En sus viajes",
+        "En la Ley",
+        "En la cruz de Jesucristo"
+      ],
+      "correcta": 3,
+      "explicacion": "No quiere otra gloria (Gál 6,14)."
+    }
+  ]
+}
