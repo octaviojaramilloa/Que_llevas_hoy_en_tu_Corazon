@@ -1,5 +1,6 @@
 import "server-only";
 import { z } from "zod";
+import hechos from "../../../data/estudiar/quiz-capitulos/hechos.json";
 import juan from "../../../data/estudiar/quiz-capitulos/juan.json";
 import lucas from "../../../data/estudiar/quiz-capitulos/lucas.json";
 import marcos from "../../../data/estudiar/quiz-capitulos/marcos.json";
@@ -32,7 +33,9 @@ const quizSchema = z.object({
   ),
 });
 
-const QUICES = new Map([mateo, marcos, lucas, juan].map((q) => [q.slug, quizSchema.parse(q)]));
+const QUICES = new Map(
+  [mateo, marcos, lucas, juan, hechos].map((q) => [q.slug, quizSchema.parse(q)]),
+);
 
 /** Las preguntas de un capítulo, o null si no tiene quiz. */
 export function obtenerQuizCapitulo(slug: string, capitulo: string) {

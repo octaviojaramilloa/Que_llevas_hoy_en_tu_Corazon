@@ -76,3 +76,9 @@ escribe "Qué, ¿no vale..." con coma, igual que en "Hablando con Dios"; el libr
 
 **Numeración de Mateo (Vulgata):** Mt 17,14 es 17,14-15 en otras Biblias, y 17,15-26 es 17,16-27.
 En Lucas la cuenta de versículos por capítulo es la de las Biblias de hoy.
+
+**`torres-amat-1882-hechos.tsv`** (2026-12-24): los 1.004 versículos de Hechos (tomo IV, imágenes 136
+a 180), con el mismo método. Las palabras de doble sentido están en `scripts/biblia/hechos.json`. En
+Hch 14,1 el libro imprime «synanoga» (errata) y se copió «synagoga». Numeración distinta a la de
+otras Biblias: Hch 7,55 es 7,55-56 (desde ahí, un número menos; 7,59 trae además la frase sobre
+Saulo de 8,1), y Hch 14,6 es 14,6-7.

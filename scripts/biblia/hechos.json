@@ -1,0 +1,66 @@
+{
+  "notas": {
+    "7": "En otras Biblias el versículo 55 está partido en dos: 55 y 56. Por eso, desde ahí, aquí llevan un número menos. Además, el último versículo trae la frase sobre Saulo que otras Biblias ponen en 8,1.",
+    "14": "En otras Biblias el versículo 6 está partido en dos: 6 y 7. Por eso, desde ahí, aquí llevan un número menos."
+  },
+  "revisadas": {
+    "1,1": [["mas", "más"]],
+    "2,15": [["mas", "más"]],
+    "4,17": [["mas", "más"]],
+    "5,14": [
+      ["y mas e", "y más e"],
+      ["mas", "más"]
+    ],
+    "5,40": [["mas", "más"]],
+    "7,43": [["mas", "más"]],
+    "8,39": [["mas", "más"]],
+    "10,24": [["mas", "más"]],
+    "10,26": [["mas", "más"]],
+    "12,8": [["mas", "más"]],
+    "12,24": [
+      ["y mas c", "y más c"],
+      ["mas", "más"]
+    ],
+    "13,34": [["mas", "más"]],
+    "13,41": [["mas", "más"]],
+    "18,5": [
+      ["mas", "más"],
+      ["aun", "aún"]
+    ],
+    "18,20": [["mas", "más"]],
+    "18,25": [["mas", "más"]],
+    "18,26": [["mas", "más"]],
+    "19,20": [
+      [" mas,", " más,"],
+      ["mas", "más"]
+    ],
+    "19,27": [["mas", "más"]],
+    "20,24": [["mas", "más"]],
+    "20,38": [["mas", "más"]],
+    "21,14": [["mas", "más"]],
+    "23,10": [["mas", "más"]],
+    "23,13": [["mas", "más"]],
+    "23,15": [
+      ["n mas c", "n más c"],
+      ["mas", "más"]
+    ],
+    "23,20": [["mas", "más"]],
+    "23,21": [["mas", "más"]],
+    "24,11": [["mas", "más"]],
+    "25,2": [["mas", "más"]],
+    "25,6": [["mas", "más"]],
+    "25,24": [["mas", "más"]],
+    "26,5": [["mas", "más"]],
+    "26,11": [["mas", "más"]],
+    "26,13": [["mas", "más"]],
+    "26,22": [["mas", "más"]],
+    "27,11": [["mas", "más"]],
+    "27,28": [["mas", "más"]],
+    "27,30": [["mas", "más"]],
+    "28,26": [["mas", "más"]],
+    "8,16": [["aun", "aún"]],
+    "10,44": [["aun", "aún"]],
+    "18,18": [["aun", "aún"]],
+    "21,24": [["aun", "aún"]]
+  }
+}

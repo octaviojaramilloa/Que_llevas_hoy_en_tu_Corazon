@@ -1,0 +1,1826 @@
+{
+  "slug": "hechos",
+  "estado": "borrador_ia",
+  "capitulos": [
+    {
+      "n": 1,
+      "preguntas": [
+        {
+          "versiculos": "1,1",
+          "enunciado": "¿A quién se dirige el autor al comenzar el libro?",
+          "opciones": [
+            "A Teófilo",
+            "A Timoteo",
+            "A Pilato",
+            "A Cornelio"
+          ],
+          "correcta": 0,
+          "explicacion": "Es el mismo a quien se dirige el Evangelio de Lucas. (Hch 1,1)"
+        },
+        {
+          "versiculos": "1,3",
+          "enunciado": "¿Durante cuántos días se manifestó Jesús a los Apóstoles después de su pasión?",
+          "opciones": [
+            "Tres",
+            "Siete",
+            "Cien",
+            "Cuarenta"
+          ],
+          "correcta": 3,
+          "explicacion": "Les hablaba del reino de Dios. (Hch 1,3)"
+        },
+        {
+          "versiculos": "1,8",
+          "enunciado": "¿De qué dice Jesús que serán testigos sus Apóstoles?",
+          "opciones": [
+            "De la grandeza de Roma",
+            "De los secretos del cielo",
+            "De Él, desde Jerusalén hasta el cabo del mundo",
+            "De las fiestas del templo"
+          ],
+          "correcta": 2,
+          "explicacion": "Recibirán para ello la virtud del Espíritu Santo. (Hch 1,8)"
+        },
+        {
+          "versiculos": "1,14",
+          "enunciado": "¿Qué hacían los discípulos mientras esperaban, junto con María?",
+          "opciones": [
+            "Volvieron a pescar",
+            "Perseveraban en oración",
+            "Discutían quién era el mayor",
+            "Se escondían cada uno en su casa"
+          ],
+          "correcta": 1,
+          "explicacion": "Estaban unidos en un mismo espíritu. (Hch 1,14)"
+        },
+        {
+          "versiculos": "1,26",
+          "enunciado": "¿Quién fue elegido para ocupar el lugar de Judas?",
+          "opciones": [
+            "Bernabé",
+            "Matías",
+            "Esteban",
+            "Santiago"
+          ],
+          "correcta": 1,
+          "explicacion": "Fue agregado a los once Apóstoles. (Hch 1,26)"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "preguntas": [
+        {
+          "versiculos": "2,2-4",
+          "enunciado": "¿Qué pasó el día de Pentecostés?",
+          "opciones": [
+            "Fueron llenados del Espíritu Santo",
+            "Jesús subió al cielo",
+            "Se derrumbó el templo",
+            "Cayó maná del cielo"
+          ],
+          "correcta": 0,
+          "explicacion": "Se oyó un ruido como de viento y aparecieron como lenguas de fuego. (Hch 2,2-4)"
+        },
+        {
+          "versiculos": "2,6",
+          "enunciado": "¿Por qué quedó atónita la multitud?",
+          "opciones": [
+            "Los veían volar",
+            "El templo se oscureció",
+            "No podían entrar en la casa",
+            "Cada uno los oía hablar en su propia lengua"
+          ],
+          "correcta": 3,
+          "explicacion": "Había judíos de muchas naciones. (Hch 2,6)"
+        },
+        {
+          "versiculos": "2,14",
+          "enunciado": "¿Quién tomó la palabra para explicar lo que pasaba?",
+          "opciones": [
+            "Juan",
+            "Santiago",
+            "Pedro",
+            "Felipe"
+          ],
+          "correcta": 2,
+          "explicacion": "Se presentó con los once. (Hch 2,14)"
+        },
+        {
+          "versiculos": "2,38",
+          "enunciado": "¿Qué pidió Pedro a quienes preguntaron qué debían hacer?",
+          "opciones": [
+            "Ofrecer un sacrificio",
+            "Irse de Jerusalén",
+            "Hacer penitencia y bautizarse",
+            "Pagar un tributo"
+          ],
+          "correcta": 2,
+          "explicacion": "Así recibirían el don del Espíritu Santo. (Hch 2,38)"
+        },
+        {
+          "versiculos": "2,42",
+          "enunciado": "¿En qué perseveraban los primeros creyentes?",
+          "opciones": [
+            "En preparar una guerra",
+            "En la enseñanza, la fracción del pan y la oración",
+            "En ayunar sin comer nunca",
+            "En construir una sinagoga"
+          ],
+          "correcta": 1,
+          "explicacion": "La fracción del pan es la Eucaristía. (Hch 2,42)"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "preguntas": [
+        {
+          "versiculos": "3,2",
+          "enunciado": "¿Dónde estaba el cojo que pedía limosna?",
+          "opciones": [
+            "En la puerta del templo llamada la Hermosa",
+            "Junto al pozo de Jacob",
+            "En la casa de Anás",
+            "A las puertas de Damasco"
+          ],
+          "correcta": 0,
+          "explicacion": "Lo ponían allí todos los días. (Hch 3,2)"
+        },
+        {
+          "versiculos": "3,6",
+          "enunciado": "¿Qué le dio Pedro al cojo?",
+          "opciones": [
+            "Una moneda de oro",
+            "Un manto nuevo",
+            "Un pan",
+            "La curación en el nombre de Jesús"
+          ],
+          "correcta": 3,
+          "explicacion": "Dijo que no tenía plata ni oro. (Hch 3,6)"
+        },
+        {
+          "versiculos": "3,8",
+          "enunciado": "¿Qué hizo el hombre al quedar curado?",
+          "opciones": [
+            "Volvió a pedir limosna",
+            "Se fue sin decir nada",
+            "Huyó de la ciudad",
+            "Entró al templo andando, saltando y alabando a Dios"
+          ],
+          "correcta": 3,
+          "explicacion": "Se puso en pie de un salto. (Hch 3,8)"
+        },
+        {
+          "versiculos": "3,13-15",
+          "enunciado": "¿A quién dice Pedro que Dios resucitó de entre los muertos?",
+          "opciones": [
+            "A Lázaro",
+            "A Moisés",
+            "A Jesús, el autor de la vida",
+            "A David"
+          ],
+          "correcta": 2,
+          "explicacion": "Pedro y Juan son testigos de ello. (Hch 3,13-15)"
+        },
+        {
+          "versiculos": "3,19",
+          "enunciado": "¿A qué invita Pedro al pueblo?",
+          "opciones": [
+            "A abandonar el templo",
+            "A hacer penitencia y convertirse",
+            "A guardar silencio",
+            "A volver a Egipto"
+          ],
+          "correcta": 1,
+          "explicacion": "Para que se borren sus pecados. (Hch 3,19)"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "preguntas": [
+        {
+          "versiculos": "4,3",
+          "enunciado": "¿Qué les pasó a Pedro y Juan por anunciar la resurrección?",
+          "opciones": [
+            "Los metieron en la cárcel",
+            "Los nombraron sacerdotes",
+            "Los expulsaron del país",
+            "Los premiaron"
+          ],
+          "correcta": 0,
+          "explicacion": "Ya era tarde y quedaron presos hasta el día siguiente. (Hch 4,3)"
+        },
+        {
+          "versiculos": "4,12",
+          "enunciado": "¿Qué dice Pedro sobre el nombre de Jesús?",
+          "opciones": [
+            "Que en ningún otro hay salvación",
+            "Que no se puede pronunciar",
+            "Que es uno más entre los profetas",
+            "Que solo sirve en el templo"
+          ],
+          "correcta": 0,
+          "explicacion": "Lo dijo ante los jefes del pueblo. (Hch 4,12)"
+        },
+        {
+          "versiculos": "4,19-20",
+          "enunciado": "¿Qué respondieron Pedro y Juan cuando les prohibieron hablar?",
+          "opciones": [
+            "Que callarían para siempre",
+            "Que lo pensarían un año",
+            "Que hablarían solo de noche",
+            "Que no podían dejar de contar lo visto y oído"
+          ],
+          "correcta": 3,
+          "explicacion": "Ponen a Dios antes que a los hombres. (Hch 4,19-20)"
+        },
+        {
+          "versiculos": "4,31",
+          "enunciado": "¿Qué pasó cuando la comunidad terminó de orar?",
+          "opciones": [
+            "Se abrieron las aguas",
+            "Cayó fuego sobre sus enemigos",
+            "Tembló el lugar y se llenaron del Espíritu Santo",
+            "Se quedaron dormidos"
+          ],
+          "correcta": 2,
+          "explicacion": "Después anunciaban con firmeza la palabra de Dios. (Hch 4,31)"
+        },
+        {
+          "versiculos": "4,36-37",
+          "enunciado": "¿Qué hizo José, llamado Bernabé?",
+          "opciones": [
+            "Escondió su dinero",
+            "Vendió un campo y entregó el precio a los Apóstoles",
+            "Compró una casa en el templo",
+            "Se volvió a Chipre sin despedirse"
+          ],
+          "correcta": 1,
+          "explicacion": "Bernabé quiere decir hijo de consolación. (Hch 4,36-37)"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "preguntas": [
+        {
+          "versiculos": "5,1-2",
+          "enunciado": "¿Qué hicieron Ananías y Safira?",
+          "opciones": [
+            "Robaron en el templo",
+            "Se guardaron parte del precio de un campo",
+            "Negaron conocer a Pedro",
+            "Huyeron de Jerusalén"
+          ],
+          "correcta": 1,
+          "explicacion": "Entregaron solo una parte. (Hch 5,1-2)"
+        },
+        {
+          "versiculos": "5,4",
+          "enunciado": "¿A quién dice Pedro que mintió Ananías?",
+          "opciones": [
+            "A Dios",
+            "Solo a sus vecinos",
+            "Al César",
+            "A nadie"
+          ],
+          "correcta": 0,
+          "explicacion": "Era libre de no vender el campo; la falta fue mentir. (Hch 5,4)"
+        },
+        {
+          "versiculos": "5,19",
+          "enunciado": "¿Quién sacó a los Apóstoles de la cárcel?",
+          "opciones": [
+            "Gamaliel",
+            "El comandante del templo",
+            "El pueblo armado",
+            "El Ángel del Señor"
+          ],
+          "correcta": 3,
+          "explicacion": "Les mandó ir al templo a predicar. (Hch 5,19)"
+        },
+        {
+          "versiculos": "5,29",
+          "enunciado": "¿Qué respondieron los Apóstoles al concilio?",
+          "opciones": [
+            "Que no volverían a predicar",
+            "Que no conocían a Jesús",
+            "Que hay que obedecer a Dios antes que a los hombres",
+            "Que pedían perdón por enseñar"
+          ],
+          "correcta": 2,
+          "explicacion": "Pedro habló en nombre de todos. (Hch 5,29)"
+        },
+        {
+          "versiculos": "5,38-39",
+          "enunciado": "¿Qué aconsejó Gamaliel?",
+          "opciones": [
+            "Castigarlos a todos",
+            "Enviarlos a Roma",
+            "Dejarlos, porque si es obra de Dios no se podrá destruir",
+            "Quemar sus casas"
+          ],
+          "correcta": 2,
+          "explicacion": "Si fuera obra de hombres, se desharía sola. (Hch 5,38-39)"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "preguntas": [
+        {
+          "versiculos": "6,1",
+          "enunciado": "¿De qué se quejaban los judíos griegos?",
+          "opciones": [
+            "De que no los dejaban entrar al templo",
+            "De que no se atendía a sus viudas",
+            "De que el pan era caro",
+            "De que no había sinagogas"
+          ],
+          "correcta": 1,
+          "explicacion": "Era en la distribución diaria del sustento. (Hch 6,1)"
+        },
+        {
+          "versiculos": "6,3",
+          "enunciado": "¿Cuántos hombres pidieron elegir los Apóstoles para ese servicio?",
+          "opciones": [
+            "Siete",
+            "Doce",
+            "Tres",
+            "Setenta"
+          ],
+          "correcta": 0,
+          "explicacion": "Debían ser de buena fama y llenos del Espíritu Santo. (Hch 6,3)"
+        },
+        {
+          "versiculos": "6,4",
+          "enunciado": "¿A qué querían dedicarse por entero los Apóstoles?",
+          "opciones": [
+            "A administrar el dinero",
+            "A construir casas",
+            "A viajar a Roma",
+            "A la oración y a la predicación"
+          ],
+          "correcta": 3,
+          "explicacion": "Por eso confiaron a otros el servicio de las mesas. (Hch 6,4)"
+        },
+        {
+          "versiculos": "6,6",
+          "enunciado": "¿Cómo confiaron el encargo a los siete?",
+          "opciones": [
+            "Echando suertes en el templo",
+            "Dándoles un anillo",
+            "Con una carta del sumo sacerdote",
+            "Orando e imponiéndoles las manos"
+          ],
+          "correcta": 3,
+          "explicacion": "En la Iglesia se ve aquí el origen de los diáconos. (Hch 6,6)"
+        },
+        {
+          "versiculos": "6,8",
+          "enunciado": "¿Qué hacía Esteban entre el pueblo?",
+          "opciones": [
+            "Cobraba tributos",
+            "Enseñaba magia",
+            "Grandes prodigios y milagros",
+            "Guardaba el templo"
+          ],
+          "correcta": 2,
+          "explicacion": "Estaba lleno de gracia y fortaleza. (Hch 6,8)"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "preguntas": [
+        {
+          "versiculos": "7,2-3",
+          "enunciado": "¿Con quién empieza Esteban su repaso de la historia?",
+          "opciones": [
+            "Con Adán",
+            "Con Abraham",
+            "Con David",
+            "Con Noé"
+          ],
+          "correcta": 1,
+          "explicacion": "Dios le mandó salir de su tierra. (Hch 7,2-3)"
+        },
+        {
+          "versiculos": "7,9-10",
+          "enunciado": "¿Qué pasó con José, vendido por sus hermanos?",
+          "opciones": [
+            "Dios lo libró y llegó a gobernar Egipto",
+            "Murió en el camino",
+            "Volvió enseguida a su casa",
+            "Quedó esclavo para siempre"
+          ],
+          "correcta": 0,
+          "explicacion": "Dios estaba con él. (Hch 7,9-10)"
+        },
+        {
+          "versiculos": "7,30",
+          "enunciado": "¿Dónde se apareció el Ángel del Señor a Moisés?",
+          "opciones": [
+            "En una zarza que ardía sin consumirse",
+            "En el templo",
+            "En un sueño junto al Nilo",
+            "En una nube sobre el mar"
+          ],
+          "correcta": 0,
+          "explicacion": "Fue en el desierto, cuarenta años después de huir. (Hch 7,30)"
+        },
+        {
+          "versiculos": "7,55",
+          "enunciado": "¿Qué vio Esteban al fijar los ojos en el cielo?",
+          "opciones": [
+            "Un carro de fuego",
+            "Una escalera con ángeles",
+            "El templo celestial vacío",
+            "La gloria de Dios y a Jesús a su diestra"
+          ],
+          "correcta": 3,
+          "explicacion": "Estaba lleno del Espíritu Santo. (Hch 7,55)"
+        },
+        {
+          "versiculos": "7,58-59",
+          "enunciado": "¿Qué pidió Esteban para quienes lo apedreaban?",
+          "opciones": [
+            "Que cayera fuego sobre ellos",
+            "Que fueran presos",
+            "Que no se les hiciera cargo de ese pecado",
+            "Que olvidaran su nombre"
+          ],
+          "correcta": 2,
+          "explicacion": "Es el primer mártir de la Iglesia. (Hch 7,58-59)"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "preguntas": [
+        {
+          "versiculos": "8,4",
+          "enunciado": "¿Qué hacían los discípulos dispersados por la persecución?",
+          "opciones": [
+            "Esconderse sin hablar",
+            "Predicar la palabra de Dios",
+            "Volver a sus antiguos oficios",
+            "Pedir protección al rey"
+          ],
+          "correcta": 1,
+          "explicacion": "La persecución llevó el Evangelio más lejos. (Hch 8,4)"
+        },
+        {
+          "versiculos": "8,18-20",
+          "enunciado": "¿Qué quiso hacer Simón el mago?",
+          "opciones": [
+            "Vender su casa para los pobres",
+            "Comprar con dinero el don de Dios",
+            "Quemar sus libros",
+            "Encarcelar a Pedro"
+          ],
+          "correcta": 1,
+          "explicacion": "De su nombre viene la palabra simonía. (Hch 8,18-20)"
+        },
+        {
+          "versiculos": "8,27-28",
+          "enunciado": "¿Qué leía el etíope en su carruaje?",
+          "opciones": [
+            "Al profeta Isaías",
+            "Los Salmos",
+            "El Génesis",
+            "Una carta de Pablo"
+          ],
+          "correcta": 0,
+          "explicacion": "Volvía de adorar a Dios en Jerusalén. (Hch 8,27-28)"
+        },
+        {
+          "versiculos": "8,35",
+          "enunciado": "¿De quién le habló Felipe a partir de ese texto?",
+          "opciones": [
+            "De Moisés",
+            "De David",
+            "De Juan el Bautista",
+            "De Jesús"
+          ],
+          "correcta": 3,
+          "explicacion": "Empezó por la Escritura que estaba leyendo. (Hch 8,35)"
+        },
+        {
+          "versiculos": "8,38",
+          "enunciado": "¿Qué hizo Felipe cuando llegaron al agua?",
+          "opciones": [
+            "Le dio de beber",
+            "Se despidió sin más",
+            "Bautizó al eunuco",
+            "Lavó el carruaje"
+          ],
+          "correcta": 2,
+          "explicacion": "Bajaron los dos al agua. (Hch 8,38)"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "preguntas": [
+        {
+          "versiculos": "9,4",
+          "enunciado": "¿Qué le preguntó la voz a Saulo en el camino de Damasco?",
+          "opciones": [
+            "¿Adónde vas tan deprisa?",
+            "¿Quién te envía?",
+            "Saulo, Saulo, ¿por qué me persigues?",
+            "¿Dónde están tus cartas?"
+          ],
+          "correcta": 2,
+          "explicacion": "Perseguir a los discípulos era perseguir a Jesús. (Hch 9,4)"
+        },
+        {
+          "versiculos": "9,8-9",
+          "enunciado": "¿Cómo quedó Saulo después de la visión?",
+          "opciones": [
+            "Mudo durante un año",
+            "Sin vista durante tres días",
+            "Cojo",
+            "Sin memoria"
+          ],
+          "correcta": 1,
+          "explicacion": "Tampoco comió ni bebió. (Hch 9,8-9)"
+        },
+        {
+          "versiculos": "9,17",
+          "enunciado": "¿Quién fue a imponer las manos a Saulo?",
+          "opciones": [
+            "Ananías",
+            "Pedro",
+            "Bernabé",
+            "Gamaliel"
+          ],
+          "correcta": 0,
+          "explicacion": "Le devolvió la vista y lo llamó hermano. (Hch 9,17)"
+        },
+        {
+          "versiculos": "9,27",
+          "enunciado": "¿Quién presentó a Saulo a los Apóstoles?",
+          "opciones": [
+            "Esteban",
+            "Santiago",
+            "Felipe",
+            "Bernabé"
+          ],
+          "correcta": 3,
+          "explicacion": "Los demás todavía le tenían miedo. (Hch 9,27)"
+        },
+        {
+          "versiculos": "9,40",
+          "enunciado": "¿Qué dijo Pedro ante el cuerpo de la discípula en Jope?",
+          "opciones": [
+            "Descansa en paz",
+            "Sal fuera",
+            "Muchacha, no temas",
+            "Tabita, levántate"
+          ],
+          "correcta": 3,
+          "explicacion": "Antes de decirlo se puso a orar de rodillas. (Hch 9,40)"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "preguntas": [
+        {
+          "versiculos": "10,1",
+          "enunciado": "¿Quién era Cornelio?",
+          "opciones": [
+            "Un sumo sacerdote",
+            "Un pescador de Jope",
+            "Un centurión que vivía en Cesarea",
+            "Un mago de Samaria"
+          ],
+          "correcta": 2,
+          "explicacion": "Era hombre religioso y daba limosnas. (Hch 10,1)"
+        },
+        {
+          "versiculos": "10,11-13",
+          "enunciado": "¿Qué vio Pedro en su visión?",
+          "opciones": [
+            "Una escalera hasta el cielo",
+            "Un gran mantel que bajaba del cielo con animales",
+            "Un carro de fuego",
+            "Un rollo sellado"
+          ],
+          "correcta": 1,
+          "explicacion": "Una voz le decía que matase y comiese. (Hch 10,11-13)"
+        },
+        {
+          "versiculos": "10,34-35",
+          "enunciado": "¿Qué entendió Pedro en casa de Cornelio?",
+          "opciones": [
+            "Que Dios no hace acepción de personas",
+            "Que solo los judíos pueden salvarse",
+            "Que no debía entrar en casas ajenas",
+            "Que el templo bastaba"
+          ],
+          "correcta": 0,
+          "explicacion": "Agrada a Dios quien le teme y obra bien. (Hch 10,34-35)"
+        },
+        {
+          "versiculos": "10,44",
+          "enunciado": "¿Qué pasó mientras Pedro todavía hablaba?",
+          "opciones": [
+            "El Espíritu Santo descendió sobre los que oían",
+            "Tembló la tierra",
+            "Llegaron soldados",
+            "Se apagaron las lámparas"
+          ],
+          "correcta": 0,
+          "explicacion": "Los oyentes no eran judíos. (Hch 10,44)"
+        },
+        {
+          "versiculos": "10,48",
+          "enunciado": "¿Qué mandó Pedro hacer con Cornelio y los suyos?",
+          "opciones": [
+            "Enviarlos a Jerusalén",
+            "Circuncidarlos primero",
+            "Hacerlos esperar un año",
+            "Bautizarlos"
+          ],
+          "correcta": 3,
+          "explicacion": "Fue en el nombre de Jesucristo. (Hch 10,48)"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "preguntas": [
+        {
+          "versiculos": "11,2-3",
+          "enunciado": "¿Qué le reprochaban a Pedro al volver a Jerusalén?",
+          "opciones": [
+            "Haber huido de la cárcel",
+            "Haber vendido un campo",
+            "Haber entrado en casa de incircuncisos y comido con ellos",
+            "Haber faltado a la Pascua"
+          ],
+          "correcta": 2,
+          "explicacion": "Pedro les explicó todo lo sucedido. (Hch 11,2-3)"
+        },
+        {
+          "versiculos": "11,18",
+          "enunciado": "¿Qué concluyeron los fieles al oír a Pedro?",
+          "opciones": [
+            "Que Pedro debía callar",
+            "Que Dios concedía también a los gentiles la conversión para la vida",
+            "Que había que cerrar la Iglesia",
+            "Que era un engaño"
+          ],
+          "correcta": 1,
+          "explicacion": "Y glorificaron a Dios. (Hch 11,18)"
+        },
+        {
+          "versiculos": "11,22",
+          "enunciado": "¿A quién envió la Iglesia de Jerusalén a Antioquía?",
+          "opciones": [
+            "A Judas",
+            "A Bernabé",
+            "A Ananías",
+            "A Simón"
+          ],
+          "correcta": 1,
+          "explicacion": "Allí se alegró al ver la gracia de Dios. (Hch 11,22)"
+        },
+        {
+          "versiculos": "11,26",
+          "enunciado": "¿Dónde empezaron los discípulos a llamarse cristianos?",
+          "opciones": [
+            "En Antioquía",
+            "En Jerusalén",
+            "En Roma",
+            "En Atenas"
+          ],
+          "correcta": 0,
+          "explicacion": "Bernabé y Saulo enseñaron allí un año. (Hch 11,26)"
+        },
+        {
+          "versiculos": "11,29",
+          "enunciado": "¿Qué hicieron los discípulos ante el anuncio de una gran hambre?",
+          "opciones": [
+            "Guardar trigo solo para sí",
+            "Mudarse a Egipto",
+            "Pedir ayuda al emperador",
+            "Enviar limosnas a los hermanos de Judea"
+          ],
+          "correcta": 3,
+          "explicacion": "Cada uno según sus posibilidades. (Hch 11,29)"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "preguntas": [
+        {
+          "versiculos": "12,2",
+          "enunciado": "¿A qué Apóstol hizo matar Herodes?",
+          "opciones": [
+            "A Andrés",
+            "A Tomás",
+            "A Santiago, el hermano de Juan",
+            "A Mateo"
+          ],
+          "correcta": 2,
+          "explicacion": "Después mandó prender a Pedro. (Hch 12,2)"
+        },
+        {
+          "versiculos": "12,5",
+          "enunciado": "¿Qué hacía la Iglesia mientras Pedro estaba preso?",
+          "opciones": [
+            "Reunir dinero para los guardias",
+            "Preparar un asalto",
+            "Orar a Dios por él sin cesar",
+            "Esperar en silencio sin rezar"
+          ],
+          "correcta": 2,
+          "explicacion": "La oración era continua. (Hch 12,5)"
+        },
+        {
+          "versiculos": "12,7",
+          "enunciado": "¿Quién libró a Pedro de las cadenas?",
+          "opciones": [
+            "Una criada",
+            "Un Ángel del Señor",
+            "El propio Herodes",
+            "Un terremoto"
+          ],
+          "correcta": 1,
+          "explicacion": "Le mandó levantarse deprisa. (Hch 12,7)"
+        },
+        {
+          "versiculos": "12,13-14",
+          "enunciado": "¿Qué hizo Rode al reconocer la voz de Pedro?",
+          "opciones": [
+            "De alegría, corrió a avisar sin abrirle",
+            "Le abrió enseguida",
+            "Llamó a los soldados",
+            "Se desmayó"
+          ],
+          "correcta": 0,
+          "explicacion": "Pedro siguió llamando a la puerta. (Hch 12,13-14)"
+        },
+        {
+          "versiculos": "12,23",
+          "enunciado": "¿Por qué fue herido Herodes?",
+          "opciones": [
+            "Por no pagar el tributo",
+            "Por faltar al sábado",
+            "Por salir de Judea",
+            "Por no haber dado a Dios la gloria"
+          ],
+          "correcta": 3,
+          "explicacion": "El pueblo lo aclamaba como a un dios. (Hch 12,23)"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "preguntas": [
+        {
+          "versiculos": "13,2",
+          "enunciado": "¿A quiénes pidió el Espíritu Santo apartar para una misión?",
+          "opciones": [
+            "A Pedro y a Juan",
+            "A Felipe y a Esteban",
+            "A Santiago y a Judas",
+            "A Saulo y a Bernabé"
+          ],
+          "correcta": 3,
+          "explicacion": "Ocurrió mientras ayunaban y servían al Señor. (Hch 13,2)"
+        },
+        {
+          "versiculos": "13,3",
+          "enunciado": "¿Qué hizo la comunidad antes de despedirlos?",
+          "opciones": [
+            "Celebrar una fiesta con toros",
+            "Echar suertes",
+            "Ayunar, orar e imponerles las manos",
+            "Darles armas"
+          ],
+          "correcta": 2,
+          "explicacion": "Así salieron a su primer viaje. (Hch 13,3)"
+        },
+        {
+          "versiculos": "13,11",
+          "enunciado": "¿Qué le pasó al mago Elimas?",
+          "opciones": [
+            "Quedó convertido en sal",
+            "Quedó ciego por un tiempo",
+            "Perdió todo su dinero",
+            "Fue encarcelado"
+          ],
+          "correcta": 1,
+          "explicacion": "Intentaba apartar al procónsul de la fe. (Hch 13,11)"
+        },
+        {
+          "versiculos": "13,38-39",
+          "enunciado": "¿Qué anuncia Pablo en la sinagoga de Antioquía de Pisidia?",
+          "opciones": [
+            "La remisión de los pecados por medio de Jesús",
+            "El regreso de los jueces",
+            "Un nuevo rey para Roma",
+            "El fin del sábado por decreto"
+          ],
+          "correcta": 0,
+          "explicacion": "Quien cree en Él es justificado. (Hch 13,38-39)"
+        },
+        {
+          "versiculos": "13,46-47",
+          "enunciado": "¿Qué decidieron Pablo y Bernabé cuando rechazaron su mensaje?",
+          "opciones": [
+            "Ir a predicar a los gentiles",
+            "Dejar de predicar",
+            "Volver a pescar",
+            "Quedarse callados en la sinagoga"
+          ],
+          "correcta": 0,
+          "explicacion": "El Señor los había puesto como luz de las naciones. (Hch 13,46-47)"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "preguntas": [
+        {
+          "versiculos": "14,7-10",
+          "enunciado": "¿A quién curó Pablo en Listra?",
+          "opciones": [
+            "A un ciego",
+            "A un leproso",
+            "A una niña",
+            "A un cojo de nacimiento"
+          ],
+          "correcta": 3,
+          "explicacion": "El hombre saltó y echó a andar. (Hch 14,7-10)"
+        },
+        {
+          "versiculos": "14,11",
+          "enunciado": "¿Qué nombres daba la gente a Bernabé y a Pablo?",
+          "opciones": [
+            "Moisés y Elías",
+            "César y Augusto",
+            "Júpiter y Mercurio",
+            "Cástor y Pólux"
+          ],
+          "correcta": 2,
+          "explicacion": "Creían que eran dioses bajados a la tierra. (Hch 14,11)"
+        },
+        {
+          "versiculos": "14,14",
+          "enunciado": "¿Cómo reaccionaron los Apóstoles cuando quisieron adorarlos?",
+          "opciones": [
+            "Aceptaron los sacrificios",
+            "Dijeron que eran hombres mortales y anunciaron al Dios vivo",
+            "Se fueron sin decir nada",
+            "Pidieron dinero"
+          ],
+          "correcta": 1,
+          "explicacion": "Rasgaron sus vestidos. (Hch 14,14)"
+        },
+        {
+          "versiculos": "14,21",
+          "enunciado": "¿Qué enseñaban para animar a los discípulos?",
+          "opciones": [
+            "Que ya no habría sufrimientos",
+            "Que se entra en el reino de Dios pasando muchas tribulaciones",
+            "Que debían huir de las ciudades",
+            "Que bastaba con ofrecer sacrificios"
+          ],
+          "correcta": 1,
+          "explicacion": "Los exhortaban a perseverar en la fe. (Hch 14,21)"
+        },
+        {
+          "versiculos": "14,26",
+          "enunciado": "¿Qué contaron al volver a la Iglesia de Antioquía?",
+          "opciones": [
+            "Que Dios había abierto la puerta de la fe a los gentiles",
+            "Que el viaje había fracasado",
+            "Que Roma los perseguía",
+            "Que se habían hecho ricos"
+          ],
+          "correcta": 0,
+          "explicacion": "Refirieron lo que Dios había hecho con ellos. (Hch 14,26)"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "preguntas": [
+        {
+          "versiculos": "15,1",
+          "enunciado": "¿Qué enseñaban algunos que llegaron de Judea?",
+          "opciones": [
+            "Que ya no había que orar",
+            "Que Pablo no era judío",
+            "Que debían volver a Egipto",
+            "Que sin circuncidarse no podían salvarse"
+          ],
+          "correcta": 3,
+          "explicacion": "De ahí nació una fuerte discusión. (Hch 15,1)"
+        },
+        {
+          "versiculos": "15,7",
+          "enunciado": "¿Quién se levantó a hablar en la reunión de Jerusalén?",
+          "opciones": [
+            "Gamaliel",
+            "Felipe",
+            "Pedro",
+            "Timoteo"
+          ],
+          "correcta": 2,
+          "explicacion": "Recordó que los gentiles oyeron de su boca el Evangelio. (Hch 15,7)"
+        },
+        {
+          "versiculos": "15,19",
+          "enunciado": "¿Qué propuso Santiago?",
+          "opciones": [
+            "Exigirles toda la Ley",
+            "Separarlos en otra Iglesia",
+            "No inquietar a los gentiles que se convertían",
+            "Esperar varios años"
+          ],
+          "correcta": 2,
+          "explicacion": "Solo les pidió abstenerse de algunas cosas. (Hch 15,19)"
+        },
+        {
+          "versiculos": "15,28",
+          "enunciado": "¿Cómo comunican la decisión en la carta?",
+          "opciones": [
+            "Lo ordena el emperador",
+            "Ha parecido al Espíritu Santo y a nosotros",
+            "Lo votó el pueblo de Antioquía",
+            "Así lo quiere Pablo solo"
+          ],
+          "correcta": 1,
+          "explicacion": "Es el modelo de los concilios de la Iglesia. (Hch 15,28)"
+        },
+        {
+          "versiculos": "15,39-40",
+          "enunciado": "¿Qué pasó entre Pablo y Bernabé por causa de Marcos?",
+          "opciones": [
+            "Se separaron y cada uno siguió su viaje",
+            "Dejaron los dos de predicar",
+            "Volvieron juntos a Jerusalén",
+            "Echaron suertes"
+          ],
+          "correcta": 0,
+          "explicacion": "Pablo tomó consigo a Silas. (Hch 15,39-40)"
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "preguntas": [
+        {
+          "versiculos": "16,1",
+          "enunciado": "¿Qué discípulo encontró Pablo en Listra?",
+          "opciones": [
+            "Tito Justo",
+            "Apolo",
+            "Crispo",
+            "Timoteo"
+          ],
+          "correcta": 3,
+          "explicacion": "Su madre era judía creyente y su padre gentil. (Hch 16,1)"
+        },
+        {
+          "versiculos": "16,9",
+          "enunciado": "¿Qué vio Pablo de noche en Troade?",
+          "opciones": [
+            "Un lienzo lleno de animales",
+            "Una zarza ardiendo",
+            "Una nave que se hundía",
+            "Un hombre de Macedonia que le pedía ayuda"
+          ],
+          "correcta": 3,
+          "explicacion": "Entendieron que Dios los llamaba allí. (Hch 16,9)"
+        },
+        {
+          "versiculos": "16,14",
+          "enunciado": "¿Quién era Lidia?",
+          "opciones": [
+            "Una profetisa de Cesarea",
+            "La mujer del carcelero",
+            "Una comerciante de púrpura que recibió la fe",
+            "Una viuda de Jope"
+          ],
+          "correcta": 2,
+          "explicacion": "El Señor le abrió el corazón. (Hch 16,14)"
+        },
+        {
+          "versiculos": "16,25",
+          "enunciado": "¿Qué hacían Pablo y Silas en la cárcel a medianoche?",
+          "opciones": [
+            "Dormir",
+            "Orar y cantar alabanzas a Dios",
+            "Planear la fuga",
+            "Quejarse de los jueces"
+          ],
+          "correcta": 1,
+          "explicacion": "Los demás presos los escuchaban. (Hch 16,25)"
+        },
+        {
+          "versiculos": "16,30-31",
+          "enunciado": "¿Qué le respondieron al carcelero que preguntó cómo salvarse?",
+          "opciones": [
+            "Cree en el Señor Jesús",
+            "Déjanos escapar",
+            "Ofrece un sacrificio",
+            "Renuncia a tu trabajo"
+          ],
+          "correcta": 0,
+          "explicacion": "Él y su familia se bautizaron esa noche. (Hch 16,30-31)"
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "preguntas": [
+        {
+          "versiculos": "17,3",
+          "enunciado": "¿Qué demostraba Pablo en la sinagoga de Tesalónica?",
+          "opciones": [
+            "Que el Cristo debía padecer y resucitar",
+            "Que el templo sería más grande",
+            "Que César era el Mesías",
+            "Que no hacían falta las Escrituras"
+          ],
+          "correcta": 0,
+          "explicacion": "Y que ese Mesías es Jesús. (Hch 17,3)"
+        },
+        {
+          "versiculos": "17,11",
+          "enunciado": "¿Qué hacían los de Berea al oír la palabra?",
+          "opciones": [
+            "Gritaban contra Pablo",
+            "Se marchaban enseguida",
+            "Pedían milagros",
+            "Examinaban cada día las Escrituras"
+          ],
+          "correcta": 3,
+          "explicacion": "Querían ver si era cierto lo que se les decía. (Hch 17,11)"
+        },
+        {
+          "versiculos": "17,23",
+          "enunciado": "¿Qué inscripción encontró Pablo en un altar de Atenas?",
+          "opciones": [
+            "Al César invicto",
+            "A la diosa Diana",
+            "Al Dios no conocido",
+            "Al rey de los judíos"
+          ],
+          "correcta": 2,
+          "explicacion": "Desde ahí les anunció al Dios verdadero. (Hch 17,23)"
+        },
+        {
+          "versiculos": "17,28",
+          "enunciado": "¿Qué dice Pablo de nuestra relación con Dios?",
+          "opciones": [
+            "Dios no se ocupa de nosotros",
+            "En Él vivimos, nos movemos y existimos",
+            "Solo lo hallan los sabios",
+            "Habita únicamente en templos"
+          ],
+          "correcta": 1,
+          "explicacion": "Somos de su linaje. (Hch 17,28)"
+        },
+        {
+          "versiculos": "17,32-34",
+          "enunciado": "¿Cómo reaccionaron al oír hablar de la resurrección?",
+          "opciones": [
+            "Todos creyeron",
+            "Unos se burlaron y otros creyeron",
+            "Todos se enfurecieron",
+            "Nadie dijo nada"
+          ],
+          "correcta": 1,
+          "explicacion": "Entre los creyentes estaban Dionisio y Dámaris. (Hch 17,32-34)"
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "preguntas": [
+        {
+          "versiculos": "18,3",
+          "enunciado": "¿Qué oficio tenía Pablo, como Aquila?",
+          "opciones": [
+            "Hacer tiendas de campaña",
+            "Pescar",
+            "Curtir pieles",
+            "Trabajar la plata"
+          ],
+          "correcta": 0,
+          "explicacion": "Vivió y trabajó con ellos en Corinto. (Hch 18,3)"
+        },
+        {
+          "versiculos": "18,9",
+          "enunciado": "¿Qué le dijo el Señor a Pablo una noche en Corinto?",
+          "opciones": [
+            "Que se fuera de inmediato",
+            "Que guardara silencio",
+            "Que volviera a Tarso",
+            "Que no temiera y siguiera predicando"
+          ],
+          "correcta": 3,
+          "explicacion": "Le aseguró que estaba con él. (Hch 18,9)"
+        },
+        {
+          "versiculos": "18,11",
+          "enunciado": "¿Cuánto tiempo se quedó Pablo predicando en Corinto?",
+          "opciones": [
+            "Tres días",
+            "Diez años",
+            "Año y medio",
+            "Una semana"
+          ],
+          "correcta": 2,
+          "explicacion": "Enseñaba la palabra de Dios. (Hch 18,11)"
+        },
+        {
+          "versiculos": "18,24",
+          "enunciado": "¿Quién era Apolo?",
+          "opciones": [
+            "Un procónsul de Acaya",
+            "Un platero de Éfeso",
+            "Un judío de Alejandría, elocuente y versado en las Escrituras",
+            "Un soldado romano"
+          ],
+          "correcta": 2,
+          "explicacion": "Predicaba con fervor. (Hch 18,24)"
+        },
+        {
+          "versiculos": "18,26",
+          "enunciado": "¿Quiénes instruyeron más a fondo a Apolo?",
+          "opciones": [
+            "Ananías y Safira",
+            "Priscila y Aquila",
+            "Gayo y Aristarco",
+            "Lidia y Dámaris"
+          ],
+          "correcta": 1,
+          "explicacion": "Lo llevaron consigo. (Hch 18,26)"
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "preguntas": [
+        {
+          "versiculos": "19,2",
+          "enunciado": "¿Qué respondieron unos discípulos de Éfeso cuando Pablo les preguntó por el Espíritu Santo?",
+          "opciones": [
+            "Que ni siquiera habían oído si lo había",
+            "Que ya lo habían visto",
+            "Que no querían recibirlo",
+            "Que lo recibieron en Jerusalén"
+          ],
+          "correcta": 0,
+          "explicacion": "Solo conocían el bautismo de Juan. (Hch 19,2)"
+        },
+        {
+          "versiculos": "19,6",
+          "enunciado": "¿Qué pasó cuando Pablo les impuso las manos?",
+          "opciones": [
+            "Recobraron la vista",
+            "Se desmayaron",
+            "Tembló la casa",
+            "Descendió sobre ellos el Espíritu Santo"
+          ],
+          "correcta": 3,
+          "explicacion": "Hablaban en lenguas y profetizaban. (Hch 19,6)"
+        },
+        {
+          "versiculos": "19,15",
+          "enunciado": "¿Qué contestó el espíritu maligno a los exorcistas?",
+          "opciones": [
+            "Me voy de inmediato",
+            "No conozco a ningún Jesús",
+            "Volveré mañana",
+            "Conozco a Jesús y a Pablo, pero ¿quiénes sois vosotros?"
+          ],
+          "correcta": 3,
+          "explicacion": "Usaban el nombre de Jesús sin creer en Él. (Hch 19,15)"
+        },
+        {
+          "versiculos": "19,19",
+          "enunciado": "¿Qué hicieron muchos que se habían dedicado a la magia?",
+          "opciones": [
+            "Los vendieron caros",
+            "Los escondieron",
+            "Quemaron sus libros a la vista de todos",
+            "Los enviaron a Roma"
+          ],
+          "correcta": 2,
+          "explicacion": "La palabra de Dios iba ganando terreno. (Hch 19,19)"
+        },
+        {
+          "versiculos": "19,24-27",
+          "enunciado": "¿Por qué el platero Demetrio provocó un alboroto?",
+          "opciones": [
+            "Pablo no le pagó una deuda",
+            "Temía perder su negocio con los templos de Diana",
+            "Le robaron la plata",
+            "Quería ser jefe de la sinagoga"
+          ],
+          "correcta": 1,
+          "explicacion": "Pablo enseñaba que no son dioses los hechos con las manos. (Hch 19,24-27)"
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "preguntas": [
+        {
+          "versiculos": "20,7",
+          "enunciado": "¿Para qué se reunieron el primer día de la semana en Troade?",
+          "opciones": [
+            "Para partir el pan",
+            "Para celebrar el sábado",
+            "Para elegir un rey",
+            "Para repartir el dinero"
+          ],
+          "correcta": 0,
+          "explicacion": "Es la celebración de la Eucaristía en domingo. (Hch 20,7)"
+        },
+        {
+          "versiculos": "20,9-10",
+          "enunciado": "¿Qué le pasó al joven Eutico?",
+          "opciones": [
+            "Cayó de un tercer piso y Pablo lo devolvió a la vida",
+            "Se perdió en el mar",
+            "Fue arrestado",
+            "Quedó mudo"
+          ],
+          "correcta": 0,
+          "explicacion": "Se había dormido en la ventana. (Hch 20,9-10)"
+        },
+        {
+          "versiculos": "20,24",
+          "enunciado": "¿Qué quería Pablo, más que conservar la vida?",
+          "opciones": [
+            "Hacerse rico",
+            "Volver a su casa",
+            "Descansar en Grecia",
+            "Terminar su carrera y anunciar el Evangelio"
+          ],
+          "correcta": 3,
+          "explicacion": "Es el ministerio que recibió del Señor Jesús. (Hch 20,24)"
+        },
+        {
+          "versiculos": "20,28",
+          "enunciado": "¿Qué encarga Pablo a los responsables de la Iglesia de Éfeso?",
+          "opciones": [
+            "Construir un templo",
+            "Cobrar un tributo",
+            "Cuidar de sí mismos y de toda la grey",
+            "Expulsar a los gentiles"
+          ],
+          "correcta": 2,
+          "explicacion": "El Espíritu Santo los puso para apacentarla. (Hch 20,28)"
+        },
+        {
+          "versiculos": "20,35",
+          "enunciado": "¿Qué palabra del Señor Jesús recuerda Pablo?",
+          "opciones": [
+            "Amad a vuestros enemigos",
+            "Mucho mayor dicha es el dar que el recibir",
+            "Bienaventurados los pobres",
+            "Velad y orad"
+          ],
+          "correcta": 1,
+          "explicacion": "No está en los Evangelios; la conocemos por este pasaje. (Hch 20,35)"
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "preguntas": [
+        {
+          "versiculos": "21,9",
+          "enunciado": "¿Qué se dice de las cuatro hijas de Felipe?",
+          "opciones": [
+            "Que eran comerciantes",
+            "Que profetizaban",
+            "Que vivían en Roma",
+            "Que cuidaban el templo"
+          ],
+          "correcta": 1,
+          "explicacion": "Pablo se hospedó en su casa de Cesarea. (Hch 21,9)"
+        },
+        {
+          "versiculos": "21,11",
+          "enunciado": "¿Qué hizo el profeta Agabo con el ceñidor de Pablo?",
+          "opciones": [
+            "Se ató pies y manos para anunciar su prisión",
+            "Lo tiró al mar",
+            "Lo regaló a un pobre",
+            "Lo quemó"
+          ],
+          "correcta": 0,
+          "explicacion": "Anunció lo que le pasaría en Jerusalén. (Hch 21,11)"
+        },
+        {
+          "versiculos": "21,13",
+          "enunciado": "¿Qué respondió Pablo a quienes lloraban por su viaje?",
+          "opciones": [
+            "Que no iría",
+            "Que iría escondido",
+            "Que mandaría a otro",
+            "Que estaba dispuesto incluso a morir por el nombre de Jesús"
+          ],
+          "correcta": 3,
+          "explicacion": "Ellos dijeron: hágase la voluntad del Señor. (Hch 21,13)"
+        },
+        {
+          "versiculos": "21,30-32",
+          "enunciado": "¿Quién impidió que siguieran maltratando a Pablo?",
+          "opciones": [
+            "El sumo sacerdote",
+            "Santiago",
+            "El tribuno con sus soldados",
+            "Los plateros"
+          ],
+          "correcta": 2,
+          "explicacion": "La gente se había amotinado junto al templo. (Hch 21,30-32)"
+        },
+        {
+          "versiculos": "21,40",
+          "enunciado": "¿En qué lengua habló Pablo al pueblo desde las gradas?",
+          "opciones": [
+            "En latín",
+            "En egipcio",
+            "En hebreo",
+            "En siríaco de Antioquía"
+          ],
+          "correcta": 2,
+          "explicacion": "Al tribuno le había hablado en griego. (Hch 21,40)"
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "preguntas": [
+        {
+          "versiculos": "22,3",
+          "enunciado": "¿Quién dice Pablo que fue su maestro en la Ley?",
+          "opciones": [
+            "Caifás",
+            "Gamaliel",
+            "Ananías",
+            "Apolo"
+          ],
+          "correcta": 1,
+          "explicacion": "Estudió en Jerusalén, aunque había nacido en Tarso. (Hch 22,3)"
+        },
+        {
+          "versiculos": "22,8",
+          "enunciado": "¿Qué le respondió el Señor cuando preguntó quién eres?",
+          "opciones": [
+            "Yo soy Jesús Nazareno, a quien tú persigues",
+            "Yo soy el Ángel de Damasco",
+            "Soy el Dios no conocido",
+            "Soy tu maestro de la Ley"
+          ],
+          "correcta": 0,
+          "explicacion": "Pablo lo cuenta delante del pueblo. (Hch 22,8)"
+        },
+        {
+          "versiculos": "22,16",
+          "enunciado": "¿Qué le dijo Ananías a Saulo que hiciera?",
+          "opciones": [
+            "Volver a Tarso",
+            "Callar lo que había visto",
+            "Presentarse al tribuno",
+            "Levantarse, bautizarse y lavar sus pecados"
+          ],
+          "correcta": 3,
+          "explicacion": "Invocando el nombre del Señor. (Hch 22,16)"
+        },
+        {
+          "versiculos": "22,20",
+          "enunciado": "¿De la muerte de quién recuerda Pablo haber sido parte?",
+          "opciones": [
+            "De Santiago",
+            "De Juan el Bautista",
+            "De Judas",
+            "De Esteban"
+          ],
+          "correcta": 3,
+          "explicacion": "Guardaba la ropa de los que lo mataban. (Hch 22,20)"
+        },
+        {
+          "versiculos": "22,25",
+          "enunciado": "¿Qué evitó que azotaran a Pablo?",
+          "opciones": [
+            "Que pagó una fianza",
+            "Que llegó Gamaliel",
+            "Que era ciudadano romano",
+            "Que hubo un terremoto"
+          ],
+          "correcta": 2,
+          "explicacion": "Lo era de nacimiento. (Hch 22,25)"
+        }
+      ]
+    },
+    {
+      "n": 23,
+      "preguntas": [
+        {
+          "versiculos": "23,6",
+          "enunciado": "¿Por qué dice Pablo ante el consejo que lo juzgan?",
+          "opciones": [
+            "Por no pagar tributos",
+            "Por la esperanza de la resurrección de los muertos",
+            "Por robar en el templo",
+            "Por ser extranjero"
+          ],
+          "correcta": 1,
+          "explicacion": "Así quedaron divididos fariseos y saduceos. (Hch 23,6)"
+        },
+        {
+          "versiculos": "23,8",
+          "enunciado": "¿Qué negaban los saduceos?",
+          "opciones": [
+            "La resurrección, los ángeles y los espíritus",
+            "La Ley de Moisés",
+            "La existencia del templo",
+            "El sábado"
+          ],
+          "correcta": 0,
+          "explicacion": "Los fariseos, en cambio, los admitían. (Hch 23,8)"
+        },
+        {
+          "versiculos": "23,11",
+          "enunciado": "¿Qué le dijo el Señor a Pablo aquella noche?",
+          "opciones": [
+            "Que tuviera ánimo, porque daría testimonio también en Roma",
+            "Que huyera a Tarso",
+            "Que no hablara más",
+            "Que moriría en Jerusalén"
+          ],
+          "correcta": 0,
+          "explicacion": "Como lo había dado en Jerusalén. (Hch 23,11)"
+        },
+        {
+          "versiculos": "23,16",
+          "enunciado": "¿Quién avisó de la conjura para matar a Pablo?",
+          "opciones": [
+            "Un centurión",
+            "El propio Ananías",
+            "Timoteo",
+            "El hijo de la hermana de Pablo"
+          ],
+          "correcta": 3,
+          "explicacion": "Entró en la fortaleza a contárselo. (Hch 23,16)"
+        },
+        {
+          "versiculos": "23,23-24",
+          "enunciado": "¿Cómo sacó el tribuno a Pablo de Jerusalén?",
+          "opciones": [
+            "Escondido en un serón",
+            "En una nave desde el templo",
+            "De noche y con muchos soldados, hacia Cesarea",
+            "Disfrazado de mercader"
+          ],
+          "correcta": 2,
+          "explicacion": "Lo envió al gobernador Félix. (Hch 23,23-24)"
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "preguntas": [
+        {
+          "versiculos": "24,1",
+          "enunciado": "¿Quién habló como abogado contra Pablo ante Félix?",
+          "opciones": [
+            "Demetrio",
+            "Tértulo",
+            "Festo",
+            "Lisias"
+          ],
+          "correcta": 1,
+          "explicacion": "Vino con el sumo sacerdote Ananías. (Hch 24,1)"
+        },
+        {
+          "versiculos": "24,5",
+          "enunciado": "¿Cómo llamaban los acusadores al grupo que Pablo encabezaba?",
+          "opciones": [
+            "La escuela de Gamaliel",
+            "La secta de los Nazarenos",
+            "El partido de Herodes",
+            "Los Libertinos"
+          ],
+          "correcta": 1,
+          "explicacion": "Por Jesús de Nazaret. (Hch 24,5)"
+        },
+        {
+          "versiculos": "24,16",
+          "enunciado": "¿Qué procuraba siempre Pablo?",
+          "opciones": [
+            "Tener la conciencia sin culpa ante Dios y ante los hombres",
+            "Ganar todos sus juicios",
+            "Agradar al gobernador",
+            "Guardar silencio"
+          ],
+          "correcta": 0,
+          "explicacion": "Su esperanza era la resurrección. (Hch 24,16)"
+        },
+        {
+          "versiculos": "24,25",
+          "enunciado": "¿Qué hizo Félix cuando Pablo habló de la justicia y del juicio venidero?",
+          "opciones": [
+            "Se bautizó",
+            "Lo puso en libertad",
+            "Lo mandó azotar",
+            "Se asustó y le dijo que se retirara"
+          ],
+          "correcta": 3,
+          "explicacion": "Lo dejó para otra ocasión. (Hch 24,25)"
+        },
+        {
+          "versiculos": "24,27",
+          "enunciado": "¿Quién sucedió a Félix como gobernador?",
+          "opciones": [
+            "Claudio Lisias",
+            "Agripa",
+            "Porcio Festo",
+            "Galión"
+          ],
+          "correcta": 2,
+          "explicacion": "Félix dejó preso a Pablo. (Hch 24,27)"
+        }
+      ]
+    },
+    {
+      "n": 25,
+      "preguntas": [
+        {
+          "versiculos": "25,3",
+          "enunciado": "¿Qué tramaban quienes pedían que Pablo fuera llevado a Jerusalén?",
+          "opciones": [
+            "Ponerlo en libertad",
+            "Nombrarlo sacerdote",
+            "Matarlo en el camino",
+            "Enviarlo a Tarso"
+          ],
+          "correcta": 2,
+          "explicacion": "Preparaban una emboscada. (Hch 25,3)"
+        },
+        {
+          "versiculos": "25,11",
+          "enunciado": "¿A quién apeló Pablo?",
+          "opciones": [
+            "A Herodes",
+            "A César",
+            "Al sumo sacerdote",
+            "Al rey Agripa"
+          ],
+          "correcta": 1,
+          "explicacion": "Era su derecho como ciudadano romano. (Hch 25,11)"
+        },
+        {
+          "versiculos": "25,13",
+          "enunciado": "¿Qué rey fue a visitar a Festo?",
+          "opciones": [
+            "Agripa",
+            "Herodes el Grande",
+            "Arquelao",
+            "David"
+          ],
+          "correcta": 0,
+          "explicacion": "Llegó con Berenice. (Hch 25,13)"
+        },
+        {
+          "versiculos": "25,19",
+          "enunciado": "Según Festo, ¿de quién discutían los acusadores con Pablo?",
+          "opciones": [
+            "De un rey de Persia",
+            "De un mago de Chipre",
+            "De un profeta de Atenas",
+            "De un Jesús difunto que Pablo afirmaba estar vivo"
+          ],
+          "correcta": 3,
+          "explicacion": "Sin quererlo, resume el centro de la fe. (Hch 25,19)"
+        },
+        {
+          "versiculos": "25,25",
+          "enunciado": "¿Qué había averiguado Festo sobre Pablo?",
+          "opciones": [
+            "Que era un sedicioso peligroso",
+            "Que mentía sobre su ciudadanía",
+            "Que había profanado el templo",
+            "Que no había hecho nada que mereciese la muerte"
+          ],
+          "correcta": 3,
+          "explicacion": "Pero como apeló a Augusto, decidió enviarlo. (Hch 25,25)"
+        }
+      ]
+    },
+    {
+      "n": 26,
+      "preguntas": [
+        {
+          "versiculos": "26,5",
+          "enunciado": "¿Cómo dice Pablo que vivió desde joven?",
+          "opciones": [
+            "Como saduceo",
+            "Como soldado",
+            "Como fariseo",
+            "Como pagano"
+          ],
+          "correcta": 2,
+          "explicacion": "Era la corriente más estricta de su religión. (Hch 26,5)"
+        },
+        {
+          "versiculos": "26,14",
+          "enunciado": "¿En qué lengua oyó Pablo la voz en el camino?",
+          "opciones": [
+            "En griego",
+            "En hebreo",
+            "En latín",
+            "No la entendió"
+          ],
+          "correcta": 1,
+          "explicacion": "Decía: Saulo, Saulo, ¿por qué me persigues? (Hch 26,14)"
+        },
+        {
+          "versiculos": "26,18",
+          "enunciado": "¿Para qué envió el Señor a Pablo a los gentiles?",
+          "opciones": [
+            "Para que pasaran de las tinieblas a la luz",
+            "Para que pagaran tributo",
+            "Para que dejaran sus ciudades",
+            "Para que sirvieran a Roma"
+          ],
+          "correcta": 0,
+          "explicacion": "Y recibieran el perdón de sus pecados. (Hch 26,18)"
+        },
+        {
+          "versiculos": "26,28",
+          "enunciado": "¿Qué respondió Agripa a las palabras de Pablo?",
+          "opciones": [
+            "Poco falta para que me persuadas a hacerme cristiano",
+            "Estás preso para siempre",
+            "No quiero oírte jamás",
+            "Creo que mientes"
+          ],
+          "correcta": 0,
+          "explicacion": "Pablo deseaba que todos fueran como él, salvo las cadenas. (Hch 26,28)"
+        },
+        {
+          "versiculos": "26,31",
+          "enunciado": "¿Qué comentaban el rey y el gobernador al retirarse?",
+          "opciones": [
+            "Que había que azotarlo",
+            "Que estaba preso con justicia",
+            "Que debía volver a Jerusalén",
+            "Que no había hecho nada digno de muerte ni de prisión"
+          ],
+          "correcta": 3,
+          "explicacion": "Agripa añadió que podría estar libre si no hubiera apelado. (Hch 26,31)"
+        }
+      ]
+    },
+    {
+      "n": 27,
+      "preguntas": [
+        {
+          "versiculos": "27,1",
+          "enunciado": "¿Hacia dónde embarcaron a Pablo como preso?",
+          "opciones": [
+            "A Egipto",
+            "A España",
+            "A Italia",
+            "A Grecia"
+          ],
+          "correcta": 2,
+          "explicacion": "Iba bajo la guardia del centurión Julio. (Hch 27,1)"
+        },
+        {
+          "versiculos": "27,10-11",
+          "enunciado": "¿Qué pasó con la advertencia de Pablo sobre la navegación?",
+          "opciones": [
+            "Todos se quedaron en puerto",
+            "El centurión creyó más al piloto y al patrón",
+            "La nave volvió a Cesarea",
+            "Lo encerraron en la bodega"
+          ],
+          "correcta": 1,
+          "explicacion": "Pablo veía que era muy peligrosa. (Hch 27,10-11)"
+        },
+        {
+          "versiculos": "27,23-24",
+          "enunciado": "¿Qué le aseguró el ángel a Pablo en la tormenta?",
+          "opciones": [
+            "Que la nave no sufriría daño",
+            "Que comparecería ante César y todos se salvarían",
+            "Que la tormenta duraría un año",
+            "Que quedaría libre esa noche"
+          ],
+          "correcta": 1,
+          "explicacion": "Pablo animó con ello a sus compañeros. (Hch 27,23-24)"
+        },
+        {
+          "versiculos": "27,35",
+          "enunciado": "¿Qué hizo Pablo antes de comer, ante todos?",
+          "opciones": [
+            "Dio gracias a Dios y partió el pan",
+            "Echó suertes",
+            "Arrojó el trigo al mar",
+            "Rasgó sus vestidos"
+          ],
+          "correcta": 0,
+          "explicacion": "Su ejemplo animó a los demás. (Hch 27,35)"
+        },
+        {
+          "versiculos": "27,44",
+          "enunciado": "¿Cómo terminó el naufragio?",
+          "opciones": [
+            "Se salvaron solo los soldados",
+            "Se perdieron todos los presos",
+            "La nave siguió hasta Roma",
+            "Todos llegaron salvos a tierra"
+          ],
+          "correcta": 3,
+          "explicacion": "Unos nadando y otros sobre tablas. (Hch 27,44)"
+        }
+      ]
+    },
+    {
+      "n": 28,
+      "preguntas": [
+        {
+          "versiculos": "28,1",
+          "enunciado": "¿En qué isla se salvaron?",
+          "opciones": [
+            "Creta",
+            "Chipre",
+            "Malta",
+            "Sicilia"
+          ],
+          "correcta": 2,
+          "explicacion": "Sus habitantes los trataron con mucha humanidad. (Hch 28,1)"
+        },
+        {
+          "versiculos": "28,3-5",
+          "enunciado": "¿Qué le pasó a Pablo junto a la hoguera?",
+          "opciones": [
+            "Se quemó gravemente",
+            "Se desmayó de frío",
+            "Una víbora le mordió la mano y no sufrió daño",
+            "Perdió la vista"
+          ],
+          "correcta": 2,
+          "explicacion": "La gente lo vio sacudirla en el fuego. (Hch 28,3-5)"
+        },
+        {
+          "versiculos": "28,8",
+          "enunciado": "¿A quién curó Pablo en aquella isla?",
+          "opciones": [
+            "Al centurión Julio",
+            "Al padre de Publio",
+            "A un marinero",
+            "A la hija del rey"
+          ],
+          "correcta": 1,
+          "explicacion": "Oró e impuso las manos sobre él. (Hch 28,8)"
+        },
+        {
+          "versiculos": "28,23",
+          "enunciado": "¿Con qué hablaba Pablo de Jesús a los judíos de Roma?",
+          "opciones": [
+            "Con la Ley de Moisés y los profetas",
+            "Con las leyes romanas",
+            "Con los poetas griegos",
+            "Con cartas del emperador"
+          ],
+          "correcta": 0,
+          "explicacion": "Desde la mañana hasta la noche. (Hch 28,23)"
+        },
+        {
+          "versiculos": "28,30-31",
+          "enunciado": "¿Cómo termina el libro de los Hechos?",
+          "opciones": [
+            "Pablo vuelve a Jerusalén",
+            "Los Apóstoles se reúnen en Antioquía",
+            "Pedro es coronado rey",
+            "Pablo predica en Roma con toda libertad"
+          ],
+          "correcta": 3,
+          "explicacion": "Estuvo dos años en una casa que había alquilado. (Hch 28,30-31)"
+        }
+      ]
+    }
+  ]
+}

@@ -138,6 +138,89 @@ const GRAFIAS = {
   zelador: "celador",
   zizaña: "cizaña",
   ázymos: "ázimos",
+  achaya: "acaya",
+  amphípolis: "anfípolis",
+  antiocheno: "antioqueno",
+  antiochía: "antioquía",
+  apollo: "apolo",
+  apollonia: "apolonia",
+  aristarcho: "aristarco",
+  athenas: "atenas",
+  athenienses: "atenienses",
+  barjesus: "barjesús",
+  barsabas: "barsabás",
+  beréa: "berea",
+  bithynia: "bitinia",
+  cappadocia: "capadocia",
+  chaldéa: "caldea",
+  chanaan: "canaán",
+  charan: "carán",
+  chio: "quío",
+  chypre: "chipre",
+  corintho: "corinto",
+  cyrenéos: "cireneos",
+  drusilla: "drusila",
+  egypcio: "egipcio",
+  egypcios: "egipcios",
+  elymas: "elimas",
+  ephesinos: "efesinos",
+  ephesios: "efesios",
+  épheso: "éfeso",
+  ethiope: "etíope",
+  ethiopes: "etíopes",
+  eutycho: "eutico",
+  gallión: "galión",
+  jason: "jasón",
+  joppe: "jope",
+  lycaonia: "licaonia",
+  lycaónico: "licaónico",
+  lycia: "licia",
+  lydda: "lida",
+  lydia: "lidia",
+  lybia: "libia",
+  lysias: "lisias",
+  lystra: "listra",
+  madian: "madián",
+  mathías: "matías",
+  mitylene: "mitilene",
+  mnason: "mnasón",
+  moloch: "moloc",
+  mysia: "misia",
+  pamphylia: "panfilia",
+  papho: "pafo",
+  parthos: "partos",
+  pharaon: "faraón",
+  phenice: "fenice",
+  phenicia: "fenicia",
+  philippos: "filipos",
+  phrygia: "frigia",
+  priscilla: "priscila",
+  prochoro: "prócoro",
+  pyrrho: "pirro",
+  python: "pitón",
+  rempham: "renfán",
+  rhegio: "regio",
+  rhodas: "rodas",
+  rhodé: "rode",
+  samothracia: "samotracia",
+  saphira: "safira",
+  sósthenes: "sóstenes",
+  synedrio: "sinedrio",
+  syracusa: "siracusa",
+  tabitha: "tabita",
+  tértullo: "tértulo",
+  thalassa: "talasa",
+  theodas: "teodas",
+  thessalonicenses: "tesalonicenses",
+  thessalónica: "tesalónica",
+  thyatira: "tiatira",
+  timothéo: "timoteo",
+  tróphimo: "trófimo",
+  tychico: "tíquico",
+  tyranno: "tirano",
+  tyrios: "tirios",
+  cenchris: "cencris",
+  agrippa: "agripa",
 };
 
 /** Grupos de personas: hoy van en minúscula. */
@@ -156,7 +239,8 @@ const SIN_TILDE = lista(`
   mostróles partióse preguntóles quedóse repartiólos replicóle replicóles sentóse subióse vióle
   vistióse volvióse díme díles hé orígen crímen ódio sér fé fuí dí ví judáica
   observáreis perdonáreis perseveráreis
-  arrimóse avistóle cercólos contristóse curólos dále décimoquinto déle descubrióse despachóle dióle divulgóse empapóla encontrólos enderezóse entristecióse entráreis envióle envióles enviólos envolvióle estiróla estáte eliséo echaránse fátuo formóse fuéle holgóse hácese indignóse llamóla llamóle llegóse llevóle mezclóla mostróle movióse obligóse oyóse parecióme paróse pasóse pidióle quemarálas recibiólos recostóle rogóle siguióse suscitóse sábios tornaréme turbóse veránse vióse volvióle véte vírgen`);
+  arrimóse avistóle cercólos contristóse curólos dále décimoquinto déle descubrióse despachóle dióle divulgóse empapóla encontrólos enderezóse entristecióse entráreis envióle envióles enviólos envolvióle estiróla estáte eliséo echaránse fátuo formóse fuéle holgóse hácese indignóse llamóla llamóle llegóse llevóle mezclóla mostróle movióse obligóse oyóse parecióme paróse pasóse pidióle quemarálas recibiólos recostóle rogóle siguióse suscitóse sábios tornaréme turbóse veránse vióse volvióle véte vírgen
+  ásia série exámen estátuas desórden mosáica judáico acordóse apoderóse llenóse originóse maravillóse contóles mandólos mandóle`);
 
 /** Tildes que hoy se ponen (palabra de hoy; la antigua es la misma sin esa tilde). */
 const CON_TILDE = lista(`
@@ -167,7 +251,7 @@ const CON_TILDE = lista(`
   crecía creían curaría debía debían decía decían despedía discurrían esparcían expelía había
   habían hacía herían instruía oía oían padecía permitía podía podían ponían proseguía quería
   querría respondían sabía sabían salvaría seguían servían sería solía subía tenía tenían traía
-  traían ungían veía vendían venía venían vivía yacía temía temían reñían podría
+  traían ungían veía vendían venía venían vivía yacía temía temían reñían podría imponían recibían redargüía imponían recibían redargüía
   acordáis andáis caigáis comprendéis conocéis creáis entendéis entenderéis escandalizaréis
   encontraréis estáis habéis hacéis hallaréis habláis lloráis molestáis observáis obraréis
   perdonáis podéis deseáis desatáis discurráis estorbéis sepáis seáis seréis sabéis sazonaréis
@@ -184,7 +268,12 @@ const CON_TILDE = lista(`
   paraíso simeón salmón zabulón magedán caída distraída seguía rompía caían compadecía complacía extendía volvían otorgaría coméis echáis echéis esperáis edificáis
   fabricáis juréis lloréis encontréis despreciéis ayunéis saludáis tentáis tocáis acusáis adornáis asustáis bebáis
   limpiáis necesitáis miréis haréis padeceréis reiréis responderéis comeréis pereceréis juzguéis reflexionáis tratáis traéis vayáis vendréis viviréis volveréis tengáis entendéis
-  aborrecían acongojéis afán afectéis alacrán amón ángel aprobáis arranquéis arregléis atrevía bebéis bebía bebían caerían carecían cerráis coláis comáis compréis común concurría condenéis conoceré conocería creía cubrían darían debíais debías dejaría dejéis deshacían devoráis digáis dirigía discurría dispón entendían entráis entrarían entréis envíe envíes escarnecían estaría evitéis exijáis fortalecía galardón genealogía glotón guía guían guías habléis hacían hayáis huía ignoráis impedían impón insistían intercedían lleváis mesón mostráis ofrecían oídas oiréis oírse oráis orín pagáis paréis paséis pedían permanecía persistían plañían podáis podréis podrían pongáis porfía poseéis poseídas presumían prestáis prohibáis prohibía repetían reprendía reprendían reprobáis resistía respondéis respondía sabíais salía sentéis sigáis significaría solía solían sucedía sucedían sufría sufriréis temáis tendían tragáis traspasáis uséis valéis vedéis vendéis vestía vía volvéis esrón cosán naím`);
+  aborrecían acongojéis afán afectéis alacrán amón ángel aprobáis arranquéis arregléis atrevía bebéis bebía bebían caerían carecían cerráis coláis comáis compréis común concurría condenéis conoceré conocería creía cubrían darían debíais debías dejaría dejéis deshacían devoráis digáis dirigía discurría dispón entendían entráis entrarían entréis envíe envíes escarnecían estaría evitéis exijáis fortalecía galardón genealogía glotón guía guían guías habléis hacían hayáis huía ignoráis impedían impón insistían intercedían lleváis mesón mostráis ofrecían oídas oiréis oírse oráis orín pagáis paréis paséis pedían permanecía persistían plañían podáis podréis podrían pongáis porfía poseéis poseídas presumían prestáis prohibáis prohibía repetían reprendía reprendían reprobáis resistía respondéis respondía sabíais salía sentéis sigáis significaría solía solían sucedía sucedían sufría sufriréis temáis tendían tragáis traspasáis uséis valéis vedéis vendéis vestía vía volvéis esrón cosán naím
+  oísteis serviréis ponía moráis sospecháis repartían subían conocían maravilláis timón poseía resplandecía distribuía metáis expondríais
+  poseerían morarían conocerían maltratáis ardían crujían aguijón imponía traías perseguía confundía serón haría prorumpía oponía benjamín
+  imagináis contradecían rechazáis esparcía convirtáis abstengáis mantenían residían parecía charlatán consumía montón soseguéis procedáis
+  asustéis verían cumplían formáis daría desearía halláis resucitaría rincón patrón reconocían descubrían artimón persuadían hincharía caería
+  acontecía toméis recibía serían vendía acabaréis miraréis oírnos oíd leída roído recién félix saúl mancomún areópago increíble rehúso cástor pólux`);
 
 const quitar = (s) => s.replace(/[áéíóú]/g, (l) => ({ á: "a", é: "e", í: "i", ó: "o", ú: "u" })[l]);
 
@@ -271,6 +360,22 @@ const esqueleto = (s) =>
     .replace(/sichem/g, "siquem")
     .replace(/nn/g, "n")
     .replace(/prorump/g, "prorrump")
+    .replace(/mf/g, "nf")
+    .replace(/renfam/g, "renfan")
+    .replace(/drusilla/g, "drusila")
+    .replace(/prochoro/g, "procoro")
+    .replace(/antiochen/g, "antioquen")
+    .replace(/antiochia/g, "antioquia")
+    .replace(/charan/g, "caran")
+    .replace(/chaldea/g, "caldea")
+    .replace(/chanaan/g, "canaan")
+    .replace(/rh(?=[aeio])/g, "r")
+    .replace(/apollo/g, "apolo")
+    .replace(/priscilla/g, "priscila")
+    .replace(/achaya/g, "acaya")
+    .replace(/tychico/g, "tiquico")
+    .replace(/chio\b/g, "quio")
+    .replace(/tertullo/g, "tertulo")
     .replace(/y/g, "i")
     .replace(/[^\p{L}ñü]/gu, "");
 

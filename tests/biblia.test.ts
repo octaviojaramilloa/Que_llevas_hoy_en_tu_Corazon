@@ -38,6 +38,16 @@ const LIBROS = [
     capitulos: [51, 25, 36, 54, 47, 72, 53, 59, 41, 42, 56, 50, 38, 31, 27, 33, 26, 40, 42, 31, 25],
     versiculos: 879,
   },
+  {
+    slug: "hechos",
+    nombre: "Hechos",
+    abreviatura: "Hch",
+    capitulos: [
+      26, 47, 26, 37, 42, 15, 59, 40, 43, 48, 30, 25, 52, 27, 41, 40, 34, 28, 40, 38, 40, 30, 35,
+      27, 27, 32, 44, 31,
+    ],
+    versiculos: 1004,
+  },
 ];
 
 it("las páginas de lectura son las de los libros completos", () => {
@@ -85,7 +95,8 @@ describe.each(LIBROS)(
       const suyos = base.versiculos
         .flatMap((t) => t.opciones)
         .filter((o) => o.ref.startsWith(`${nombre} `));
-      expect(suyos.length).toBeGreaterThan(0);
+      // De Hechos, «Hablando con Dios» todavía no usa ningún versículo.
+      if (slug !== "hechos") expect(suyos.length).toBeGreaterThan(0);
       for (const o of suyos) {
         const [c = "", rango = ""] = (o.refEdicion ?? o.ref).replace(`${nombre} `, "").split(":");
         const [desde = 0, hasta = desde] = rango.split("-").map(Number);

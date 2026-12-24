@@ -1,0 +1,305 @@
+{
+  "slug": "hechos",
+  "subtitulo": "Historia de la Iglesia · 28 capítulos",
+  "ficha": [
+    {
+      "orden": 0,
+      "titulo": "¿Qué pasó después de que Jesús subió al cielo?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Este libro cuenta cómo nació y creció la Iglesia: los discípulos reciben el Espíritu Santo y anuncian a Jesús desde Jerusalén hasta Roma (Hch 1,8)."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Se llama Hechos de los Apóstoles, aunque habla sobre todo de dos: Pedro al comienzo y Pablo después."
+        }
+      ]
+    },
+    {
+      "orden": 1,
+      "titulo": "¿Quién lo escribió?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "La Tradición lo atribuye a san Lucas, el mismo del tercer Evangelio."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Los dos libros van dedicados a Teófilo (Hch 1,1), y en varios relatos el autor cuenta en primera persona, como compañero de Pablo (Hch 16,10). Muchos especialistas piensan que se escribió hacia los años 80 a 90."
+        }
+      ]
+    },
+    {
+      "orden": 2,
+      "titulo": "Propósito",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Continúa el Evangelio de Lucas y muestra que el Espíritu Santo guía a la Iglesia, y que la buena noticia es para todos, judíos y gentiles."
+        }
+      ]
+    },
+    {
+      "orden": 3,
+      "titulo": "Temas principales",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "El Espíritu Santo",
+            "El anuncio de Jesús resucitado",
+            "La vida de la comunidad",
+            "La oración",
+            "La salvación para todos",
+            "La fe en la persecución"
+          ]
+        }
+      ]
+    },
+    {
+      "orden": 4,
+      "titulo": "Estructura del libro",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "**Cap. 1–7:** la Iglesia en Jerusalén, desde la Ascensión y Pentecostés hasta Esteban."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 8–12:** el anuncio sale a Judea, Samaria y los gentiles."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 13–15:** el primer viaje de Pablo y la reunión de Jerusalén."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 16–20:** los siguientes viajes de Pablo."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 21–28:** Pablo preso, hasta llegar a Roma."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Esta es una división sencilla."
+        }
+      ]
+    },
+    {
+      "orden": 5,
+      "titulo": "Interpretación",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "La Iglesia reconoce en este libro su propio comienzo. La primera comunidad perseveraba en la enseñanza de los Apóstoles, la comunión, la fracción del pan y la oración (Hch 2,42): así sigue viviendo hoy (CCC 1342)."
+        },
+        {
+          "tipo": "nota",
+          "texto": "La reunión de Jerusalén (Hch 15) se mira como modelo de cómo la Iglesia decide reunida, con la ayuda del Espíritu Santo."
+        }
+      ]
+    },
+    {
+      "orden": 6,
+      "titulo": "Versículo clave",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "Hch 1,8"
+          ]
+        },
+        {
+          "tipo": "nota",
+          "texto": "Es como el mapa del libro: con la fuerza del Espíritu, ser testigos desde Jerusalén hasta el fin del mundo."
+        }
+      ]
+    },
+    {
+      "orden": 7,
+      "titulo": "Impacto",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Pentecostés, una de las grandes fiestas del año, se celebra con el relato de este libro (Hch 2,1-11)."
+        },
+        {
+          "tipo": "nota",
+          "texto": "En la misa se lee sobre todo en el tiempo de Pascua."
+        }
+      ]
+    }
+  ],
+  "preguntas_grupo": [
+    "La primera comunidad perseveraba en la enseñanza, la comunión, la fracción del pan y la oración (Hch 2,42). ¿Cuál de las cuatro te cuesta más? ¿Cómo podemos ayudarnos?"
+  ],
+  "breve": {
+    "tipo": "Nuevo Testamento · Historia de la Iglesia",
+    "epoca": "Cuenta los primeros treinta años de la Iglesia, aproximadamente del año 30 al 62. Muchos especialistas piensan que se escribió hacia los años 80 a 90.",
+    "participantes": "Pedro, Juan, Esteban, Felipe, Santiago, Pablo, Bernabé, Cornelio, Silas, Timoteo, Lidia, Priscila y Aquila.",
+    "ensenanzas": [
+      "El Espíritu Santo guía a la Iglesia",
+      "La salvación en Jesús es para todos",
+      "La comunidad vive de la enseñanza, el pan y la oración"
+    ]
+  },
+  "conexiones": [
+    {
+      "orden": 1,
+      "desde": "Hch 2,1-4",
+      "hasta": "Lc 24,49",
+      "tipo": "lo_cumple",
+      "nota": "Antes de subir al cielo, Jesús promete enviar lo que el Padre había prometido. En Pentecostés los discípulos reciben el Espíritu Santo.",
+      "es_lectura_de_tradicion": true
+    },
+    {
+      "orden": 2,
+      "desde": "Hch 3,22",
+      "hasta": "Dt 18,15",
+      "tipo": "lo_cumple",
+      "nota": "Pedro recuerda el profeta que Moisés anunció y lo aplica a Jesús.",
+      "es_lectura_de_tradicion": true
+    },
+    {
+      "orden": 3,
+      "desde": "Hch 7,58-59",
+      "hasta": "Lc 23,46",
+      "tipo": "dice_lo_mismo",
+      "nota": "Esteban muere como su Señor: entrega su espíritu y pide perdón para quienes lo matan.",
+      "es_lectura_de_tradicion": true
+    },
+    {
+      "orden": 4,
+      "desde": "Hch 9,4-5",
+      "hasta": "Mt 25,40",
+      "tipo": "dice_lo_mismo",
+      "nota": "Saulo persigue a los discípulos, y Jesús le dice que lo persigue a Él. Lo que se hace a los suyos, se le hace a Jesús.",
+      "es_lectura_de_tradicion": true
+    },
+    {
+      "orden": 5,
+      "desde": "Hch 1,8",
+      "hasta": "Mt 28,19",
+      "tipo": "lo_completa",
+      "nota": "Jesús envía a los suyos a todas las naciones. Hechos cuenta cómo ese envío empieza a cumplirse.",
+      "es_lectura_de_tradicion": false
+    }
+  ],
+  "camino": [
+    {
+      "orden": 1,
+      "titulo": "Testigos de Jesús",
+      "referencias": [
+        "Hch 1,1-11"
+      ],
+      "idea": "Antes de subir al cielo, Jesús promete el Espíritu Santo y hace de los suyos sus testigos en todo el mundo.",
+      "pregunta": "¿Ante quién puedes dar testimonio de tu fe?",
+      "oracion": "Señor Jesús, haz de mí un testigo tuyo."
+    },
+    {
+      "orden": 2,
+      "titulo": "Llega el Espíritu Santo",
+      "referencias": [
+        "Hch 2,1-13",
+        "Hch 2,37-41"
+      ],
+      "idea": "En Pentecostés el Espíritu Santo llena a los discípulos. Pedro anuncia a Jesús y muchos se bautizan.",
+      "pregunta": "¿En qué necesitas hoy la fuerza del Espíritu Santo?",
+      "oracion": "Ven, Espíritu Santo, llena mi corazón."
+    },
+    {
+      "orden": 3,
+      "titulo": "La primera comunidad",
+      "referencias": [
+        "Hch 2,42-47"
+      ],
+      "idea": "Los creyentes escuchan a los Apóstoles, parten el pan, oran y comparten lo que tienen.",
+      "pregunta": "¿Qué puedes compartir con tu comunidad?",
+      "oracion": "Señor, enséñanos a vivir unidos."
+    },
+    {
+      "orden": 4,
+      "titulo": "En el camino de Damasco",
+      "referencias": [
+        "Hch 9,1-19"
+      ],
+      "idea": "Saulo persigue a la Iglesia y Jesús le sale al encuentro. El perseguidor se convierte en apóstol.",
+      "pregunta": "¿Qué quiere Jesús cambiar en tu vida?",
+      "oracion": "Señor, ¿qué quieres que haga?"
+    },
+    {
+      "orden": 5,
+      "titulo": "La buena noticia es para todos",
+      "referencias": [
+        "Hch 10,34-48"
+      ],
+      "idea": "En casa de Cornelio, Pedro comprende que Dios no hace distinción de personas, y el Espíritu Santo desciende también sobre los gentiles.",
+      "pregunta": "¿A quién te cuesta acoger?",
+      "oracion": "Señor, abre mi corazón a todos."
+    }
+  ],
+  "quiz": [
+    {
+      "orden": 1,
+      "enunciado": "Según la Tradición, ¿quién escribió los Hechos de los Apóstoles?",
+      "opciones": [
+        "San Pedro",
+        "San Lucas",
+        "San Pablo",
+        "San Bernabé"
+      ],
+      "correcta": 1,
+      "explicacion": "La Tradición lo atribuye a Lucas, el autor del tercer Evangelio."
+    },
+    {
+      "orden": 2,
+      "enunciado": "¿Qué fiesta recuerda la venida del Espíritu Santo?",
+      "opciones": [
+        "La Pascua",
+        "La Ascensión",
+        "La Epifanía",
+        "Pentecostés"
+      ],
+      "correcta": 3,
+      "explicacion": "El Espíritu Santo llenó a los discípulos el día de Pentecostés (Hch 2,1-4)."
+    },
+    {
+      "orden": 3,
+      "enunciado": "¿Quién es el primer mártir que presenta el libro?",
+      "opciones": [
+        "Esteban",
+        "Santiago",
+        "Bernabé",
+        "Timoteo"
+      ],
+      "correcta": 0,
+      "explicacion": "Esteban muere apedreado, pidiendo perdón para quienes lo matan (Hch 7,58-59)."
+    },
+    {
+      "orden": 4,
+      "enunciado": "¿Qué le pasó a Saulo en el camino de Damasco?",
+      "opciones": [
+        "Fue arrestado por los romanos",
+        "Naufragó",
+        "Jesús le salió al encuentro",
+        "Conoció a Cornelio"
+      ],
+      "correcta": 2,
+      "explicacion": "Oyó la voz de Jesús y su vida cambió (Hch 9,1-19)."
+    },
+    {
+      "orden": 5,
+      "enunciado": "¿En qué ciudad termina el libro, con Pablo predicando?",
+      "opciones": [
+        "Jerusalén",
+        "Roma",
+        "Antioquía",
+        "Atenas"
+      ],
+      "correcta": 1,
+      "explicacion": "Pablo pasa dos años en Roma anunciando el reino de Dios (Hch 28,30-31)."
+    }
+  ]
+}
