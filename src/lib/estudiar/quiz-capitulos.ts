@@ -5,6 +5,7 @@ import juan from "../../../data/estudiar/quiz-capitulos/juan.json";
 import lucas from "../../../data/estudiar/quiz-capitulos/lucas.json";
 import marcos from "../../../data/estudiar/quiz-capitulos/marcos.json";
 import corintios1 from "../../../data/estudiar/quiz-capitulos/1-corintios.json";
+import corintios2 from "../../../data/estudiar/quiz-capitulos/2-corintios.json";
 import mateo from "../../../data/estudiar/quiz-capitulos/mateo.json";
 import romanos from "../../../data/estudiar/quiz-capitulos/romanos.json";
 
@@ -36,7 +37,7 @@ const quizSchema = z.object({
 });
 
 const QUICES = new Map(
-  [mateo, marcos, lucas, juan, hechos, romanos, corintios1].map((q) => [
+  [mateo, marcos, lucas, juan, hechos, romanos, corintios1, corintios2].map((q) => [
     q.slug,
     quizSchema.parse(q),
   ]),

@@ -1,0 +1,303 @@
+{
+  "slug": "2-corintios",
+  "subtitulo": "Carta de san Pablo · 13 capítulos",
+  "ficha": [
+    {
+      "orden": 0,
+      "titulo": "¿De dónde sacar fuerzas cuando uno es débil?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "San Pablo estaba herido por las críticas y había sufrido mucho. En esta carta abre su corazón y enseña que el poder de Dios brilla en nuestra flaqueza (2 Co 12,9)."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Es una de sus cartas más personales."
+        }
+      ]
+    },
+    {
+      "orden": 1,
+      "titulo": "¿Quién la escribió?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "San Pablo, apóstol de Jesucristo, junto con Timoteo (2 Co 1,1)."
+        },
+        {
+          "tipo": "nota",
+          "texto": "La escribió desde Macedonia, hacia el año 57, y la llevaron Tito y otros hermanos (2 Co 8,16-19)."
+        }
+      ]
+    },
+    {
+      "orden": 2,
+      "titulo": "Propósito",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Reconciliarse con la comunidad, animar la colecta para los pobres de Jerusalén y defender su servicio de apóstol frente a quienes lo desacreditaban."
+        }
+      ]
+    },
+    {
+      "orden": 3,
+      "titulo": "Temas principales",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "El consuelo de Dios",
+            "El ministerio de apóstol",
+            "La reconciliación",
+            "La generosidad",
+            "La fuerza en la debilidad"
+          ]
+        }
+      ]
+    },
+    {
+      "orden": 4,
+      "titulo": "Estructura de la carta",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "**Cap. 1–2:** el consuelo, los planes de viaje y el perdón."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 3–5:** el servicio de la nueva alianza y la reconciliación."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 6–7:** exhortaciones y alegría por la llegada de Tito."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 8–9:** la colecta para los pobres."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 10–13:** Pablo defiende su apostolado y se despide."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Esta es una división sencilla."
+        }
+      ]
+    },
+    {
+      "orden": 5,
+      "titulo": "Interpretación",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "La Iglesia ve en 2 Co 5,18-20 el ministerio de la reconciliación, que hoy se vive de modo especial en el sacramento de la Penitencia (CCC 1442)."
+        },
+        {
+          "tipo": "nota",
+          "texto": "También repite la palabra del Señor “Bástate mi gracia” al hablar de la enfermedad y la unción (2 Co 12,9; CCC 1508)."
+        }
+      ]
+    },
+    {
+      "orden": 6,
+      "titulo": "Versículo clave",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "2 Co 12,9"
+          ]
+        },
+        {
+          "tipo": "nota",
+          "texto": "Bástate mi gracia: el poder de Dios brilla por medio de la flaqueza."
+        }
+      ]
+    },
+    {
+      "orden": 7,
+      "titulo": "Impacto",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Su bendición final, que nombra al Señor Jesucristo, a Dios Padre y al Espíritu Santo (2 Co 13,13), es uno de los saludos con que comienza la misa."
+        },
+        {
+          "tipo": "nota",
+          "texto": "“Dios ama al que da con alegría” (2 Co 9,7) es una frase muy recordada."
+        }
+      ]
+    }
+  ],
+  "preguntas_grupo": [
+    "Pablo dice que Dios nos consuela para que podamos consolar (2 Co 1,4). ¿Quién necesita consuelo en nuestra comunidad y cómo podemos acercarnos esta semana?"
+  ],
+  "breve": {
+    "tipo": "Nuevo Testamento · Carta de san Pablo",
+    "epoca": "Escrita hacia el año 57, desde Macedonia, durante el tercer viaje de Pablo.",
+    "participantes": "Pablo, Timoteo, Tito, Silvano y los cristianos de Corinto.",
+    "ensenanzas": [
+      "Dios consuela para que sepamos consolar",
+      "En Cristo somos criaturas nuevas y reconciliadas",
+      "La gracia de Dios basta en la debilidad"
+    ]
+  },
+  "conexiones": [
+    {
+      "orden": 1,
+      "desde": "2 Co 1,3-4",
+      "hasta": "Mt 5,4",
+      "tipo": "dice_lo_mismo",
+      "nota": "Jesús llama bienaventurados a los que lloran porque serán consolados. Pablo cuenta que Dios lo consuela para que consuele a otros.",
+      "es_lectura_de_tradicion": false
+    },
+    {
+      "orden": 2,
+      "desde": "2 Co 8,9",
+      "hasta": "Lc 2,7",
+      "tipo": "lo_completa",
+      "nota": "Lucas cuenta que Jesús nació pobre y fue puesto en un pesebre. Pablo explica que se hizo pobre por nosotros.",
+      "es_lectura_de_tradicion": false
+    },
+    {
+      "orden": 3,
+      "desde": "2 Co 9,6-7",
+      "hasta": "Lc 6,38",
+      "tipo": "dice_lo_mismo",
+      "nota": "Jesús enseña que Dios da con medida generosa a quien da. Pablo dice que quien siembra con largueza, así cosecha.",
+      "es_lectura_de_tradicion": false
+    },
+    {
+      "orden": 4,
+      "desde": "2 Co 12,9",
+      "hasta": "Lc 1,37-38",
+      "tipo": "lo_completa",
+      "nota": "María confía en que para Dios nada es imposible. Pablo aprende que el poder de Dios obra en su debilidad.",
+      "es_lectura_de_tradicion": false
+    },
+    {
+      "orden": 5,
+      "desde": "2 Co 13,13",
+      "hasta": "Mt 28,19",
+      "tipo": "dice_lo_mismo",
+      "nota": "Jesús manda bautizar en el nombre del Padre, del Hijo y del Espíritu Santo. Pablo bendice nombrando a los tres.",
+      "es_lectura_de_tradicion": false
+    }
+  ],
+  "camino": [
+    {
+      "orden": 1,
+      "titulo": "El Dios de todo consuelo",
+      "referencias": [
+        "2 Co 1,3-11"
+      ],
+      "idea": "Dios nos consuela en la prueba para que sepamos consolar a otros.",
+      "pregunta": "¿A quién puedes acompañar hoy con el consuelo que has recibido?",
+      "oracion": "Padre de las misericordias, consuélame y hazme consuelo para otros."
+    },
+    {
+      "orden": 2,
+      "titulo": "Un tesoro en vasos de barro",
+      "referencias": [
+        "2 Co 4,7-18"
+      ],
+      "idea": "Somos frágiles, y así se ve que la fuerza es de Dios.",
+      "pregunta": "¿En qué te sientes frágil y necesitas confiar en Dios?",
+      "oracion": "Señor, sostén mi fragilidad y renuévame cada día."
+    },
+    {
+      "orden": 3,
+      "titulo": "Déjense reconciliar",
+      "referencias": [
+        "2 Co 5,14-21"
+      ],
+      "idea": "Cristo murió por todos para hacernos nuevos y reconciliarnos con Dios.",
+      "pregunta": "¿Con Dios o con quién necesitas reconciliarte?",
+      "oracion": "Señor Jesús, dame la valentía de pedir perdón y de perdonar."
+    },
+    {
+      "orden": 4,
+      "titulo": "Dar con alegría",
+      "referencias": [
+        "2 Co 9,6-15"
+      ],
+      "idea": "La generosidad nace de un corazón agradecido, sin tristeza ni obligación.",
+      "pregunta": "¿Qué puedes compartir esta semana con alegría?",
+      "oracion": "Señor, hazme generoso como tú lo eres conmigo."
+    },
+    {
+      "orden": 5,
+      "titulo": "Bástate mi gracia",
+      "referencias": [
+        "2 Co 12,1-10"
+      ],
+      "idea": "Pablo pidió ser librado de su aguijón, y el Señor le respondió con su gracia.",
+      "pregunta": "¿Qué dificultad puedes poner hoy en manos de Dios?",
+      "oracion": "Señor, que tu gracia me baste y tu poder habite en mí."
+    }
+  ],
+  "quiz": [
+    {
+      "orden": 1,
+      "enunciado": "¿Quién acompaña a Pablo al escribir la carta?",
+      "opciones": [
+        "Timoteo",
+        "Pedro",
+        "Bernabé",
+        "Marcos"
+      ],
+      "correcta": 0,
+      "explicacion": "Aparece en el saludo (2 Co 1,1)."
+    },
+    {
+      "orden": 2,
+      "enunciado": "¿En qué vasos dice Pablo que llevamos el tesoro?",
+      "opciones": [
+        "De oro",
+        "De plata",
+        "De barro",
+        "De cristal"
+      ],
+      "correcta": 2,
+      "explicacion": "Así se ve que el poder es de Dios (2 Co 4,7)."
+    },
+    {
+      "orden": 3,
+      "enunciado": "¿Qué pide Pablo como embajador de Cristo?",
+      "opciones": [
+        "Que le paguen",
+        "Que se reconcilien con Dios",
+        "Que dejen Corinto",
+        "Que nombren un rey"
+      ],
+      "correcta": 1,
+      "explicacion": "Es el ministerio de la reconciliación (2 Co 5,20)."
+    },
+    {
+      "orden": 4,
+      "enunciado": "¿A quién ama Dios, según el capítulo 9?",
+      "opciones": [
+        "Al que da por fuerza",
+        "Al que da para lucirse",
+        "Al que no da",
+        "Al que da con alegría"
+      ],
+      "correcta": 3,
+      "explicacion": "Cada cual dé como lo ha resuelto en su corazón (2 Co 9,7)."
+    },
+    {
+      "orden": 5,
+      "enunciado": "¿Qué le respondió el Señor a Pablo sobre su aguijón?",
+      "opciones": [
+        "Bástate mi gracia",
+        "Te lo quito ya",
+        "No me pidas nada",
+        "Espera cien años"
+      ],
+      "correcta": 0,
+      "explicacion": "El poder de Dios brilla en la flaqueza (2 Co 12,9)."
+    }
+  ]
+}

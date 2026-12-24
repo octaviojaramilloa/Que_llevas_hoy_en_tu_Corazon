@@ -3,6 +3,7 @@ import { z } from "zod";
 import hechos from "../../../data/estudiar/biblia/hechos.json";
 import romanos from "../../../data/estudiar/biblia/romanos.json";
 import corintios1 from "../../../data/estudiar/biblia/1-corintios.json";
+import corintios2 from "../../../data/estudiar/biblia/2-corintios.json";
 import juan from "../../../data/estudiar/biblia/juan.json";
 import lucas from "../../../data/estudiar/biblia/lucas.json";
 import marcos from "../../../data/estudiar/biblia/marcos.json";
@@ -30,7 +31,7 @@ const libroSchema = z.object({
 });
 
 const LIBROS = new Map(
-  [mateo, marcos, lucas, juan, hechos, romanos, corintios1].map((l) => [
+  [mateo, marcos, lucas, juan, hechos, romanos, corintios1, corintios2].map((l) => [
     l.slug,
     libroSchema.parse(l),
   ]),
@@ -61,6 +62,7 @@ const SLUG_POR_ABREVIATURA: Record<string, string> = {
   Hch: "hechos",
   Rom: "romanos",
   "1 Co": "1-corintios",
+  "2 Co": "2-corintios",
 };
 
 /** El texto de una cita corta ("Mc 12,29-30") de un libro completo, sin las marcas de cursiva. */

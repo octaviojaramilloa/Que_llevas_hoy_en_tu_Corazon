@@ -1,0 +1,851 @@
+{
+  "slug": "2-corintios",
+  "estado": "borrador_ia",
+  "capitulos": [
+    {
+      "n": 1,
+      "preguntas": [
+        {
+          "versiculos": "1,1",
+          "enunciado": "¿Quién acompaña a Pablo en el saludo de la carta?",
+          "opciones": [
+            "Timoteo",
+            "Lucas",
+            "Bernabé",
+            "Silas"
+          ],
+          "correcta": 0,
+          "explicacion": "Lo llama su hermano. (2 Co 1,1)"
+        },
+        {
+          "versiculos": "1,3",
+          "enunciado": "¿Cómo llama Pablo a Dios al bendecirlo?",
+          "opciones": [
+            "Juez severo y lejano",
+            "Señor de los ejércitos de Roma",
+            "Dios de los sabios del mundo",
+            "Padre de las misericordias y Dios de toda consolación"
+          ],
+          "correcta": 3,
+          "explicacion": "Así comienza la acción de gracias. (2 Co 1,3)"
+        },
+        {
+          "versiculos": "1,4",
+          "enunciado": "¿Para qué nos consuela Dios en las tribulaciones?",
+          "opciones": [
+            "Para que olvidemos a los demás",
+            "Para que nunca volvamos a sufrir",
+            "Para que también nosotros podamos consolar a otros",
+            "Para que nos admiren"
+          ],
+          "correcta": 2,
+          "explicacion": "El consuelo recibido se comparte. (2 Co 1,4)"
+        },
+        {
+          "versiculos": "1,9",
+          "enunciado": "¿En quién aprendió Pablo a poner su confianza?",
+          "opciones": [
+            "En sí mismo",
+            "En Dios, que resucita a los muertos",
+            "En las autoridades de Asia",
+            "En sus riquezas"
+          ],
+          "correcta": 1,
+          "explicacion": "Lo aprendió en medio de un gran peligro. (2 Co 1,9)"
+        },
+        {
+          "versiculos": "1,22",
+          "enunciado": "¿Qué nos da Dios en el corazón como arras de lo prometido?",
+          "opciones": [
+            "Una tabla de piedra",
+            "El Espíritu Santo",
+            "Una corona de oro",
+            "Una carta escrita"
+          ],
+          "correcta": 1,
+          "explicacion": "Él nos ha marcado con su sello. (2 Co 1,22)"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "preguntas": [
+        {
+          "versiculos": "2,4",
+          "enunciado": "¿Cómo dice Pablo que les había escrito?",
+          "opciones": [
+            "Afligido y derramando muchas lágrimas",
+            "Alegre y sin preocupaciones",
+            "Con enojo y sin amor",
+            "De prisa y sin pensarlo"
+          ],
+          "correcta": 0,
+          "explicacion": "No quería entristecerlos, sino mostrarles su amor. (2 Co 2,4)"
+        },
+        {
+          "versiculos": "2,7",
+          "enunciado": "¿Qué pide Pablo para el que causó la tristeza?",
+          "opciones": [
+            "Que lo expulsen para siempre",
+            "Que lo lleven ante los jueces",
+            "Que no le hablen nunca más",
+            "Que lo perdonen y lo consuelen"
+          ],
+          "correcta": 3,
+          "explicacion": "Para que la demasiada tristeza no lo desespere. (2 Co 2,7)"
+        },
+        {
+          "versiculos": "2,13",
+          "enunciado": "¿A quién esperaba encontrar Pablo en Troade?",
+          "opciones": [
+            "A Pedro",
+            "A Apolo",
+            "A Tito",
+            "A Marcos"
+          ],
+          "correcta": 2,
+          "explicacion": "Al no hallarlo, partió para Macedonia. (2 Co 2,13)"
+        },
+        {
+          "versiculos": "2,14",
+          "enunciado": "¿Qué hace Dios siempre con nosotros en Cristo?",
+          "opciones": [
+            "Nos deja solos",
+            "Nos quita la palabra",
+            "Nos hace triunfar",
+            "Nos hace ricos"
+          ],
+          "correcta": 2,
+          "explicacion": "Y esparce por medio de ellos el conocimiento de su nombre. (2 Co 2,14)"
+        },
+        {
+          "versiculos": "2,15",
+          "enunciado": "¿Qué dice Pablo que son los apóstoles delante de Dios?",
+          "opciones": [
+            "La luz del templo",
+            "El buen olor de Cristo",
+            "Los dueños de la Ley",
+            "Los jueces del mundo"
+          ],
+          "correcta": 1,
+          "explicacion": "Lo son para los que se salvan y para los que se pierden. (2 Co 2,15)"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "preguntas": [
+        {
+          "versiculos": "3,2",
+          "enunciado": "¿Cuál es la carta de recomendación de Pablo?",
+          "opciones": [
+            "Los mismos fieles de Corinto",
+            "Un rollo sellado en Jerusalén",
+            "Una orden del emperador",
+            "Una tabla de piedra"
+          ],
+          "correcta": 0,
+          "explicacion": "Está escrita en sus corazones. (2 Co 3,2)"
+        },
+        {
+          "versiculos": "3,3",
+          "enunciado": "¿Con qué está escrita esa carta de Cristo?",
+          "opciones": [
+            "Con tinta negra",
+            "Con letras de oro",
+            "Con fuego",
+            "Con el Espíritu de Dios vivo"
+          ],
+          "correcta": 3,
+          "explicacion": "No en tablas de piedra, sino en corazones. (2 Co 3,3)"
+        },
+        {
+          "versiculos": "3,5",
+          "enunciado": "¿De dónde viene la capacidad de los ministros?",
+          "opciones": [
+            "De su propia inteligencia",
+            "De los maestros griegos",
+            "De su familia",
+            "De Dios"
+          ],
+          "correcta": 3,
+          "explicacion": "Ni un buen pensamiento viene solo de nosotros. (2 Co 3,5)"
+        },
+        {
+          "versiculos": "3,6",
+          "enunciado": "¿Qué dice Pablo de la letra y del espíritu?",
+          "opciones": [
+            "La letra da vida y el espíritu la quita",
+            "Son exactamente lo mismo",
+            "La letra sola mata, mas el espíritu vivifica",
+            "Ninguno sirve para nada"
+          ],
+          "correcta": 2,
+          "explicacion": "Son ministros del Nuevo Testamento. (2 Co 3,6)"
+        },
+        {
+          "versiculos": "3,17",
+          "enunciado": "¿Qué hay donde está el Espíritu del Señor?",
+          "opciones": [
+            "Temor de esclavos",
+            "Libertad",
+            "Un velo",
+            "Silencio"
+          ],
+          "correcta": 1,
+          "explicacion": "Porque el Señor es Espíritu. (2 Co 3,17)"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "preguntas": [
+        {
+          "versiculos": "4,5",
+          "enunciado": "¿A quién predican los apóstoles?",
+          "opciones": [
+            "A Jesucristo, Señor nuestro",
+            "A sí mismos",
+            "A los sabios",
+            "A los reyes"
+          ],
+          "correcta": 0,
+          "explicacion": "Ellos se hacen siervos de los fieles por amor de Jesús. (2 Co 4,5)"
+        },
+        {
+          "versiculos": "4,7",
+          "enunciado": "¿Dónde llevamos este tesoro?",
+          "opciones": [
+            "En vasos de barro",
+            "En cofres de oro",
+            "En el templo de piedra",
+            "En libros sellados"
+          ],
+          "correcta": 0,
+          "explicacion": "Así se ve que el poder es de Dios. (2 Co 4,7)"
+        },
+        {
+          "versiculos": "4,9",
+          "enunciado": "¿Qué dice Pablo de los que son perseguidos?",
+          "opciones": [
+            "Que quedan perdidos del todo",
+            "Que deben vengarse",
+            "Que han fracasado",
+            "Que no son abandonados"
+          ],
+          "correcta": 3,
+          "explicacion": "Abatidos, pero no enteramente perdidos. (2 Co 4,9)"
+        },
+        {
+          "versiculos": "4,16",
+          "enunciado": "¿Qué le pasa al hombre interior mientras el exterior se desmorona?",
+          "opciones": [
+            "Se va apagando",
+            "No cambia nunca",
+            "Se va renovando de día en día",
+            "Se olvida de Dios"
+          ],
+          "correcta": 2,
+          "explicacion": "Por eso no desmayan. (2 Co 4,16)"
+        },
+        {
+          "versiculos": "4,18",
+          "enunciado": "¿En qué cosas pone Pablo la mira?",
+          "opciones": [
+            "En las visibles, que pasan",
+            "En las invisibles, que son eternas",
+            "En el dinero",
+            "En la fama"
+          ],
+          "correcta": 1,
+          "explicacion": "Lo que se ve es transitorio. (2 Co 4,18)"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "preguntas": [
+        {
+          "versiculos": "5,1",
+          "enunciado": "¿Qué nos dará Dios si se destruye la casa terrestre del cuerpo?",
+          "opciones": [
+            "Un palacio en la tierra",
+            "Una casa eterna en el cielo",
+            "Nada más",
+            "Una tienda de campaña"
+          ],
+          "correcta": 1,
+          "explicacion": "No está hecha por mano de hombre. (2 Co 5,1)"
+        },
+        {
+          "versiculos": "5,7",
+          "enunciado": "¿Cómo caminamos mientras no vemos claramente al Señor?",
+          "opciones": [
+            "Por la fe",
+            "Por la vista",
+            "Por la fuerza",
+            "Por los sueños"
+          ],
+          "correcta": 0,
+          "explicacion": "Así caminamos hacia Él. (2 Co 5,7)"
+        },
+        {
+          "versiculos": "5,10",
+          "enunciado": "¿Ante qué tribunal hemos de comparecer todos?",
+          "opciones": [
+            "El tribunal de Roma",
+            "El de los ancianos",
+            "El de los filósofos",
+            "El tribunal de Cristo"
+          ],
+          "correcta": 3,
+          "explicacion": "Cada uno recibirá según sus obras. (2 Co 5,10)"
+        },
+        {
+          "versiculos": "5,17",
+          "enunciado": "¿Qué es el que está en Jesucristo?",
+          "opciones": [
+            "El mismo de antes",
+            "Un extraño para todos",
+            "Una criatura nueva",
+            "Un juez de los demás"
+          ],
+          "correcta": 2,
+          "explicacion": "Lo viejo se acabó. (2 Co 5,17)"
+        },
+        {
+          "versiculos": "5,20",
+          "enunciado": "¿Qué pide Pablo en nombre de Cristo, como embajador suyo?",
+          "opciones": [
+            "Que le paguen un sueldo",
+            "Que dejen la ciudad",
+            "Que se reconcilien con Dios",
+            "Que elijan un jefe"
+          ],
+          "correcta": 2,
+          "explicacion": "Dios mismo exhorta por su boca. (2 Co 5,20)"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "preguntas": [
+        {
+          "versiculos": "6,2",
+          "enunciado": "¿Cuándo es el tiempo favorable, según Pablo?",
+          "opciones": [
+            "Dentro de mil años",
+            "Ahora",
+            "Ya pasó para siempre",
+            "Solo en la vejez"
+          ],
+          "correcta": 1,
+          "explicacion": "Ahora es el día de la salvación. (2 Co 6,2)"
+        },
+        {
+          "versiculos": "6,4",
+          "enunciado": "¿Cómo deben portarse los ministros de Dios?",
+          "opciones": [
+            "Con mucha paciencia en las tribulaciones",
+            "Buscando comodidades",
+            "Imponiéndose por la fuerza",
+            "Evitando todo trabajo"
+          ],
+          "correcta": 0,
+          "explicacion": "Para que el ministerio no sea criticado. (2 Co 6,4)"
+        },
+        {
+          "versiculos": "6,10",
+          "enunciado": "¿Qué dice Pablo de sí mismo, aunque nada tiene?",
+          "opciones": [
+            "Que está desesperado",
+            "Que no puede dar nada",
+            "Que envidia a los ricos",
+            "Que todo lo posee"
+          ],
+          "correcta": 3,
+          "explicacion": "Siendo pobres, enriquecen a muchos. (2 Co 6,10)"
+        },
+        {
+          "versiculos": "6,14",
+          "enunciado": "¿Qué advierte Pablo sobre los infieles?",
+          "opciones": [
+            "Que les imiten en todo",
+            "Que les pidan consejo sobre la fe",
+            "Que les entreguen el templo",
+            "Que no se unzan en yugo con ellos"
+          ],
+          "correcta": 3,
+          "explicacion": "No hay compañía entre la luz y las tinieblas. (2 Co 6,14)"
+        },
+        {
+          "versiculos": "6,16",
+          "enunciado": "¿Qué dice Pablo que somos nosotros?",
+          "opciones": [
+            "Una fortaleza militar",
+            "Un mercado",
+            "Templo de Dios vivo",
+            "Una escuela de oradores"
+          ],
+          "correcta": 2,
+          "explicacion": "Dios prometió habitar en su pueblo. (2 Co 6,16)"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "preguntas": [
+        {
+          "versiculos": "7,1",
+          "enunciado": "¿De qué pide Pablo que nos purifiquemos?",
+          "opciones": [
+            "Solo del polvo del camino",
+            "De cuanto mancha la carne y el espíritu",
+            "De toda alegría",
+            "De la amistad"
+          ],
+          "correcta": 1,
+          "explicacion": "Así se perfecciona la santificación con el temor de Dios. (2 Co 7,1)"
+        },
+        {
+          "versiculos": "7,4",
+          "enunciado": "¿Cómo se siente Pablo en medio de sus tribulaciones?",
+          "opciones": [
+            "Inundado de consuelo y rebosando de gozo",
+            "Sin ninguna esperanza",
+            "Indiferente",
+            "Arrepentido de predicar"
+          ],
+          "correcta": 0,
+          "explicacion": "Tiene mucha confianza en ellos. (2 Co 7,4)"
+        },
+        {
+          "versiculos": "7,6",
+          "enunciado": "¿Con la venida de quién consoló Dios a Pablo?",
+          "opciones": [
+            "De Tito",
+            "De Santiago",
+            "De Juan",
+            "De Aquila"
+          ],
+          "correcta": 0,
+          "explicacion": "Dios consuela a los humildes. (2 Co 7,6)"
+        },
+        {
+          "versiculos": "7,10",
+          "enunciado": "¿Qué produce la tristeza que es según Dios?",
+          "opciones": [
+            "La muerte",
+            "El olvido",
+            "El orgullo",
+            "Una penitencia constante para la salud"
+          ],
+          "correcta": 3,
+          "explicacion": "En cambio, la tristeza del siglo causa la muerte. (2 Co 7,10)"
+        },
+        {
+          "versiculos": "7,9",
+          "enunciado": "¿Por qué se alegra Pablo?",
+          "opciones": [
+            "Porque sufrieron sin motivo",
+            "Porque lo alabaron",
+            "Porque su tristeza los llevó a la penitencia",
+            "Porque se separaron"
+          ],
+          "correcta": 2,
+          "explicacion": "No se alegra de la tristeza en sí. (2 Co 7,9)"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "preguntas": [
+        {
+          "versiculos": "8,1",
+          "enunciado": "¿De qué Iglesias pone Pablo el ejemplo?",
+          "opciones": [
+            "De las de Egipto",
+            "De las de Macedonia",
+            "De las de España",
+            "De la de Roma solamente"
+          ],
+          "correcta": 1,
+          "explicacion": "En medio de su pobreza fueron generosas. (2 Co 8,1)"
+        },
+        {
+          "versiculos": "8,5",
+          "enunciado": "¿A quién se entregaron primero los de Macedonia?",
+          "opciones": [
+            "Al emperador",
+            "Al Señor",
+            "A sí mismos",
+            "A los ricos"
+          ],
+          "correcta": 1,
+          "explicacion": "Y después a los apóstoles, por voluntad de Dios. (2 Co 8,5)"
+        },
+        {
+          "versiculos": "8,9",
+          "enunciado": "¿Qué hizo Jesucristo, siendo rico?",
+          "opciones": [
+            "Se hizo pobre por nosotros",
+            "Guardó sus riquezas",
+            "Buscó un trono terreno",
+            "Pidió tributos"
+          ],
+          "correcta": 0,
+          "explicacion": "Para que fuéramos ricos por su pobreza. (2 Co 8,9)"
+        },
+        {
+          "versiculos": "8,12",
+          "enunciado": "¿Qué acepta Dios cuando hay voluntad de dar?",
+          "opciones": [
+            "Solo las grandes sumas",
+            "Nada que venga de un pobre",
+            "Únicamente oro",
+            "Lo que uno puede, no lo que no puede"
+          ],
+          "correcta": 3,
+          "explicacion": "Importa la voluntad. (2 Co 8,12)"
+        },
+        {
+          "versiculos": "8,21",
+          "enunciado": "¿Delante de quién procura Pablo portarse bien al administrar la colecta?",
+          "opciones": [
+            "Solo de sí mismo",
+            "De nadie",
+            "De Dios y también de los hombres",
+            "Solo de los ricos"
+          ],
+          "correcta": 2,
+          "explicacion": "Quiere que nadie pueda criticarlo. (2 Co 8,21)"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "preguntas": [
+        {
+          "versiculos": "9,1",
+          "enunciado": "¿Para quiénes es la colecta de la que habla Pablo?",
+          "opciones": [
+            "Para los soldados de Roma",
+            "Para el propio Pablo",
+            "Para los santos de Jerusalén",
+            "Para los jueces de Corinto"
+          ],
+          "correcta": 2,
+          "explicacion": "Es una ayuda a los hermanos. (2 Co 9,1)"
+        },
+        {
+          "versiculos": "9,6",
+          "enunciado": "¿Qué le pasa a quien siembra escasamente?",
+          "opciones": [
+            "Cosecha el doble",
+            "Cosecha escasamente",
+            "No cambia nada",
+            "Cosecha sin trabajar"
+          ],
+          "correcta": 1,
+          "explicacion": "Quien siembra a manos llenas, así cosecha. (2 Co 9,6)"
+        },
+        {
+          "versiculos": "9,7",
+          "enunciado": "¿A quién ama Dios, según Pablo?",
+          "opciones": [
+            "Al que da con alegría",
+            "Al que da por fuerza",
+            "Al que da para ser visto",
+            "Al que nunca da"
+          ],
+          "correcta": 0,
+          "explicacion": "Cada uno dé como lo resolvió en su corazón. (2 Co 9,7)"
+        },
+        {
+          "versiculos": "9,8",
+          "enunciado": "¿Qué puede hacer Dios por nosotros?",
+          "opciones": [
+            "Quitarnos las ganas de ayudar",
+            "Impedir que demos",
+            "Hacernos olvidar al prójimo",
+            "Colmarnos de todo bien para hacer buenas obras"
+          ],
+          "correcta": 3,
+          "explicacion": "Poderoso es Dios para ello. (2 Co 9,8)"
+        },
+        {
+          "versiculos": "9,12",
+          "enunciado": "Además de remediar necesidades, ¿qué producen las ofrendas?",
+          "opciones": [
+            "Envidias entre las Iglesias",
+            "Honores para los ricos",
+            "Deudas nuevas",
+            "Muchas acciones de gracias a Dios"
+          ],
+          "correcta": 3,
+          "explicacion": "Contribuyen a la gloria del Señor. (2 Co 9,12)"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "preguntas": [
+        {
+          "versiculos": "10,1",
+          "enunciado": "¿Por qué virtudes de Cristo suplica Pablo?",
+          "opciones": [
+            "Por su severidad",
+            "Por su silencio",
+            "Por su mansedumbre y modestia",
+            "Por su fama"
+          ],
+          "correcta": 2,
+          "explicacion": "Así comienza su súplica. (2 Co 10,1)"
+        },
+        {
+          "versiculos": "10,4",
+          "enunciado": "¿Cómo son las armas con que combate Pablo?",
+          "opciones": [
+            "Espadas y lanzas",
+            "No son carnales, sino poderosas en Dios",
+            "Discursos engañosos",
+            "Dinero y favores"
+          ],
+          "correcta": 1,
+          "explicacion": "Sirven para derribar fortalezas. (2 Co 10,4)"
+        },
+        {
+          "versiculos": "10,10",
+          "enunciado": "¿Qué decían de Pablo sus adversarios?",
+          "opciones": [
+            "Que sus cartas son fuertes, pero su presencia es poca cosa",
+            "Que hablaba con demasiada elegancia",
+            "Que nunca escribía",
+            "Que era muy rico"
+          ],
+          "correcta": 0,
+          "explicacion": "Lo acusaban de ser osado solo de lejos. (2 Co 10,10)"
+        },
+        {
+          "versiculos": "10,17",
+          "enunciado": "¿En quién debe gloriarse el que se gloría?",
+          "opciones": [
+            "En el Señor",
+            "En sí mismo",
+            "En sus trabajos",
+            "En sus seguidores"
+          ],
+          "correcta": 0,
+          "explicacion": "Pablo recuerda esta regla. (2 Co 10,17)"
+        },
+        {
+          "versiculos": "10,18",
+          "enunciado": "¿Quién es aprobado de verdad?",
+          "opciones": [
+            "Quien se alaba a sí mismo",
+            "Quien tiene más amigos",
+            "Quien habla mejor",
+            "Aquel a quien Dios alaba"
+          ],
+          "correcta": 3,
+          "explicacion": "No basta recomendarse uno mismo. (2 Co 10,18)"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "preguntas": [
+        {
+          "versiculos": "11,2",
+          "enunciado": "¿Con quién dice Pablo que ha desposado a los fieles?",
+          "opciones": [
+            "Con la Ley",
+            "Con Moisés",
+            "Con Cristo",
+            "Con él mismo"
+          ],
+          "correcta": 2,
+          "explicacion": "Quiere presentarlos como una virgen pura. (2 Co 11,2)"
+        },
+        {
+          "versiculos": "11,3",
+          "enunciado": "¿A quién engañó la serpiente con su astucia?",
+          "opciones": [
+            "A Sara",
+            "A Eva",
+            "A Rebeca",
+            "A Raquel"
+          ],
+          "correcta": 1,
+          "explicacion": "Pablo teme que a ellos les pase algo parecido. (2 Co 11,3)"
+        },
+        {
+          "versiculos": "11,14",
+          "enunciado": "¿En qué se transforma el mismo Satanás?",
+          "opciones": [
+            "En profeta de Israel",
+            "En ángel de luz",
+            "En rey poderoso",
+            "En pastor de ovejas"
+          ],
+          "correcta": 1,
+          "explicacion": "Por eso no extraña que engañen sus ministros. (2 Co 11,14)"
+        },
+        {
+          "versiculos": "11,25",
+          "enunciado": "¿Cuántas veces dice Pablo que naufragó?",
+          "opciones": [
+            "Tres",
+            "Una",
+            "Siete",
+            "Ninguna"
+          ],
+          "correcta": 0,
+          "explicacion": "También fue azotado con varas y apedreado. (2 Co 11,25)"
+        },
+        {
+          "versiculos": "11,33",
+          "enunciado": "¿Cómo escapó Pablo en Damasco?",
+          "opciones": [
+            "Huyó en un barco",
+            "Lo soltó el rey en persona",
+            "Salió disfrazado de soldado",
+            "Lo bajaron del muro en un serón por una ventana"
+          ],
+          "correcta": 3,
+          "explicacion": "El gobernador quería prenderlo. (2 Co 11,33)"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "preguntas": [
+        {
+          "versiculos": "12,2",
+          "enunciado": "¿Hasta dónde fue arrebatado el hombre del que habla Pablo?",
+          "opciones": [
+            "Hasta la cima del Sinaí",
+            "Hasta el templo de Jerusalén",
+            "Hasta el tercer cielo",
+            "Hasta Roma"
+          ],
+          "correcta": 2,
+          "explicacion": "No sabe si fue en el cuerpo o fuera de él. (2 Co 12,2)"
+        },
+        {
+          "versiculos": "12,8",
+          "enunciado": "¿Cuántas veces pidió Pablo que se le quitara el aguijón?",
+          "opciones": [
+            "Una",
+            "Siete",
+            "Tres",
+            "Cuarenta"
+          ],
+          "correcta": 2,
+          "explicacion": "Se lo pidió al Señor. (2 Co 12,8)"
+        },
+        {
+          "versiculos": "12,9",
+          "enunciado": "¿Qué le respondió el Señor?",
+          "opciones": [
+            "Te lo quitaré mañana",
+            "Bástate mi gracia",
+            "Arréglalo tú solo",
+            "No vuelvas a pedirme nada"
+          ],
+          "correcta": 1,
+          "explicacion": "El poder de Dios brilla en la flaqueza. (2 Co 12,9)"
+        },
+        {
+          "versiculos": "12,10",
+          "enunciado": "¿Cuándo dice Pablo que es más fuerte?",
+          "opciones": [
+            "Cuando está débil",
+            "Cuando tiene dinero",
+            "Cuando lo alaban",
+            "Cuando nadie lo contradice"
+          ],
+          "correcta": 0,
+          "explicacion": "Su fuerza viene de la gracia. (2 Co 12,10)"
+        },
+        {
+          "versiculos": "12,14",
+          "enunciado": "¿Qué dice Pablo que busca en los fieles?",
+          "opciones": [
+            "Sus limosnas para él",
+            "Su alabanza",
+            "Sus casas",
+            "A ellos mismos, no sus bienes"
+          ],
+          "correcta": 3,
+          "explicacion": "Como un padre con sus hijos. (2 Co 12,14)"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "preguntas": [
+        {
+          "versiculos": "13,1",
+          "enunciado": "¿Con cuántos testigos se decide un asunto, según la Ley?",
+          "opciones": [
+            "Con uno solo",
+            "Con doce",
+            "Con cuarenta",
+            "Con dos o tres"
+          ],
+          "correcta": 3,
+          "explicacion": "Pablo lo recuerda antes de su tercera visita. (2 Co 13,1)"
+        },
+        {
+          "versiculos": "13,5",
+          "enunciado": "¿Qué pide Pablo que hagan consigo mismos?",
+          "opciones": [
+            "Alabarse unos a otros",
+            "Castigarse con dureza",
+            "Examinarse para ver si mantienen la fe",
+            "Compararse con los paganos"
+          ],
+          "correcta": 2,
+          "explicacion": "Cristo Jesús está en ellos. (2 Co 13,5)"
+        },
+        {
+          "versiculos": "13,8",
+          "enunciado": "¿Contra qué dice Pablo que nada podemos?",
+          "opciones": [
+            "Contra el emperador",
+            "Contra la verdad",
+            "Contra la pobreza",
+            "Contra el mar"
+          ],
+          "correcta": 1,
+          "explicacion": "Todo su poder está a favor de la verdad. (2 Co 13,8)"
+        },
+        {
+          "versiculos": "13,11",
+          "enunciado": "¿Cómo pide Pablo que vivan al despedirse?",
+          "opciones": [
+            "Alegres, unidos y en paz",
+            "Separados en grupos",
+            "Tristes y callados",
+            "Desconfiando unos de otros"
+          ],
+          "correcta": 0,
+          "explicacion": "El Dios de la paz estará con ellos. (2 Co 13,11)"
+        },
+        {
+          "versiculos": "13,13",
+          "enunciado": "¿A quiénes nombra Pablo en la bendición final?",
+          "opciones": [
+            "Al Señor Jesucristo, a Dios Padre y al Espíritu Santo",
+            "A Abraham, Isaac y Jacob",
+            "A Pedro, Santiago y Juan",
+            "A Moisés y Elías"
+          ],
+          "correcta": 0,
+          "explicacion": "Es un saludo que la Iglesia repite en la misa. (2 Co 13,13)"
+        }
+      ]
+    }
+  ]
+}

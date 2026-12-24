@@ -398,3 +398,6 @@ Detalle y decisiones pendientes en `PENDIENTES.md`.
 15. **1 Corintios completo, con el mismo esquema:** 437 versículos, ficha, mapa, camino, quiz y 16
     quices de capítulo (80 preguntas, borrador de IA). De paso, "sugetos" pasó a "sujetos" y
     "Pentecostes" a "Pentecostés" en Hechos.
+16. **2 Corintios completo, con el mismo esquema:** 255 versículos (tomo IV, imágenes 229 a 244), ficha,
+    mapa, camino, quiz y 13 quices de capítulo (65 preguntas, borrador de IA). "Troade" pasó a
+    "Tróade" en Hechos.

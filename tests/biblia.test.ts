@@ -62,6 +62,13 @@ const LIBROS = [
     capitulos: [31, 16, 23, 21, 13, 20, 40, 13, 27, 33, 34, 31, 13, 40, 58, 24],
     versiculos: 437,
   },
+  {
+    slug: "2-corintios",
+    nombre: "2 Corintios",
+    abreviatura: "2 Co",
+    capitulos: [23, 17, 18, 18, 21, 18, 16, 24, 15, 18, 33, 21, 13],
+    versiculos: 255,
+  },
 ];
 
 it("las páginas de lectura son las de los libros completos", () => {
@@ -110,7 +117,7 @@ describe.each(LIBROS)(
         .flatMap((t) => t.opciones)
         .filter((o) => o.ref.startsWith(`${nombre} `));
       // De Hechos, «Hablando con Dios» todavía no usa ningún versículo.
-      if (!["hechos", "romanos", "1-corintios"].includes(slug))
+      if (!["hechos", "romanos", "1-corintios", "2-corintios"].includes(slug))
         expect(suyos.length).toBeGreaterThan(0);
       for (const o of suyos) {
         const [c = "", rango = ""] = (o.refEdicion ?? o.ref).replace(`${nombre} `, "").split(":");

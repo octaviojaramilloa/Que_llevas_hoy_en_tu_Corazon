@@ -245,6 +245,7 @@ const GRAFIAS = {
   chloé: "cloe",
   estéphanas: "estéfanas",
   sugetos: "sujetos",
+  corinthios: "corintios",
 };
 
 /** Grupos de personas: hoy van en minúscula. */
@@ -266,7 +267,7 @@ const SIN_TILDE = lista(`
   arrimóse avistóle cercólos contristóse curólos dále décimoquinto déle descubrióse despachóle dióle divulgóse empapóla encontrólos enderezóse entristecióse entráreis envióle envióles enviólos envolvióle estiróla estáte eliséo echaránse fátuo formóse fuéle holgóse hácese indignóse llamóla llamóle llegóse llevóle mezclóla mostróle movióse obligóse oyóse parecióme paróse pasóse pidióle quemarálas recibiólos recostóle rogóle siguióse suscitóse sábios tornaréme turbóse veránse vióse volvióle véte vírgen
   ásia série exámen estátuas desórden mosáica judáico acordóse apoderóse llenóse originóse maravillóse contóles mandólos mandóle
   mútua mútuamente lábios áscuas sábio dictámen resíduo ismaél oséas
-  fátua inícuos dó héos`);
+  fátua inícuos dó héos gravámen`);
 
 /** Tildes que hoy se ponen (palabra de hoy; la antigua es la misma sin esa tilde). */
 const CON_TILDE = lista(`
@@ -304,7 +305,9 @@ const CON_TILDE = lista(`
   ofrecéis quedáis obedecéis empleéis avergonzáis cogéis obedezcáis abandonéis ignoréis ofrezcáis
   levantéis contengáis maldigáis volváis venguéis busquéis glorifiquéis ayudéis recatéis
   viváis procedéis aprendáis reinéis estimáis tratéis toleráis agraviáis defraudáis ganéis guardáis
-  juntáis congregáis conserváis habríais hablaréis anunciaréis representaréis pentecostés murmuréis`);
+  juntáis congregáis conserváis habríais hablaréis anunciaréis representaréis pentecostés murmuréis
+  reconoceréis deberíais hallaríais ratifiquéis comuniquéis reconciliéis recogía teníais ejercitéis
+  aguantáis diría mantenéis cometáis obréis decaído glorían tróade`);
 
 const quitar = (s) => s.replace(/[áéíóú]/g, (l) => ({ á: "a", é: "e", í: "i", ó: "o", ú: "u" })[l]);
 
