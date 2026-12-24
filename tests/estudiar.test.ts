@@ -118,7 +118,7 @@ describe("catálogo de libros (Biblia católica)", () => {
 
 describe("contenido de los libros", () => {
   it("trae los 12 libros del prototipo los cuatro Evangelios y Hechos, todos en el catálogo", () => {
-    expect(contenidos).toHaveLength(18);
+    expect(contenidos).toHaveLength(19);
     const slugs = new Set(catalogo.map((l) => l.slug));
     for (const c of contenidos) expect(slugs.has(c.slug)).toBe(true);
   });
@@ -253,7 +253,7 @@ describe("texto de los pasajes (Torres Amat 1882)", async () => {
   const esLargo = (r: string) => r.includes("–") || !r.includes(",") || r === "Hb 11,1-40";
 
   it("el versículo clave de cada libro se puede leer en la ficha", () => {
-    expect(contenidos).toHaveLength(18);
+    expect(contenidos).toHaveLength(19);
     for (const c of contenidos) {
       const caja = c.ficha.find((f) => f.orden === 6)!;
       const citas = caja.contenido.flatMap((b) => (b.tipo === "etiquetas" ? b.etiquetas : []));
@@ -304,7 +304,7 @@ describe("versículo para aprender en cada paso del Camino", async () => {
   const { versiculoDelPaso } = await import("@/lib/estudiar/versiculos-camino");
   const { obtenerPasaje } = await import("@/lib/estudiar/pasajes");
 
-  it.each(["mateo", "marcos", "lucas", "juan", "hechos", "romanos"])(
+  it.each(["mateo", "marcos", "lucas", "juan", "hechos", "romanos", "1-corintios"])(
     "%s: cada paso tiene el suyo, con texto",
     (slug) => {
       const libro = contenidos.find((c) => c.slug === slug)!;

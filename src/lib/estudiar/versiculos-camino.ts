@@ -6,7 +6,7 @@ import archivo from "../../../data/estudiar/versiculos-camino.json";
 // Torres Amat (ver pasajes.ts), nunca se escribe aparte.
 
 const datos = z
-  .record(z.string(), z.record(z.string(), z.string().regex(/^\p{L}+ \d+,\d+(-\d+)?$/u)))
+  .record(z.string(), z.record(z.string(), z.string().regex(/^(\d )?\p{L}+ \d+,\d+(-\d+)?$/u)))
   .parse(archivo);
 
 /** La cita para aprender en un paso, o undefined si ese libro todavía no tiene. */

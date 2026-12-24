@@ -86,3 +86,7 @@ Saulo de 8,1), y Hch 14,6 es 14,6-7.
 **`torres-amat-1882-romanos.tsv`** (2026-12-24): los 433 versículos de Romanos (tomo IV, imágenes
 181 a 206), copiados de las fotos y comparados con el texto digital. Los cambios de ortografía salen
 de `scripts/biblia/ortografia.mjs`. La numeración coincide con la de otras Biblias.
+
+**`torres-amat-1882-1-corintios.tsv`** (2026-12-24): los 437 versículos de 1 Corintios (tomo IV,
+imágenes 207 a 228), copiados de las fotos y comparados con el texto digital. La numeración coincide
+con la de otras Biblias.

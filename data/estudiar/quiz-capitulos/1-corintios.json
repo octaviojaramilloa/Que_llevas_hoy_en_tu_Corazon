@@ -1,0 +1,1046 @@
+{
+  "slug": "1-corintios",
+  "estado": "borrador_ia",
+  "capitulos": [
+    {
+      "n": 1,
+      "preguntas": [
+        {
+          "versiculos": "1,1",
+          "enunciado": "¿Quién acompaña a Pablo en el saludo de la carta?",
+          "opciones": [
+            "Sóstenes",
+            "Bernabé",
+            "Lucas",
+            "Silas"
+          ],
+          "correcta": 0,
+          "explicacion": "Pablo lo llama hermano. (1 Co 1,1)"
+        },
+        {
+          "versiculos": "1,10",
+          "enunciado": "¿Qué pide Pablo a los Corintios?",
+          "opciones": [
+            "Que cambien de ciudad",
+            "Que elijan un rey",
+            "Que dejen de reunirse",
+            "Que no haya cismas entre ellos"
+          ],
+          "correcta": 3,
+          "explicacion": "Quiere que estén unidos en un mismo pensar y sentir. (1 Co 1,10)"
+        },
+        {
+          "versiculos": "1,12",
+          "enunciado": "¿Qué decían algunos de los fieles?",
+          "opciones": [
+            "Yo soy de Roma, yo de Atenas",
+            "Yo soy de Moisés, yo de Elías",
+            "Yo soy de Pablo, yo de Apolo",
+            "Yo soy rico, yo pobre"
+          ],
+          "correcta": 2,
+          "explicacion": "Se habían formado partidos. (1 Co 1,12)"
+        },
+        {
+          "versiculos": "1,23",
+          "enunciado": "¿A quién predica Pablo?",
+          "opciones": [
+            "Al emperador",
+            "A Cristo crucificado",
+            "A los sabios de Grecia",
+            "A los ángeles"
+          ],
+          "correcta": 1,
+          "explicacion": "Es escándalo para unos y necedad para otros. (1 Co 1,23)"
+        },
+        {
+          "versiculos": "1,31",
+          "enunciado": "¿En quién debe gloriarse el que se gloría?",
+          "opciones": [
+            "En sí mismo",
+            "En el Señor",
+            "En sus riquezas",
+            "En su sabiduría"
+          ],
+          "correcta": 1,
+          "explicacion": "Así está escrito. (1 Co 1,31)"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "preguntas": [
+        {
+          "versiculos": "2,2",
+          "enunciado": "¿De qué dice Pablo que quiso saber entre ellos?",
+          "opciones": [
+            "De Jesucristo, y este crucificado",
+            "De las leyes de Roma",
+            "De la filosofía",
+            "Del comercio"
+          ],
+          "correcta": 0,
+          "explicacion": "No quiso presumir de otra ciencia. (1 Co 2,2)"
+        },
+        {
+          "versiculos": "2,4",
+          "enunciado": "¿En qué se apoyó la predicación de Pablo?",
+          "opciones": [
+            "En discursos muy adornados",
+            "En las armas",
+            "En el dinero",
+            "En los efectos sensibles del espíritu y de la virtud de Dios"
+          ],
+          "correcta": 3,
+          "explicacion": "No en palabras persuasivas de humana sabiduría. (1 Co 2,4)"
+        },
+        {
+          "versiculos": "2,9",
+          "enunciado": "¿Qué cosas tiene Dios preparadas para los que le aman?",
+          "opciones": [
+            "Palacios de oro",
+            "Reinos de la tierra",
+            "Cosas que ni el ojo vio ni el oído oyó",
+            "Larga vida solamente"
+          ],
+          "correcta": 2,
+          "explicacion": "Pasan por encima de lo que el hombre puede imaginar. (1 Co 2,9)"
+        },
+        {
+          "versiculos": "2,10",
+          "enunciado": "¿Cómo nos las ha revelado Dios?",
+          "opciones": [
+            "Por medio de los astros",
+            "Por medio de los sueños de los reyes",
+            "Por medio de su Espíritu",
+            "Por medio de los sabios del mundo"
+          ],
+          "correcta": 2,
+          "explicacion": "El Espíritu todas las cosas penetra. (1 Co 2,10)"
+        },
+        {
+          "versiculos": "2,16",
+          "enunciado": "¿Qué dice Pablo que tenemos nosotros?",
+          "opciones": [
+            "La sabiduría del mundo",
+            "El espíritu de Cristo",
+            "La fuerza de los ejércitos",
+            "La Ley de los gentiles"
+          ],
+          "correcta": 1,
+          "explicacion": "Así termina el capítulo. (1 Co 2,16)"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "preguntas": [
+        {
+          "versiculos": "3,6",
+          "enunciado": "¿Qué hicieron Pablo y Apolo?",
+          "opciones": [
+            "Pablo plantó, Apolo regó y Dios dio el crecimiento",
+            "Pablo regó, Apolo cortó y el pueblo recogió",
+            "Pablo construyó y Apolo derribó",
+            "Pablo escribió y Apolo cobró"
+          ],
+          "correcta": 0,
+          "explicacion": "Lo principal es la obra de Dios. (1 Co 3,6)"
+        },
+        {
+          "versiculos": "3,9",
+          "enunciado": "¿Qué son los fieles, según Pablo?",
+          "opciones": [
+            "Los soldados de Roma",
+            "Los dueños del templo",
+            "Los jueces de la ciudad",
+            "El campo y el edificio de Dios"
+          ],
+          "correcta": 3,
+          "explicacion": "Los ministros son sus coadjutores. (1 Co 3,9)"
+        },
+        {
+          "versiculos": "3,11",
+          "enunciado": "¿Cuál es el único fundamento que se puede poner?",
+          "opciones": [
+            "La Ley de Moisés",
+            "La sabiduría griega",
+            "La fama de los predicadores",
+            "Jesucristo"
+          ],
+          "correcta": 3,
+          "explicacion": "Nadie puede poner otro. (1 Co 3,11)"
+        },
+        {
+          "versiculos": "3,16",
+          "enunciado": "¿Qué les recuerda Pablo que son?",
+          "opciones": [
+            "Una ciudad de reyes",
+            "Una escuela de sabios",
+            "Templo de Dios",
+            "Un mercado"
+          ],
+          "correcta": 2,
+          "explicacion": "El Espíritu de Dios mora en ellos. (1 Co 3,16)"
+        },
+        {
+          "versiculos": "3,19",
+          "enunciado": "¿Qué es la sabiduría de este mundo delante de Dios?",
+          "opciones": [
+            "La mayor virtud",
+            "Necedad",
+            "Un tesoro",
+            "El camino seguro"
+          ],
+          "correcta": 1,
+          "explicacion": "Lo dice citando la Escritura. (1 Co 3,19)"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "preguntas": [
+        {
+          "versiculos": "4,1",
+          "enunciado": "¿Cómo quiere Pablo que los consideren?",
+          "opciones": [
+            "Como ministros de Cristo y dispensadores de los misterios de Dios",
+            "Como gobernadores de la ciudad",
+            "Como maestros de filosofía",
+            "Como jueces del mundo"
+          ],
+          "correcta": 0,
+          "explicacion": "Así se ha de mirar a los apóstoles. (1 Co 4,1)"
+        },
+        {
+          "versiculos": "4,2",
+          "enunciado": "¿Qué se pide a los dispensadores?",
+          "opciones": [
+            "Que sean fieles en su ministerio",
+            "Que sean ricos",
+            "Que hablen con elegancia",
+            "Que sean famosos"
+          ],
+          "correcta": 0,
+          "explicacion": "Es lo que se requiere de ellos. (1 Co 4,2)"
+        },
+        {
+          "versiculos": "4,7",
+          "enunciado": "¿Qué pregunta hace Pablo contra la presunción?",
+          "opciones": [
+            "¿Cuánto dinero tienes?",
+            "¿Dónde naciste?",
+            "¿Quién te enseñó a leer?",
+            "¿Qué cosa tienes tú que no la hayas recibido?"
+          ],
+          "correcta": 3,
+          "explicacion": "Todo don viene de Dios. (1 Co 4,7)"
+        },
+        {
+          "versiculos": "4,12",
+          "enunciado": "¿Qué hacen los apóstoles cuando los maldicen?",
+          "opciones": [
+            "Responden con insultos",
+            "Se esconden",
+            "Bendicen",
+            "Van a los tribunales"
+          ],
+          "correcta": 2,
+          "explicacion": "Padecen persecución y la sufren con paciencia. (1 Co 4,12)"
+        },
+        {
+          "versiculos": "4,17",
+          "enunciado": "¿A quién les envía Pablo?",
+          "opciones": [
+            "A Tito",
+            "A Timoteo",
+            "A Marcos",
+            "A Felipe"
+          ],
+          "correcta": 1,
+          "explicacion": "Lo llama hijo suyo carísimo y fiel en el Señor. (1 Co 4,17)"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "preguntas": [
+        {
+          "versiculos": "5,1",
+          "enunciado": "¿Qué escándalo denuncia Pablo en este capítulo?",
+          "opciones": [
+            "Un robo en el templo",
+            "Un pecado grave de deshonestidad dentro de la comunidad",
+            "Una pelea en el puerto",
+            "Una mentira sobre los apóstoles"
+          ],
+          "correcta": 1,
+          "explicacion": "Se hablaba de ello por todas partes. (1 Co 5,1)"
+        },
+        {
+          "versiculos": "5,6",
+          "enunciado": "¿Qué hace un poco de levadura?",
+          "opciones": [
+            "Aceda toda la masa",
+            "Alimenta a muchos",
+            "No cambia nada",
+            "Se pierde en el agua"
+          ],
+          "correcta": 0,
+          "explicacion": "Así un mal tolerado daña a toda la comunidad. (1 Co 5,6)"
+        },
+        {
+          "versiculos": "5,7",
+          "enunciado": "¿Quién es nuestro Cordero pascual?",
+          "opciones": [
+            "Moisés",
+            "Aarón",
+            "David",
+            "Cristo"
+          ],
+          "correcta": 3,
+          "explicacion": "Cristo ha sido inmolado por nosotros. (1 Co 5,7)"
+        },
+        {
+          "versiculos": "5,8",
+          "enunciado": "¿Con qué pide Pablo celebrar la fiesta?",
+          "opciones": [
+            "Con banquetes y vino",
+            "Con levadura vieja",
+            "Con los ázimos de la sinceridad y de la verdad",
+            "Con ofrendas de oro"
+          ],
+          "correcta": 2,
+          "explicacion": "Sin malicia ni corrupción. (1 Co 5,8)"
+        },
+        {
+          "versiculos": "5,9-11",
+          "enunciado": "¿Qué pide Pablo sobre quien se llama hermano y vive en pecado grave?",
+          "opciones": [
+            "Darle un cargo",
+            "Imitarlo",
+            "No tratar con él",
+            "Ocultar su falta"
+          ],
+          "correcta": 2,
+          "explicacion": "Se refiere a quien es del número de los fieles. (1 Co 5,9-11)"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "preguntas": [
+        {
+          "versiculos": "6,1",
+          "enunciado": "¿Qué reprocha Pablo a los que tienen un pleito entre hermanos?",
+          "opciones": [
+            "Que lo hablen en privado",
+            "Que lo lleven ante jueces infieles",
+            "Que pidan perdón",
+            "Que busquen un hermano prudente"
+          ],
+          "correcta": 1,
+          "explicacion": "Debían resolverlo entre los santos. (1 Co 6,1)"
+        },
+        {
+          "versiculos": "6,9",
+          "enunciado": "¿Qué advierte Pablo sobre los injustos?",
+          "opciones": [
+            "Que no poseerán el reino de Dios",
+            "Que tendrán larga vida",
+            "Que serán jueces",
+            "Que gobernarán la Iglesia"
+          ],
+          "correcta": 0,
+          "explicacion": "Pide no engañarse. (1 Co 6,9)"
+        },
+        {
+          "versiculos": "6,11",
+          "enunciado": "¿Qué ha pasado con los que antes vivían así?",
+          "opciones": [
+            "Han sido expulsados para siempre",
+            "Han quedado igual",
+            "Han vuelto a la Ley antigua",
+            "Han sido lavados, santificados y justificados"
+          ],
+          "correcta": 3,
+          "explicacion": "En el nombre de Jesucristo y por el Espíritu. (1 Co 6,11)"
+        },
+        {
+          "versiculos": "6,19",
+          "enunciado": "¿De quién son templo nuestros cuerpos?",
+          "opciones": [
+            "De nosotros mismos",
+            "De la ciudad",
+            "De los antepasados",
+            "Del Espíritu Santo"
+          ],
+          "correcta": 3,
+          "explicacion": "Por eso no nos pertenecemos. (1 Co 6,19)"
+        },
+        {
+          "versiculos": "6,20",
+          "enunciado": "¿Por qué debemos glorificar a Dios en nuestro cuerpo?",
+          "opciones": [
+            "Porque somos fuertes",
+            "Porque nunca fallamos",
+            "Porque fuimos comprados a gran precio",
+            "Porque lo manda Roma"
+          ],
+          "correcta": 2,
+          "explicacion": "Cristo pagó por nosotros. (1 Co 6,20)"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "preguntas": [
+        {
+          "versiculos": "7,3",
+          "enunciado": "¿Qué deben darse el marido y la mujer?",
+          "opciones": [
+            "Solo dinero",
+            "Lo que se deben el uno al otro",
+            "Órdenes",
+            "Silencio"
+          ],
+          "correcta": 1,
+          "explicacion": "Ambos tienen deberes mutuos. (1 Co 7,3)"
+        },
+        {
+          "versiculos": "7,10",
+          "enunciado": "¿Qué manda el Señor a los casados?",
+          "opciones": [
+            "Que la mujer no se separe del marido",
+            "Que cambien de casa",
+            "Que vivan sin hijos",
+            "Que se separen si discuten"
+          ],
+          "correcta": 0,
+          "explicacion": "Y el marido tampoco repudie a su mujer. (1 Co 7,10)"
+        },
+        {
+          "versiculos": "7,17",
+          "enunciado": "¿Cómo debe portarse cada uno?",
+          "opciones": [
+            "Según el don que Dios le ha repartido y el estado en que le llamó",
+            "Como se porte su vecino",
+            "Según su riqueza",
+            "Según le convenga cada día"
+          ],
+          "correcta": 0,
+          "explicacion": "Es lo que Pablo ordena en todas las Iglesias. (1 Co 7,17)"
+        },
+        {
+          "versiculos": "7,31",
+          "enunciado": "¿Qué dice Pablo sobre la escena o apariencia de este mundo?",
+          "opciones": [
+            "Que dura para siempre",
+            "Que es lo único real",
+            "Que no tiene importancia alguna para nadie",
+            "Que pasa en un momento"
+          ],
+          "correcta": 3,
+          "explicacion": "Por eso no hay que apegarse a las cosas. (1 Co 7,31)"
+        },
+        {
+          "versiculos": "7,32",
+          "enunciado": "¿En qué anda solícito el que no tiene mujer?",
+          "opciones": [
+            "En los negocios",
+            "En los juegos",
+            "En las cosas del Señor",
+            "En las guerras"
+          ],
+          "correcta": 2,
+          "explicacion": "Busca cómo agradar a Dios. (1 Co 7,32)"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "preguntas": [
+        {
+          "versiculos": "8,1",
+          "enunciado": "¿Qué hace la caridad, a diferencia de la ciencia sola?",
+          "opciones": [
+            "Hincha",
+            "Edifica",
+            "Divide",
+            "Confunde"
+          ],
+          "correcta": 1,
+          "explicacion": "La ciencia sola hincha. (1 Co 8,1)"
+        },
+        {
+          "versiculos": "8,4",
+          "enunciado": "¿Qué dice Pablo del ídolo?",
+          "opciones": [
+            "Que tiene gran poder",
+            "Que es nada en el mundo",
+            "Que es un dios menor",
+            "Que merece respeto de culto"
+          ],
+          "correcta": 1,
+          "explicacion": "No hay más que un solo Dios. (1 Co 8,4)"
+        },
+        {
+          "versiculos": "8,6",
+          "enunciado": "¿Cuántos dioses hay para los cristianos?",
+          "opciones": [
+            "Uno solo, el Padre",
+            "Muchos",
+            "Ninguno",
+            "Dos enfrentados"
+          ],
+          "correcta": 0,
+          "explicacion": "Y un solo Señor, Jesucristo. (1 Co 8,6)"
+        },
+        {
+          "versiculos": "8,9",
+          "enunciado": "¿De qué hay que cuidar al usar la libertad?",
+          "opciones": [
+            "De que nadie la vea",
+            "De que sea muy costosa",
+            "De que dure poco",
+            "De que no sirva de tropiezo a los flacos"
+          ],
+          "correcta": 3,
+          "explicacion": "Importa la conciencia del hermano. (1 Co 8,9)"
+        },
+        {
+          "versiculos": "8,13",
+          "enunciado": "¿Qué está dispuesto a hacer Pablo por no escandalizar a su hermano?",
+          "opciones": [
+            "Dejar de predicar",
+            "Esconderse",
+            "No comer carne en su vida",
+            "Romper con la comunidad"
+          ],
+          "correcta": 2,
+          "explicacion": "Pone al hermano por encima de su gusto. (1 Co 8,13)"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "preguntas": [
+        {
+          "versiculos": "9,1",
+          "enunciado": "¿Qué dice Pablo que ha visto?",
+          "opciones": [
+            "El templo celestial de Jerusalén por dentro",
+            "La ciudad de Roma",
+            "A Jesucristo nuestro Señor",
+            "A Moisés"
+          ],
+          "correcta": 2,
+          "explicacion": "Lo dice para mostrar que es apóstol. (1 Co 9,1)"
+        },
+        {
+          "versiculos": "9,14",
+          "enunciado": "¿Qué ordenó el Señor sobre los que predican el Evangelio?",
+          "opciones": [
+            "Que no coman",
+            "Que vivan del Evangelio",
+            "Que no viajen",
+            "Que cobren a los pobres"
+          ],
+          "correcta": 1,
+          "explicacion": "Pablo, sin embargo, no usó de ese derecho. (1 Co 9,14)"
+        },
+        {
+          "versiculos": "9,16",
+          "enunciado": "¿Qué siente Pablo sobre predicar el Evangelio?",
+          "opciones": [
+            "Que está obligado a ello, y ay de él si no lo hace",
+            "Que es un pasatiempo",
+            "Que lo hace por fama",
+            "Que puede dejarlo cuando quiera"
+          ],
+          "correcta": 0,
+          "explicacion": "No se gloría de ello. (1 Co 9,16)"
+        },
+        {
+          "versiculos": "9,22",
+          "enunciado": "¿Qué se hizo Pablo para salvar a todos?",
+          "opciones": [
+            "Rico entre los ricos solamente",
+            "Juez de todos",
+            "Desconocido para todos",
+            "Todo para todos"
+          ],
+          "correcta": 3,
+          "explicacion": "Se adaptaba para ganar almas. (1 Co 9,22)"
+        },
+        {
+          "versiculos": "9,24",
+          "enunciado": "¿A qué compara Pablo la vida cristiana?",
+          "opciones": [
+            "A un viaje en barco",
+            "A una cosecha",
+            "A una boda",
+            "A una carrera en el estadio"
+          ],
+          "correcta": 3,
+          "explicacion": "Hay que correr de modo que se gane el premio. (1 Co 9,24)"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "preguntas": [
+        {
+          "versiculos": "10,4",
+          "enunciado": "¿Quién era la piedra de la que bebían en el desierto?",
+          "opciones": [
+            "Moisés",
+            "Aarón",
+            "Cristo",
+            "Josué"
+          ],
+          "correcta": 2,
+          "explicacion": "La piedra misteriosa los iba siguiendo. (1 Co 10,4)"
+        },
+        {
+          "versiculos": "10,12",
+          "enunciado": "¿Qué aconseja Pablo al que piensa estar firme?",
+          "opciones": [
+            "Que descanse",
+            "Que mire no caiga",
+            "Que juzgue a los demás",
+            "Que se gloríe"
+          ],
+          "correcta": 1,
+          "explicacion": "Nadie debe confiarse. (1 Co 10,12)"
+        },
+        {
+          "versiculos": "10,13",
+          "enunciado": "¿Qué hace Dios ante la tentación?",
+          "opciones": [
+            "No permite que seamos tentados sobre nuestras fuerzas",
+            "Nos deja solos",
+            "Nos quita la libertad",
+            "La hace cada vez mayor"
+          ],
+          "correcta": 0,
+          "explicacion": "Dios es fiel. (1 Co 10,13)"
+        },
+        {
+          "versiculos": "10,16",
+          "enunciado": "¿Qué es el cáliz de bendición que consagramos?",
+          "opciones": [
+            "La comunión de la sangre de Cristo",
+            "Un recuerdo sin valor",
+            "Una costumbre griega",
+            "Una ofrenda a los ídolos"
+          ],
+          "correcta": 0,
+          "explicacion": "Y el pan es la participación del cuerpo del Señor. (1 Co 10,16)"
+        },
+        {
+          "versiculos": "10,31",
+          "enunciado": "¿Para qué se ha de hacer todo, comer o beber?",
+          "opciones": [
+            "Para gusto propio",
+            "Para ganar fama",
+            "Para agradar a los ricos",
+            "Para gloria de Dios"
+          ],
+          "correcta": 3,
+          "explicacion": "Cualquier cosa se puede ofrecer a Dios. (1 Co 10,31)"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "preguntas": [
+        {
+          "versiculos": "11,1",
+          "enunciado": "¿A quién pide Pablo que imiten?",
+          "opciones": [
+            "A los filósofos",
+            "A los atletas",
+            "A él, como él imita a Cristo",
+            "A los gobernantes"
+          ],
+          "correcta": 2,
+          "explicacion": "Es el ejemplo que propone. (1 Co 11,1)"
+        },
+        {
+          "versiculos": "11,20",
+          "enunciado": "¿Qué reprocha Pablo sobre sus reuniones?",
+          "opciones": [
+            "Que son demasiado cortas",
+            "Que así ya no es celebrar la cena del Señor",
+            "Que no hay música",
+            "Que se reúnen de día"
+          ],
+          "correcta": 1,
+          "explicacion": "Cada uno comía lo suyo sin atender a los demás. (1 Co 11,20)"
+        },
+        {
+          "versiculos": "11,23",
+          "enunciado": "¿Cuándo tomó el Señor Jesús el pan?",
+          "opciones": [
+            "El día de Pentecostés",
+            "La noche en que había de ser entregado",
+            "Al entrar en Jerusalén",
+            "En las bodas de Caná"
+          ],
+          "correcta": 1,
+          "explicacion": "Pablo transmite lo que aprendió del Señor. (1 Co 11,23)"
+        },
+        {
+          "versiculos": "11,26",
+          "enunciado": "¿Qué se anuncia al comer este pan y beber este cáliz?",
+          "opciones": [
+            "La muerte del Señor hasta que venga",
+            "El fin de la Ley de Roma",
+            "La cosecha",
+            "El año nuevo"
+          ],
+          "correcta": 0,
+          "explicacion": "Es lo que dice sobre la Eucaristía. (1 Co 11,26)"
+        },
+        {
+          "versiculos": "11,28",
+          "enunciado": "¿Qué debe hacer cada uno antes de comulgar?",
+          "opciones": [
+            "Ayunar un año",
+            "Pagar una ofrenda",
+            "Juzgar a los demás",
+            "Examinarse a sí mismo"
+          ],
+          "correcta": 3,
+          "explicacion": "Para no recibirlo indignamente. (1 Co 11,28)"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "preguntas": [
+        {
+          "versiculos": "12,3",
+          "enunciado": "¿Quién permite confesar que Jesús es el Señor?",
+          "opciones": [
+            "La sabiduría humana",
+            "La costumbre",
+            "El Espíritu Santo",
+            "El miedo"
+          ],
+          "correcta": 2,
+          "explicacion": "Nadie puede hacerlo sin él. (1 Co 12,3)"
+        },
+        {
+          "versiculos": "12,4",
+          "enunciado": "¿Qué pasa con los dones espirituales?",
+          "opciones": [
+            "Son todos iguales",
+            "Son solo para los apóstoles",
+            "Son diversos, pero el Espíritu es uno mismo",
+            "Vienen de distintos espíritus buenos"
+          ],
+          "correcta": 2,
+          "explicacion": "La variedad no rompe la unidad. (1 Co 12,4)"
+        },
+        {
+          "versiculos": "12,7",
+          "enunciado": "¿Para qué se dan los dones visibles del Espíritu?",
+          "opciones": [
+            "Para presumir",
+            "Para la utilidad de todos",
+            "Para ganar dinero",
+            "Para mandar sobre otros"
+          ],
+          "correcta": 1,
+          "explicacion": "Cada uno los recibe para servir. (1 Co 12,7)"
+        },
+        {
+          "versiculos": "12,12",
+          "enunciado": "¿A qué compara Pablo el cuerpo místico de Cristo?",
+          "opciones": [
+            "Al cuerpo humano, con muchos miembros",
+            "A un árbol seco",
+            "A una muralla",
+            "A un ejército"
+          ],
+          "correcta": 0,
+          "explicacion": "Muchos miembros forman un solo cuerpo. (1 Co 12,12)"
+        },
+        {
+          "versiculos": "12,26",
+          "enunciado": "¿Qué pasa si un miembro padece?",
+          "opciones": [
+            "Nadie se entera",
+            "Se corta el miembro",
+            "Los demás se alegran",
+            "Todos los miembros se compadecen"
+          ],
+          "correcta": 3,
+          "explicacion": "Y si uno es honrado, todos se gozan. (1 Co 12,26)"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "preguntas": [
+        {
+          "versiculos": "13,1",
+          "enunciado": "Sin caridad, ¿a qué se parece quien habla muchas lenguas?",
+          "opciones": [
+            "A un gran sabio",
+            "A un río tranquilo",
+            "A una torre firme",
+            "A un metal que suena o campana que retiñe"
+          ],
+          "correcta": 3,
+          "explicacion": "Sin amor las palabras son solo ruido. (1 Co 13,1)"
+        },
+        {
+          "versiculos": "13,4",
+          "enunciado": "¿Cómo es la caridad?",
+          "opciones": [
+            "Envidiosa y precipitada",
+            "Ambiciosa",
+            "Sufrida, dulce y bienhechora",
+            "Orgullosa"
+          ],
+          "correcta": 2,
+          "explicacion": "Así empieza su descripción. (1 Co 13,4)"
+        },
+        {
+          "versiculos": "13,8",
+          "enunciado": "¿Qué dice Pablo de la duración de la caridad?",
+          "opciones": [
+            "Que dura una temporada",
+            "Que nunca fenece",
+            "Que termina con las lenguas",
+            "Que se acaba con la ciencia"
+          ],
+          "correcta": 1,
+          "explicacion": "Las profecías terminarán, pero ella no. (1 Co 13,8)"
+        },
+        {
+          "versiculos": "13,12",
+          "enunciado": "¿Cómo vemos a Dios al presente?",
+          "opciones": [
+            "Como en un espejo, bajo imágenes oscuras",
+            "Cara a cara",
+            "No lo podemos conocer de ningún modo",
+            "Con una visión clara"
+          ],
+          "correcta": 0,
+          "explicacion": "Después le veremos cara a cara. (1 Co 13,12)"
+        },
+        {
+          "versiculos": "13,13",
+          "enunciado": "¿Cuál es la más excelente de las tres virtudes?",
+          "opciones": [
+            "La caridad",
+            "La fe",
+            "La esperanza",
+            "Ninguna"
+          ],
+          "correcta": 0,
+          "explicacion": "Las otras dos también permanecen ahora. (1 Co 13,13)"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "preguntas": [
+        {
+          "versiculos": "14,1",
+          "enunciado": "¿Qué pide Pablo alcanzar con ardor?",
+          "opciones": [
+            "La riqueza",
+            "La fama",
+            "El poder",
+            "La caridad"
+          ],
+          "correcta": 3,
+          "explicacion": "Y después los dones espirituales. (1 Co 14,1)"
+        },
+        {
+          "versiculos": "14,3",
+          "enunciado": "¿Para qué habla a los hombres el que profetiza?",
+          "opciones": [
+            "Para asustarlos",
+            "Para que no entiendan",
+            "Para edificarlos, exhortarlos y consolarlos",
+            "Para recibir aplausos"
+          ],
+          "correcta": 2,
+          "explicacion": "Por eso Pablo estima tanto este don. (1 Co 14,3)"
+        },
+        {
+          "versiculos": "14,19",
+          "enunciado": "¿Qué prefiere Pablo en la Iglesia?",
+          "opciones": [
+            "Diez mil palabras en lengua extraña",
+            "Decir cinco palabras que se entiendan",
+            "Guardar silencio siempre",
+            "Hablar muy alto"
+          ],
+          "correcta": 1,
+          "explicacion": "Lo importante es instruir a los otros. (1 Co 14,19)"
+        },
+        {
+          "versiculos": "14,33",
+          "enunciado": "¿De qué es autor Dios?",
+          "opciones": [
+            "Del desorden",
+            "De la paz y no del desorden",
+            "De la discordia",
+            "De la confusión"
+          ],
+          "correcta": 1,
+          "explicacion": "Por eso las reuniones deben ser ordenadas. (1 Co 14,33)"
+        },
+        {
+          "versiculos": "14,40",
+          "enunciado": "¿Cómo se ha de hacer todo?",
+          "opciones": [
+            "Con decoro y con orden",
+            "Con prisa",
+            "Sin cuidado",
+            "Cada uno a la vez que los demás"
+          ],
+          "correcta": 0,
+          "explicacion": "Es el consejo final del capítulo. (1 Co 14,40)"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "preguntas": [
+        {
+          "versiculos": "15,3",
+          "enunciado": "¿Qué enseña Pablo en primer lugar?",
+          "opciones": [
+            "Que hay que circuncidarse",
+            "Que la Ley basta",
+            "Que nadie resucita",
+            "Que Cristo murió por nuestros pecados conforme a las Escrituras"
+          ],
+          "correcta": 3,
+          "explicacion": "Es lo que él mismo aprendió. (1 Co 15,3)"
+        },
+        {
+          "versiculos": "15,4",
+          "enunciado": "¿Cuándo resucitó Cristo?",
+          "opciones": [
+            "Al séptimo día",
+            "Al cabo de un año",
+            "Al tercer día",
+            "El mismo día en que murió"
+          ],
+          "correcta": 2,
+          "explicacion": "Según las Escrituras. (1 Co 15,4)"
+        },
+        {
+          "versiculos": "15,17",
+          "enunciado": "Si Cristo no resucitó, ¿cómo es nuestra fe?",
+          "opciones": [
+            "Más fuerte",
+            "Igual de útil",
+            "Vana",
+            "Perfecta"
+          ],
+          "correcta": 2,
+          "explicacion": "Todo depende de la resurrección. (1 Co 15,17)"
+        },
+        {
+          "versiculos": "15,22",
+          "enunciado": "Así como en Adán mueren todos, ¿qué pasa en Cristo?",
+          "opciones": [
+            "Todos serán juzgados sin esperanza",
+            "Todos serán vivificados",
+            "Nada cambia",
+            "Solo viven los apóstoles"
+          ],
+          "correcta": 1,
+          "explicacion": "Cristo es el primero. (1 Co 15,22)"
+        },
+        {
+          "versiculos": "15,55",
+          "enunciado": "¿Qué pregunta Pablo a la muerte?",
+          "opciones": [
+            "¿Dónde está tu victoria?",
+            "¿Cuándo volverás?",
+            "¿Quién te envió?",
+            "¿Cuántos quedan?"
+          ],
+          "correcta": 0,
+          "explicacion": "Cristo la ha vencido. (1 Co 15,55)"
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "preguntas": [
+        {
+          "versiculos": "16,2",
+          "enunciado": "¿Qué pide Pablo hacer el primer día de la semana?",
+          "opciones": [
+            "Ayunar",
+            "Viajar a Jerusalén",
+            "Cerrar las casas",
+            "Apartar algo para la colecta"
+          ],
+          "correcta": 3,
+          "explicacion": "Así no habría que recoger todo a su llegada. (1 Co 16,2)"
+        },
+        {
+          "versiculos": "16,8",
+          "enunciado": "¿Hasta cuándo pensaba Pablo quedarse en Éfeso?",
+          "opciones": [
+            "Hasta la Pascua",
+            "Hasta el verano siguiente",
+            "Solo tres días",
+            "Hasta Pentecostés"
+          ],
+          "correcta": 3,
+          "explicacion": "Se le había abierto una puerta grande para el Evangelio. (1 Co 16,8)"
+        },
+        {
+          "versiculos": "16,10",
+          "enunciado": "¿A quién pide recibir sin recelo?",
+          "opciones": [
+            "A Pedro",
+            "A Tito",
+            "A Timoteo",
+            "A Santiago"
+          ],
+          "correcta": 2,
+          "explicacion": "Trabaja en la obra del Señor como Pablo. (1 Co 16,10)"
+        },
+        {
+          "versiculos": "16,13",
+          "enunciado": "¿Qué pide Pablo al final?",
+          "opciones": [
+            "Dormir tranquilos",
+            "Velar y estar firmes en la fe",
+            "Guardar rencor",
+            "Volver a la vida de antes"
+          ],
+          "correcta": 1,
+          "explicacion": "Y trabajar con valentía. (1 Co 16,13)"
+        },
+        {
+          "versiculos": "16,14",
+          "enunciado": "¿Cómo quiere Pablo que se hagan todas las cosas?",
+          "opciones": [
+            "Con caridad",
+            "Con orgullo",
+            "Con temor de los hombres",
+            "Con prisa"
+          ],
+          "correcta": 0,
+          "explicacion": "Es uno de sus últimos consejos. (1 Co 16,14)"
+        }
+      ]
+    }
+  ]
+}

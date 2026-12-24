@@ -2,6 +2,7 @@ import "server-only";
 import { z } from "zod";
 import hechos from "../../../data/estudiar/biblia/hechos.json";
 import romanos from "../../../data/estudiar/biblia/romanos.json";
+import corintios1 from "../../../data/estudiar/biblia/1-corintios.json";
 import juan from "../../../data/estudiar/biblia/juan.json";
 import lucas from "../../../data/estudiar/biblia/lucas.json";
 import marcos from "../../../data/estudiar/biblia/marcos.json";
@@ -29,7 +30,10 @@ const libroSchema = z.object({
 });
 
 const LIBROS = new Map(
-  [mateo, marcos, lucas, juan, hechos, romanos].map((l) => [l.slug, libroSchema.parse(l)]),
+  [mateo, marcos, lucas, juan, hechos, romanos, corintios1].map((l) => [
+    l.slug,
+    libroSchema.parse(l),
+  ]),
 );
 
 /** Slugs de los libros que ya se pueden leer completos. */
@@ -56,11 +60,12 @@ const SLUG_POR_ABREVIATURA: Record<string, string> = {
   Jn: "juan",
   Hch: "hechos",
   Rom: "romanos",
+  "1 Co": "1-corintios",
 };
 
 /** El texto de una cita corta ("Mc 12,29-30") de un libro completo, sin las marcas de cursiva. */
 export function pasajeDeLibro(referencia: string): Pasaje | undefined {
-  const m = /^(\p{L}+) (\d+),(\d+)(?:-(\d+))?$/u.exec(referencia);
+  const m = /^((?:\d )?\p{L}+) (\d+),(\d+)(?:-(\d+))?$/u.exec(referencia);
   if (!m) return undefined;
   const [, abreviatura = "", capitulo = "", desde, hasta = desde] = m;
   const versiculos = obtenerCapitulo(SLUG_POR_ABREVIATURA[abreviatura] ?? "", capitulo)

@@ -1,0 +1,310 @@
+{
+  "slug": "1-corintios",
+  "subtitulo": "Carta de san Pablo · 16 capítulos",
+  "ficha": [
+    {
+      "orden": 0,
+      "titulo": "¿Cómo vivir unidos en una ciudad difícil?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "La comunidad de Corinto estaba dividida y tenía desórdenes. San Pablo responde poniendo a Cristo crucificado en el centro (1 Co 2,2)."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Corinto era un puerto grande y rico de Grecia."
+        }
+      ]
+    },
+    {
+      "orden": 1,
+      "titulo": "¿Quién la escribió?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "San Pablo, apóstol de Jesucristo, junto con Sóstenes (1 Co 1,1). El saludo final lo escribe Pablo de su propia mano (1 Co 16,21)."
+        },
+        {
+          "tipo": "nota",
+          "texto": "La escribió desde Éfeso (1 Co 16,8), hacia el año 56."
+        }
+      ]
+    },
+    {
+      "orden": 2,
+      "titulo": "Propósito",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Acabar con las divisiones, corregir desórdenes y abusos, y contestar las preguntas que los cristianos de Corinto le habían enviado por escrito (1 Co 7,1)."
+        }
+      ]
+    },
+    {
+      "orden": 3,
+      "titulo": "Temas principales",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "La unidad",
+            "El matrimonio",
+            "La Eucaristía",
+            "Los dones del Espíritu",
+            "La caridad",
+            "La resurrección"
+          ]
+        }
+      ]
+    },
+    {
+      "orden": 4,
+      "titulo": "Estructura de la carta",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "**Cap. 1–4:** las divisiones y la sabiduría de la cruz."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 5–6:** escándalos y pleitos en la comunidad."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 7–10:** el matrimonio, la virginidad y las carnes ofrecidas a los ídolos."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 11–14:** las reuniones, la Eucaristía, los dones y la caridad."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 15:** la resurrección."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 16:** la colecta, los planes de viaje y los saludos."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Esta es una división sencilla."
+        }
+      ]
+    },
+    {
+      "orden": 5,
+      "titulo": "Interpretación",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "La Iglesia lee 1 Co 11,23-29 como uno de los grandes testimonios sobre la Eucaristía: recibimos el Cuerpo y la Sangre del Señor, y por eso hay que examinarse antes de comulgar (CCC 1384-1385)."
+        },
+        {
+          "tipo": "nota",
+          "texto": "También se apoya en esta carta para hablar de la Iglesia como Cuerpo de Cristo (1 Co 12; CCC 787-795)."
+        }
+      ]
+    },
+    {
+      "orden": 6,
+      "titulo": "Versículo clave",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "1 Co 13,13"
+          ]
+        },
+        {
+          "tipo": "nota",
+          "texto": "De la fe, la esperanza y la caridad, la caridad es la más excelente."
+        }
+      ]
+    },
+    {
+      "orden": 7,
+      "titulo": "Impacto",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "El capítulo 13, el himno a la caridad, es de las páginas más conocidas de la Biblia y se lee en muchas bodas."
+        },
+        {
+          "tipo": "nota",
+          "texto": "El relato de la última cena (1 Co 11,23-26) se proclama en la misa del Jueves Santo."
+        }
+      ]
+    }
+  ],
+  "preguntas_grupo": [
+    "Pablo dice que si un miembro padece, todos se compadecen (1 Co 12,26). ¿Quién está sufriendo en nuestra comunidad y qué podemos hacer esta semana?"
+  ],
+  "breve": {
+    "tipo": "Nuevo Testamento · Carta de san Pablo",
+    "epoca": "Escrita hacia el año 56, desde Éfeso, durante el tercer viaje de Pablo.",
+    "participantes": "Pablo, Sóstenes, Apolo, Timoteo, Aquila, Priscila y los cristianos de Corinto.",
+    "ensenanzas": [
+      "La unidad de la Iglesia nace de Cristo crucificado",
+      "La Eucaristía es el Cuerpo y la Sangre del Señor",
+      "Sin caridad ningún don sirve de nada"
+    ]
+  },
+  "conexiones": [
+    {
+      "orden": 1,
+      "desde": "1 Co 11,23-25",
+      "hasta": "Lc 22,19-20",
+      "tipo": "dice_lo_mismo",
+      "nota": "Lucas cuenta lo que Jesús hizo en la última cena. Pablo transmite las mismas palabras, que aprendió del Señor.",
+      "es_lectura_de_tradicion": false
+    },
+    {
+      "orden": 2,
+      "desde": "1 Co 13,1-3",
+      "hasta": "Jn 13,34-35",
+      "tipo": "lo_completa",
+      "nota": "Jesús da el mandamiento nuevo de amarse. Pablo explica que sin caridad ningún don sirve de nada.",
+      "es_lectura_de_tradicion": false
+    },
+    {
+      "orden": 3,
+      "desde": "1 Co 15,3-5",
+      "hasta": "Lc 24,46-47",
+      "tipo": "dice_lo_mismo",
+      "nota": "Jesús explica que debía padecer y resucitar. Pablo transmite eso mismo como el centro del Evangelio.",
+      "es_lectura_de_tradicion": false
+    },
+    {
+      "orden": 4,
+      "desde": "1 Co 12,12-13",
+      "hasta": "Jn 15,4-5",
+      "tipo": "dice_lo_mismo",
+      "nota": "Jesús se compara con la vid y sus sarmientos. Pablo compara a la Iglesia con un cuerpo: unidos a Cristo y entre nosotros.",
+      "es_lectura_de_tradicion": false
+    },
+    {
+      "orden": 5,
+      "desde": "1 Co 7,10-11",
+      "hasta": "Mc 10,9",
+      "tipo": "dice_lo_mismo",
+      "nota": "Jesús enseña que no separe el hombre lo que Dios ha juntado. Pablo lo repite como mandato del Señor.",
+      "es_lectura_de_tradicion": false
+    }
+  ],
+  "camino": [
+    {
+      "orden": 1,
+      "titulo": "Todos de Cristo",
+      "referencias": [
+        "1 Co 1,10-31"
+      ],
+      "idea": "Pablo pide que no haya partidos en la comunidad: a todos nos salvó Cristo crucificado.",
+      "pregunta": "¿Hay alguna división en tu familia o en tu comunidad que puedas ayudar a sanar?",
+      "oracion": "Señor, haznos uno en ti."
+    },
+    {
+      "orden": 2,
+      "titulo": "Templos del Espíritu",
+      "referencias": [
+        "1 Co 3,16-17",
+        "1 Co 6,12-20"
+      ],
+      "idea": "El Espíritu Santo vive en nosotros. Por eso nuestro cuerpo merece respeto.",
+      "pregunta": "¿Cómo cuidas lo que Dios ha puesto en ti?",
+      "oracion": "Espíritu Santo, haz de mí una casa digna de ti."
+    },
+    {
+      "orden": 3,
+      "titulo": "La cena del Señor",
+      "referencias": [
+        "1 Co 11,17-34"
+      ],
+      "idea": "Pablo recuerda lo que Jesús hizo la noche en que fue entregado, y pide examinarse antes de comulgar.",
+      "pregunta": "¿Cómo te preparas para recibir la comunión?",
+      "oracion": "Señor Jesús, dame un corazón limpio para recibirte."
+    },
+    {
+      "orden": 4,
+      "titulo": "Un cuerpo y un camino mejor",
+      "referencias": [
+        "1 Co 12,12-31",
+        "1 Co 13,1-13"
+      ],
+      "idea": "Cada uno tiene un don distinto, y el camino que vale más que todos es la caridad.",
+      "pregunta": "¿A quién puedes amar hoy con más paciencia?",
+      "oracion": "Señor, enséñame a amar como se describe en tu Palabra."
+    },
+    {
+      "orden": 5,
+      "titulo": "Cristo ha resucitado",
+      "referencias": [
+        "1 Co 15,1-58"
+      ],
+      "idea": "Cristo resucitó, y nosotros resucitaremos con Él. Por eso nuestro trabajo no se pierde.",
+      "pregunta": "¿Qué cambia en tu día creer en la resurrección?",
+      "oracion": "Señor resucitado, mantenme firme y con esperanza."
+    }
+  ],
+  "quiz": [
+    {
+      "orden": 1,
+      "enunciado": "¿Quién escribió la primera carta a los Corintios?",
+      "opciones": [
+        "San Pedro",
+        "San Pablo",
+        "San Juan",
+        "Santiago"
+      ],
+      "correcta": 1,
+      "explicacion": "Pablo se presenta en el primer versículo (1 Co 1,1)."
+    },
+    {
+      "orden": 2,
+      "enunciado": "¿Qué problema de la comunidad aparece al comienzo?",
+      "opciones": [
+        "Las divisiones en partidos",
+        "La falta de dinero",
+        "Una guerra",
+        "Una peste"
+      ],
+      "correcta": 0,
+      "explicacion": "Unos decían ser de Pablo, otros de Apolo y otros de Cefas (1 Co 1,12)."
+    },
+    {
+      "orden": 3,
+      "enunciado": "¿Con qué compara Pablo a la Iglesia en el capítulo 12?",
+      "opciones": [
+        "Con un barco",
+        "Con un ejército",
+        "Con una ciudad",
+        "Con un cuerpo de muchos miembros"
+      ],
+      "correcta": 3,
+      "explicacion": "Vosotros sois el cuerpo místico de Cristo (1 Co 12,27)."
+    },
+    {
+      "orden": 4,
+      "enunciado": "Entre la fe, la esperanza y la caridad, ¿cuál es la más excelente?",
+      "opciones": [
+        "La fe",
+        "La esperanza",
+        "La caridad",
+        "Las tres son iguales"
+      ],
+      "correcta": 2,
+      "explicacion": "Así termina el himno a la caridad (1 Co 13,13)."
+    },
+    {
+      "orden": 5,
+      "enunciado": "Según el capítulo 15, ¿qué pasaría si Cristo no hubiera resucitado?",
+      "opciones": [
+        "No cambiaría nada",
+        "Sería vana nuestra fe",
+        "Seríamos más libres",
+        "Solo cambiaría la Ley"
+      ],
+      "correcta": 1,
+      "explicacion": "Si Cristo no resucitó, vana es vuestra fe (1 Co 15,17)."
+    }
+  ]
+}

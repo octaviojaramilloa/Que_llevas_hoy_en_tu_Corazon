@@ -395,3 +395,6 @@ Detalle y decisiones pendientes en `PENDIENTES.md`.
     camino, quiz y 28 quices de capítulo (borrador de IA). Publicado y cargado en Supabase.
 14. **Romanos completo, con el mismo esquema:** 433 versículos, ficha, mapa, camino, quiz y 16
     quices de capítulo (80 preguntas, borrador de IA). El dueño pidió publicarlo sin verlo antes.
+15. **1 Corintios completo, con el mismo esquema:** 437 versículos, ficha, mapa, camino, quiz y 16
+    quices de capítulo (80 preguntas, borrador de IA). De paso, "sugetos" pasó a "sujetos" y
+    "Pentecostes" a "Pentecostés" en Hechos.

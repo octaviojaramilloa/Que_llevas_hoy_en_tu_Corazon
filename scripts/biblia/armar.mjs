@@ -16,7 +16,7 @@ const filas = readFileSync(`data/fuentes/torres-amat-1882-${slug}.tsv`, "utf8")
 const capitulos = [];
 const usadas = new Set();
 for (const [cita, , antiguo] of filas) {
-  const ref = cita.split(" ")[1];
+  const ref = cita.split(" ").at(-1);
   const [c, n] = ref.split(",").map(Number);
   const texto = actualizar(antiguo, revisadas[ref]);
   comprobar(antiguo, texto);

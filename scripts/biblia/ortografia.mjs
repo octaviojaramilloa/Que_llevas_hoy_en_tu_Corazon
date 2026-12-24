@@ -240,6 +240,11 @@ const GRAFIAS = {
   quarto: "cuarto",
   tryphena: "trifena",
   tryphosa: "trifosa",
+  achaico: "acaico",
+  anathema: "anatema",
+  chloé: "cloe",
+  estéphanas: "estéfanas",
+  sugetos: "sujetos",
 };
 
 /** Grupos de personas: hoy van en minúscula. */
@@ -260,7 +265,8 @@ const SIN_TILDE = lista(`
   observáreis perdonáreis perseveráreis
   arrimóse avistóle cercólos contristóse curólos dále décimoquinto déle descubrióse despachóle dióle divulgóse empapóla encontrólos enderezóse entristecióse entráreis envióle envióles enviólos envolvióle estiróla estáte eliséo echaránse fátuo formóse fuéle holgóse hácese indignóse llamóla llamóle llegóse llevóle mezclóla mostróle movióse obligóse oyóse parecióme paróse pasóse pidióle quemarálas recibiólos recostóle rogóle siguióse suscitóse sábios tornaréme turbóse veránse vióse volvióle véte vírgen
   ásia série exámen estátuas desórden mosáica judáico acordóse apoderóse llenóse originóse maravillóse contóles mandólos mandóle
-  mútua mútuamente lábios áscuas sábio dictámen resíduo ismaél oséas`);
+  mútua mútuamente lábios áscuas sábio dictámen resíduo ismaél oséas
+  fátua inícuos dó héos`);
 
 /** Tildes que hoy se ponen (palabra de hoy; la antigua es la misma sin esa tilde). */
 const CON_TILDE = lista(`
@@ -296,7 +302,9 @@ const CON_TILDE = lista(`
   acontecía toméis recibía serían vendía acabaréis miraréis oírnos oíd leída roído recién félix saúl mancomún areópago increíble rehúso cástor pólux
   vendría hallaría creíais caídos prohíbe pérsida sosípatro
   ofrecéis quedáis obedecéis empleéis avergonzáis cogéis obedezcáis abandonéis ignoréis ofrezcáis
-  levantéis contengáis maldigáis volváis venguéis busquéis glorifiquéis ayudéis recatéis`);
+  levantéis contengáis maldigáis volváis venguéis busquéis glorifiquéis ayudéis recatéis
+  viváis procedéis aprendáis reinéis estimáis tratéis toleráis agraviáis defraudáis ganéis guardáis
+  juntáis congregáis conserváis habríais hablaréis anunciaréis representaréis pentecostés murmuréis`);
 
 const quitar = (s) => s.replace(/[áéíóú]/g, (l) => ({ á: "a", é: "e", í: "i", ó: "o", ú: "u" })[l]);
 
@@ -364,6 +372,8 @@ const esqueleto = (s) =>
     .replace(/jechonias/g, "jeconias")
     .replace(/iniquo/g, "inicuo")
     .replace(/sugeto/g, "sujeto")
+    .replace(/achaico/g, "acaico")
+    .replace(/chloe/g, "cloe")
     .replace(/zizaña/g, "cizaña")
     .replace(/zelador/g, "celador")
     .replace(/mm/g, "m")
