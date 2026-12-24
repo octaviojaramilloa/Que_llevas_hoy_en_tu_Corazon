@@ -1,6 +1,7 @@
 import "server-only";
 import { z } from "zod";
 import hechos from "../../../data/estudiar/biblia/hechos.json";
+import romanos from "../../../data/estudiar/biblia/romanos.json";
 import juan from "../../../data/estudiar/biblia/juan.json";
 import lucas from "../../../data/estudiar/biblia/lucas.json";
 import marcos from "../../../data/estudiar/biblia/marcos.json";
@@ -28,7 +29,7 @@ const libroSchema = z.object({
 });
 
 const LIBROS = new Map(
-  [mateo, marcos, lucas, juan, hechos].map((l) => [l.slug, libroSchema.parse(l)]),
+  [mateo, marcos, lucas, juan, hechos, romanos].map((l) => [l.slug, libroSchema.parse(l)]),
 );
 
 /** Slugs de los libros que ya se pueden leer completos. */
@@ -54,6 +55,7 @@ const SLUG_POR_ABREVIATURA: Record<string, string> = {
   Lc: "lucas",
   Jn: "juan",
   Hch: "hechos",
+  Rom: "romanos",
 };
 
 /** El texto de una cita corta ("Mc 12,29-30") de un libro completo, sin las marcas de cursiva. */

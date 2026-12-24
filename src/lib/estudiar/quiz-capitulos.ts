@@ -5,6 +5,7 @@ import juan from "../../../data/estudiar/quiz-capitulos/juan.json";
 import lucas from "../../../data/estudiar/quiz-capitulos/lucas.json";
 import marcos from "../../../data/estudiar/quiz-capitulos/marcos.json";
 import mateo from "../../../data/estudiar/quiz-capitulos/mateo.json";
+import romanos from "../../../data/estudiar/quiz-capitulos/romanos.json";
 
 // El quiz de cada capítulo de los libros que se leen completos. Lo escribió una IA: se muestra como
 // borrador hasta que lo revise una persona (cambiando "estado" en el archivo).
@@ -34,7 +35,7 @@ const quizSchema = z.object({
 });
 
 const QUICES = new Map(
-  [mateo, marcos, lucas, juan, hechos].map((q) => [q.slug, quizSchema.parse(q)]),
+  [mateo, marcos, lucas, juan, hechos, romanos].map((q) => [q.slug, quizSchema.parse(q)]),
 );
 
 /** Las preguntas de un capítulo, o null si no tiene quiz. */

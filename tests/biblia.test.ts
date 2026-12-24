@@ -48,6 +48,13 @@ const LIBROS = [
     ],
     versiculos: 1004,
   },
+  {
+    slug: "romanos",
+    nombre: "Romanos",
+    abreviatura: "Rom",
+    capitulos: [32, 29, 31, 25, 21, 23, 25, 39, 33, 21, 36, 21, 14, 23, 33, 27],
+    versiculos: 433,
+  },
 ];
 
 it("las páginas de lectura son las de los libros completos", () => {
@@ -96,7 +103,7 @@ describe.each(LIBROS)(
         .flatMap((t) => t.opciones)
         .filter((o) => o.ref.startsWith(`${nombre} `));
       // De Hechos, «Hablando con Dios» todavía no usa ningún versículo.
-      if (slug !== "hechos") expect(suyos.length).toBeGreaterThan(0);
+      if (!["hechos", "romanos"].includes(slug)) expect(suyos.length).toBeGreaterThan(0);
       for (const o of suyos) {
         const [c = "", rango = ""] = (o.refEdicion ?? o.ref).replace(`${nombre} `, "").split(":");
         const [desde = 0, hasta = desde] = rango.split("-").map(Number);
@@ -119,7 +126,7 @@ describe("controles del texto", () => {
       ["marcos", "17"],
       ["marcos", "0"],
       ["marcos", "01"],
-      ["romanos", "1"],
+      ["apocalipsis", "1"],
     ] as const) {
       expect(obtenerCapitulo(l, c)).toBeNull();
     }

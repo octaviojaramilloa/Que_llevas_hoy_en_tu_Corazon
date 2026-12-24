@@ -1,0 +1,1046 @@
+{
+  "slug": "romanos",
+  "estado": "borrador_ia",
+  "capitulos": [
+    {
+      "n": 1,
+      "preguntas": [
+        {
+          "versiculos": "1,1",
+          "enunciado": "¿Cómo se presenta Pablo al comienzo de la carta?",
+          "opciones": [
+            "Siervo de Jesucristo y apóstol",
+            "Gobernador de Roma",
+            "Maestro del templo",
+            "Profeta de Israel"
+          ],
+          "correcta": 0,
+          "explicacion": "Dice que fue escogido para predicar el Evangelio. (Rom 1,1)"
+        },
+        {
+          "versiculos": "1,7",
+          "enunciado": "¿Qué desea Pablo a los que están en Roma?",
+          "opciones": [
+            "Riqueza y poder",
+            "Victoria en la guerra",
+            "Larga vida y fama",
+            "Gracia y paz"
+          ],
+          "correcta": 3,
+          "explicacion": "La gracia y la paz de Dios Padre y del Señor Jesucristo. (Rom 1,7)"
+        },
+        {
+          "versiculos": "1,16",
+          "enunciado": "¿Qué dice Pablo del Evangelio?",
+          "opciones": [
+            "Que es solo para los judíos",
+            "Que es difícil de creer y conviene callarlo",
+            "Que no se avergüenza de él",
+            "Que ya pasó de moda"
+          ],
+          "correcta": 2,
+          "explicacion": "Es la fuerza de Dios para salvar a todos los que creen. (Rom 1,16)"
+        },
+        {
+          "versiculos": "1,20",
+          "enunciado": "¿Por dónde se pueden conocer las perfecciones invisibles de Dios?",
+          "opciones": [
+            "Por los ídolos",
+            "Por las criaturas",
+            "Por las riquezas",
+            "Por los sueños"
+          ],
+          "correcta": 1,
+          "explicacion": "Su poder y su divinidad se ven en lo creado. (Rom 1,20)"
+        },
+        {
+          "versiculos": "1,25",
+          "enunciado": "¿Qué error denuncia Pablo?",
+          "opciones": [
+            "Rezar demasiado",
+            "Adorar a las criaturas en lugar del Criador",
+            "Trabajar en sábado",
+            "Pagar los tributos"
+          ],
+          "correcta": 1,
+          "explicacion": "Solo el Criador es digno de ser bendito. (Rom 1,25)"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "preguntas": [
+        {
+          "versiculos": "2,1",
+          "enunciado": "¿Qué le pasa a quien condena a otro y hace lo mismo?",
+          "opciones": [
+            "Se condena a sí mismo",
+            "Queda justificado",
+            "Recibe un premio",
+            "Nadie lo puede juzgar"
+          ],
+          "correcta": 0,
+          "explicacion": "No tiene excusa. (Rom 2,1)"
+        },
+        {
+          "versiculos": "2,4",
+          "enunciado": "¿A qué nos llama la bondad de Dios?",
+          "opciones": [
+            "Al descanso",
+            "A la venganza",
+            "A juzgar a otros",
+            "A la penitencia"
+          ],
+          "correcta": 3,
+          "explicacion": "Dios espera con paciencia. (Rom 2,4)"
+        },
+        {
+          "versiculos": "2,11",
+          "enunciado": "¿Qué no hay para con Dios?",
+          "opciones": [
+            "Perdón",
+            "Paciencia",
+            "Acepción de personas",
+            "Justicia"
+          ],
+          "correcta": 2,
+          "explicacion": "Dios no tiene favoritos. (Rom 2,11)"
+        },
+        {
+          "versiculos": "2,13",
+          "enunciado": "¿Quiénes son justificados, según este capítulo?",
+          "opciones": [
+            "Los que solo la oyen",
+            "Los que la copian",
+            "Los que cumplen la ley",
+            "Los que la discuten"
+          ],
+          "correcta": 2,
+          "explicacion": "No basta con oír. (Rom 2,13)"
+        },
+        {
+          "versiculos": "2,29",
+          "enunciado": "¿Cuál es la verdadera circuncisión?",
+          "opciones": [
+            "La de la carne",
+            "La del corazón",
+            "La de los vestidos",
+            "La de las palabras"
+          ],
+          "correcta": 1,
+          "explicacion": "Se hace según el espíritu y no según la letra. (Rom 2,29)"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "preguntas": [
+        {
+          "versiculos": "3,2",
+          "enunciado": "¿Qué se les confió a los judíos?",
+          "opciones": [
+            "Los oráculos de Dios",
+            "Las leyes de Roma",
+            "El oro del mundo",
+            "Las naves del mar"
+          ],
+          "correcta": 0,
+          "explicacion": "Es una gran ventaja de su pueblo. (Rom 3,2)"
+        },
+        {
+          "versiculos": "3,10",
+          "enunciado": "¿Qué dice la Escritura que Pablo cita aquí?",
+          "opciones": [
+            "Todos son justos",
+            "Los sabios se salvan solos",
+            "Nadie puede orar",
+            "No hay uno que sea justo"
+          ],
+          "correcta": 3,
+          "explicacion": "Judíos y gentiles están bajo el pecado. (Rom 3,10)"
+        },
+        {
+          "versiculos": "3,23",
+          "enunciado": "Según este capítulo, ¿quiénes pecaron?",
+          "opciones": [
+            "Solo los gentiles",
+            "Solo los judíos",
+            "Solo los reyes",
+            "Todos"
+          ],
+          "correcta": 3,
+          "explicacion": "Todos necesitan la gracia de Dios. (Rom 3,23)"
+        },
+        {
+          "versiculos": "3,24",
+          "enunciado": "¿Cómo somos justificados?",
+          "opciones": [
+            "Pagando un precio",
+            "Por el linaje",
+            "Gratuitamente, por la gracia de Dios",
+            "Por la fama"
+          ],
+          "correcta": 2,
+          "explicacion": "Es en virtud de la redención de Jesucristo. (Rom 3,24)"
+        },
+        {
+          "versiculos": "3,31",
+          "enunciado": "¿Qué pasa con la Ley por la fe?",
+          "opciones": [
+            "Se destruye",
+            "Se confirma",
+            "Se olvida",
+            "Se prohíbe"
+          ],
+          "correcta": 1,
+          "explicacion": "Pablo dice que la fe no la destruye. (Rom 3,31)"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "preguntas": [
+        {
+          "versiculos": "4,3",
+          "enunciado": "¿Qué hizo Abraham para que se le contara como justicia?",
+          "opciones": [
+            "Creyó a Dios",
+            "Construyó el templo",
+            "Ganó una batalla",
+            "Escribió la Ley"
+          ],
+          "correcta": 0,
+          "explicacion": "Eso dice la Escritura. (Rom 4,3)"
+        },
+        {
+          "versiculos": "4,7",
+          "enunciado": "¿A quiénes llama bienaventurados el salmo que cita Pablo?",
+          "opciones": [
+            "A quienes se les perdonan sus maldades",
+            "A los ricos",
+            "A los fuertes",
+            "A los que nunca trabajan"
+          ],
+          "correcta": 0,
+          "explicacion": "Sus pecados están borrados. (Rom 4,7)"
+        },
+        {
+          "versiculos": "4,11",
+          "enunciado": "¿De quiénes es padre Abraham?",
+          "opciones": [
+            "Solo de los circuncidados",
+            "Solo de los sacerdotes",
+            "Solo de los romanos",
+            "De todos los que creen"
+          ],
+          "correcta": 3,
+          "explicacion": "También de los que creen sin estar circuncidados. (Rom 4,11)"
+        },
+        {
+          "versiculos": "4,18",
+          "enunciado": "¿Cómo esperó Abraham?",
+          "opciones": [
+            "Sin creer",
+            "Solo un día",
+            "Contra toda esperanza",
+            "Con miedo y dudas"
+          ],
+          "correcta": 2,
+          "explicacion": "Creyó que sería padre de muchas naciones. (Rom 4,18)"
+        },
+        {
+          "versiculos": "4,25",
+          "enunciado": "¿Para qué resucitó Jesucristo, según este capítulo?",
+          "opciones": [
+            "Para reinar en Roma",
+            "Para nuestra justificación",
+            "Para castigar a sus enemigos",
+            "Para volver a Nazaret"
+          ],
+          "correcta": 1,
+          "explicacion": "Fue entregado por nuestros pecados y resucitó. (Rom 4,25)"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "preguntas": [
+        {
+          "versiculos": "5,1",
+          "enunciado": "Justificados por la fe, ¿qué tenemos con Dios?",
+          "opciones": [
+            "Una deuda",
+            "Paz",
+            "Guerra",
+            "Distancia"
+          ],
+          "correcta": 1,
+          "explicacion": "Es por medio de Jesucristo. (Rom 5,1)"
+        },
+        {
+          "versiculos": "5,3-4",
+          "enunciado": "¿Qué produce la tribulación?",
+          "opciones": [
+            "Paciencia, prueba y esperanza",
+            "Odio y venganza",
+            "Solo tristeza",
+            "Riqueza"
+          ],
+          "correcta": 0,
+          "explicacion": "Por eso Pablo se gloría también en las tribulaciones. (Rom 5,3-4)"
+        },
+        {
+          "versiculos": "5,5",
+          "enunciado": "¿Cómo se ha derramado en nosotros la caridad de Dios?",
+          "opciones": [
+            "Por los sacrificios antiguos",
+            "Por la sabiduría humana",
+            "Por los ángeles",
+            "Por el Espíritu Santo"
+          ],
+          "correcta": 3,
+          "explicacion": "Por eso la esperanza no burla. (Rom 5,5)"
+        },
+        {
+          "versiculos": "5,8-9",
+          "enunciado": "¿Qué muestra el amor de Dios hacia nosotros?",
+          "opciones": [
+            "Esperó a que fuéramos perfectos",
+            "Nos dio riquezas",
+            "Cristo murió por nosotros siendo pecadores",
+            "Nos libró de todo trabajo"
+          ],
+          "correcta": 2,
+          "explicacion": "Dios amó primero. (Rom 5,8-9)"
+        },
+        {
+          "versiculos": "5,19",
+          "enunciado": "¿Qué vino por la obediencia de uno solo?",
+          "opciones": [
+            "Muchos fueron condenados",
+            "Se acabó la Ley de Roma",
+            "Muchos serán constituidos justos",
+            "Volvió el diluvio"
+          ],
+          "correcta": 2,
+          "explicacion": "Así como por la desobediencia de uno muchos fueron pecadores. (Rom 5,19)"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "preguntas": [
+        {
+          "versiculos": "6,4",
+          "enunciado": "¿Para qué somos sepultados con Cristo en el bautismo?",
+          "opciones": [
+            "Para no volver a orar",
+            "Para vivir una vida nueva",
+            "Para ser famosos",
+            "Para juzgar a otros"
+          ],
+          "correcta": 1,
+          "explicacion": "Como Cristo resucitó, así vivimos nosotros. (Rom 6,4)"
+        },
+        {
+          "versiculos": "6,9",
+          "enunciado": "¿Qué poder tiene la muerte sobre Cristo resucitado?",
+          "opciones": [
+            "Ninguno",
+            "El mismo de antes",
+            "Un poco",
+            "Todo"
+          ],
+          "correcta": 0,
+          "explicacion": "Ya no muere otra vez. (Rom 6,9)"
+        },
+        {
+          "versiculos": "6,13",
+          "enunciado": "¿A quién pide Pablo que ofrezcamos nuestros miembros?",
+          "opciones": [
+            "Al pecado",
+            "Al mundo",
+            "A los poderosos",
+            "A Dios"
+          ],
+          "correcta": 3,
+          "explicacion": "Para servir a la justicia. (Rom 6,13)"
+        },
+        {
+          "versiculos": "6,14",
+          "enunciado": "¿Bajo qué estamos, según Pablo?",
+          "opciones": [
+            "Bajo la ley",
+            "Bajo la suerte",
+            "Bajo el miedo",
+            "Bajo la gracia"
+          ],
+          "correcta": 3,
+          "explicacion": "El pecado ya no manda sobre quien no quiere. (Rom 6,14)"
+        },
+        {
+          "versiculos": "6,23",
+          "enunciado": "¿Cuál es la paga del pecado?",
+          "opciones": [
+            "La riqueza",
+            "La paz",
+            "La muerte",
+            "El descanso"
+          ],
+          "correcta": 2,
+          "explicacion": "La vida eterna, en cambio, es una gracia de Dios. (Rom 6,23)"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "preguntas": [
+        {
+          "versiculos": "7,2",
+          "enunciado": "¿Qué ejemplo usa Pablo para hablar de la Ley?",
+          "opciones": [
+            "El sembrador",
+            "La mujer casada",
+            "El pastor",
+            "El pescador"
+          ],
+          "correcta": 1,
+          "explicacion": "La ley del matrimonio la liga mientras vive el marido. (Rom 7,2)"
+        },
+        {
+          "versiculos": "7,12",
+          "enunciado": "¿Cómo dice Pablo que es la Ley?",
+          "opciones": [
+            "Santa",
+            "Mala",
+            "Inútil desde siempre",
+            "Injusta"
+          ],
+          "correcta": 0,
+          "explicacion": "El mandamiento es santo, justo y bueno. (Rom 7,12)"
+        },
+        {
+          "versiculos": "7,19",
+          "enunciado": "¿Qué experiencia cuenta Pablo?",
+          "opciones": [
+            "No hago el bien que quiero",
+            "Siempre hago lo que quiero",
+            "Nunca siento tentación",
+            "No conozco la Ley"
+          ],
+          "correcta": 0,
+          "explicacion": "Muestra la lucha interior de la persona. (Rom 7,19)"
+        },
+        {
+          "versiculos": "7,22",
+          "enunciado": "¿En qué se complace Pablo según el hombre interior?",
+          "opciones": [
+            "En sus riquezas",
+            "En los aplausos",
+            "En la venganza",
+            "En la Ley de Dios"
+          ],
+          "correcta": 3,
+          "explicacion": "Aunque sienta otra ley en sus miembros. (Rom 7,22)"
+        },
+        {
+          "versiculos": "7,25",
+          "enunciado": "¿Quién puede librar de ese cuerpo de muerte?",
+          "opciones": [
+            "La fuerza propia",
+            "El dinero",
+            "La gracia de Dios por Jesucristo",
+            "El paso del tiempo"
+          ],
+          "correcta": 2,
+          "explicacion": "Es la respuesta a la pregunta de Pablo. (Rom 7,25)"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "preguntas": [
+        {
+          "versiculos": "8,14",
+          "enunciado": "¿Quiénes son hijos de Dios?",
+          "opciones": [
+            "Los que viven según la carne",
+            "Los que se rigen por el Espíritu de Dios",
+            "Solo los ancianos",
+            "Los más sabios"
+          ],
+          "correcta": 1,
+          "explicacion": "El Espíritu nos guía. (Rom 8,14)"
+        },
+        {
+          "versiculos": "8,15",
+          "enunciado": "¿Cómo clamamos a Dios por el Espíritu?",
+          "opciones": [
+            "Juez severo",
+            "Abba, Padre",
+            "Rey lejano",
+            "Desconocido"
+          ],
+          "correcta": 1,
+          "explicacion": "Recibimos el espíritu de adopción. (Rom 8,15)"
+        },
+        {
+          "versiculos": "8,26",
+          "enunciado": "¿Cómo nos ayuda el Espíritu cuando no sabemos orar?",
+          "opciones": [
+            "Pide por nosotros con gemidos inexplicables",
+            "Nos deja solos",
+            "Ora solo por los perfectos",
+            "Nos quita las dificultades"
+          ],
+          "correcta": 0,
+          "explicacion": "El Espíritu ayuda nuestra flaqueza. (Rom 8,26)"
+        },
+        {
+          "versiculos": "8,28",
+          "enunciado": "¿Qué contribuye al bien de los que aman a Dios?",
+          "opciones": [
+            "Solo las alegrías",
+            "Solo la riqueza",
+            "Nada",
+            "Todas las cosas"
+          ],
+          "correcta": 3,
+          "explicacion": "Lo dice de los que Él ha llamado. (Rom 8,28)"
+        },
+        {
+          "versiculos": "8,31",
+          "enunciado": "Si Dios está por nosotros, ¿qué pregunta Pablo?",
+          "opciones": [
+            "¿Quién nos pagará?",
+            "¿Quién irá a Roma?",
+            "¿Quién contra nosotros?",
+            "¿Quién será el mayor?"
+          ],
+          "correcta": 2,
+          "explicacion": "Es un grito de confianza. (Rom 8,31)"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "preguntas": [
+        {
+          "versiculos": "9,2-3",
+          "enunciado": "¿Qué siente Pablo por sus hermanos israelitas?",
+          "opciones": [
+            "Indiferencia",
+            "Enojo y rechazo",
+            "Una profunda tristeza y deseo de su salvación",
+            "Envidia"
+          ],
+          "correcta": 2,
+          "explicacion": "Desearía sufrir él por ellos. (Rom 9,2-3)"
+        },
+        {
+          "versiculos": "9,5",
+          "enunciado": "¿Quién desciende de los patriarcas según la carne?",
+          "opciones": [
+            "El César",
+            "Jesucristo",
+            "Pilato",
+            "Herodes"
+          ],
+          "correcta": 1,
+          "explicacion": "Es Dios bendito sobre todas las cosas. (Rom 9,5)"
+        },
+        {
+          "versiculos": "9,16",
+          "enunciado": "¿De qué depende la salvación?",
+          "opciones": [
+            "De Dios que usa de misericordia",
+            "Solo del que corre",
+            "De la fuerza humana",
+            "De la suerte"
+          ],
+          "correcta": 0,
+          "explicacion": "No es obra solo del esfuerzo. (Rom 9,16)"
+        },
+        {
+          "versiculos": "9,21",
+          "enunciado": "¿Qué imagen usa Pablo para hablar del poder de Dios?",
+          "opciones": [
+            "El pescador y la red",
+            "El rey y el soldado",
+            "El médico y el enfermo",
+            "El alfarero y el barro"
+          ],
+          "correcta": 3,
+          "explicacion": "El vaso no reclama a quien lo formó. (Rom 9,21)"
+        },
+        {
+          "versiculos": "9,30",
+          "enunciado": "¿Quiénes abrazaron la justicia que viene de la fe?",
+          "opciones": [
+            "Los ídolos",
+            "Los fariseos solamente",
+            "Los ángeles",
+            "Los gentiles"
+          ],
+          "correcta": 3,
+          "explicacion": "Aunque antes no la buscaban. (Rom 9,30)"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "preguntas": [
+        {
+          "versiculos": "10,4",
+          "enunciado": "¿Cuál es el fin de la Ley?",
+          "opciones": [
+            "El templo",
+            "Roma",
+            "Cristo",
+            "El sábado"
+          ],
+          "correcta": 2,
+          "explicacion": "Para justificar a todos los que creen en Él. (Rom 10,4)"
+        },
+        {
+          "versiculos": "10,9",
+          "enunciado": "¿Qué hace falta para ser salvo, según este capítulo?",
+          "opciones": [
+            "Ser romano",
+            "Confesar a Jesús como Señor y creer que resucitó",
+            "Tener muchos bienes",
+            "Saber muchas lenguas"
+          ],
+          "correcta": 1,
+          "explicacion": "Con la boca y con el corazón. (Rom 10,9)"
+        },
+        {
+          "versiculos": "10,13",
+          "enunciado": "¿Quién será salvo?",
+          "opciones": [
+            "Todo el que invoque de veras el nombre del Señor",
+            "Solo el que sea de Jerusalén",
+            "Solo el que sea sabio",
+            "Nadie"
+          ],
+          "correcta": 0,
+          "explicacion": "No hay distinción entre judío y gentil. (Rom 10,13)"
+        },
+        {
+          "versiculos": "10,15",
+          "enunciado": "¿De quiénes dice la Escritura que es feliz su llegada?",
+          "opciones": [
+            "De los que anuncian el Evangelio de la paz",
+            "De los cobradores de tributos",
+            "De los soldados",
+            "De los comerciantes"
+          ],
+          "correcta": 0,
+          "explicacion": "Sin predicadores no se oye hablar de Él. (Rom 10,15)"
+        },
+        {
+          "versiculos": "10,17",
+          "enunciado": "¿De dónde proviene la fe?",
+          "opciones": [
+            "Del dinero",
+            "De los sueños",
+            "Del linaje",
+            "Del oír"
+          ],
+          "correcta": 3,
+          "explicacion": "Y el oír depende de la predicación de la palabra de Cristo. (Rom 10,17)"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "preguntas": [
+        {
+          "versiculos": "11,1",
+          "enunciado": "¿Ha desechado Dios a su pueblo?",
+          "opciones": [
+            "Sí, para siempre",
+            "Solo a los de Benjamín",
+            "No",
+            "Pablo no responde"
+          ],
+          "correcta": 2,
+          "explicacion": "Pablo mismo es israelita. (Rom 11,1)"
+        },
+        {
+          "versiculos": "11,4",
+          "enunciado": "¿Cuántos hombres se reservó Dios en tiempo de Elías?",
+          "opciones": [
+            "Doce",
+            "Siete mil",
+            "Setenta",
+            "Ciento cuarenta"
+          ],
+          "correcta": 1,
+          "explicacion": "No habían doblado la rodilla delante de Baal. (Rom 11,4)"
+        },
+        {
+          "versiculos": "11,17",
+          "enunciado": "¿A qué árbol compara Pablo al pueblo de Dios?",
+          "opciones": [
+            "A la higuera",
+            "Al olivo",
+            "Al cedro",
+            "A la palmera"
+          ],
+          "correcta": 1,
+          "explicacion": "Los gentiles fueron injertados en él. (Rom 11,17)"
+        },
+        {
+          "versiculos": "11,29",
+          "enunciado": "¿Cómo son los dones y la vocación de Dios?",
+          "opciones": [
+            "Inmutables",
+            "Pasajeros",
+            "Dudosos",
+            "Solo para algunos días"
+          ],
+          "correcta": 0,
+          "explicacion": "Dios no se arrepiente de sus dones. (Rom 11,29)"
+        },
+        {
+          "versiculos": "11,33",
+          "enunciado": "¿Qué alaba Pablo al final del capítulo?",
+          "opciones": [
+            "La fuerza de Roma",
+            "La riqueza del templo",
+            "La ciencia de los hombres",
+            "La profundidad de la sabiduría de Dios"
+          ],
+          "correcta": 3,
+          "explicacion": "Sus juicios son incomprensibles. (Rom 11,33)"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "preguntas": [
+        {
+          "versiculos": "12,1",
+          "enunciado": "¿Qué pide Pablo que ofrezcamos a Dios?",
+          "opciones": [
+            "Animales",
+            "Oro y plata",
+            "Nuestros cuerpos como hostia viva",
+            "Solo palabras"
+          ],
+          "correcta": 2,
+          "explicacion": "Es el culto racional. (Rom 12,1)"
+        },
+        {
+          "versiculos": "12,5",
+          "enunciado": "¿Qué formamos los cristianos en Cristo?",
+          "opciones": [
+            "Muchos pueblos enemigos",
+            "Un ejército romano",
+            "Un solo cuerpo",
+            "Un templo de piedra"
+          ],
+          "correcta": 2,
+          "explicacion": "Somos miembros unos de otros. (Rom 12,5)"
+        },
+        {
+          "versiculos": "12,12",
+          "enunciado": "¿Qué recomienda Pablo?",
+          "opciones": [
+            "Tristeza y silencio",
+            "Alegría en la esperanza y constancia en la oración",
+            "Buscar honores",
+            "Discutir con todos"
+          ],
+          "correcta": 1,
+          "explicacion": "También ser sufridos en la tribulación. (Rom 12,12)"
+        },
+        {
+          "versiculos": "12,14",
+          "enunciado": "¿Qué hay que hacer con quienes nos persiguen?",
+          "opciones": [
+            "Bendecirlos",
+            "Maldecirlos",
+            "Vengarse",
+            "Ignorar a Dios"
+          ],
+          "correcta": 0,
+          "explicacion": "Pablo dice: bendecidlos y no los maldigáis. (Rom 12,14)"
+        },
+        {
+          "versiculos": "12,21",
+          "enunciado": "¿Cómo se vence el mal?",
+          "opciones": [
+            "Con más mal",
+            "Con la venganza",
+            "Con el silencio",
+            "Con el bien"
+          ],
+          "correcta": 3,
+          "explicacion": "No hay que dejarse vencer por él. (Rom 12,21)"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "preguntas": [
+        {
+          "versiculos": "13,1",
+          "enunciado": "¿De dónde proviene toda potestad?",
+          "opciones": [
+            "Del azar",
+            "De las armas",
+            "Del dinero",
+            "De Dios"
+          ],
+          "correcta": 3,
+          "explicacion": "Por eso pide respeto a las autoridades. (Rom 13,1)"
+        },
+        {
+          "versiculos": "13,7",
+          "enunciado": "¿Qué pide Pablo dar a cada uno?",
+          "opciones": [
+            "Todo lo que pida",
+            "Nada",
+            "Lo que se le debe",
+            "Solo palabras"
+          ],
+          "correcta": 2,
+          "explicacion": "Tributo, temor y honra a quien corresponda. (Rom 13,7)"
+        },
+        {
+          "versiculos": "13,8",
+          "enunciado": "¿Cuál es la deuda que siempre tenemos?",
+          "opciones": [
+            "La del templo",
+            "La del amor",
+            "La del mercado",
+            "La de la venganza"
+          ],
+          "correcta": 1,
+          "explicacion": "Quien ama al prójimo cumple la Ley. (Rom 13,8)"
+        },
+        {
+          "versiculos": "13,12",
+          "enunciado": "¿Qué armas pide vestir?",
+          "opciones": [
+            "Las armas de la luz",
+            "Las de hierro",
+            "Las de Roma",
+            "Las de las tinieblas"
+          ],
+          "correcta": 0,
+          "explicacion": "La noche está avanzada y llega el día. (Rom 13,12)"
+        },
+        {
+          "versiculos": "13,14",
+          "enunciado": "¿De quién pide revestirse?",
+          "opciones": [
+            "De nuestro Señor Jesucristo",
+            "De ropas finas",
+            "De la fama",
+            "De la sabiduría del mundo"
+          ],
+          "correcta": 0,
+          "explicacion": "Sin buscar los antojos de la sensualidad. (Rom 13,14)"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "preguntas": [
+        {
+          "versiculos": "14,1",
+          "enunciado": "¿Cómo tratar al que es flaco en la fe?",
+          "opciones": [
+            "Con burla",
+            "Con castigo",
+            "Echándolo fuera",
+            "Con caridad"
+          ],
+          "correcta": 3,
+          "explicacion": "Sin andar en disputas de opiniones. (Rom 14,1)"
+        },
+        {
+          "versiculos": "14,10",
+          "enunciado": "¿Ante qué tribunal compareceremos todos?",
+          "opciones": [
+            "El de César",
+            "El del templo",
+            "El de Cristo",
+            "El de los vecinos"
+          ],
+          "correcta": 2,
+          "explicacion": "Por eso no hay que juzgar al hermano. (Rom 14,10)"
+        },
+        {
+          "versiculos": "14,12",
+          "enunciado": "¿De quién dará cuenta cada uno a Dios?",
+          "opciones": [
+            "De su vecino",
+            "De sí mismo",
+            "De toda Roma",
+            "De nadie"
+          ],
+          "correcta": 1,
+          "explicacion": "Cada uno responde por su vida. (Rom 14,12)"
+        },
+        {
+          "versiculos": "14,17",
+          "enunciado": "¿En qué consiste el reino de Dios?",
+          "opciones": [
+            "En comer y beber",
+            "En justicia, paz y gozo en el Espíritu Santo",
+            "En tener poder",
+            "En discutir"
+          ],
+          "correcta": 1,
+          "explicacion": "No es cuestión de alimentos. (Rom 14,17)"
+        },
+        {
+          "versiculos": "14,19",
+          "enunciado": "¿Qué pide procurar?",
+          "opciones": [
+            "La paz y la mutua edificación",
+            "La discordia",
+            "El propio gusto",
+            "La fama"
+          ],
+          "correcta": 0,
+          "explicacion": "Ayudarse a crecer unos a otros. (Rom 14,19)"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "preguntas": [
+        {
+          "versiculos": "15,1",
+          "enunciado": "¿Qué deben hacer los fuertes en la fe?",
+          "opciones": [
+            "Apartarse de ellos",
+            "Burlarse",
+            "Buscar su propio gusto",
+            "Soportar las flaquezas de los menos firmes"
+          ],
+          "correcta": 3,
+          "explicacion": "Sin dejarse llevar de una vana complacencia. (Rom 15,1)"
+        },
+        {
+          "versiculos": "15,4",
+          "enunciado": "¿Para qué se escribieron las cosas en los Libros Santos?",
+          "opciones": [
+            "Para asustar",
+            "Para los reyes solamente",
+            "Para nuestra enseñanza y esperanza",
+            "Para olvidarlas"
+          ],
+          "correcta": 2,
+          "explicacion": "Dan paciencia y consuelo. (Rom 15,4)"
+        },
+        {
+          "versiculos": "15,7",
+          "enunciado": "¿Cómo debemos soportarnos unos a otros?",
+          "opciones": [
+            "Solo si nos conviene",
+            "Con frialdad",
+            "Como Cristo nos ha soportado y acogido",
+            "Hasta cierto día"
+          ],
+          "correcta": 2,
+          "explicacion": "Es para gloria de Dios. (Rom 15,7)"
+        },
+        {
+          "versiculos": "15,24",
+          "enunciado": "¿A qué país pensaba viajar Pablo pasando por Roma?",
+          "opciones": [
+            "Egipto",
+            "España",
+            "India",
+            "Etiopía"
+          ],
+          "correcta": 1,
+          "explicacion": "Esperaba visitar a los romanos de camino. (Rom 15,24)"
+        },
+        {
+          "versiculos": "15,26",
+          "enunciado": "¿Para quiénes se hizo una colecta?",
+          "opciones": [
+            "Para los pobres de Jerusalén",
+            "Para el César",
+            "Para los soldados",
+            "Para construir en Corinto"
+          ],
+          "correcta": 0,
+          "explicacion": "La hicieron Macedonia y Acaya. (Rom 15,26)"
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "preguntas": [
+        {
+          "versiculos": "16,1",
+          "enunciado": "¿Qué hermana recomienda Pablo al comienzo del capítulo?",
+          "opciones": [
+            "Marta",
+            "Lidia",
+            "Isabel",
+            "Febe"
+          ],
+          "correcta": 3,
+          "explicacion": "Servía en la Iglesia de Cencrea. (Rom 16,1)"
+        },
+        {
+          "versiculos": "16,3-4",
+          "enunciado": "¿Quiénes expusieron su vida por Pablo?",
+          "opciones": [
+            "Ananías y Safira",
+            "Herodes y Pilato",
+            "Caín y Abel",
+            "Prisca y Aquila"
+          ],
+          "correcta": 3,
+          "explicacion": "Pablo y las iglesias les están agradecidos. (Rom 16,3-4)"
+        },
+        {
+          "versiculos": "16,17",
+          "enunciado": "¿De quiénes pide cuidarse Pablo?",
+          "opciones": [
+            "De los pobres",
+            "De los niños",
+            "De los que causan disensiones y escándalos",
+            "De los que rezan"
+          ],
+          "correcta": 2,
+          "explicacion": "Van contra la doctrina aprendida. (Rom 16,17)"
+        },
+        {
+          "versiculos": "16,22",
+          "enunciado": "¿Quién escribió la carta mientras Pablo dictaba?",
+          "opciones": [
+            "Lucas",
+            "Tercio",
+            "Timoteo",
+            "Silas"
+          ],
+          "correcta": 1,
+          "explicacion": "Él mismo envía su saludo. (Rom 16,22)"
+        },
+        {
+          "versiculos": "16,27",
+          "enunciado": "¿Cómo termina la carta?",
+          "opciones": [
+            "Dando gloria a Dios por Jesucristo",
+            "Con una orden de guerra",
+            "Con una queja",
+            "Con una lista de tributos"
+          ],
+          "correcta": 0,
+          "explicacion": "A Él la honra y la gloria por los siglos. (Rom 16,27)"
+        }
+      ]
+    }
+  ]
+}

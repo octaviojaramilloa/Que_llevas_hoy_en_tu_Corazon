@@ -82,3 +82,7 @@ a 180), con el mismo método. Las palabras de doble sentido están en `scripts/b
 Hch 14,1 el libro imprime «synanoga» (errata) y se copió «synagoga». Numeración distinta a la de
 otras Biblias: Hch 7,55 es 7,55-56 (desde ahí, un número menos; 7,59 trae además la frase sobre
 Saulo de 8,1), y Hch 14,6 es 14,6-7.
+
+**`torres-amat-1882-romanos.tsv`** (2026-12-24): los 433 versículos de Romanos (tomo IV, imágenes
+181 a 206), copiados de las fotos y comparados con el texto digital. Los cambios de ortografía salen
+de `scripts/biblia/ortografia.mjs`. La numeración coincide con la de otras Biblias.

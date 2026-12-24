@@ -391,3 +391,7 @@ Detalle y decisiones pendientes en `PENDIENTES.md`.
     texto digital, ficha, mapa, camino, quiz y 21 quices de capítulo (105 preguntas, borrador de IA).
     De paso se corrigió "Dijole" por "Díjole" en 5 textos de "Hablando con Dios", y dos detalles de
     ortografía en Marcos ("He aquí", "galileo").
+13. **Hechos de los Apóstoles completo, con el mismo esquema:** 1.004 versículos, ficha, mapa,
+    camino, quiz y 28 quices de capítulo (borrador de IA). Publicado y cargado en Supabase.
+14. **Romanos completo, con el mismo esquema:** 433 versículos, ficha, mapa, camino, quiz y 16
+    quices de capítulo (80 preguntas, borrador de IA). El dueño pidió publicarlo sin verlo antes.

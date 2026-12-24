@@ -1,0 +1,305 @@
+{
+  "slug": "romanos",
+  "subtitulo": "Carta de san Pablo · 16 capítulos",
+  "ficha": [
+    {
+      "orden": 0,
+      "titulo": "¿Cómo nos salva Dios?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "En esta carta san Pablo explica que todos necesitamos la salvación, y que Dios la regala por medio de Jesucristo a quien cree (Rom 3,23-24)."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Es la carta más larga de san Pablo y la primera de las cartas en la Biblia."
+        }
+      ]
+    },
+    {
+      "orden": 1,
+      "titulo": "¿Quién la escribió?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "San Pablo, apóstol de Jesucristo (Rom 1,1). Un cristiano llamado Tercio escribió lo que él dictaba (Rom 16,22)."
+        },
+        {
+          "tipo": "nota",
+          "texto": "La escribió en Corinto, hacia el año 57 o 58, cuando iba a llevar a Jerusalén una ayuda para los pobres (Rom 15,25-26)."
+        }
+      ]
+    },
+    {
+      "orden": 2,
+      "titulo": "Propósito",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Presentarse a los cristianos de Roma antes de visitarlos, exponerles el Evangelio y unir a los que venían del judaísmo con los que venían de otros pueblos."
+        }
+      ]
+    },
+    {
+      "orden": 3,
+      "titulo": "Temas principales",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "La fe",
+            "La gracia",
+            "El bautismo",
+            "La vida en el Espíritu",
+            "La esperanza",
+            "El amor al prójimo"
+          ]
+        }
+      ]
+    },
+    {
+      "orden": 4,
+      "titulo": "Estructura de la carta",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "**Cap. 1–4:** todos necesitan la salvación, y Dios la da por la fe."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 5–8:** la vida nueva: la gracia, el bautismo y el Espíritu Santo."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 9–11:** el lugar de Israel en el plan de Dios."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 12–15:** cómo vivir como cristianos."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 16:** saludos y alabanza final."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Esta es una división sencilla."
+        }
+      ]
+    },
+    {
+      "orden": 5,
+      "titulo": "Interpretación",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "La Iglesia enseña que la justificación es un regalo de la gracia: Dios perdona y renueva a la persona por la fe y el bautismo (CCC 1987-1992). La fe que salva es una fe viva, que se muestra en el amor (Rom 13,8-10)."
+        },
+        {
+          "tipo": "nota",
+          "texto": "De Rom 5,12-19 toma la Iglesia una parte importante de su enseñanza sobre el pecado original (CCC 402)."
+        }
+      ]
+    },
+    {
+      "orden": 6,
+      "titulo": "Versículo clave",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "Rom 1,16"
+          ]
+        },
+        {
+          "tipo": "nota",
+          "texto": "Anuncia el tema de toda la carta: el Evangelio es la fuerza de Dios para salvar a todos los que creen."
+        }
+      ]
+    },
+    {
+      "orden": 7,
+      "titulo": "Impacto",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "San Agustín cuenta que se decidió a cambiar de vida al leer Rom 13,13-14."
+        },
+        {
+          "tipo": "nota",
+          "texto": "En la misa se lee muchas veces, y en la Vigilia Pascual se proclama el pasaje del bautismo (Rom 6,3-11)."
+        }
+      ]
+    }
+  ],
+  "preguntas_grupo": [
+    "Pablo compara a la Iglesia con un cuerpo de muchos miembros (Rom 12,4-5). ¿Qué don aporta cada uno de nosotros? ¿Cuál nos está faltando?"
+  ],
+  "breve": {
+    "tipo": "Nuevo Testamento · Carta de san Pablo",
+    "epoca": "Escrita hacia el año 57 o 58, desde Corinto, antes de que Pablo viajara a Jerusalén.",
+    "participantes": "Pablo, Tercio, Febe, Prisca, Aquila y los cristianos de Roma, venidos del judaísmo y de otros pueblos.",
+    "ensenanzas": [
+      "La salvación es un regalo de Dios que se recibe con fe",
+      "El bautismo nos une a Cristo y nos da una vida nueva",
+      "El amor al prójimo es el cumplimiento de la Ley"
+    ]
+  },
+  "conexiones": [
+    {
+      "orden": 1,
+      "desde": "Rom 13,8-10",
+      "hasta": "Mt 22,37-40",
+      "tipo": "dice_lo_mismo",
+      "nota": "Jesús resume la Ley en el amor a Dios y al prójimo. Pablo enseña que quien ama al prójimo cumple la Ley.",
+      "es_lectura_de_tradicion": false
+    },
+    {
+      "orden": 2,
+      "desde": "Rom 12,14",
+      "hasta": "Mt 5,44",
+      "tipo": "dice_lo_mismo",
+      "nota": "Jesús pide amar a los enemigos. Pablo pide bendecir a quienes nos persiguen.",
+      "es_lectura_de_tradicion": false
+    },
+    {
+      "orden": 3,
+      "desde": "Rom 8,15",
+      "hasta": "Mc 14,36",
+      "tipo": "dice_lo_mismo",
+      "nota": "Jesús llama Abba a su Padre en Getsemaní. El Espíritu nos permite llamar a Dios de la misma manera.",
+      "es_lectura_de_tradicion": false
+    },
+    {
+      "orden": 4,
+      "desde": "Rom 6,3-4",
+      "hasta": "Mt 28,19",
+      "tipo": "lo_completa",
+      "nota": "Jesús manda bautizar. Pablo explica qué pasa en el bautismo: morimos al pecado y empezamos una vida nueva con Cristo.",
+      "es_lectura_de_tradicion": false
+    },
+    {
+      "orden": 5,
+      "desde": "Rom 4,24-25",
+      "hasta": "Lc 24,46-47",
+      "tipo": "dice_lo_mismo",
+      "nota": "Jesús explica que debía padecer y resucitar para el perdón de los pecados. Pablo enseña que fue entregado por nuestros pecados y resucitó para justificarnos.",
+      "es_lectura_de_tradicion": false
+    }
+  ],
+  "camino": [
+    {
+      "orden": 1,
+      "titulo": "El Evangelio es fuerza de Dios",
+      "referencias": [
+        "Rom 1,1-17"
+      ],
+      "idea": "Pablo se presenta y anuncia el tema de su carta: el Evangelio salva a todo el que cree.",
+      "pregunta": "¿Te da pena mostrar tu fe? ¿Dónde?",
+      "oracion": "Señor, que no me avergüence de tu Evangelio."
+    },
+    {
+      "orden": 2,
+      "titulo": "Un amor que llega primero",
+      "referencias": [
+        "Rom 3,21-26",
+        "Rom 5,1-11"
+      ],
+      "idea": "Todos hemos pecado, y Dios nos perdona gratuitamente. Cristo murió por nosotros cuando todavía éramos pecadores.",
+      "pregunta": "¿Crees que Dios te ama también con tus faltas?",
+      "oracion": "Padre, gracias por amarme primero."
+    },
+    {
+      "orden": 3,
+      "titulo": "Una vida nueva",
+      "referencias": [
+        "Rom 6,1-14"
+      ],
+      "idea": "Por el bautismo morimos al pecado y resucitamos con Cristo a una vida nueva.",
+      "pregunta": "¿Qué necesitas dejar atrás para vivir como bautizado?",
+      "oracion": "Señor Jesús, renueva en mí la gracia de mi bautismo."
+    },
+    {
+      "orden": 4,
+      "titulo": "Hijos de Dios",
+      "referencias": [
+        "Rom 8,14-39"
+      ],
+      "idea": "El Espíritu Santo nos hace hijos de Dios, ora con nosotros y nada puede separarnos de su amor.",
+      "pregunta": "¿Qué te hace sentir lejos de Dios? Ponlo hoy en sus manos.",
+      "oracion": "Padre mío, confío en que nada me separará de tu amor."
+    },
+    {
+      "orden": 5,
+      "titulo": "Una ofrenda viva",
+      "referencias": [
+        "Rom 12,1-21"
+      ],
+      "idea": "Pablo pide entregar la vida a Dios, servir con los dones recibidos y vencer el mal con el bien.",
+      "pregunta": "¿Qué don tuyo puedes poner hoy al servicio de otros?",
+      "oracion": "Señor, recibe mi vida y enséñame a vencer el mal con el bien."
+    }
+  ],
+  "quiz": [
+    {
+      "orden": 1,
+      "enunciado": "¿Quién escribió la carta a los Romanos?",
+      "opciones": [
+        "San Pedro",
+        "San Lucas",
+        "San Juan",
+        "San Pablo"
+      ],
+      "correcta": 3,
+      "explicacion": "Pablo se presenta en el primer versículo (Rom 1,1)."
+    },
+    {
+      "orden": 2,
+      "enunciado": "Según la carta, ¿a quiénes salva el Evangelio?",
+      "opciones": [
+        "Solo a los judíos",
+        "A todo el que cree",
+        "Solo a los sabios",
+        "Solo a los romanos"
+      ],
+      "correcta": 1,
+      "explicacion": "Es la virtud de Dios para salvar a todos los que creen (Rom 1,16)."
+    },
+    {
+      "orden": 3,
+      "enunciado": "¿A quién presenta Pablo como ejemplo de fe?",
+      "opciones": [
+        "Abraham",
+        "Sansón",
+        "Salomón",
+        "Herodes"
+      ],
+      "correcta": 0,
+      "explicacion": "Abraham creyó a Dios, y eso se le contó como justicia (Rom 4,3)."
+    },
+    {
+      "orden": 4,
+      "enunciado": "¿Qué sucede en el bautismo, según el capítulo 6?",
+      "opciones": [
+        "Se deja de sufrir",
+        "Se cambia de nombre",
+        "Morimos al pecado para vivir una vida nueva",
+        "Se entra al templo de Jerusalén"
+      ],
+      "correcta": 2,
+      "explicacion": "Quedamos sepultados con Cristo para vivir como Él resucitado (Rom 6,4)."
+    },
+    {
+      "orden": 5,
+      "enunciado": "¿Qué dice Pablo que puede separarnos del amor de Cristo?",
+      "opciones": [
+        "La tribulación",
+        "Nada",
+        "La muerte",
+        "La persecución"
+      ],
+      "correcta": 1,
+      "explicacion": "Ninguna criatura podrá separarnos del amor de Dios (Rom 8,38-39)."
+    }
+  ]
+}

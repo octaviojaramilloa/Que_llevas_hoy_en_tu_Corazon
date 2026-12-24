@@ -221,6 +221,25 @@ const GRAFIAS = {
   tyrios: "tirios",
   cenchris: "cencris",
   agrippa: "agripa",
+  apelles: "apeles",
+  asyncrito: "asíncrito",
+  cenchrea: "cencrea",
+  estachis: "estaquis",
+  illyrico: "ilírico",
+  ingerido: "injerido",
+  ingerirlos: "injerirlos",
+  ingertado: "injertado",
+  ingertados: "injertados",
+  ingertas: "injertas",
+  ingerto: "injerto",
+  neréo: "nereo",
+  olympiade: "olimpiade",
+  phebé: "febe",
+  philologo: "filólogo",
+  phlegonte: "flegonte",
+  quarto: "cuarto",
+  tryphena: "trifena",
+  tryphosa: "trifosa",
 };
 
 /** Grupos de personas: hoy van en minúscula. */
@@ -240,7 +259,8 @@ const SIN_TILDE = lista(`
   vistióse volvióse díme díles hé orígen crímen ódio sér fé fuí dí ví judáica
   observáreis perdonáreis perseveráreis
   arrimóse avistóle cercólos contristóse curólos dále décimoquinto déle descubrióse despachóle dióle divulgóse empapóla encontrólos enderezóse entristecióse entráreis envióle envióles enviólos envolvióle estiróla estáte eliséo echaránse fátuo formóse fuéle holgóse hácese indignóse llamóla llamóle llegóse llevóle mezclóla mostróle movióse obligóse oyóse parecióme paróse pasóse pidióle quemarálas recibiólos recostóle rogóle siguióse suscitóse sábios tornaréme turbóse veránse vióse volvióle véte vírgen
-  ásia série exámen estátuas desórden mosáica judáico acordóse apoderóse llenóse originóse maravillóse contóles mandólos mandóle`);
+  ásia série exámen estátuas desórden mosáica judáico acordóse apoderóse llenóse originóse maravillóse contóles mandólos mandóle
+  mútua mútuamente lábios áscuas sábio dictámen resíduo ismaél oséas`);
 
 /** Tildes que hoy se ponen (palabra de hoy; la antigua es la misma sin esa tilde). */
 const CON_TILDE = lista(`
@@ -273,7 +293,10 @@ const CON_TILDE = lista(`
   poseerían morarían conocerían maltratáis ardían crujían aguijón imponía traías perseguía confundía serón haría prorumpía oponía benjamín
   imagináis contradecían rechazáis esparcía convirtáis abstengáis mantenían residían parecía charlatán consumía montón soseguéis procedáis
   asustéis verían cumplían formáis daría desearía halláis resucitaría rincón patrón reconocían descubrían artimón persuadían hincharía caería
-  acontecía toméis recibía serían vendía acabaréis miraréis oírnos oíd leída roído recién félix saúl mancomún areópago increíble rehúso cástor pólux`);
+  acontecía toméis recibía serían vendía acabaréis miraréis oírnos oíd leída roído recién félix saúl mancomún areópago increíble rehúso cástor pólux
+  vendría hallaría creíais caídos prohíbe pérsida sosípatro
+  ofrecéis quedáis obedecéis empleéis avergonzáis cogéis obedezcáis abandonéis ignoréis ofrezcáis
+  levantéis contengáis maldigáis volváis venguéis busquéis glorifiquéis ayudéis recatéis`);
 
 const quitar = (s) => s.replace(/[áéíóú]/g, (l) => ({ á: "a", é: "e", í: "i", ó: "o", ú: "u" })[l]);
 
@@ -284,6 +307,7 @@ for (const p of CON_TILDE) MAPA.set(quitar(p), p);
 /** Palabras que hoy se escriben juntas. */
 const JUNTAS = [
   [/al rededor/g, "alrededor"],
+  [/(Q|q)uien quiera que/g, "$1uienquiera que"],
   [/en frente/g, "enfrente"],
   [/á fuera/g, "afuera"],
   [/(D|d)onde quiera/g, "$1ondequiera"],
@@ -315,6 +339,7 @@ export function actualizar(texto, revisadas = []) {
   for (const [antes, despues] of JUNTAS) t = t.replace(antes, despues);
   t = t
     .replace(/Jesu-Christo/g, "Jesucristo")
+    .replace(/Jesu\*-Christo/g, "Jesu*cristo")
     .replace(/ELOI, ELOI, LAMMA SABACTHANI/g, "Eloi, Eloi, lamma sabacthani")
     .replace(/\.{4,}/g, "...");
   return t.replace(PALABRA, moderna);
@@ -376,6 +401,11 @@ const esqueleto = (s) =>
     .replace(/tychico/g, "tiquico")
     .replace(/chio\b/g, "quio")
     .replace(/tertullo/g, "tertulo")
+    .replace(/inger(?=t|id|irl)/g, "injer")
+    .replace(/apelles/g, "apeles")
+    .replace(/estachis/g, "estaquis")
+    .replace(/illyrico/g, "ilirico")
+    .replace(/quarto/g, "cuarto")
     .replace(/y/g, "i")
     .replace(/[^\p{L}ñü]/gu, "");
 
