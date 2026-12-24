@@ -70,13 +70,80 @@ const GRAFIAS = {
   timéo: "timeo",
   tyro: "tiro",
   zebedéo: "zebedeo",
+  aaron: "aarón",
+  achaz: "acaz",
+  achim: "aquim",
+  adam: "adán",
+  anna: "ana",
+  archelao: "arquelao",
+  arphaxad: "arfaxad",
+  babylonia: "babilonia",
+  barachias: "baraquías",
+  bethphage: "betfagé",
+  cainan: "cainán",
+  chananéa: "cananea",
+  corozain: "corozaín",
+  cúidame: "cuídame",
+  cyrene: "cirene",
+  cyrino: "cirino",
+  egypto: "egipto",
+  elisabeth: "elisabet",
+  emmanuel: "emanuel",
+  emmaús: "emaús",
+  ezechias: "ezequías",
+  gazophylacio: "gazofilacio",
+  genesareth: "genesaret",
+  gomorrha: "gomorra",
+  henoch: "henoc",
+  iníquo: "inicuo",
+  ituréa: "iturea",
+  jechonías: "jeconías",
+  jessé: "jesé",
+  joanna: "joana",
+  joathám: "joatán",
+  josaphat: "josafat",
+  lamech: "lamec",
+  lysanias: "lisanias",
+  mahath: "mahat",
+  manassés: "manasés",
+  mathat: "matat",
+  mathatha: "matata",
+  mathathías: "matatías",
+  mathusalé: "matusalé",
+  mathán: "matán",
+  melchi: "melquí",
+  naaman: "naamán",
+  naasson: "naasón",
+  nathán: "natán",
+  nephthalim: "neftalim",
+  phaleg: "faleg",
+  phanuel: "fanuel",
+  phariséo: "fariseo",
+  pharés: "farés",
+  prorumpirán: "prorrumpirán",
+  rachel: "raquel",
+  ruth: "rut",
+  salathiel: "salatiel",
+  seth: "set",
+  sugeto: "sujeto",
+  susanna: "susana",
+  syria: "siria",
+  tetrarcha: "tetrarca",
+  thamar: "tamar",
+  thare: "taré",
+  theóphilo: "teófilo",
+  trachonite: "traconite",
+  zacharías: "zacarías",
+  zacheo: "zaqueo",
+  zelador: "celador",
+  zizaña: "cizaña",
   ázymos: "ázimos",
 };
 
 /** Grupos de personas: hoy van en minúscula. */
 const EN_MINUSCULA = new Set(
   lista(`fariseos escribas saduceos herodianos judíos judío gentiles gentil sirofenicia
-    galileo galileos samaritana samaritano samaritanos romanos israelita levitas`),
+    fariseo galileo galileos samaritana samaritano samaritanos romanos israelita levitas`),
 );
 
 /** Tildes que hoy se quitan. */
@@ -88,7 +155,8 @@ const SIN_TILDE = lista(`
   aplicóle conturbóse derramóle dióles encargóse estremecióse hallóle huyóse inclinóse iráse lavóse
   mostróles partióse preguntóles quedóse repartiólos replicóle replicóles sentóse subióse vióle
   vistióse volvióse díme díles hé orígen crímen ódio sér fé fuí dí ví judáica
-  observáreis perdonáreis perseveráreis`);
+  observáreis perdonáreis perseveráreis
+  arrimóse avistóle cercólos contristóse curólos dále décimoquinto déle descubrióse despachóle dióle divulgóse empapóla encontrólos enderezóse entristecióse entráreis envióle envióles enviólos envolvióle estiróla estáte eliséo echaránse fátuo formóse fuéle holgóse hácese indignóse llamóla llamóle llegóse llevóle mezclóla mostróle movióse obligóse oyóse parecióme paróse pasóse pidióle quemarálas recibiólos recostóle rogóle siguióse suscitóse sábios tornaréme turbóse veránse vióse volvióle véte vírgen`);
 
 /** Tildes que hoy se ponen (palabra de hoy; la antigua es la misma sin esa tilde). */
 const CON_TILDE = lista(`
@@ -113,7 +181,10 @@ const CON_TILDE = lista(`
   diréis escandalicéis escucháis estéis gocéis habréis hagáis halléis intentáis juzgáis llamáis
   lloraréis llevéis moriréis padecéis pediréis pensáis penséis permanecéis perseveraréis plañiréis
   practiquéis procuráis pretendéis quebraréis quedéis queráis recibáis recibiréis reconozcáis
-  reflexionáis tratáis traéis vayáis vendréis viviréis volveréis tengáis entendéis`);
+  paraíso simeón salmón zabulón magedán caída distraída seguía rompía caían compadecía complacía extendía volvían otorgaría coméis echáis echéis esperáis edificáis
+  fabricáis juréis lloréis encontréis despreciéis ayunéis saludáis tentáis tocáis acusáis adornáis asustáis bebáis
+  limpiáis necesitáis miréis haréis padeceréis reiréis responderéis comeréis pereceréis juzguéis reflexionáis tratáis traéis vayáis vendréis viviréis volveréis tengáis entendéis
+  aborrecían acongojéis afán afectéis alacrán amón ángel aprobáis arranquéis arregléis atrevía bebéis bebía bebían caerían carecían cerráis coláis comáis compréis común concurría condenéis conoceré conocería creía cubrían darían debíais debías dejaría dejéis deshacían devoráis digáis dirigía discurría dispón entendían entráis entrarían entréis envíe envíes escarnecían estaría evitéis exijáis fortalecía galardón genealogía glotón guía guían guías habléis hacían hayáis huía ignoráis impedían impón insistían intercedían lleváis mesón mostráis ofrecían oídas oiréis oírse oráis orín pagáis paréis paséis pedían permanecía persistían plañían podáis podréis podrían pongáis porfía poseéis poseídas presumían prestáis prohibáis prohibía repetían reprendía reprendían reprobáis resistía respondéis respondía sabíais salía sentéis sigáis significaría solía solían sucedía sucedían sufría sufriréis temáis tendían tragáis traspasáis uséis valéis vedéis vendéis vestía vía volvéis esrón cosán naím`);
 
 const quitar = (s) => s.replace(/[áéíóú]/g, (l) => ({ á: "a", é: "e", í: "i", ó: "o", ú: "u" })[l]);
 
@@ -163,6 +234,26 @@ export function actualizar(texto, revisadas = []) {
 /** Reduce una palabra a su sonido, para comparar la antigua con la de hoy. */
 const esqueleto = (s) =>
   quitar(s.toLowerCase())
+    .replace(/adam/g, "adan")
+    .replace(/joatham/g, "joatan")
+    .replace(/archelao/g, "arquelao")
+    .replace(/achaz/g, "acaz")
+    .replace(/achim/g, "aquim")
+    .replace(/ezechias/g, "ezequias")
+    .replace(/rachel/g, "raquel")
+    .replace(/barachias/g, "baraquias")
+    .replace(/zacheo/g, "zaqueo")
+    .replace(/zacharias/g, "zacarias")
+    .replace(/tetrarcha/g, "tetrarca")
+    .replace(/trachonite/g, "traconite")
+    .replace(/melchi/g, "melqui")
+    .replace(/jechonias/g, "jeconias")
+    .replace(/iniquo/g, "inicuo")
+    .replace(/sugeto/g, "sujeto")
+    .replace(/zizaña/g, "cizaña")
+    .replace(/zelador/g, "celador")
+    .replace(/mm/g, "m")
+    .replace(/ss/g, "s")
     .replace(/joseph/g, "jose")
     .replace(/jerusalem/g, "jerusalen")
     .replace(/phelipe/g, "felipe")

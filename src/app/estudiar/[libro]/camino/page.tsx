@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Pastillas } from "@/components/estudiar/bloques";
 import { Desplegable } from "@/components/estudiar/desplegable";
+import { Versiculos } from "@/components/estudiar/lee-los-dos";
 import Link from "next/link";
 import { Suspense } from "react";
 import { MarcarPaso } from "@/components/estudiar/marcar-paso";
@@ -9,6 +10,8 @@ import { cuentasActivas } from "@/lib/cuenta/activas";
 import { pasosHechos } from "@/lib/cuenta/progreso";
 import { obtenerLibro } from "@/lib/estudiar/datos";
 import type { Leccion } from "@/lib/estudiar/modelos";
+import { EDICION_PASAJES, obtenerPasaje } from "@/lib/estudiar/pasajes";
+import { versiculoDelPaso } from "@/lib/estudiar/versiculos-camino";
 
 export async function generateMetadata({
   params,
@@ -33,18 +36,31 @@ export default async function Camino({ params }: PageProps<"/estudiar/[libro]/ca
 
       {/* Sin esperar la sesión se ven los pasos; los botones de "hecho" llegan después. */}
       {cuentasActivas() ? (
-        <Suspense fallback={<Pasos camino={camino} libroId={libro.id} hechos={undefined} />}>
-          <PasosConProgreso camino={camino} libroId={libro.id} />
+        <Suspense
+          fallback={
+            <Pasos camino={camino} libroId={libro.id} slug={libro.slug} hechos={undefined} />
+          }
+        >
+          <PasosConProgreso camino={camino} libroId={libro.id} slug={libro.slug} />
         </Suspense>
       ) : (
-        <Pasos camino={camino} libroId={libro.id} hechos={undefined} />
+        <Pasos camino={camino} libroId={libro.id} slug={libro.slug} hechos={undefined} />
       )}
     </>
   );
 }
 
-async function PasosConProgreso({ camino, libroId }: { camino: Leccion[]; libroId: number }) {
-  return <Pasos camino={camino} libroId={libroId} hechos={await pasosHechos(libroId)} />;
+async function PasosConProgreso({
+  camino,
+  libroId,
+  slug,
+}: {
+  camino: Leccion[];
+  libroId: number;
+  slug: string;
+}) {
+  const hechos = await pasosHechos(libroId);
+  return <Pasos camino={camino} libroId={libroId} slug={slug} hechos={hechos} />;
 }
 
 /**
@@ -54,10 +70,12 @@ async function PasosConProgreso({ camino, libroId }: { camino: Leccion[]; libroI
 function Pasos({
   camino,
   libroId,
+  slug,
   hechos,
 }: {
   camino: Leccion[];
   libroId: number;
+  slug: string;
   hechos: number[] | null | undefined;
 }) {
   return (
@@ -87,6 +105,7 @@ function Pasos({
             <p className="rounded-2xl bg-oracion px-4 py-3 text-[14.5px] text-azul italic">
               {paso.oracion}
             </p>
+            <ParaAprender cita={versiculoDelPaso(slug, paso.orden)} />
             {hechos && (
               <MarcarPaso
                 libroId={libroId}
@@ -107,5 +126,18 @@ function Pasos({
         </p>
       )}
     </>
+  );
+}
+
+/** El versículo del paso, con su texto a la vista para aprenderlo. */
+function ParaAprender({ cita }: { cita: string | undefined }) {
+  const pasaje = cita ? obtenerPasaje(cita) : undefined;
+  if (!pasaje) return null;
+  return (
+    <blockquote className="rounded-[14px] bg-cita p-3.5">
+      <h3 className="text-[13px] font-bold text-texto-suave">Para aprender: {cita}</h3>
+      <Versiculos pasaje={pasaje} />
+      <footer className="mt-2 text-[12.5px] text-texto-suave">Texto: {EDICION_PASAJES}.</footer>
+    </blockquote>
   );
 }

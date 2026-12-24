@@ -1,0 +1,309 @@
+{
+  "slug": "lucas",
+  "subtitulo": "Evangelio · 24 capítulos",
+  "ficha": [
+    {
+      "orden": 0,
+      "titulo": "¿Quién nos contó el Avemaría y el hijo pródigo?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Lucas guarda relatos que no aparecen en los otros Evangelios, como el saludo del ángel a María (Lc 1,28) y la parábola del hijo pródigo (Lc 15,11-32)."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Dice que antes de escribir se informó de todo con cuidado, desde el principio (Lc 1,3)."
+        }
+      ]
+    },
+    {
+      "orden": 1,
+      "titulo": "¿Quién lo escribió?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "La Tradición lo atribuye a san Lucas, médico y compañero de san Pablo (Col 4,14). La misma mano escribió los Hechos de los Apóstoles."
+        },
+        {
+          "tipo": "nota",
+          "texto": "El libro no dice el nombre de su autor. Muchos especialistas piensan que se escribió hacia los años 70 a 90."
+        }
+      ]
+    },
+    {
+      "orden": 2,
+      "titulo": "Propósito",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "El mismo libro lo dice: para que Teófilo conozca la verdad de lo que se le ha enseñado (Lc 1,3-4)."
+        }
+      ]
+    },
+    {
+      "orden": 3,
+      "titulo": "Temas principales",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "La misericordia de Dios",
+            "Los pobres",
+            "La oración",
+            "El Espíritu Santo",
+            "María",
+            "La alegría"
+          ]
+        }
+      ]
+    },
+    {
+      "orden": 4,
+      "titulo": "Estructura del libro",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "**Cap. 1–2:** el nacimiento de Juan y de Jesús."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Lc 3,1 a 4,13:** el bautismo y las tentaciones."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Lc 4,14 a 9,50:** Jesús en Galilea."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Lc 9,51 a 19,27:** el camino hacia Jerusalén."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Lc 19,28 a 23,56:** Jerusalén, la pasión y la muerte."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 24:** la resurrección y la subida al cielo."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Esta es una división sencilla."
+        }
+      ]
+    },
+    {
+      "orden": 5,
+      "titulo": "Interpretación",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Las parábolas de la oveja, la moneda y el hijo perdidos (Lc 15) se leen como un retrato de la alegría de Dios cuando alguien vuelve a Él. En el camino de Emaús, la Iglesia reconoce a Jesús que explica las Escrituras y parte el pan."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Las parábolas enseñan con una historia: no todos sus detalles tienen que significar algo."
+        }
+      ]
+    },
+    {
+      "orden": 6,
+      "titulo": "Versículo clave",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "Lc 19,10"
+          ]
+        },
+        {
+          "tipo": "nota",
+          "texto": "Jesús dice que vino a buscar y salvar lo que estaba perdido. Lo dice en casa de Zaqueo."
+        }
+      ]
+    },
+    {
+      "orden": 7,
+      "titulo": "Impacto",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "De aquí salen oraciones que la Iglesia reza cada día: el canto de María (Lc 1,46-55), el de Zacarías (Lc 1,68-79) y el de Simeón (Lc 2,29-32)."
+        },
+        {
+          "tipo": "nota",
+          "texto": "En la misa de los domingos se lee sobre todo en el ciclo C. Su símbolo es el toro."
+        }
+      ]
+    }
+  ],
+  "preguntas_grupo": [
+    "El padre corre a abrazar al hijo que vuelve (Lc 15,20). ¿Con cuál de los dos hijos te identificas hoy?"
+  ],
+  "breve": {
+    "tipo": "Nuevo Testamento · Evangelio",
+    "epoca": "Cuenta el nacimiento, la vida pública, la muerte y la resurrección de Jesús. Muchos especialistas piensan que se escribió hacia los años 70 a 90.",
+    "participantes": "Jesús, María, Zacarías e Isabel, Juan el Bautista, los pastores, Simeón, Pedro y los doce, Marta y María, Zaqueo, Pilato, Herodes y los discípulos de Emaús.",
+    "ensenanzas": [
+      "Dios sale a buscar al que está perdido",
+      "Jesús se acerca a los pobres y a los pecadores",
+      "La oración perseverante sostiene la fe"
+    ]
+  },
+  "conexiones": [
+    {
+      "orden": 1,
+      "desde": "Lc 4,4",
+      "hasta": "Dt 8,3",
+      "tipo": "dice_lo_mismo",
+      "nota": "Ante la tentación, Jesús responde con las palabras del Deuteronomio: no solo de pan vive el hombre.",
+      "es_lectura_de_tradicion": false
+    },
+    {
+      "orden": 2,
+      "desde": "Lc 10,27",
+      "hasta": "Dt 6,4-5",
+      "tipo": "dice_lo_mismo",
+      "nota": "Un doctor de la ley resume la ley con las palabras de Israel: amar a Dios con todo el corazón.",
+      "es_lectura_de_tradicion": false
+    },
+    {
+      "orden": 3,
+      "desde": "Lc 10,27",
+      "hasta": "Lv 19,18",
+      "tipo": "dice_lo_mismo",
+      "nota": "En la misma respuesta está el mandamiento del Levítico: amar al prójimo como a uno mismo.",
+      "es_lectura_de_tradicion": false
+    },
+    {
+      "orden": 4,
+      "desde": "Lc 20,42-43",
+      "hasta": "Sal 110,1",
+      "tipo": "lo_cumple",
+      "nota": "Jesús cita este salmo para enseñar que el Mesías es más que un hijo de David. La Iglesia lo lee como un anuncio de Cristo.",
+      "es_lectura_de_tradicion": true
+    },
+    {
+      "orden": 5,
+      "desde": "Lc 22,15",
+      "hasta": "Ex 12,5",
+      "tipo": "lo_cumple",
+      "nota": "Jesús celebra la Pascua del cordero antes de padecer. La Tradición ve en Él el Cordero sin defecto.",
+      "es_lectura_de_tradicion": true
+    }
+  ],
+  "camino": [
+    {
+      "orden": 1,
+      "titulo": "Aquí está la esclava del Señor",
+      "referencias": [
+        "Lc 1,26-38",
+        "Lc 1,46-55"
+      ],
+      "idea": "El ángel anuncia a María que será madre de Jesús. Ella cree, dice sí y alaba a Dios.",
+      "pregunta": "¿Qué te está pidiendo Dios hoy?",
+      "oracion": "Señor, que se haga en mí según tu palabra."
+    },
+    {
+      "orden": 2,
+      "titulo": "Ha nacido el Salvador",
+      "referencias": [
+        "Lc 2,1-20"
+      ],
+      "idea": "Jesús nace en Belén y lo acuestan en un pesebre. Los primeros en saberlo son unos pastores.",
+      "pregunta": "¿Dónde puedes encontrar a Jesús en lo sencillo?",
+      "oracion": "Gloria a Dios, y paz en la tierra."
+    },
+    {
+      "orden": 3,
+      "titulo": "El buen samaritano",
+      "referencias": [
+        "Lc 10,25-37"
+      ],
+      "idea": "Un hombre herido queda en el camino. Quien se detiene y lo cuida es un extranjero, y Jesús dice: haz tú lo mismo.",
+      "pregunta": "¿Junto a quién te cuesta detenerte?",
+      "oracion": "Señor, dame un corazón que se compadezca."
+    },
+    {
+      "orden": 4,
+      "titulo": "El padre misericordioso",
+      "referencias": [
+        "Lc 15,11-32"
+      ],
+      "idea": "Un hijo se va y lo pierde todo. Al volver, su padre corre a abrazarlo y hace fiesta.",
+      "pregunta": "¿Qué te impide volver a Dios?",
+      "oracion": "Padre, vuelvo a ti. Recíbeme."
+    },
+    {
+      "orden": 5,
+      "titulo": "Quédate con nosotros",
+      "referencias": [
+        "Lc 24,13-35"
+      ],
+      "idea": "Dos discípulos caminan tristes a Emaús. Jesús les explica las Escrituras y lo reconocen al partir el pan.",
+      "pregunta": "¿Cuándo has sentido que Jesús caminaba contigo?",
+      "oracion": "Quédate conmigo, Señor, porque ya es tarde."
+    }
+  ],
+  "quiz": [
+    {
+      "orden": 1,
+      "enunciado": "¿A quién dirige Lucas su libro?",
+      "opciones": [
+        "A Teófilo",
+        "A Pilato",
+        "A Timoteo",
+        "A Herodes"
+      ],
+      "correcta": 0,
+      "explicacion": "Quiere que conozca la verdad de lo que se le enseñó (Lc 1,3-4)."
+    },
+    {
+      "orden": 2,
+      "enunciado": "¿Qué oración nace del saludo del ángel en este Evangelio?",
+      "opciones": [
+        "El Credo",
+        "El Avemaría",
+        "El Gloria de los pastores",
+        "La Salve"
+      ],
+      "correcta": 1,
+      "explicacion": "El ángel saluda a María como llena de gracia (Lc 1,28)."
+    },
+    {
+      "orden": 3,
+      "enunciado": "¿Quién cuidó al hombre herido en la parábola?",
+      "opciones": [
+        "Un sacerdote",
+        "Un levita",
+        "Un samaritano",
+        "Un soldado"
+      ],
+      "correcta": 2,
+      "explicacion": "Los dos primeros pasaron de largo (Lc 10,30-37)."
+    },
+    {
+      "orden": 4,
+      "enunciado": "¿A qué dice Jesús que vino, en casa de Zaqueo?",
+      "opciones": [
+        "A cobrar tributos",
+        "A juzgar a Roma",
+        "A descansar",
+        "A buscar y salvar lo que estaba perdido"
+      ],
+      "correcta": 3,
+      "explicacion": "Es el versículo clave (Lc 19,10)."
+    },
+    {
+      "orden": 5,
+      "enunciado": "¿Cómo reconocieron a Jesús los discípulos de Emaús?",
+      "opciones": [
+        "Al partir el pan",
+        "Por su ropa",
+        "Porque dijo su nombre al comienzo",
+        "Porque se lo contó Pedro"
+      ],
+      "correcta": 0,
+      "explicacion": "Se les abrieron los ojos al partir el pan (Lc 24,30-31)."
+    }
+  ]
+}

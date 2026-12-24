@@ -472,7 +472,8 @@
     "grupo": "evangelios",
     "es_deuterocanonico": false,
     "capitulos": 28,
-    "testamento": "NT"
+    "testamento": "NT",
+    "nota_numeracion": "Aquí se usa la numeración de la Torres Amat. En otras Biblias, desde Mt 17,15 los versículos del capítulo 17 llevan un número más."
   },
   {
     "id": 48,

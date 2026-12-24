@@ -65,3 +65,14 @@ están en `scripts/biblia/juan.json`.
 
 **Numeración de Juan (Vulgata):** Jn 6,51-52 es 6,51 en otras Biblias, y 6,53-72 es 6,52-71; Jn 11,56
 es 11,56-57.
+
+**`torres-amat-1882-mateo.tsv`** (2026-12-24): los 1.070 versículos de Mateo (tomo IV, imágenes 10 a
+43), con el mismo método. **`torres-amat-1882-lucas.tsv`** (2026-12-24): los 1.151 versículos de Lucas
+(tomo IV, imágenes 67 a 103). La comparación con el OCR es automática y no alcanza a emparejar todos
+los tramos (las dos columnas se mezclan en el OCR): donde emparejó, las diferencias eran errores del
+OCR. En Lc 22,4 el libro dice "de as guardias", error de imprenta: se escribió "de las guardias".
+Las palabras de doble sentido están en `scripts/biblia/mateo.json` y `lucas.json`. En Mt 6,25 se
+escribe "Qué, ¿no vale..." con coma, igual que en "Hablando con Dios"; el libro no la trae.
+
+**Numeración de Mateo (Vulgata):** Mt 17,14 es 17,14-15 en otras Biblias, y 17,15-26 es 17,16-27.
+En Lucas la cuenta de versículos por capítulo es la de las Biblias de hoy.

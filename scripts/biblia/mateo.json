@@ -1,0 +1,131 @@
+{
+  "notas": {
+    "17": "En otras Biblias el versículo 14 está partido en dos: 14 y 15. Por eso, desde ahí, aquí llevan un número menos."
+  },
+  "revisadas": {
+    "3,11": [["mas", "más"]],
+    "4,21": [["mas", "más"]],
+    "5,19": [["mas", "más"]],
+    "5,20": [
+      ["entrareis", "entraréis"],
+      ["mas", "más"]
+    ],
+    "5,22": [["mas", "más"]],
+    "5,28": [["mas", "más"]],
+    "5,34": [["mas", "más"]],
+    "5,44": [["mas", "más"]],
+    "6,4": [["mas", "más"]],
+    "6,6": [["mas", "más"]],
+    "6,18": [["mas", "más"]],
+    "6,20": [["mas", "más"]],
+    "6,25": [
+      ["mas", "más"],
+      ["Qué ¿", "Qué, ¿"],
+      ["sacareis", "sacaréis"],
+      ["que comer", "qué comer"]
+    ],
+    "6,26": [["mas", "más"]],
+    "6,30": [["mas", "más"]],
+    "7,11": [["mas", "más"]],
+    "8,9": [["mas", "más"]],
+    "9,5": [["mas", "más"]],
+    "10,10": [["mas", "más"]],
+    "10,24": [
+      ["vo mas qu", "vo más qu"],
+      ["mas", "más"]
+    ],
+    "10,25": [["mas", "más"]],
+    "10,31": [["mas", "más"]],
+    "10,37": [
+      ["a mas q", "a más q"],
+      ["mas", "más"]
+    ],
+    "11,9": [
+      ["mas", "más"],
+      ["aun", "aún"]
+    ],
+    "12,12": [["mas", "más"]],
+    "12,41": [["mas", "más"]],
+    "12,42": [["mas", "más"]],
+    "12,45": [["mas", "más"]],
+    "13,12": [
+      [" mas,", " más,"],
+      ["*aun ", "*aún "]
+    ],
+    "13,14": [["mas", "más"]],
+    "14,17": [["mas", "más"]],
+    "15,12": [["mas", "más"]],
+    "18,8": [["mas", "más"]],
+    "18,19": [["mas", "más"]],
+    "19,20": [["mas", "más"]],
+    "19,24": [
+      [" mas ", " más "],
+      ["mas", "más"],
+      ["aun", "aún"]
+    ],
+    "19,29": [
+      ["s mas s", "s más s"],
+      ["mas", "más"]
+    ],
+    "20,10": [["mas", "más"]],
+    "20,12": [["mas", "más"]],
+    "20,31": [["mas", "más"]],
+    "21,2": [["mas", "más"]],
+    "21,9": [["mas", "más"]],
+    "21,16": [["mas", "más"]],
+    "22,46": [["mas", "más"]],
+    "23,5": [
+      ["y mas l", "y más l"],
+      ["mas", "más"]
+    ],
+    "23,14": [["mas", "más"]],
+    "23,15": [["mas", "más"]],
+    "23,17": [["mas", "más"]],
+    "23,19": [["mas", "más"]],
+    "23,23": [["mas", "más"]],
+    "23,39": [["mas", "más"]],
+    "24,8": [
+      ["mas", "más"],
+      ["aun", "aún"]
+    ],
+    "24,26": [["mas", "más"]],
+    "25,20": [["mas", "más"]],
+    "25,23": [["mas", "más"]],
+    "25,40": [["mas", "más"]],
+    "26,29": [["mas", "más"]],
+    "26,36": [["mas", "más"]],
+    "26,53": [["mas", "más"]],
+    "27,12": [["mas", "más"]],
+    "27,23": [["mas", "más"]],
+    "27,64": [["mas", "más"]],
+    "11,23": [["aun", "aún"]],
+    "12,20": [["aun", "aún"]],
+    "15,16": [["aun", "aún"]],
+    "26,44": [["aun", "aún"]],
+    "26,47": [["Aun", "Aún"]],
+    "18,3": [["entrareis", "entraréis"]],
+    "5,36": [["jurareis", "juraréis"]],
+    "10,23": [["acabareis", "acabaréis"]],
+    "19,28": [
+      ["juzgareis", "juzgaréis"],
+      ["sentareis", "sentaréis"]
+    ],
+    "21,22": [["alcanzareis", "alcanzaréis"]],
+    "23,34": [
+      ["andareis", "andaréis"],
+      ["azotareis", "azotaréis"],
+      ["crucificareis", "crucificaréis"],
+      ["degollareis", "degollaréis"]
+    ],
+    "26,31": [["abandonareis", "abandonaréis"]],
+    "25,26": [["sabias", "sabías"]],
+    "27,18": [["sabia", "sabía"]],
+    "6,31": [
+      ["con que", "con qué"],
+      ["que comer", "qué comer"]
+    ],
+    "14,15": [["que comer", "qué comer"]],
+    "15,32": [["que comer", "qué comer"]],
+    "18,25": [["con que", "con qué"]]
+  }
+}

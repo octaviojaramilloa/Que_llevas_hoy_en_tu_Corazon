@@ -1,0 +1,1566 @@
+{
+  "slug": "lucas",
+  "estado": "borrador_ia",
+  "capitulos": [
+    {
+      "n": 1,
+      "preguntas": [
+        {
+          "versiculos": "1,3",
+          "enunciado": "¿A quién dirige Lucas su Evangelio?",
+          "opciones": [
+            "A Teófilo",
+            "A Timoteo",
+            "A Pilato",
+            "A Herodes"
+          ],
+          "correcta": 0,
+          "explicacion": "Quiere que conozca la verdad de lo que se le enseñó. (Lc 1,3)"
+        },
+        {
+          "versiculos": "1,13",
+          "enunciado": "¿Qué nombre debía poner Zacarías a su hijo?",
+          "opciones": [
+            "Zacarías",
+            "Jesús",
+            "Elías",
+            "Juan"
+          ],
+          "correcta": 3,
+          "explicacion": "El ángel se lo anunció en el templo. (Lc 1,13)"
+        },
+        {
+          "versiculos": "1,28",
+          "enunciado": "¿Cómo saludó el ángel a María?",
+          "opciones": [
+            "Paz a esta casa",
+            "No llores, mujer",
+            "Dios te salve, llena de gracia",
+            "Levántate, hija"
+          ],
+          "correcta": 2,
+          "explicacion": "De aquí viene el Avemaría. (Lc 1,28)"
+        },
+        {
+          "versiculos": "1,38",
+          "enunciado": "¿Qué respondió María al ángel?",
+          "opciones": [
+            "No puede ser",
+            "Aquí está la esclava del Señor",
+            "Déjame pensarlo un año",
+            "Que lo haga otra"
+          ],
+          "correcta": 1,
+          "explicacion": "Hágase en mí según tu palabra. (Lc 1,38)"
+        },
+        {
+          "versiculos": "1,46-47",
+          "enunciado": "¿Cómo empieza el canto de María?",
+          "opciones": [
+            "Escucha, Israel",
+            "Mi alma glorifica al Señor",
+            "El Señor es mi pastor",
+            "Gloria en las alturas"
+          ],
+          "correcta": 1,
+          "explicacion": "Es el Magníficat. (Lc 1,46-47)"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "preguntas": [
+        {
+          "versiculos": "2,7",
+          "enunciado": "¿Dónde recostó María a su hijo recién nacido?",
+          "opciones": [
+            "En un pesebre",
+            "En una cuna de oro",
+            "En el templo",
+            "En una barca"
+          ],
+          "correcta": 0,
+          "explicacion": "No había lugar para ellos en el mesón. (Lc 2,7)"
+        },
+        {
+          "versiculos": "2,10-11",
+          "enunciado": "¿A quiénes anunció el ángel el nacimiento del Salvador?",
+          "opciones": [
+            "A los reyes de Roma",
+            "A los escribas",
+            "A los soldados",
+            "A unos pastores"
+          ],
+          "correcta": 3,
+          "explicacion": "Velaban de noche sobre su rebaño. (Lc 2,10-11)"
+        },
+        {
+          "versiculos": "2,14",
+          "enunciado": "¿Qué cantaba la multitud del cielo?",
+          "opciones": [
+            "Santo es el templo",
+            "Viva el César",
+            "Gloria a Dios y paz en la tierra",
+            "Ay de Jerusalén"
+          ],
+          "correcta": 2,
+          "explicacion": "Es el comienzo del Gloria de la misa. (Lc 2,14)"
+        },
+        {
+          "versiculos": "2,28-30",
+          "enunciado": "¿Quién tomó al Niño en brazos en el templo y bendijo a Dios?",
+          "opciones": [
+            "Zacarías",
+            "Gamaliel",
+            "Simeón",
+            "Caifás"
+          ],
+          "correcta": 2,
+          "explicacion": "Sus ojos habían visto al Salvador. (Lc 2,28-30)"
+        },
+        {
+          "versiculos": "2,46",
+          "enunciado": "¿Dónde encontraron a Jesús a los doce años?",
+          "opciones": [
+            "En el mercado",
+            "En el templo, entre los doctores",
+            "En casa de Zacarías",
+            "En el desierto"
+          ],
+          "correcta": 1,
+          "explicacion": "Los oía y les preguntaba. (Lc 2,46)"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "preguntas": [
+        {
+          "versiculos": "3,3",
+          "enunciado": "¿Qué predicaba Juan junto al Jordán?",
+          "opciones": [
+            "Un bautismo de penitencia",
+            "La guerra contra Roma",
+            "El ayuno de sábado",
+            "La reconstrucción del templo"
+          ],
+          "correcta": 0,
+          "explicacion": "Era para remisión de los pecados. (Lc 3,3)"
+        },
+        {
+          "versiculos": "3,11",
+          "enunciado": "¿Qué pide Juan al que tiene dos vestidos?",
+          "opciones": [
+            "Que los guarde bien",
+            "Que venda los dos",
+            "Que los lleve al templo",
+            "Que dé uno al que no tiene"
+          ],
+          "correcta": 3,
+          "explicacion": "Y lo mismo con la comida. (Lc 3,11)"
+        },
+        {
+          "versiculos": "3,13",
+          "enunciado": "¿Qué dijo Juan a los publicanos?",
+          "opciones": [
+            "Dejen de comer",
+            "Váyanse de la ciudad",
+            "No paguen tributo",
+            "No exijáis más de lo ordenado"
+          ],
+          "correcta": 3,
+          "explicacion": "Les pide honradez en su oficio. (Lc 3,13)"
+        },
+        {
+          "versiculos": "3,21-22",
+          "enunciado": "¿En forma de qué bajó el Espíritu Santo sobre Jesús?",
+          "opciones": [
+            "De águila",
+            "De nube oscura",
+            "De paloma",
+            "De viento fuerte"
+          ],
+          "correcta": 2,
+          "explicacion": "Fue después de su bautismo, mientras oraba. (Lc 3,21-22)"
+        },
+        {
+          "versiculos": "3,23",
+          "enunciado": "¿Qué edad tenía Jesús al comenzar su ministerio?",
+          "opciones": [
+            "Doce años",
+            "Unos treinta años",
+            "Cincuenta años",
+            "Veinte años"
+          ],
+          "correcta": 1,
+          "explicacion": "Lucas presenta luego su genealogía. (Lc 3,23)"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "preguntas": [
+        {
+          "versiculos": "4,2",
+          "enunciado": "¿Cuántos días estuvo Jesús en el desierto siendo tentado?",
+          "opciones": [
+            "Cuarenta",
+            "Siete",
+            "Tres",
+            "Cien"
+          ],
+          "correcta": 0,
+          "explicacion": "No comió nada en esos días. (Lc 4,2)"
+        },
+        {
+          "versiculos": "4,16-17",
+          "enunciado": "¿Qué libro le dieron en la sinagoga de Nazaret?",
+          "opciones": [
+            "El del profeta Isaías",
+            "El Génesis",
+            "El de los Salmos",
+            "El de Daniel"
+          ],
+          "correcta": 0,
+          "explicacion": "Leyó: el Espíritu del Señor reposó sobre mí. (Lc 4,16-17)"
+        },
+        {
+          "versiculos": "4,24",
+          "enunciado": "¿Qué dijo Jesús sobre los profetas?",
+          "opciones": [
+            "Todos son reyes",
+            "Nunca se equivocan de casa",
+            "Viven en el templo",
+            "Ninguno es bien recibido en su patria"
+          ],
+          "correcta": 3,
+          "explicacion": "Lo dijo en Nazaret. (Lc 4,24)"
+        },
+        {
+          "versiculos": "4,38-39",
+          "enunciado": "¿A quién sanó de una fiebre en casa de Simón?",
+          "opciones": [
+            "A la madre de Juan",
+            "A una niña",
+            "A la suegra de Simón",
+            "A un soldado"
+          ],
+          "correcta": 2,
+          "explicacion": "Ella se levantó enseguida a servirles. (Lc 4,38-39)"
+        },
+        {
+          "versiculos": "4,43",
+          "enunciado": "¿Para qué dice Jesús que ha sido enviado?",
+          "opciones": [
+            "Para gobernar Galilea",
+            "Para anunciar el reino de Dios",
+            "Para descansar",
+            "Para cobrar tributos"
+          ],
+          "correcta": 1,
+          "explicacion": "También a otras ciudades. (Lc 4,43)"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "preguntas": [
+        {
+          "versiculos": "5,5",
+          "enunciado": "¿Qué dijo Simón cuando Jesús le pidió echar las redes?",
+          "opciones": [
+            "No sabes pescar",
+            "En tu palabra echaré la red",
+            "Mañana iré",
+            "Ya es sábado"
+          ],
+          "correcta": 1,
+          "explicacion": "Habían trabajado toda la noche sin coger nada. (Lc 5,5)"
+        },
+        {
+          "versiculos": "5,8",
+          "enunciado": "¿Cómo reaccionó Pedro ante la pesca abundante?",
+          "opciones": [
+            "Apártate de mí, que soy un hombre pecador",
+            "Vendamos el pescado",
+            "Ya lo sabía",
+            "Quédate con las redes"
+          ],
+          "correcta": 0,
+          "explicacion": "Jesús le dijo que sería pescador de hombres. (Lc 5,8)"
+        },
+        {
+          "versiculos": "5,19",
+          "enunciado": "¿Cómo llegaron con el paralítico hasta Jesús?",
+          "opciones": [
+            "Entraron por la ventana",
+            "Esperaron a la noche",
+            "Lo llevaron en barca",
+            "Lo bajaron por el techo"
+          ],
+          "correcta": 3,
+          "explicacion": "La multitud no dejaba entrar. (Lc 5,19)"
+        },
+        {
+          "versiculos": "5,27-28",
+          "enunciado": "¿Qué hizo Leví cuando Jesús le dijo sígueme?",
+          "opciones": [
+            "Pidió tiempo para cobrar",
+            "Se escondió",
+            "Lo dejó todo y le siguió",
+            "Se negó"
+          ],
+          "correcta": 2,
+          "explicacion": "Era publicano. (Lc 5,27-28)"
+        },
+        {
+          "versiculos": "5,32",
+          "enunciado": "¿A quiénes vino Jesús a llamar a penitencia?",
+          "opciones": [
+            "A los justos",
+            "A los más ricos",
+            "A los pecadores",
+            "A los doctores"
+          ],
+          "correcta": 2,
+          "explicacion": "Son los enfermos quienes necesitan médico. (Lc 5,32)"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "preguntas": [
+        {
+          "versiculos": "6,12",
+          "enunciado": "¿Qué hizo Jesús antes de elegir a los doce?",
+          "opciones": [
+            "Ayunó en Roma",
+            "Pasó la noche en oración",
+            "Consultó a los escribas",
+            "Hizo un sorteo"
+          ],
+          "correcta": 1,
+          "explicacion": "Al día siguiente escogió a los apóstoles. (Lc 6,12)"
+        },
+        {
+          "versiculos": "6,20",
+          "enunciado": "¿De quiénes dice Jesús que es el reino de Dios?",
+          "opciones": [
+            "De los pobres",
+            "De los poderosos",
+            "De los que ríen ahora",
+            "De los hartos"
+          ],
+          "correcta": 0,
+          "explicacion": "Empiezan las bienaventuranzas. (Lc 6,20)"
+        },
+        {
+          "versiculos": "6,31",
+          "enunciado": "¿Cómo debemos tratar a los demás?",
+          "opciones": [
+            "Según nos traten ellos",
+            "Con desconfianza",
+            "Solo si son amigos",
+            "Como quisiéramos que nos trataran"
+          ],
+          "correcta": 3,
+          "explicacion": "Es la regla de oro. (Lc 6,31)"
+        },
+        {
+          "versiculos": "6,36",
+          "enunciado": "¿Cómo pide Jesús que seamos?",
+          "opciones": [
+            "Severos como jueces",
+            "Sabios como escribas",
+            "Fuertes como soldados",
+            "Misericordiosos como el Padre"
+          ],
+          "correcta": 3,
+          "explicacion": "El Padre es misericordioso. (Lc 6,36)"
+        },
+        {
+          "versiculos": "6,48",
+          "enunciado": "¿A quién se parece el que escucha y practica sus palabras?",
+          "opciones": [
+            "Al que siembra en el camino",
+            "Al que guarda dinero",
+            "Al que edifica sobre piedra",
+            "Al que duerme de día"
+          ],
+          "correcta": 2,
+          "explicacion": "La inundación no mueve su casa. (Lc 6,48)"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "preguntas": [
+        {
+          "versiculos": "7,9",
+          "enunciado": "¿Qué admiró Jesús en el centurión?",
+          "opciones": [
+            "Su valentía en la guerra",
+            "Su fe, mayor que la hallada en Israel",
+            "Su riqueza",
+            "Su conocimiento de la ley"
+          ],
+          "correcta": 1,
+          "explicacion": "El criado quedó sano. (Lc 7,9)"
+        },
+        {
+          "versiculos": "7,14-15",
+          "enunciado": "¿Qué hizo Jesús en Naím?",
+          "opciones": [
+            "Resucitó al hijo de una viuda",
+            "Multiplicó los panes",
+            "Calmó el mar",
+            "Curó a diez leprosos"
+          ],
+          "correcta": 0,
+          "explicacion": "Se compadeció de la madre. (Lc 7,14-15)"
+        },
+        {
+          "versiculos": "7,22",
+          "enunciado": "¿Qué mandó responder a Juan el Bautista?",
+          "opciones": [
+            "Lo que habían visto: ciegos que ven y muertos que resucitan",
+            "Que esperara a otro",
+            "Que huyera de la cárcel",
+            "Que no preguntara más"
+          ],
+          "correcta": 0,
+          "explicacion": "Las obras muestran quién es. (Lc 7,22)"
+        },
+        {
+          "versiculos": "7,38",
+          "enunciado": "¿Qué hizo la mujer pecadora con los pies de Jesús?",
+          "opciones": [
+            "Los calzó con sandalias",
+            "Los midió",
+            "Nada, se quedó lejos",
+            "Los regó con lágrimas y los ungió con perfume"
+          ],
+          "correcta": 3,
+          "explicacion": "Los enjugaba con sus cabellos. (Lc 7,38)"
+        },
+        {
+          "versiculos": "7,47",
+          "enunciado": "¿Por qué se le perdonan muchos pecados a la mujer?",
+          "opciones": [
+            "Porque pagó una ofrenda",
+            "Porque era rica",
+            "Porque ha amado mucho",
+            "Porque ayunó"
+          ],
+          "correcta": 2,
+          "explicacion": "Jesús se lo explica a Simón el fariseo. (Lc 7,47)"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "preguntas": [
+        {
+          "versiculos": "8,3",
+          "enunciado": "¿Quiénes ayudaban a Jesús y los doce con sus bienes?",
+          "opciones": [
+            "Los escribas",
+            "Juana, Susana y otras mujeres",
+            "Herodes y su corte",
+            "Los soldados romanos"
+          ],
+          "correcta": 1,
+          "explicacion": "Lucas destaca el servicio de las mujeres. (Lc 8,3)"
+        },
+        {
+          "versiculos": "8,11",
+          "enunciado": "¿Qué es la semilla de la parábola del sembrador?",
+          "opciones": [
+            "El dinero",
+            "La palabra de Dios",
+            "La ley de Roma",
+            "El pan de cada día"
+          ],
+          "correcta": 1,
+          "explicacion": "Jesús mismo la explica. (Lc 8,11)"
+        },
+        {
+          "versiculos": "8,21",
+          "enunciado": "¿Quiénes son la madre y los hermanos de Jesús?",
+          "opciones": [
+            "Los que escuchan la palabra de Dios y la practican",
+            "Los de su pueblo",
+            "Los que conocen su nombre",
+            "Los más ancianos"
+          ],
+          "correcta": 0,
+          "explicacion": "Así amplía su familia. (Lc 8,21)"
+        },
+        {
+          "versiculos": "8,24",
+          "enunciado": "¿Qué hizo Jesús ante la borrasca en el lago?",
+          "opciones": [
+            "Regresó nadando",
+            "Echó la carga al agua",
+            "Esperó sin hacer nada",
+            "Mandó al viento y a las olas"
+          ],
+          "correcta": 3,
+          "explicacion": "Vino la calma. (Lc 8,24)"
+        },
+        {
+          "versiculos": "8,48",
+          "enunciado": "¿Qué dijo Jesús a la mujer que tocó su vestido?",
+          "opciones": [
+            "No vuelvas a tocarme",
+            "Paga primero",
+            "Tu fe te ha salvado; vete en paz",
+            "Espera tu turno"
+          ],
+          "correcta": 2,
+          "explicacion": "Había sufrido doce años. (Lc 8,48)"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "preguntas": [
+        {
+          "versiculos": "9,16",
+          "enunciado": "¿Qué hizo Jesús con los cinco panes y dos peces?",
+          "opciones": [
+            "Los guardó para después",
+            "Los vendió",
+            "Alzó los ojos al cielo, los bendijo y los repartió",
+            "Los dio solo a los doce"
+          ],
+          "correcta": 2,
+          "explicacion": "Todos comieron y se saciaron. (Lc 9,16)"
+        },
+        {
+          "versiculos": "9,20",
+          "enunciado": "¿Qué respondió Pedro a la pregunta quién decís que soy yo?",
+          "opciones": [
+            "Un gran escriba",
+            "El Cristo de Dios",
+            "Juan el Bautista",
+            "El rey de Roma"
+          ],
+          "correcta": 1,
+          "explicacion": "Luego Jesús anunció su pasión. (Lc 9,20)"
+        },
+        {
+          "versiculos": "9,23",
+          "enunciado": "¿Qué debe hacer cada día quien sigue a Jesús?",
+          "opciones": [
+            "Llevar su cruz",
+            "Ofrecer un cordero",
+            "Pagar el diezmo",
+            "Lavarse las manos"
+          ],
+          "correcta": 0,
+          "explicacion": "Negarse a sí mismo y seguirlo. (Lc 9,23)"
+        },
+        {
+          "versiculos": "9,30",
+          "enunciado": "¿Quiénes hablaban con Jesús en la transfiguración?",
+          "opciones": [
+            "Abraham y Jacob",
+            "David y Samuel",
+            "Pedro y Andrés",
+            "Moisés y Elías"
+          ],
+          "correcta": 3,
+          "explicacion": "Hablaban de su salida en Jerusalén. (Lc 9,30)"
+        },
+        {
+          "versiculos": "9,62",
+          "enunciado": "¿Qué dice Jesús del que pone la mano en el arado y mira atrás?",
+          "opciones": [
+            "Ara mejor",
+            "Merece descanso",
+            "Es prudente",
+            "No es apto para el reino de Dios"
+          ],
+          "correcta": 3,
+          "explicacion": "Pide seguirlo con decisión. (Lc 9,62)"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "preguntas": [
+        {
+          "versiculos": "10,1",
+          "enunciado": "¿Cómo envió Jesús a los setenta y dos discípulos?",
+          "opciones": [
+            "Uno por uno",
+            "Todos juntos",
+            "De dos en dos",
+            "De doce en doce"
+          ],
+          "correcta": 2,
+          "explicacion": "Iban delante de él a las ciudades. (Lc 10,1)"
+        },
+        {
+          "versiculos": "10,5",
+          "enunciado": "¿Qué debían decir al entrar en una casa?",
+          "opciones": [
+            "Dennos de comer",
+            "La paz sea en esta casa",
+            "Venimos a cobrar",
+            "Guarden silencio"
+          ],
+          "correcta": 1,
+          "explicacion": "La paz era su primer saludo. (Lc 10,5)"
+        },
+        {
+          "versiculos": "10,21",
+          "enunciado": "¿A quiénes ha revelado el Padre estas cosas?",
+          "opciones": [
+            "A los pequeñuelos",
+            "A los sabios del siglo",
+            "A los reyes",
+            "A los ricos"
+          ],
+          "correcta": 0,
+          "explicacion": "Jesús se llenó de gozo en el Espíritu Santo. (Lc 10,21)"
+        },
+        {
+          "versiculos": "10,33-34",
+          "enunciado": "En la parábola, ¿quién ayudó al hombre herido?",
+          "opciones": [
+            "Un samaritano",
+            "Un sacerdote",
+            "Un levita",
+            "Un soldado"
+          ],
+          "correcta": 0,
+          "explicacion": "Los otros dos pasaron de largo. (Lc 10,33-34)"
+        },
+        {
+          "versiculos": "10,42",
+          "enunciado": "¿Qué dijo Jesús de María, la hermana de Marta?",
+          "opciones": [
+            "Que era perezosa",
+            "Que debía cocinar",
+            "Que se fuera",
+            "Que escogió la mejor parte"
+          ],
+          "correcta": 3,
+          "explicacion": "Escuchaba sentada a los pies del Señor. (Lc 10,42)"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "preguntas": [
+        {
+          "versiculos": "11,1",
+          "enunciado": "¿Qué le pidió un discípulo a Jesús?",
+          "opciones": [
+            "Señor, haznos ricos",
+            "Señor, muéstranos el rey",
+            "Señor, enséñanos a orar",
+            "Señor, danos descanso"
+          ],
+          "correcta": 2,
+          "explicacion": "Jesús les enseñó el Padrenuestro. (Lc 11,1)"
+        },
+        {
+          "versiculos": "11,9",
+          "enunciado": "¿Qué promete Jesús al que pide?",
+          "opciones": [
+            "Se le negará",
+            "Se le dará",
+            "Tendrá que pagar",
+            "Quedará igual"
+          ],
+          "correcta": 1,
+          "explicacion": "Buscad y hallaréis, llamad y se os abrirá. (Lc 11,9)"
+        },
+        {
+          "versiculos": "11,13",
+          "enunciado": "¿Qué dará el Padre celestial a los que se lo piden?",
+          "opciones": [
+            "Oro y plata",
+            "El buen Espíritu",
+            "Un reino en Roma",
+            "Larga fama"
+          ],
+          "correcta": 1,
+          "explicacion": "Más que los padres dan cosas buenas a sus hijos. (Lc 11,13)"
+        },
+        {
+          "versiculos": "11,28",
+          "enunciado": "¿A quiénes llama Jesús bienaventurados?",
+          "opciones": [
+            "A los que escuchan la palabra de Dios y la practican",
+            "A los que tienen muchos hijos",
+            "A los que ganan pleitos",
+            "A los que viven en Jerusalén"
+          ],
+          "correcta": 0,
+          "explicacion": "Respondió así a una mujer que alabó a su madre. (Lc 11,28)"
+        },
+        {
+          "versiculos": "11,33",
+          "enunciado": "¿Dónde se pone una lámpara encendida?",
+          "opciones": [
+            "En un lugar escondido",
+            "Debajo de un celemín",
+            "En un arca",
+            "Sobre un candelero"
+          ],
+          "correcta": 3,
+          "explicacion": "Para que los que entran vean la luz. (Lc 11,33)"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "preguntas": [
+        {
+          "versiculos": "12,7",
+          "enunciado": "¿Qué dice Jesús para que no temamos?",
+          "opciones": [
+            "Nunca habrá dificultades",
+            "Los pájaros mandan",
+            "Hasta los cabellos de la cabeza están contados",
+            "El dinero protege"
+          ],
+          "correcta": 2,
+          "explicacion": "Valemos más que muchos pajarillos. (Lc 12,7)"
+        },
+        {
+          "versiculos": "12,15",
+          "enunciado": "¿De qué pide Jesús guardarse?",
+          "opciones": [
+            "De toda alegría",
+            "De trabajar",
+            "De toda avaricia",
+            "De viajar"
+          ],
+          "correcta": 2,
+          "explicacion": "La vida no depende de la abundancia de bienes. (Lc 12,15)"
+        },
+        {
+          "versiculos": "12,20",
+          "enunciado": "¿Qué le dijo Dios al rico que hizo graneros más grandes?",
+          "opciones": [
+            "Disfruta muchos años",
+            "Esta noche te piden el alma",
+            "Construye otro más",
+            "Has hecho bien"
+          ],
+          "correcta": 1,
+          "explicacion": "Atesoraba para sí y no era rico para Dios. (Lc 12,20)"
+        },
+        {
+          "versiculos": "12,34",
+          "enunciado": "¿Dónde estará nuestro corazón?",
+          "opciones": [
+            "Donde esté nuestro tesoro",
+            "Donde esté la mayoría",
+            "Donde haya fiesta",
+            "En la casa paterna"
+          ],
+          "correcta": 0,
+          "explicacion": "Por eso conviene un tesoro en el cielo. (Lc 12,34)"
+        },
+        {
+          "versiculos": "12,40",
+          "enunciado": "¿Cómo debemos estar ante la venida del Hijo del hombre?",
+          "opciones": [
+            "Distraídos",
+            "Asustados sin hacer nada",
+            "Seguros de la fecha",
+            "Preparados"
+          ],
+          "correcta": 3,
+          "explicacion": "Vendrá a la hora menos pensada. (Lc 12,40)"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "preguntas": [
+        {
+          "versiculos": "13,3",
+          "enunciado": "¿Qué advierte Jesús si no hacemos penitencia?",
+          "opciones": [
+            "Que nada cambiará",
+            "Que perderemos la casa",
+            "Que habrá más tributos",
+            "Que todos pereceremos igualmente"
+          ],
+          "correcta": 3,
+          "explicacion": "Es una llamada urgente a la conversión. (Lc 13,3)"
+        },
+        {
+          "versiculos": "13,8",
+          "enunciado": "¿Qué pidió el viñador sobre la higuera sin fruto?",
+          "opciones": [
+            "Cortarla ese mismo día",
+            "Venderla",
+            "Un año más para cavarla y abonarla",
+            "Trasplantarla a Roma"
+          ],
+          "correcta": 2,
+          "explicacion": "Dios tiene paciencia. (Lc 13,8)"
+        },
+        {
+          "versiculos": "13,12-13",
+          "enunciado": "¿A quién sanó Jesús en la sinagoga en sábado?",
+          "opciones": [
+            "A un ciego de nacimiento",
+            "A una mujer encorvada",
+            "A un centurión",
+            "A un niño mudo"
+          ],
+          "correcta": 1,
+          "explicacion": "Se enderezó y glorificaba a Dios. (Lc 13,12-13)"
+        },
+        {
+          "versiculos": "13,19",
+          "enunciado": "¿A qué compara el reino de Dios?",
+          "opciones": [
+            "A un grano de mostaza",
+            "A un ejército",
+            "A una torre",
+            "A una moneda"
+          ],
+          "correcta": 0,
+          "explicacion": "Crece hasta ser un árbol grande. (Lc 13,19)"
+        },
+        {
+          "versiculos": "13,24",
+          "enunciado": "¿Por qué puerta hay que esforzarse en entrar?",
+          "opciones": [
+            "Por la angosta",
+            "Por la ancha",
+            "Por la del rey",
+            "Por cualquiera"
+          ],
+          "correcta": 0,
+          "explicacion": "Muchos procurarán entrar y no podrán. (Lc 13,24)"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "preguntas": [
+        {
+          "versiculos": "14,11",
+          "enunciado": "¿Qué pasa con el que se ensalza?",
+          "opciones": [
+            "Será más ensalzado",
+            "Recibirá premio",
+            "Nada cambia",
+            "Será humillado"
+          ],
+          "correcta": 3,
+          "explicacion": "Y el que se humilla será ensalzado. (Lc 14,11)"
+        },
+        {
+          "versiculos": "14,13",
+          "enunciado": "¿A quiénes conviene invitar a un banquete?",
+          "opciones": [
+            "A amigos ricos",
+            "A parientes",
+            "A pobres, lisiados, cojos y ciegos",
+            "A los gobernadores"
+          ],
+          "correcta": 2,
+          "explicacion": "Ellos no pueden devolver el favor. (Lc 14,13)"
+        },
+        {
+          "versiculos": "14,18",
+          "enunciado": "¿Qué hicieron los primeros convidados a la gran cena?",
+          "opciones": [
+            "Llegaron temprano",
+            "Comenzaron a excusarse",
+            "Trajeron regalos",
+            "Llevaron a otros"
+          ],
+          "correcta": 1,
+          "explicacion": "Cada uno puso un pretexto. (Lc 14,18)"
+        },
+        {
+          "versiculos": "14,27",
+          "enunciado": "¿Quién puede ser discípulo de Jesús?",
+          "opciones": [
+            "El que no tiene enemigos",
+            "El que carga con su cruz y le sigue",
+            "El que sabe muchas leyes",
+            "El que vive cómodo"
+          ],
+          "correcta": 1,
+          "explicacion": "Seguirlo pide decisión. (Lc 14,27)"
+        },
+        {
+          "versiculos": "14,28",
+          "enunciado": "¿Qué hace primero quien quiere construir una torre?",
+          "opciones": [
+            "Sentarse a calcular los gastos",
+            "Empezar sin pensar",
+            "Pedir permiso al César",
+            "Vender las piedras"
+          ],
+          "correcta": 0,
+          "explicacion": "Así hay que pensar en lo que pide seguir a Jesús. (Lc 14,28)"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "preguntas": [
+        {
+          "versiculos": "15,4",
+          "enunciado": "¿Qué hace el pastor que pierde una de cien ovejas?",
+          "opciones": [
+            "La olvida",
+            "Vende las demás",
+            "Culpa a otro",
+            "Va en busca de la perdida"
+          ],
+          "correcta": 3,
+          "explicacion": "Luego la carga alegre sobre sus hombros. (Lc 15,4)"
+        },
+        {
+          "versiculos": "15,8",
+          "enunciado": "¿Qué hace la mujer que pierde una dracma?",
+          "opciones": [
+            "La da por perdida",
+            "Pide otra prestada",
+            "Enciende luz, barre y la busca",
+            "Cierra la casa"
+          ],
+          "correcta": 2,
+          "explicacion": "Cuando la halla, se alegra con sus amigas. (Lc 15,8)"
+        },
+        {
+          "versiculos": "15,18",
+          "enunciado": "¿Qué decidió decir el hijo pródigo?",
+          "opciones": [
+            "Dame más dinero",
+            "No tuve la culpa",
+            "Padre, pequé contra el cielo y contra ti",
+            "Me voy más lejos"
+          ],
+          "correcta": 2,
+          "explicacion": "Se puso en camino a casa de su padre. (Lc 15,18)"
+        },
+        {
+          "versiculos": "15,20",
+          "enunciado": "¿Qué hizo el padre al verlo de lejos?",
+          "opciones": [
+            "Cerró la puerta",
+            "Corrió a abrazarlo y besarlo",
+            "Esperó una disculpa larga",
+            "Lo mandó de vuelta"
+          ],
+          "correcta": 1,
+          "explicacion": "Sus entrañas se enternecieron. (Lc 15,20)"
+        },
+        {
+          "versiculos": "15,28",
+          "enunciado": "¿Cómo reaccionó el hijo mayor?",
+          "opciones": [
+            "Se indignó y no quería entrar",
+            "Preparó el banquete",
+            "Salió a buscarlo",
+            "Se alegró mucho"
+          ],
+          "correcta": 0,
+          "explicacion": "El padre salió a rogarle. (Lc 15,28)"
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "preguntas": [
+        {
+          "versiculos": "16,10",
+          "enunciado": "El que es fiel en lo poco, ¿cómo es?",
+          "opciones": [
+            "Distraído en lo grande",
+            "Pobre para siempre",
+            "Incapaz de más",
+            "También fiel en lo mucho"
+          ],
+          "correcta": 3,
+          "explicacion": "La fidelidad se ve en lo pequeño. (Lc 16,10)"
+        },
+        {
+          "versiculos": "16,13",
+          "enunciado": "¿A qué dos señores no se puede servir?",
+          "opciones": [
+            "Al padre y al rey",
+            "Al campo y al templo",
+            "A dos amigos",
+            "A Dios y a las riquezas"
+          ],
+          "correcta": 3,
+          "explicacion": "Ningún criado puede servir a dos amos. (Lc 16,13)"
+        },
+        {
+          "versiculos": "16,20-21",
+          "enunciado": "¿Cómo se llamaba el mendigo a la puerta del rico?",
+          "opciones": [
+            "Bartimeo",
+            "Zaqueo",
+            "Lázaro",
+            "Simón"
+          ],
+          "correcta": 2,
+          "explicacion": "Deseaba saciarse con las migajas. (Lc 16,20-21)"
+        },
+        {
+          "versiculos": "16,22",
+          "enunciado": "¿A dónde llevaron los ángeles al mendigo?",
+          "opciones": [
+            "A Roma",
+            "Al seno de Abraham",
+            "Al templo",
+            "A Galilea"
+          ],
+          "correcta": 1,
+          "explicacion": "El rico, en cambio, fue al infierno. (Lc 16,22)"
+        },
+        {
+          "versiculos": "16,31",
+          "enunciado": "¿A quiénes debían escuchar los hermanos del rico?",
+          "opciones": [
+            "A Moisés y a los profetas",
+            "A los ricos",
+            "A los soldados",
+            "A nadie"
+          ],
+          "correcta": 0,
+          "explicacion": "Si no los escuchan, ni un muerto resucitado los convencerá. (Lc 16,31)"
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "preguntas": [
+        {
+          "versiculos": "17,4",
+          "enunciado": "¿Qué hacer si el hermano ofende y vuelve arrepentido?",
+          "opciones": [
+            "Perdonarlo siempre",
+            "Perdonarlo una vez",
+            "Apartarlo",
+            "Cobrarle"
+          ],
+          "correcta": 0,
+          "explicacion": "Aunque sean siete veces en un día. (Lc 17,4)"
+        },
+        {
+          "versiculos": "17,5",
+          "enunciado": "¿Qué pidieron los apóstoles al Señor?",
+          "opciones": [
+            "Danos riquezas",
+            "Haznos primeros",
+            "Líbranos del trabajo",
+            "Auméntanos la fe"
+          ],
+          "correcta": 3,
+          "explicacion": "Jesús habló de la fe como un grano de mostaza. (Lc 17,5)"
+        },
+        {
+          "versiculos": "17,15-16",
+          "enunciado": "De los diez leprosos, ¿quién volvió a dar gracias?",
+          "opciones": [
+            "Un sacerdote",
+            "Un fariseo",
+            "Un samaritano",
+            "Un romano"
+          ],
+          "correcta": 2,
+          "explicacion": "Se postró a los pies de Jesús. (Lc 17,15-16)"
+        },
+        {
+          "versiculos": "17,21",
+          "enunciado": "¿Dónde dice Jesús que está ya el reino de Dios?",
+          "opciones": [
+            "Solo en el templo",
+            "En medio de vosotros",
+            "En Roma",
+            "Muy lejos"
+          ],
+          "correcta": 1,
+          "explicacion": "No vendrá con aparato. (Lc 17,21)"
+        },
+        {
+          "versiculos": "17,32",
+          "enunciado": "¿De quién manda acordarse Jesús?",
+          "opciones": [
+            "De la reina de Sabá",
+            "De la mujer de Lot",
+            "De la esposa de Job",
+            "De la hija de Jefté"
+          ],
+          "correcta": 1,
+          "explicacion": "Ella miró atrás. (Lc 17,32)"
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "preguntas": [
+        {
+          "versiculos": "18,1",
+          "enunciado": "¿Para qué contó la parábola del juez y la viuda?",
+          "opciones": [
+            "Para mostrar que hay que orar sin desfallecer",
+            "Para alabar al juez",
+            "Para hablar de tributos",
+            "Para enseñar leyes"
+          ],
+          "correcta": 0,
+          "explicacion": "La viuda insistió hasta ser atendida. (Lc 18,1)"
+        },
+        {
+          "versiculos": "18,13",
+          "enunciado": "¿Cómo oraba el publicano?",
+          "opciones": [
+            "Gracias porque soy mejor",
+            "Dame más dinero",
+            "Castiga a mis enemigos",
+            "Dios mío, ten misericordia de mí, pecador"
+          ],
+          "correcta": 3,
+          "explicacion": "Se golpeaba el pecho y volvió justificado. (Lc 18,13)"
+        },
+        {
+          "versiculos": "18,16",
+          "enunciado": "¿Qué dijo Jesús sobre los niños?",
+          "opciones": [
+            "Que no molesten",
+            "Que vuelvan de grandes",
+            "Dejad que vengan a mí",
+            "Que vayan a la escuela"
+          ],
+          "correcta": 2,
+          "explicacion": "De los que son como ellos es el reino. (Lc 18,16)"
+        },
+        {
+          "versiculos": "18,27",
+          "enunciado": "¿Qué dice Jesús de lo imposible para los hombres?",
+          "opciones": [
+            "Que nunca ocurre",
+            "Que no importa",
+            "Que es posible para Dios",
+            "Que solo lo logran los sabios"
+          ],
+          "correcta": 2,
+          "explicacion": "Respondía quién podrá salvarse. (Lc 18,27)"
+        },
+        {
+          "versiculos": "18,41-42",
+          "enunciado": "¿Qué pidió el ciego junto a Jericó?",
+          "opciones": [
+            "Una limosna grande",
+            "Que yo tenga vista",
+            "Volver a su casa",
+            "Un puesto en el reino"
+          ],
+          "correcta": 1,
+          "explicacion": "Jesús le dijo que su fe lo había salvado. (Lc 18,41-42)"
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "preguntas": [
+        {
+          "versiculos": "19,4",
+          "enunciado": "¿Qué hizo Zaqueo para ver a Jesús?",
+          "opciones": [
+            "Subirse a un árbol",
+            "Subir al templo",
+            "Alquilar una barca",
+            "Mandar a un criado"
+          ],
+          "correcta": 0,
+          "explicacion": "Era de pequeña estatura. (Lc 19,4)"
+        },
+        {
+          "versiculos": "19,8",
+          "enunciado": "¿Qué prometió Zaqueo?",
+          "opciones": [
+            "Construir una sinagoga",
+            "Ayunar un año",
+            "Dejar la ciudad",
+            "Dar la mitad de sus bienes a los pobres"
+          ],
+          "correcta": 3,
+          "explicacion": "Y restituir cuatro tantos lo defraudado. (Lc 19,8)"
+        },
+        {
+          "versiculos": "19,10",
+          "enunciado": "¿A qué ha venido el Hijo del hombre?",
+          "opciones": [
+            "A juzgar a Roma",
+            "A reunir riquezas",
+            "A descansar",
+            "A buscar y salvar lo que había perecido"
+          ],
+          "correcta": 3,
+          "explicacion": "Lo dijo en casa de Zaqueo. (Lc 19,10)"
+        },
+        {
+          "versiculos": "19,41",
+          "enunciado": "¿Qué hizo Jesús al ver Jerusalén?",
+          "opciones": [
+            "Se alegró y rio",
+            "Dio media vuelta",
+            "Lloró sobre ella",
+            "La ignoró"
+          ],
+          "correcta": 2,
+          "explicacion": "Porque no reconoció el tiempo de su visita. (Lc 19,41)"
+        },
+        {
+          "versiculos": "19,45-46",
+          "enunciado": "¿Qué hizo Jesús al entrar en el templo?",
+          "opciones": [
+            "Ofreció un cordero",
+            "Echó fuera a los que vendían",
+            "Cobró el tributo",
+            "Se durmió"
+          ],
+          "correcta": 1,
+          "explicacion": "Su casa es casa de oración. (Lc 19,45-46)"
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "preguntas": [
+        {
+          "versiculos": "20,17",
+          "enunciado": "¿Qué pasa con la piedra que desecharon los arquitectos?",
+          "opciones": [
+            "Vino a ser la principal piedra del ángulo",
+            "Se perdió",
+            "Fue rota",
+            "Quedó fuera para siempre"
+          ],
+          "correcta": 0,
+          "explicacion": "Jesús cita la Escritura tras la parábola de los viñadores. (Lc 20,17)"
+        },
+        {
+          "versiculos": "20,25",
+          "enunciado": "¿Qué respondió sobre el tributo al César?",
+          "opciones": [
+            "Dad al César lo del César y a Dios lo de Dios",
+            "No paguen",
+            "Paguen el doble",
+            "No sé"
+          ],
+          "correcta": 0,
+          "explicacion": "No pudieron sorprenderlo. (Lc 20,25)"
+        },
+        {
+          "versiculos": "20,38",
+          "enunciado": "¿De quiénes es Dios?",
+          "opciones": [
+            "De muertos",
+            "Solo de sabios",
+            "Solo de reyes",
+            "De vivos"
+          ],
+          "correcta": 3,
+          "explicacion": "Porque para él todos viven. (Lc 20,38)"
+        },
+        {
+          "versiculos": "20,44",
+          "enunciado": "¿Qué pregunta Jesús sobre el Cristo y David?",
+          "opciones": [
+            "Cuándo nació David",
+            "Dónde está su trono",
+            "Si David lo llama Señor, cómo es hijo suyo",
+            "Quién lo mató"
+          ],
+          "correcta": 2,
+          "explicacion": "Muestra que el Mesías es más que David. (Lc 20,44)"
+        },
+        {
+          "versiculos": "20,46-47",
+          "enunciado": "¿De quiénes manda guardarse?",
+          "opciones": [
+            "De los niños",
+            "De los escribas que buscan honores",
+            "De los pobres",
+            "De las viudas"
+          ],
+          "correcta": 1,
+          "explicacion": "Devoran las casas de las viudas. (Lc 20,46-47)"
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "preguntas": [
+        {
+          "versiculos": "21,2-3",
+          "enunciado": "¿Quién echó más en las ofrendas del templo, según Jesús?",
+          "opciones": [
+            "Un rico",
+            "Una pobre viuda",
+            "Un escriba",
+            "Un fariseo"
+          ],
+          "correcta": 1,
+          "explicacion": "Dio de su pobreza lo que tenía para vivir. (Lc 21,2-3)"
+        },
+        {
+          "versiculos": "21,13",
+          "enunciado": "¿Para qué servirán las persecuciones?",
+          "opciones": [
+            "Para dar testimonio",
+            "Para hacerse ricos",
+            "Para callar",
+            "Para huir de la fe"
+          ],
+          "correcta": 0,
+          "explicacion": "Jesús dará palabras y sabiduría. (Lc 21,13)"
+        },
+        {
+          "versiculos": "21,19",
+          "enunciado": "¿Cómo salvaremos nuestras almas?",
+          "opciones": [
+            "Con la fuerza",
+            "Con dinero",
+            "Con astucia",
+            "Con la paciencia"
+          ],
+          "correcta": 3,
+          "explicacion": "La perseverancia sostiene la fe. (Lc 21,19)"
+        },
+        {
+          "versiculos": "21,33",
+          "enunciado": "¿Qué no faltará aunque pasen el cielo y la tierra?",
+          "opciones": [
+            "Los imperios",
+            "El templo",
+            "Las palabras de Jesús",
+            "Las cosechas"
+          ],
+          "correcta": 2,
+          "explicacion": "Son firmes para siempre. (Lc 21,33)"
+        },
+        {
+          "versiculos": "21,36",
+          "enunciado": "¿Qué pide Jesús para estar preparados?",
+          "opciones": [
+            "Acumular comida",
+            "Esconderse",
+            "Velar orando en todo tiempo",
+            "Calcular la fecha"
+          ],
+          "correcta": 2,
+          "explicacion": "Así se comparece ante el Hijo del hombre. (Lc 21,36)"
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "preguntas": [
+        {
+          "versiculos": "22,19",
+          "enunciado": "¿Qué mandó Jesús al dar el pan?",
+          "opciones": [
+            "Guardadlo para mañana",
+            "Haced esto en memoria mía",
+            "No lo compartáis",
+            "Dádselo a los pobres"
+          ],
+          "correcta": 1,
+          "explicacion": "Es la institución de la Eucaristía. (Lc 22,19)"
+        },
+        {
+          "versiculos": "22,27",
+          "enunciado": "¿Cómo está Jesús en medio de los suyos?",
+          "opciones": [
+            "Como un sirviente",
+            "Como un rey con cetro",
+            "Como un juez",
+            "Como un invitado"
+          ],
+          "correcta": 0,
+          "explicacion": "El mayor ha de portarse como el menor. (Lc 22,27)"
+        },
+        {
+          "versiculos": "22,32",
+          "enunciado": "¿Por qué rogó Jesús por Simón?",
+          "opciones": [
+            "Para que sea rico",
+            "Para que no pesque más",
+            "Para que viva en Roma",
+            "Para que su fe no perezca"
+          ],
+          "correcta": 3,
+          "explicacion": "Y que luego confirme a sus hermanos. (Lc 22,32)"
+        },
+        {
+          "versiculos": "22,42",
+          "enunciado": "¿Cómo oró Jesús en el monte de los Olivos?",
+          "opciones": [
+            "Que nada me toque",
+            "Que caiga fuego",
+            "Que huyan mis enemigos",
+            "No se haga mi voluntad, sino la tuya"
+          ],
+          "correcta": 3,
+          "explicacion": "Se entrega al Padre. (Lc 22,42)"
+        },
+        {
+          "versiculos": "22,61-62",
+          "enunciado": "¿Qué pasó cuando el Señor miró a Pedro?",
+          "opciones": [
+            "Se enojó",
+            "Negó otra vez",
+            "Recordó sus palabras y lloró amargamente",
+            "Se quedó tranquilo"
+          ],
+          "correcta": 2,
+          "explicacion": "El gallo acababa de cantar. (Lc 22,61-62)"
+        }
+      ]
+    },
+    {
+      "n": 23,
+      "preguntas": [
+        {
+          "versiculos": "23,4",
+          "enunciado": "¿Qué dijo Pilato de Jesús?",
+          "opciones": [
+            "Es un ladrón",
+            "No hallo delito en este hombre",
+            "Merece cárcel",
+            "Es un soldado"
+          ],
+          "correcta": 1,
+          "explicacion": "Aun así terminó cediendo. (Lc 23,4)"
+        },
+        {
+          "versiculos": "23,34",
+          "enunciado": "¿Qué pidió Jesús en la cruz para los que lo crucificaban?",
+          "opciones": [
+            "Padre, perdónales",
+            "Padre, castígalos",
+            "Padre, olvídalos",
+            "Padre, destrúyelos"
+          ],
+          "correcta": 0,
+          "explicacion": "No saben lo que hacen. (Lc 23,34)"
+        },
+        {
+          "versiculos": "23,43",
+          "enunciado": "¿Qué prometió Jesús al buen ladrón?",
+          "opciones": [
+            "Hoy estarás conmigo en el paraíso",
+            "Saldrás libre",
+            "Vivirás muchos años",
+            "Serás rey"
+          ],
+          "correcta": 0,
+          "explicacion": "El ladrón le pidió que se acordara de él. (Lc 23,43)"
+        },
+        {
+          "versiculos": "23,46",
+          "enunciado": "¿Cuáles fueron las últimas palabras de Jesús?",
+          "opciones": [
+            "Todo está perdido",
+            "No volveré",
+            "Callen todos",
+            "Padre, en tus manos encomiendo mi espíritu"
+          ],
+          "correcta": 3,
+          "explicacion": "Diciendo esto, expiró. (Lc 23,46)"
+        },
+        {
+          "versiculos": "23,50-53",
+          "enunciado": "¿Quién bajó el cuerpo y lo puso en un sepulcro?",
+          "opciones": [
+            "Pedro",
+            "Pilato",
+            "José de Arimatea",
+            "Barrabás"
+          ],
+          "correcta": 2,
+          "explicacion": "Era un senador bueno y justo. (Lc 23,50-53)"
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "preguntas": [
+        {
+          "versiculos": "24,5-6",
+          "enunciado": "¿Qué preguntaron los ángeles a las mujeres?",
+          "opciones": [
+            "¿Quién les dio permiso?",
+            "¿Para qué buscáis entre los muertos al que está vivo?",
+            "¿Dónde están los apóstoles?",
+            "¿Por qué traen flores?"
+          ],
+          "correcta": 1,
+          "explicacion": "No está aquí, sino que resucitó. (Lc 24,5-6)"
+        },
+        {
+          "versiculos": "24,13",
+          "enunciado": "¿A qué aldea iban los dos discípulos?",
+          "opciones": [
+            "A Nazaret",
+            "A Emaús",
+            "A Betania",
+            "A Cafarnaúm"
+          ],
+          "correcta": 1,
+          "explicacion": "Jesús caminó con ellos sin que lo reconocieran. (Lc 24,13)"
+        },
+        {
+          "versiculos": "24,30-31",
+          "enunciado": "¿Cuándo reconocieron a Jesús los de Emaús?",
+          "opciones": [
+            "Al bendecir y partir el pan",
+            "Al ver sus sandalias",
+            "Al oír su nombre",
+            "Al llegar a Jerusalén"
+          ],
+          "correcta": 0,
+          "explicacion": "Se les abrieron los ojos. (Lc 24,30-31)"
+        },
+        {
+          "versiculos": "24,49",
+          "enunciado": "¿Qué prometió enviar Jesús?",
+          "opciones": [
+            "Un ejército",
+            "Dinero para el viaje",
+            "Un nuevo templo",
+            "El Espíritu que el Padre prometió"
+          ],
+          "correcta": 3,
+          "explicacion": "Debían esperar en la ciudad. (Lc 24,49)"
+        },
+        {
+          "versiculos": "24,50-51",
+          "enunciado": "¿Qué hacía Jesús mientras subía al cielo?",
+          "opciones": [
+            "Escribía una carta",
+            "Repartía pan",
+            "Bendecía a sus discípulos",
+            "Lloraba"
+          ],
+          "correcta": 2,
+          "explicacion": "Los llevó camino de Betania. (Lc 24,50-51)"
+        }
+      ]
+    }
+  ]
+}

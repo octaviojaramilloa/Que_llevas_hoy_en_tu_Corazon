@@ -5,6 +5,17 @@ git; aquí queda el resumen legible de qué se hizo, por qué, y qué problemas 
 
 ---
 
+## Mateo y Lucas completos — 2026-12-24
+
+Subido a `main`; **falta sembrar en la base** la ficha, el mapa, el camino y el quiz del libro. Lectura
+de los 52 capítulos (2.221 versículos copiados de las fotos de la Torres Amat), ficha, mapa con «El
+libro en breve» y conexiones, camino, quiz del libro y un quiz por capítulo (260 preguntas, borrador
+de IA). La prueba que compara con los versículos de «Hablando con Dios» coincidió (Lc 15,20-24 es
+una cita que termina antes del último versículo). Además, cada paso del Camino de los cuatro
+Evangelios muestra un versículo para aprender (pedido del dueño). Detalle en `data/fuentes/README.md`.
+
+---
+
 ## Sesión 1 — 2026-07-26
 
 **Punto de partida:** proyecto ya tenía un commit inicial funcional (servidor Express, frontend,

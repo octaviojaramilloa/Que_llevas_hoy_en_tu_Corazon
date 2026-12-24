@@ -5,6 +5,26 @@ import { actualizar, comprobar } from "../scripts/biblia/ortografia.mjs";
 
 const LIBROS = [
   {
+    slug: "mateo",
+    nombre: "Mateo",
+    abreviatura: "Mt",
+    capitulos: [
+      25, 23, 17, 25, 48, 34, 29, 34, 38, 42, 30, 50, 58, 36, 39, 28, 26, 35, 30, 34, 46, 46, 39,
+      51, 46, 75, 66, 20,
+    ],
+    versiculos: 1070,
+  },
+  {
+    slug: "lucas",
+    nombre: "Lucas",
+    abreviatura: "Lc",
+    capitulos: [
+      80, 52, 38, 44, 39, 49, 50, 56, 62, 42, 54, 59, 35, 35, 32, 31, 37, 43, 48, 47, 38, 71, 56,
+      53,
+    ],
+    versiculos: 1151,
+  },
+  {
     slug: "marcos",
     nombre: "Marcos",
     abreviatura: "Mc",
@@ -74,7 +94,9 @@ describe.each(LIBROS)(
           .map((v) => v.texto.replaceAll("*", ""))
           .join(" ");
         // Un versículo puede empezar con mayúscula en medio de la frase: no cuenta como diferencia.
-        expect(texto?.replace(/[:;,]$/, ".").toLowerCase(), o.ref).toBe(o.texto.toLowerCase());
+        const impreso = `${texto?.replace(/[:;,]$/, ".").toLowerCase()} `;
+        // La cita puede terminar antes del último versículo, pero siempre al final de una frase.
+        expect(impreso.startsWith(`${o.texto.toLowerCase()} `), o.ref).toBe(true);
       }
     });
   },
@@ -86,7 +108,7 @@ describe("controles del texto", () => {
       ["marcos", "17"],
       ["marcos", "0"],
       ["marcos", "01"],
-      ["lucas", "1"],
+      ["romanos", "1"],
     ] as const) {
       expect(obtenerCapitulo(l, c)).toBeNull();
     }

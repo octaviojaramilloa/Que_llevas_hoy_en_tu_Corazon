@@ -36,6 +36,11 @@ solo aparecen como checklist resumido. Ver también `HISTORIAL.md` para el regis
 
 ## Pendiente / en progreso
 
+### Versículo para aprender en cada paso del Camino (pedido del dueño, 2026-12-24)
+
+Hecho en los 20 pasos de los cuatro Evangelios (`data/estudiar/versiculos-camino.json`). Falta
+ponerlo en los libros del prototipo cuando su texto esté copiado.
+
 ### ★ Paso 0 — Mudanza a Next.js + Vercel (✅ TERMINADA el 2026-12-23)
 - **Paso 7 hecho:** `main` ya es la app en Next.js y Vercel la publica sola con cada subida a `main`.
   El servicio viejo de Render quedó suspendido (comprobado). Lo que sigue en esta sección es el registro de la mudanza.
@@ -65,7 +70,8 @@ solo aparecen como checklist resumido. Ver también `HISTORIAL.md` para el regis
       **En marcha, Evangelios primero:** Marcos publicado (2026-12-23), con
       ficha, mapa, camino, quiz y un quiz por capítulo (borrador de IA, por revisar). Para cargar un
       libro nuevo en la base real: `npm run sembrar -- <libro>`, y después subir a `main`;
-      **Juan** publicado con el mismo esquema (2026-12-23). Siguen Mateo y Lucas. Método en `data/fuentes/README.md`.
+      **Juan** publicado con el mismo esquema (2026-12-23). **Mateo y Lucas** preparados (2026-12-24), subidos a `main` (lectura y quiz por capítulo).
+      **Falta sembrar** la ficha, el mapa, el camino y el quiz del libro (`npm run sembrar -- mateo` y `-- lucas`). Método en `data/fuentes/README.md`.
       Cuando llegue el permiso: copiar los textos del libro (no de memoria), cambiar `edicion`, y
       revisar si las reflexiones calzan con la nueva traducción.
 - ✅ **Paso 5 (Vercel), 2026-12-21:** proyecto `un-momento-con-la-palabra` en "octaviojaramilloa's

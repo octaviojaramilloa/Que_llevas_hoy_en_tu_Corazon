@@ -1,0 +1,309 @@
+{
+  "slug": "mateo",
+  "subtitulo": "Evangelio · 28 capítulos",
+  "ficha": [
+    {
+      "orden": 0,
+      "titulo": "¿Por qué empieza con una lista de nombres?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Mateo abre con la familia de Jesús: es hijo de David e hijo de Abraham (Mt 1,1)."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Con eso dice desde la primera línea que en Jesús se cumplen las promesas que Dios hizo a su pueblo."
+        }
+      ]
+    },
+    {
+      "orden": 1,
+      "titulo": "¿Quién lo escribió?",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "La Tradición lo atribuye al apóstol san Mateo, el publicano que dejó la mesa de los tributos para seguir a Jesús (Mt 9,9)."
+        },
+        {
+          "tipo": "nota",
+          "texto": "El libro no dice el nombre de su autor. Muchos especialistas piensan que tomó su forma final hacia los años 80 a 90."
+        }
+      ]
+    },
+    {
+      "orden": 2,
+      "titulo": "Propósito",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Mostrar que Jesús es el Mesías anunciado. Por eso repite muchas veces que algo pasó para que se cumpliera lo que habían dicho los profetas."
+        }
+      ]
+    },
+    {
+      "orden": 3,
+      "titulo": "Temas principales",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "El reino de los cielos",
+            "Cumplimiento de las profecías",
+            "Las bienaventuranzas",
+            "La Iglesia",
+            "La misericordia",
+            "El perdón"
+          ]
+        }
+      ]
+    },
+    {
+      "orden": 4,
+      "titulo": "Estructura del libro",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "**Cap. 1–2:** el nacimiento y la infancia."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 3–4:** el bautismo, las tentaciones y los primeros discípulos."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 5–7:** el Sermón del monte."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 8–25:** milagros, parábolas y enseñanzas de Jesús."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 26–27:** la pasión y la muerte."
+        },
+        {
+          "tipo": "p",
+          "texto": "**Cap. 28:** la resurrección y el envío."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Esta es una división sencilla."
+        }
+      ]
+    },
+    {
+      "orden": 5,
+      "titulo": "Interpretación",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "Las parábolas de Jesús se leen como enseñanzas sobre el reino de Dios. A Pedro le dice que sobre esta piedra edificará su Iglesia (Mt 16,18); la Iglesia Católica ve ahí la misión de Pedro y de sus sucesores (CCC 881)."
+        },
+        {
+          "tipo": "nota",
+          "texto": "Cuando Mateo recoge palabras duras contra algunos escribas y fariseos, hablan de conductas, no de todo un pueblo. La Iglesia enseña que no se puede culpar al pueblo judío de la muerte de Jesús (CCC 597)."
+        }
+      ]
+    },
+    {
+      "orden": 6,
+      "titulo": "Versículo clave",
+      "contenido": [
+        {
+          "tipo": "etiquetas",
+          "etiquetas": [
+            "Mt 28,20"
+          ]
+        },
+        {
+          "tipo": "nota",
+          "texto": "Jesús promete quedarse con los suyos todos los días. El Evangelio empieza con Dios con nosotros (Mt 1,23) y termina igual."
+        }
+      ]
+    },
+    {
+      "orden": 7,
+      "titulo": "Impacto",
+      "contenido": [
+        {
+          "tipo": "p",
+          "texto": "De aquí toma la Iglesia la forma del Padrenuestro que rezamos (Mt 6,9-13) y la fórmula del bautismo (Mt 28,19)."
+        },
+        {
+          "tipo": "nota",
+          "texto": "En la misa de los domingos se lee sobre todo en el ciclo A. Su símbolo es un hombre o un ángel."
+        }
+      ]
+    }
+  ],
+  "preguntas_grupo": [
+    "Jesús dice que lo que hacemos con los más pequeños lo hacemos con Él (Mt 25,40). ¿Quién es hoy ese pequeño cerca de ti?"
+  ],
+  "breve": {
+    "tipo": "Nuevo Testamento · Evangelio",
+    "epoca": "Cuenta el nacimiento, la vida pública, la muerte y la resurrección de Jesús. Muchos especialistas piensan que tomó su forma final hacia los años 80 a 90.",
+    "participantes": "Jesús, María, José, los magos, Herodes, Juan el Bautista, Pedro y los doce, los escribas y fariseos, Pilato y María Magdalena.",
+    "ensenanzas": [
+      "Jesús es el Mesías prometido, Dios con nosotros",
+      "El reino se vive con un corazón humilde y misericordioso",
+      "Jesús envía a su Iglesia a todas las naciones"
+    ]
+  },
+  "conexiones": [
+    {
+      "orden": 1,
+      "desde": "Mt 2,2",
+      "hasta": "Nm 24,17",
+      "tipo": "lo_cumple",
+      "nota": "Balaam anunció una estrella que saldría de Jacob. Los magos siguen una estrella hasta Jesús. La Tradición ve ahí el cumplimiento de ese anuncio.",
+      "es_lectura_de_tradicion": true
+    },
+    {
+      "orden": 2,
+      "desde": "Mt 4,4",
+      "hasta": "Dt 8,3",
+      "tipo": "dice_lo_mismo",
+      "nota": "Ante la tentación, Jesús responde con las palabras del Deuteronomio: no solo de pan vive el hombre.",
+      "es_lectura_de_tradicion": false
+    },
+    {
+      "orden": 3,
+      "desde": "Mt 22,37",
+      "hasta": "Dt 6,4-5",
+      "tipo": "dice_lo_mismo",
+      "nota": "El mayor mandamiento es el que Israel aprendió: amar a Dios con todo el corazón.",
+      "es_lectura_de_tradicion": false
+    },
+    {
+      "orden": 4,
+      "desde": "Mt 22,39",
+      "hasta": "Lv 19,18",
+      "tipo": "dice_lo_mismo",
+      "nota": "Jesús une al primero el mandamiento del Levítico: amar al prójimo como a uno mismo.",
+      "es_lectura_de_tradicion": false
+    },
+    {
+      "orden": 5,
+      "desde": "Mt 27,46",
+      "hasta": "Sal 22,2",
+      "tipo": "dice_lo_mismo",
+      "nota": "En la cruz, Jesús ora con las primeras palabras de este salmo, que empieza en el dolor y termina en la confianza.",
+      "es_lectura_de_tradicion": false
+    }
+  ],
+  "camino": [
+    {
+      "orden": 1,
+      "titulo": "Dios con nosotros",
+      "referencias": [
+        "Mt 1,18-25",
+        "Mt 2,1-12"
+      ],
+      "idea": "Jesús nace de María. José lo recibe, y unos magos de lejos vienen a adorarlo.",
+      "pregunta": "¿Qué le puedes ofrecer hoy a Jesús?",
+      "oracion": "Jesús, Dios con nosotros, quédate en mi casa."
+    },
+    {
+      "orden": 2,
+      "titulo": "Las bienaventuranzas",
+      "referencias": [
+        "Mt 5,1-16"
+      ],
+      "idea": "Jesús llama dichosos a los pobres de espíritu, a los mansos y a los que tienen puro el corazón, y nos pide ser sal y luz.",
+      "pregunta": "¿Cuál de las bienaventuranzas te cuesta más?",
+      "oracion": "Señor, dame un corazón limpio y humilde."
+    },
+    {
+      "orden": 3,
+      "titulo": "El Padrenuestro",
+      "referencias": [
+        "Mt 6,5-15"
+      ],
+      "idea": "Jesús enseña a rezar en lo secreto y a llamar Padre a Dios, pidiendo el pan de cada día y el perdón.",
+      "pregunta": "¿A quién necesitas perdonar?",
+      "oracion": "Padre nuestro, hágase tu voluntad en mi vida."
+    },
+    {
+      "orden": 4,
+      "titulo": "Sobre esta piedra",
+      "referencias": [
+        "Mt 16,13-19"
+      ],
+      "idea": "Pedro reconoce que Jesús es el Cristo, el Hijo de Dios vivo, y Jesús le confía una misión en su Iglesia.",
+      "pregunta": "¿Quién es Jesús para ti?",
+      "oracion": "Señor, fortalece a tu Iglesia y a quienes la guían."
+    },
+    {
+      "orden": 5,
+      "titulo": "Id a todas las naciones",
+      "referencias": [
+        "Mt 28,1-20"
+      ],
+      "idea": "Jesús resucitado envía a los suyos a enseñar y bautizar, y promete estar siempre con ellos.",
+      "pregunta": "¿A quién puedes anunciarle esta buena noticia?",
+      "oracion": "Jesús, quédate conmigo y envíame."
+    }
+  ],
+  "quiz": [
+    {
+      "orden": 1,
+      "enunciado": "Según la Tradición, ¿quién escribió este Evangelio?",
+      "opciones": [
+        "El apóstol san Mateo",
+        "San Pablo",
+        "Nicodemo",
+        "Juan el Bautista"
+      ],
+      "correcta": 0,
+      "explicacion": "La Tradición lo atribuye a Mateo, el publicano llamado por Jesús (Mt 9,9)."
+    },
+    {
+      "orden": 2,
+      "enunciado": "¿Qué quiere mostrar Mateo sobre Jesús?",
+      "opciones": [
+        "Que es un general",
+        "Que es el Mesías anunciado por los profetas",
+        "Que es un escriba más",
+        "Que viene de Roma"
+      ],
+      "correcta": 1,
+      "explicacion": "Por eso repite que se cumplió lo que habían dicho los profetas."
+    },
+    {
+      "orden": 3,
+      "enunciado": "¿En qué capítulos está el Sermón del monte?",
+      "opciones": [
+        "Del 1 al 2",
+        "Del 26 al 27",
+        "Del 5 al 7",
+        "En el 28"
+      ],
+      "correcta": 2,
+      "explicacion": "Empieza con las bienaventuranzas (Mt 5,1-12)."
+    },
+    {
+      "orden": 4,
+      "enunciado": "¿A quién dice Jesús que sobre esta piedra edificará su Iglesia?",
+      "opciones": [
+        "A Juan",
+        "A Santiago",
+        "A Mateo",
+        "A Pedro"
+      ],
+      "correcta": 3,
+      "explicacion": "Lo dice después de que Pedro lo reconoce como el Cristo (Mt 16,18)."
+    },
+    {
+      "orden": 5,
+      "enunciado": "¿Qué promete Jesús al final del Evangelio?",
+      "opciones": [
+        "Estar siempre con los suyos",
+        "Volver al día siguiente",
+        "Dar riquezas",
+        "Quitar toda dificultad"
+      ],
+      "correcta": 0,
+      "explicacion": "Estará con ellos hasta el fin de los siglos (Mt 28,20)."
+    }
+  ]
+}
