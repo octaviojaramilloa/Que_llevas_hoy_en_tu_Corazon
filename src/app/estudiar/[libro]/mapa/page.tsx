@@ -4,10 +4,12 @@ import { Pastillas } from "@/components/estudiar/bloques";
 import { EtiquetaEstado } from "@/components/estudiar/etiqueta-estado";
 import { GraficoArcos } from "@/components/estudiar/grafico-arcos";
 import { LineaEpocas } from "@/components/estudiar/linea-epocas";
+import { MapaLugares } from "@/components/estudiar/mapa-lugares";
 import { PuntoRelacion, TarjetaConexion } from "@/components/estudiar/tarjeta-conexion";
 import { Tarjeta } from "@/components/tarjeta";
 import { obtenerLibro } from "@/lib/estudiar/datos";
 import { ordenarPorOrdenBiblico } from "@/lib/estudiar/arcos";
+import { FONDO_MAPA, mapaDelLibro } from "@/lib/estudiar/mapas";
 import { RELACIONES } from "@/lib/estudiar/modelos";
 import { pasajesDe } from "@/lib/estudiar/pasajes";
 import { EPOCAS, ESTADO_EPOCAS, epocaDelLibro } from "@/lib/estudiar/epocas";
@@ -25,9 +27,20 @@ export default async function Mapa({ params }: PageProps<"/estudiar/[libro]/mapa
   if (!datos) notFound();
   const { libro, breve, conexiones } = datos;
   const historia = epocaDelLibro(libro.slug);
+  const lugares = mapaDelLibro(libro.slug);
 
   return (
     <>
+      {lugares && (
+        <div className="mb-7">
+          <h2 className="mb-1 text-[18px] font-bold text-texto">Dónde ocurrió</h2>
+          <p className="mb-3 text-[14px] text-texto-suave">
+            Elige una parte del libro y toca un lugar. <EtiquetaEstado estado={lugares.estado} />
+          </p>
+          <MapaLugares mapa={lugares} fondo={FONDO_MAPA} />
+        </div>
+      )}
+
       {breve && (
         <>
           <h2 className="mb-3 text-[18px] font-bold text-texto">El libro en breve</h2>

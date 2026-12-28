@@ -1,0 +1,65 @@
+{
+  "estado": "borrador_ia",
+  "partes": [
+    {
+      "nombre": "Los orígenes",
+      "capitulos": "Gn 1–11",
+      "nota": "El jardín del Edén no aparece en el mapa: Gn 2,10-14 nombra el Tigris y el Éufrates, pero nadie sabe dónde estaba.",
+      "recorrido": false,
+      "lugares": [
+        { "nombre": "Montes de Ararat", "lon": 44.3, "lat": 39.7, "referencia": "Gn 8,4", "que_paso": "El arca de Noé se detiene después del diluvio.", "aproximado": true },
+        { "nombre": "Babel, en la llanura de Senaar", "lon": 44.42, "lat": 32.54, "referencia": "Gn 11,1-9", "que_paso": "La torre y la confusión de las lenguas. Se suele relacionar con Babilonia.", "aproximado": true }
+      ]
+    },
+    {
+      "nombre": "Abraham",
+      "capitulos": "Gn 11–25",
+      "recorrido": true,
+      "lugares": [
+        { "nombre": "Ur de los caldeos", "lon": 46.1, "lat": 30.96, "referencia": "Gn 11,31", "que_paso": "De aquí sale la familia de Abrán.", "aproximado": true },
+        { "nombre": "Harán", "lon": 39.03, "lat": 36.86, "referencia": "Gn 12,1-5", "que_paso": "Dios llama a Abrán y le hace la promesa." },
+        { "nombre": "Siquem", "lon": 35.28, "lat": 32.21, "referencia": "Gn 12,6-7", "que_paso": "Primer altar en la tierra de Canaán." },
+        { "nombre": "Betel", "lon": 35.22, "lat": 31.93, "referencia": "Gn 12,8", "que_paso": "Levanta otro altar e invoca al Señor." },
+        { "nombre": "Egipto", "lon": 31.25, "lat": 30.05, "referencia": "Gn 12,10-20", "que_paso": "Baja a Egipto porque hay hambre en la tierra.", "aproximado": true },
+        { "nombre": "Hebrón (encinar de Mambré)", "lon": 35.1, "lat": 31.53, "referencia": "Gn 13,18; 18,1; 23,19", "que_paso": "Allí vive, recibe a los tres visitantes y entierra a Sara." }
+      ],
+      "otros": [
+        { "nombre": "Sodoma y Gomorra", "lon": 35.45, "lat": 31.2, "referencia": "Gn 19", "que_paso": "Las ciudades destruidas. Se ubican cerca del mar Muerto, sin certeza.", "aproximado": true },
+        { "nombre": "Tierra de Moria", "lon": 35.235, "lat": 31.778, "referencia": "Gn 22", "que_paso": "Abraham está dispuesto a ofrecer a Isaac. La tradición la une con Jerusalén (2 Cr 3,1).", "aproximado": true },
+        { "nombre": "Berseba", "lon": 34.84, "lat": 31.24, "referencia": "Gn 21,31-33", "que_paso": "El pozo del juramento." }
+      ]
+    },
+    {
+      "nombre": "Isaac y Jacob",
+      "capitulos": "Gn 25–36",
+      "nota": "El recorrido es el de Jacob.",
+      "recorrido": true,
+      "lugares": [
+        { "nombre": "Berseba", "lon": 34.84, "lat": 31.24, "referencia": "Gn 28,10", "que_paso": "Jacob sale de su casa huyendo de Esaú." },
+        { "nombre": "Betel", "lon": 35.22, "lat": 31.93, "referencia": "Gn 28,11-19", "que_paso": "Sueña con la escalera que llega al cielo." },
+        { "nombre": "Harán", "lon": 39.03, "lat": 36.86, "referencia": "Gn 29–30", "que_paso": "Trabaja para Labán, se casa con Lía y Raquel y nacen sus hijos." },
+        { "nombre": "Montes de Galaad", "lon": 35.75, "lat": 32.3, "referencia": "Gn 31", "que_paso": "Pacto de paz con Labán.", "aproximado": true },
+        { "nombre": "Fanuel", "lon": 35.69, "lat": 32.18, "referencia": "Gn 32,23-31", "que_paso": "Lucha toda la noche y recibe el nombre de Israel.", "aproximado": true },
+        { "nombre": "Siquem", "lon": 35.28, "lat": 32.21, "referencia": "Gn 33,18", "que_paso": "Se instala de nuevo en Canaán." },
+        { "nombre": "Belén (Efratá)", "lon": 35.2, "lat": 31.7, "referencia": "Gn 35,16-19", "que_paso": "Nace Benjamín y muere Raquel.", "aproximado": true },
+        { "nombre": "Hebrón", "lon": 35.1, "lat": 31.53, "referencia": "Gn 35,27", "que_paso": "Vuelve donde Isaac, su padre." }
+      ],
+      "otros": [
+        { "nombre": "Guerar", "lon": 34.61, "lat": 31.38, "referencia": "Gn 26", "que_paso": "Isaac vive allí en tiempo de hambre.", "aproximado": true }
+      ]
+    },
+    {
+      "nombre": "José",
+      "capitulos": "Gn 37–50",
+      "recorrido": true,
+      "lugares": [
+        { "nombre": "Hebrón", "lon": 35.1, "lat": 31.53, "referencia": "Gn 37,14", "que_paso": "Jacob envía a José a buscar a sus hermanos." },
+        { "nombre": "Dotán", "lon": 35.24, "lat": 32.41, "referencia": "Gn 37,17-28", "que_paso": "Sus hermanos lo venden." },
+        { "nombre": "Egipto", "lon": 31.25, "lat": 30.05, "referencia": "Gn 39–45", "que_paso": "José sirve, va a la cárcel, gobierna el país y perdona a sus hermanos.", "aproximado": true }
+      ],
+      "otros": [
+        { "nombre": "Tierra de Gosén", "lon": 31.8, "lat": 30.75, "referencia": "Gn 47,1-6", "que_paso": "Jacob y su familia se establecen en Egipto.", "aproximado": true }
+      ]
+    }
+  ]
+}

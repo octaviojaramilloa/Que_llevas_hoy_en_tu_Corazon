@@ -43,6 +43,11 @@
   --color-rel-lo-cumple: #7f77dd;
   --color-rel-lo-contrasta: #c2416b;
 
+  /* Mapas de "Estudiar la Biblia". */
+  --color-mapa-tierra: #f1e8d2;
+  --color-mapa-agua: #b9daf3;
+  --color-mapa-costa: #5b87ad;
+
   --fondo-pagina: linear-gradient(180deg, #d6eafb 0%, #f0f8fd 40%, #ffffff 100%);
 }
 
@@ -77,6 +82,9 @@
     --shadow-suave: 0 6px 18px rgba(0, 0, 0, 0.3);
     --shadow-item: 0 4px 14px rgba(0, 0, 0, 0.25);
     --shadow-marca: 0 8px 22px rgba(0, 0, 0, 0.4);
+    --color-mapa-tierra: #35414a;
+    --color-mapa-agua: #122436;
+    --color-mapa-costa: #6f98bd;
     --fondo-pagina: linear-gradient(180deg, #0f1c2b 0%, #132233 40%, #16202c 100%);
   }
 }

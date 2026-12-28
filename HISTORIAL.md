@@ -5,6 +5,16 @@ git; aquí queda el resumen legible de qué se hizo, por qué, y qué problemas 
 
 ---
 
+## Génesis: mapa de «dónde ocurrió» — 2026-12-28
+
+La pestaña «Mapa» de Génesis muestra ahora un mapa geográfico en cuatro partes (orígenes, Abraham,
+Isaac y Jacob, José), con vista de cerca de Canaán. El fondo es de Natural Earth (dominio público),
+dibujado dentro de la app, sin servicios externos. Los lugares están en
+`data/estudiar/mapas/genesis.json`: son **borrador de IA**, falta cotejarlos con un atlas bíblico
+católico. Para sumar otro libro: crear su archivo y registrarlo en `src/lib/estudiar/mapas.ts`.
+
+---
+
 ## Hechos de los Apóstoles — 2026-12-24
 
 Publicado en `main` y sembrado en la base.
