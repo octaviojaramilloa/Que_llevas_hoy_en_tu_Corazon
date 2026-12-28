@@ -5,6 +5,15 @@ git; aquí queda el resumen legible de qué se hizo, por qué, y qué problemas 
 
 ---
 
+## Génesis: pestaña «Personajes» — 2026-12-28
+
+20 personajes de Génesis, agrupados en las mismas cuatro partes del mapa, con quién fue, su historia,
+su familia y sus citas. Están en `data/estudiar/personajes/genesis.json`: son **borrador de IA**,
+falta cotejarlos con la Torres Amat. Para sumar otro libro: crear su archivo y registrarlo en
+`src/lib/estudiar/personajes.ts`; la pestaña sale sola.
+
+---
+
 ## Génesis: mapa de «dónde ocurrió» — 2026-12-28
 
 La pestaña «Mapa» de Génesis muestra ahora un mapa geográfico en cuatro partes (orígenes, Abraham,

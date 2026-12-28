@@ -5,6 +5,7 @@ import { TextoBiblico } from "@/components/estudiar/texto-biblico";
 import { PestanasLibro } from "@/components/estudiar/pestanas-libro";
 import { Tarjeta } from "@/components/tarjeta";
 import { obtenerCapitulo, paginasDeLectura } from "@/lib/estudiar/biblia";
+import { LIBROS_CON_PERSONAJES } from "@/lib/estudiar/personajes";
 import { obtenerCatalogo } from "@/lib/estudiar/datos";
 import { capitulosConQuiz } from "@/lib/estudiar/quiz-capitulos";
 import { EDICION_PASAJES } from "@/lib/estudiar/pasajes-vista";
@@ -54,7 +55,13 @@ export default async function Leer({ params }: Props) {
         {libro.nombre} {capitulo.n}
       </h1>
 
-      {libro.tieneContenido && <PestanasLibro slug={libro.slug} seLee />}
+      {libro.tieneContenido && (
+        <PestanasLibro
+          slug={libro.slug}
+          seLee
+          conPersonajes={LIBROS_CON_PERSONAJES.includes(libro.slug)}
+        />
+      )}
 
       <details className="mb-5 rounded-[18px] bg-superficie px-4 shadow-item">
         <summary

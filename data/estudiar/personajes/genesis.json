@@ -1,0 +1,169 @@
+{
+  "estado": "borrador_ia",
+  "grupos": [
+    {
+      "nombre": "Los orígenes",
+      "capitulos": "Gn 1–11",
+      "personajes": [
+        {
+          "nombre": "Adán",
+          "quien": "El primer hombre",
+          "historia": "Dios lo forma del polvo de la tierra y le confía el jardín. Desobedece a Dios y sale del Edén.",
+          "citas": "Gn 2,7; 3; 5,5",
+          "familia": "Esposo de Eva. Padre de Caín, Abel y Set."
+        },
+        {
+          "nombre": "Eva",
+          "quien": "La primera mujer",
+          "historia": "Dios la forma para que sea compañera de Adán. La serpiente la engaña y come del fruto prohibido. Su nombre se relaciona con la vida.",
+          "citas": "Gn 2,18-25; 3; 4,1",
+          "familia": "Esposa de Adán. Madre de Caín, Abel y Set."
+        },
+        {
+          "nombre": "Caín",
+          "quien": "El hermano que mata",
+          "historia": "Labrador. Siente envidia de su hermano y lo mata. Dios lo castiga, pero también lo protege.",
+          "citas": "Gn 4,1-16",
+          "familia": "Hijo mayor de Adán y Eva."
+        },
+        {
+          "nombre": "Abel",
+          "quien": "El hermano justo",
+          "historia": "Pastor de ovejas. Dios mira con agrado su ofrenda. Muere a manos de su hermano.",
+          "citas": "Gn 4,2-10",
+          "familia": "Hijo de Adán y Eva."
+        },
+        {
+          "nombre": "Noé",
+          "quien": "El hombre del arca",
+          "historia": "Era justo en medio de una generación violenta. Construye el arca, se salva del diluvio con su familia y Dios hace una alianza con él.",
+          "citas": "Gn 6–9",
+          "familia": "Padre de Sem, Cam y Jafet."
+        }
+      ]
+    },
+    {
+      "nombre": "Abraham",
+      "capitulos": "Gn 11–25",
+      "personajes": [
+        {
+          "nombre": "Abraham",
+          "quien": "El padre de los creyentes",
+          "historia": "Se llamaba Abrán. Deja su tierra porque Dios lo llama, cree en la promesa de una gran descendencia y está dispuesto a ofrecer a su hijo.",
+          "citas": "Gn 12; 15; 17; 22; 25,7-10",
+          "familia": "Esposo de Sara. Padre de Ismael (con Agar) y de Isaac (con Sara)."
+        },
+        {
+          "nombre": "Sara",
+          "quien": "La madre de la promesa",
+          "historia": "Se llamaba Saray. No podía tener hijos y, ya anciana, da a luz a Isaac.",
+          "citas": "Gn 17,15-19; 18,9-15; 21,1-7; 23",
+          "familia": "Esposa de Abraham. Madre de Isaac."
+        },
+        {
+          "nombre": "Lot",
+          "quien": "El sobrino de Abraham",
+          "historia": "Sale con Abraham, se separa de él y se va a vivir a Sodoma. Escapa de la destrucción de la ciudad.",
+          "citas": "Gn 13; 19",
+          "familia": "Hijo de Harán, el hermano de Abraham."
+        },
+        {
+          "nombre": "Melquisedec",
+          "quien": "Rey de Salén y sacerdote",
+          "historia": "Ofrece pan y vino y bendice a Abrán. La Carta a los Hebreos lo relaciona con Cristo.",
+          "citas": "Gn 14,18-20; Heb 7",
+          "familia": "El Génesis no habla de su familia."
+        },
+        {
+          "nombre": "Agar",
+          "quien": "La esclava egipcia",
+          "historia": "Sierva de Sara. Tiene un hijo de Abraham y sufre el rechazo. Dios la escucha en el desierto.",
+          "citas": "Gn 16; 21,9-21",
+          "familia": "Madre de Ismael."
+        },
+        {
+          "nombre": "Ismael",
+          "quien": "El primer hijo de Abraham",
+          "historia": "Su nombre significa Dios escucha. Dios promete hacer de él un gran pueblo.",
+          "citas": "Gn 16,11; 17,20; 25,12-18",
+          "familia": "Hijo de Abraham y Agar."
+        }
+      ]
+    },
+    {
+      "nombre": "Isaac y Jacob",
+      "capitulos": "Gn 25–36",
+      "personajes": [
+        {
+          "nombre": "Isaac",
+          "quien": "El hijo de la promesa",
+          "historia": "Nace cuando sus padres son ancianos. Acompaña a Abraham al monte Moria y hereda la promesa.",
+          "citas": "Gn 21,1-7; 22; 26; 35,28-29",
+          "familia": "Hijo de Abraham y Sara. Esposo de Rebeca. Padre de Esaú y Jacob."
+        },
+        {
+          "nombre": "Rebeca",
+          "quien": "La esposa de Isaac",
+          "historia": "Es generosa con el siervo de Abraham junto al pozo. Ayuda a Jacob a recibir la bendición de su padre.",
+          "citas": "Gn 24; 25,21-28; 27",
+          "familia": "Madre de Esaú y Jacob. Hermana de Labán."
+        },
+        {
+          "nombre": "Esaú",
+          "quien": "El hermano mayor",
+          "historia": "Cazador. Cambia su primogenitura por un guiso. Años después se reconcilia con Jacob.",
+          "citas": "Gn 25,29-34; 27; 33",
+          "familia": "Hijo de Isaac y Rebeca. Mellizo de Jacob."
+        },
+        {
+          "nombre": "Jacob",
+          "quien": "El que recibe el nombre de Israel",
+          "historia": "Obtiene con engaño la bendición, huye a Harán, sueña con la escalera y lucha toda la noche. De sus hijos salen las doce tribus.",
+          "citas": "Gn 28; 32,23-31; 35,9-12; 49",
+          "familia": "Hijo de Isaac y Rebeca. Esposo de Lía y Raquel. Tuvo doce hijos, también con las siervas Bilha y Zilpá."
+        },
+        {
+          "nombre": "Lía",
+          "quien": "La primera esposa de Jacob",
+          "historia": "Jacob la recibe por un engaño de Labán. No es la preferida, pero Dios le da muchos hijos.",
+          "citas": "Gn 29,16-35; 30,17-21",
+          "familia": "Hija de Labán. Madre de Rubén, Simeón, Leví, Judá, Isacar, Zabulón y Dina."
+        },
+        {
+          "nombre": "Raquel",
+          "quien": "La esposa amada",
+          "historia": "Jacob trabaja muchos años para casarse con ella. Muere al dar a luz a Benjamín.",
+          "citas": "Gn 29; 30,22-24; 35,16-20",
+          "familia": "Hija de Labán. Madre de José y Benjamín."
+        }
+      ]
+    },
+    {
+      "nombre": "José",
+      "capitulos": "Gn 37–50",
+      "personajes": [
+        {
+          "nombre": "José",
+          "quien": "El soñador que perdona",
+          "historia": "Sus hermanos lo venden por envidia. En Egipto pasa por la esclavitud y la cárcel, llega a gobernar y salva a su familia del hambre.",
+          "citas": "Gn 37; 39–41; 45; 50,20",
+          "familia": "Hijo de Jacob y Raquel. Padre de Manasés y Efraín."
+        },
+        {
+          "nombre": "Judá",
+          "quien": "El hermano que responde por otro",
+          "historia": "Propone vender a José. Más tarde se ofrece a quedar como esclavo en lugar de Benjamín. De su tribu vendrá el rey David.",
+          "citas": "Gn 37,26-27; 44,18-34; 49,8-12",
+          "familia": "Hijo de Jacob y Lía."
+        },
+        {
+          "nombre": "Benjamín",
+          "quien": "El hijo menor",
+          "historia": "El más querido por Jacob después de perder a José. Es clave en el reencuentro de los hermanos.",
+          "citas": "Gn 35,18; 43–45",
+          "familia": "Hijo de Jacob y Raquel."
+        }
+      ]
+    }
+  ]
+}

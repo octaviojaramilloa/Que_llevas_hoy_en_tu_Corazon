@@ -5,6 +5,7 @@ import { PestanasLibro } from "@/components/estudiar/pestanas-libro";
 import { LIBROS_PARA_LEER } from "@/lib/estudiar/biblia";
 import { obtenerCatalogo, obtenerLibro } from "@/lib/estudiar/datos";
 import { estadoDeConjunto } from "@/lib/estudiar/modelos";
+import { LIBROS_CON_PERSONAJES } from "@/lib/estudiar/personajes";
 
 /** Se preparan de antemano las páginas de los libros que ya tienen contenido. */
 export async function generateStaticParams() {
@@ -12,7 +13,7 @@ export async function generateStaticParams() {
   return libros.filter((l) => l.tieneContenido).map((l) => ({ libro: l.slug }));
 }
 
-/** Encabezado y pestañas comunes a las cuatro pestañas de un libro. */
+/** Encabezado y pestañas comunes a las pestañas de un libro. */
 export default async function LayoutLibro({ children, params }: LayoutProps<"/estudiar/[libro]">) {
   const { libro: slug } = await params;
   const datos = await obtenerLibro(slug);
@@ -56,7 +57,11 @@ export default async function LayoutLibro({ children, params }: LayoutProps<"/es
         </aside>
       )}
 
-      <PestanasLibro slug={libro.slug} seLee={LIBROS_PARA_LEER.includes(libro.slug)} />
+      <PestanasLibro
+        slug={libro.slug}
+        seLee={LIBROS_PARA_LEER.includes(libro.slug)}
+        conPersonajes={LIBROS_CON_PERSONAJES.includes(libro.slug)}
+      />
       {children}
     </main>
   );
